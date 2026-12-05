@@ -72,6 +72,7 @@ a.btn:hover { text-decoration: none; }
 
 @media (max-width: 640px) {
   .topbar { gap: 12px; padding: 10px 16px; flex-wrap: wrap; position: static; }
+  .topbar__nav { flex-wrap: wrap; gap: 6px 14px; }
   .display { font-size: 26px; }
   .scene::after { background: rgba(8, 7, 11, 0.86); }
 }

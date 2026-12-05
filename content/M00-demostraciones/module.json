@@ -1,7 +1,7 @@
 {
   "id": "M00",
   "position": 0,
-  "island": "Fundamentos",
+  "zone": 1,
   "title": "Demostraciones y redacción",
   "summary": "Qué es una prueba, contradicción, contrapositiva, inducción y cómo redactar una solución.",
   "prerequisites": [],

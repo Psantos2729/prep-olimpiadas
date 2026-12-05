@@ -1,7 +1,7 @@
 {
   "id": "M01",
   "position": 1,
-  "island": "Fundamentos",
+  "zone": 1,
   "title": "Estrategias generales",
   "summary": "Palomar, invariantes, principio extremal, casos pequeños y trabajar hacia atrás.",
   "prerequisites": [

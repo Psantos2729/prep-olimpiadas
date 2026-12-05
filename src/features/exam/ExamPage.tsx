@@ -5,7 +5,9 @@ import { isExamOnly } from '@/content/types';
 import { examPercent, moduleStatus, retryWaitMs } from '@/state/mastery';
 import { useProgress } from '@/state/progress';
 import { Button } from '@/ui/primitives/Button';
+import { isBoss, sceneOf, zoneOf } from '@/content/zones';
 import { Panel } from '@/ui/primitives/Panel';
+import { Scene } from '@/ui/Scene';
 import { ExamGrade } from './ExamGrade';
 import { ExamResult } from './ExamResult';
 import { ExamRun } from './ExamRun';
@@ -39,7 +41,13 @@ export function ExamPage() {
   );
 
   if (!mod) return <p className="center muted">No existe el módulo {moduleId}.</p>;
-  const back = <Link to={`/modulo/${mod.id}`} className="small">← {mod.id} · {mod.title}</Link>;
+  const boss = isBoss(mod);
+  const back = (
+    <>
+      <Scene zone={mod.zone} background={sceneOf(mod, boss)} />
+      <Link to={`/modulo/${mod.id}`} className="crumbs">← {mod.id} · {mod.title}</Link>
+    </>
+  );
   if (result) return <main className="col">{back}<ExamResult mod={mod} {...result} /></main>;
   if (moduleStatus(mod, exams) === 'locked') return <main className="col">{back}<p>Este examen aún está bloqueado.</p></main>;
 
@@ -49,7 +57,8 @@ export function ExamPage() {
   return (
     <main className="col">
       {back}
-      <h1 className="display">Examen de dominio · {mod.id}</h1>
+      <h1 className="display">{boss ? `☠ ${zoneOf(mod.zone).enemy}` : `Examen de dominio · ${mod.id}`}</h1>
+      {boss && !run && <p className="muted">El guardián de {zoneOf(mod.zone).name}. Vencerlo es dominar {mod.id} y abrir la zona siguiente.</p>}
       {run && grading && <ExamGrade run={run} problems={examProblems} onDone={done} />}
       {run && !grading && (
         <ExamRun run={run} problems={examProblems} minutes={mod.examMinutes} onSubmit={submit}
@@ -61,7 +70,9 @@ export function ExamPage() {
             {problemsOf(mod.id).filter(isExamOnly).length} problemas, {mod.examMinutes} minutos, sin pistas. Cada problema
             vale 7 puntos y apruebas con {mod.passScore} %. Si repruebas, puedes volver a intentarlo en 1 hora.
           </p>
-          {wait > 0 ? (
+          {problemsOf(mod.id).filter(isExamOnly).length === 0 ? (
+            <p className="warn">Este examen todavía no tiene problemas: llega con el contenido del módulo.</p>
+          ) : wait > 0 ? (
             <p className="warn">Podrás volver a presentarlo en {Math.ceil(wait / 60_000)} minutos.</p>
           ) : (
             <Button onClick={() => setExam(mod.id, { ...rec, run: { startedAt: new Date().toISOString(), problemIds: problemsOf(mod.id).filter(isExamOnly).map((p) => p.id), answers: {} } })}>

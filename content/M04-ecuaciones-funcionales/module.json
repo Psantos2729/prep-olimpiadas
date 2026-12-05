@@ -1,7 +1,7 @@
 {
   "id": "M04",
   "position": 4,
-  "island": "Álgebra",
+  "zone": 2,
   "title": "Ecuaciones funcionales",
   "summary": "Sustituciones, inyectividad, sobreyectividad y Cauchy.",
   "prerequisites": [

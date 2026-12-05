@@ -1,7 +1,7 @@
 {
   "id": "M02",
   "position": 2,
-  "island": "Álgebra",
+  "zone": 2,
   "title": "Desigualdades I",
   "summary": "AM-GM, Cauchy-Schwarz, reordenamiento y homogeneizar.",
   "prerequisites": [

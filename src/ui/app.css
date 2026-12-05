@@ -1,48 +1,76 @@
-/* Pantallas de la app: columna de lectura, mapa de módulos, problemas y examen. */
-.col { width: min(760px, 100%); margin: 0 auto; padding: 24px 16px 48px; display: flex; flex-direction: column; gap: 14px; }
+/* Pantallas: columna de lectura, El Ascenso, lecciones con ejemplos, problemas y examen. */
+.col { width: min(780px, 100%); margin: 0 auto; padding: 28px 16px 56px; display: flex; flex-direction: column; gap: 16px; }
 .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .between { justify-content: space-between; }
-.tag { font: 12px var(--mono); color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; }
-.tag--ok { color: var(--green); border-color: color-mix(in srgb, var(--green) 45%, transparent); }
-.tag--warn { color: var(--amber); border-color: color-mix(in srgb, var(--amber) 45%, transparent); }
+.label, .crumbs { font: 15px var(--pixel); letter-spacing: 1px; text-transform: uppercase; color: var(--muted); margin: 8px 0 0; }
+.crumbs a, a.crumbs { color: var(--muted); }
+.tag { font: 13px var(--pixel); color: var(--muted); border: 2px solid var(--line); padding: 1px 8px; background: #0e0c12; }
+.tag--ok { color: var(--green); border-color: var(--green); }
+.tag--warn { color: var(--amber); border-color: var(--amber); }
 
-.prose { display: flex; flex-direction: column; gap: 12px; font-size: 15px; }
-.prose h2 { font-family: var(--display); font-size: 20px; margin: 16px 0 0; }
-.prose p, .prose ul, .prose ol { margin: 0 0 8px; }
-.prose code { background: var(--bg-code); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; }
-.prose pre { background: var(--bg-code); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; overflow-x: auto; }
-.prose blockquote { margin: 0; padding: 8px 14px; border-left: 3px solid var(--accent); background: var(--bg-raised); border-radius: 0 12px 12px 0; }
+.prose { display: flex; flex-direction: column; gap: 12px; }
+.prose h2 { font: 600 22px var(--pixel); color: var(--zone); margin: 12px 0 0; text-shadow: 2px 2px 0 #000; }
+.prose p, .prose ul, .prose ol { margin: 0 0 6px; }
+.prose code { background: #0e0c12; border: 2px solid var(--line); padding: 0 5px; font-size: 15px; }
+.prose pre { background: #0e0c12; border: 3px solid var(--line); padding: 12px; overflow-x: auto; }
+.prose blockquote { margin: 0; padding: 10px 14px; border-left: 4px solid var(--zone); background: rgba(14, 12, 18, 0.8); }
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; }
 
-/* Islas y módulos en la portada */
-.island { display: flex; flex-direction: column; gap: 8px; }
-.island__name { font-family: var(--display); font-size: 14px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.5px; margin: 8px 0 0; }
-.modcard { flex-direction: row; gap: 14px; align-items: center; color: var(--text); }
-.modcard--locked { opacity: 0.5; }
-.modcard__id { font: 700 14px var(--mono); color: var(--accent); min-width: 40px; }
-.modcard__body { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+/* El Ascenso: cada zona es una franja con su fondo; las bloqueadas quedan en sombra */
+.zone { position: relative; isolation: isolate; border: 3px solid #000; box-shadow: 6px 6px 0 #000; padding: 18px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; }
+.zone__bg { position: absolute; inset: 0; z-index: -1; background: center / cover no-repeat; image-rendering: pixelated; }
+.zone__bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8, 7, 11, 0.92) 40%, rgba(8, 7, 11, 0.55)); }
+.zone__name { font: 600 22px var(--pixel); color: var(--zone); margin: 0; text-shadow: 2px 2px 0 #000; }
+.zone__state { font: 14px var(--pixel); letter-spacing: 1px; }
+.zone__enemy { font: 15px var(--pixel); color: var(--red); }
+.zone--won .zone__state { color: var(--green); }
+.zone--here { border-color: var(--amber); }
+.zone--here .zone__state { color: var(--amber); animation: blink 1.2s steps(2) infinite; }
+.zone--locked { filter: grayscale(0.7) brightness(0.6); }
+@keyframes blink { 50% { opacity: 0.35; } }
+
+.modrow { display: flex; align-items: center; gap: 14px; padding: 8px 12px; background: rgba(8, 7, 11, 0.75); border: 2px solid var(--line); color: var(--text); }
+.modrow:hover { border-color: var(--zone); text-decoration: none; }
+.modrow__id { font: 600 15px var(--pixel); color: var(--zone); min-width: 36px; }
+.modrow__body { flex: 1; display: flex; flex-direction: column; gap: 6px; }
+.modrow--locked { opacity: 0.55; }
 
 /* Listas de lecciones y problemas */
 .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
-.items a { display: flex; justify-content: space-between; gap: 12px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; color: var(--text); }
-.items a:hover { border-color: var(--accent); }
+.items > li > a:not(.modrow) { display: flex; justify-content: space-between; gap: 12px; padding: 10px 14px; background: var(--panel); border: 2px solid var(--line); color: var(--text); }
+.items > li > a:not(.modrow):hover { border-color: var(--zone); text-decoration: none; }
+
+/* Lección: casillas de avance, ejemplos en pestañas y "inténtalo tú" */
+.hearts { display: flex; gap: 5px; }
+.heart { width: 14px; height: 14px; border: 2px solid #000; background: #2a2430; box-shadow: inset 0 0 0 1px var(--line); }
+.heart--on { background: var(--zone); }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px; }
+.tab { font: 15px var(--pixel); padding: 6px 12px; min-height: 40px; background: #120e14; color: var(--muted); border: 3px solid var(--line); border-bottom: 0; cursor: pointer; }
+.tab--on { color: #120e14; background: var(--zone); border-color: var(--zone); }
+.example { border-color: var(--zone); }
+.example__title { font: 600 20px var(--pixel); margin: 0; color: var(--zone); }
+.try { border-color: var(--amber); }
+.try h2 { font: 600 18px var(--pixel); color: var(--amber); margin: 0; }
+.boss { border-color: var(--red); }
+.boss .label { color: var(--red); }
 
 /* Problema */
 .answer { display: flex; gap: 8px; flex-wrap: wrap; }
 .answer .input { flex: 1; min-width: 160px; }
 .choices { display: flex; flex-direction: column; gap: 6px; }
-.choice { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; cursor: pointer; }
-.choice:has(input:checked) { border-color: var(--accent); box-shadow: var(--glow); }
-.proof-input { width: 100%; min-height: 220px; resize: vertical; font: 14px/1.6 var(--mono); }
-.preview { padding: 12px 14px; border: 1px dashed var(--line-strong); border-radius: 12px; }
+.choice { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; border: 2px solid var(--line); background: #0e0c12; cursor: pointer; }
+.choice:has(input:checked) { border-color: var(--zone); }
+.proof-input { width: 100%; min-height: 220px; resize: vertical; font: 15px/1.6 var(--mono); }
+.preview { padding: 12px 14px; border: 2px dashed var(--line-strong); }
 .rubric { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .rubric label { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
-.hint { border-left: 3px solid var(--amber); padding-left: 12px; }
-.verdict { font-weight: 700; }
+.hint { border-left: 4px solid var(--amber); padding-left: 12px; }
+.verdict { font: 600 18px var(--pixel); }
 .verdict--ok { color: var(--green); }
 .verdict--bad { color: var(--red); }
 
 /* Examen */
-.timer { font: 700 18px var(--mono); color: var(--accent-hi); }
-.timer--low { color: var(--amber); }
+.timer { font: 600 22px var(--pixel); color: var(--zone); }
+.timer--low { color: var(--red); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.examples, .try { scroll-margin-top: 80px; }

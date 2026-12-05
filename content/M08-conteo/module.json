@@ -1,11 +1,11 @@
 {
   "id": "M08",
   "position": 8,
-  "island": "Combinatoria",
+  "zone": 4,
   "title": "Conteo",
   "summary": "Biyecciones, binomiales, doble conteo, Catalan y recurrencias.",
   "prerequisites": [
-    "M01"
+    "M07"
   ],
   "sources": [
     "ext-rocks",

@@ -1,7 +1,7 @@
 {
   "id": "M03",
   "position": 3,
-  "island": "Álgebra",
+  "zone": 2,
   "title": "Polinomios",
   "summary": "Vieta, raíces, teorema del resto, interpolación y polinomios enteros.",
   "prerequisites": [

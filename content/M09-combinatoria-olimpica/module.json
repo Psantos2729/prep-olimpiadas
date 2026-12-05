@@ -1,7 +1,7 @@
 {
   "id": "M09",
   "position": 9,
-  "island": "Combinatoria",
+  "zone": 4,
   "title": "Combinatoria olímpica",
   "summary": "Global y local, invariantes, algoritmos, juegos y construcciones.",
   "prerequisites": [

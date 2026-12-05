@@ -1,7 +1,7 @@
 {
   "id": "M07",
   "position": 7,
-  "island": "Teoría de números",
+  "zone": 3,
   "title": "Órdenes y exponentes",
   "summary": "Órdenes, raíces primitivas, valuaciones p-ádicas, LTE y ecuaciones diofánticas.",
   "prerequisites": [

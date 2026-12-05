@@ -2,7 +2,7 @@
 export interface ModuleDef {
   id: string; // 'M00'
   position: number;
-  island: string; // 'Fundamentos', 'Álgebra'…
+  zone: number; // 1–6, ver src/content/zones.ts
   title: string;
   summary: string;
   prerequisites: string[];

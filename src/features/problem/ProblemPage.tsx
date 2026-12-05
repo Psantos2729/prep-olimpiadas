@@ -6,7 +6,9 @@ import { moduleStatus } from '@/state/mastery';
 import { useProgress } from '@/state/progress';
 import { Button } from '@/ui/primitives/Button';
 import { Markdown } from '@/ui/primitives/Markdown';
+import { sceneOf } from '@/content/zones';
 import { Panel } from '@/ui/primitives/Panel';
+import { Scene } from '@/ui/Scene';
 import { AutoAnswer } from './AutoAnswer';
 import { Hints } from './Hints';
 import { PROOF_PASS, ProofAnswer } from './ProofAnswer';
@@ -33,7 +35,8 @@ export function ProblemPage() {
 
   return (
     <main className="col">
-      <Link to={`/modulo/${mod.id}`} className="small">← {mod.id} · {mod.title}</Link>
+      <Scene zone={mod.zone} background={sceneOf(mod)} />
+      <Link to={`/modulo/${mod.id}`} className="crumbs">← {mod.id} · {mod.title}</Link>
       <div className="row between">
         <h1 className="display">{problem.title}</h1>
         <span className="tag">{problem.source}</span>

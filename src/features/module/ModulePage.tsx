@@ -3,7 +3,9 @@ import { getModule, lessonsOf, problemsOf } from '@/content/load';
 import { isExamOnly } from '@/content/types';
 import { moduleStatus } from '@/state/mastery';
 import { useProgress } from '@/state/progress';
+import { isBoss, sceneOf, zoneOf } from '@/content/zones';
 import { Panel } from '@/ui/primitives/Panel';
+import { Scene } from '@/ui/Scene';
 
 const KIND = { numeric: 'numérico', choice: 'opción múltiple', proof: 'demostración' } as const;
 
@@ -16,10 +18,13 @@ export function ModulePage() {
   const status = moduleStatus(mod, exams);
   const practice = problemsOf(mod.id).filter((p) => !isExamOnly(p));
   const best = exams[mod.id]?.best;
+  const zone = zoneOf(mod.zone);
+  const boss = isBoss(mod);
 
   return (
     <main className="col">
-      <Link to="/" className="small">← ruta</Link>
+      <Scene zone={mod.zone} background={sceneOf(mod)} />
+      <Link to="/" className="crumbs">← El Ascenso · {zone.name}</Link>
       <h1 className="display">{mod.id} · {mod.title}</h1>
       <p className="muted">{mod.summary}</p>
       {status === 'locked' && (
@@ -31,7 +36,7 @@ export function ModulePage() {
         </Panel>
       )}
 
-      <h2 className="island__name">Lecciones</h2>
+      <h2 className="label">Lecciones</h2>
       <ul className="items">
         {lessonsOf(mod.id).map((l) => (
           <li key={l.id}>
@@ -43,7 +48,7 @@ export function ModulePage() {
         ))}
       </ul>
 
-      <h2 className="island__name">Problemas</h2>
+      <h2 className="label">Problemas</h2>
       <ul className="items">
         {practice.map((p) => {
           const r = problems[p.id];
@@ -65,8 +70,8 @@ export function ModulePage() {
         })}
       </ul>
 
-      <Panel>
-        <strong>Examen de dominio</strong>
+      <Panel className={boss ? 'boss' : ''}>
+        <strong className="label">{boss ? `☠ Jefe de zona · ${zone.enemy}` : 'Examen de dominio'}</strong>
         <p className="muted small">
           {mod.examMinutes} minutos, sin pistas, aprueba con {mod.passScore} %.
           {best !== undefined && ` Tu mejor nota: ${best} %.`}
@@ -75,7 +80,7 @@ export function ModulePage() {
           <span className="muted small">Se abre al dominar los módulos anteriores.</span>
         ) : (
           <Link to={`/examen/${mod.id}`} className="btn btn--primary">
-            {status === 'mastered' ? 'Volver a presentarlo' : 'Ir al examen'}
+            {status === 'mastered' ? 'Volver a presentarlo' : boss ? 'Enfrentarlo' : 'Ir al examen'}
           </Link>
         )}
       </Panel>

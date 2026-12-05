@@ -1,0 +1,12 @@
+{
+  "id": "M11-E03",
+  "kind": "numeric",
+  "title": "Ptolomeo",
+  "source": "Clásico",
+  "statement": "$ABCD$ es un cuadrilátero cíclico con $AB = 3$, $BC = 4$, $CD = 5$ y $DA = 6$. Calcula $AC \\cdot BD$.",
+  "hints": [
+    "Teorema de Ptolomeo."
+  ],
+  "solution": "**$39$.** $AC \\cdot BD = AB \\cdot CD + BC \\cdot DA = 15 + 24 = 39$.",
+  "answerHash": "083b3042e90f746c81b64d1fb9c590c14a7360f1a4554fb1ff315c22d652d56a"
+}

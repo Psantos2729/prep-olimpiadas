@@ -1,0 +1,23 @@
+{
+  "id": "M11-X07",
+  "kind": "proof",
+  "title": "Antiparalela",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "En el triángulo acutángulo $ABC$, $E$ y $F$ son los pies de las alturas desde $B$ y $C$. Prueba que $\\angle AEF = \\angle ABC$.",
+  "rubric": [
+    {
+      "criterion": "Prueba que $BCEF$ es cíclico (ángulos rectos sobre $BC$).",
+      "points": 3
+    },
+    {
+      "criterion": "Usa que el ángulo exterior de un cíclico es igual al interior opuesto.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "$\\angle BEC = \\angle BFC = 90^\\circ$, así que $B, C, E, F$ están en la circunferencia de diámetro $BC$. En el cíclico $BCEF$, el ángulo exterior en $E$, que es $\\angle AEF$, es igual al ángulo interior opuesto $\\angle FBC = \\angle ABC$. $\\blacksquare$"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "M11-X05",
+  "kind": "choice",
+  "title": "Siempre cíclico",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Cuál de estos cuadriláteros es **siempre** cíclico?",
+  "options": [
+    "Rectángulo",
+    "Rombo",
+    "Paralelogramo",
+    "Deltoide (cometa)"
+  ],
+  "answer": 0,
+  "solution": "En un rectángulo los ángulos opuestos suman $180^\\circ$. Un rombo o un paralelogramo no cuadrado no tiene ángulos opuestos suplementarios, y un deltoide solo es cíclico si los ángulos entre lados distintos son rectos."
+}

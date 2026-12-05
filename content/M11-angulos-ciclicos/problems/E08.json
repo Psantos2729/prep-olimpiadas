@@ -1,0 +1,12 @@
+{
+  "id": "M11-E08",
+  "kind": "numeric",
+  "title": "Dos secantes",
+  "source": "Clásico",
+  "statement": "Desde un punto $P$ exterior a una circunferencia salen dos secantes. Los arcos comprendidos entre ellas miden $100^\\circ$ (el lejano) y $30^\\circ$ (el cercano). ¿Cuántos grados mide el ángulo en $P$?",
+  "hints": [
+    "Semidiferencia de los arcos; reconstrúyela con un ángulo exterior."
+  ],
+  "solution": "**$35$.** Sean $P, C, A$ y $P, D, B$ alineados en ese orden, con el arco $AB$ de $100^\\circ$ y el arco $CD$ de $30^\\circ$. El ángulo inscrito $\\angle ADB$ vale $50^\\circ$ y es exterior al triángulo $PAD$, así que $\\angle ADB = \\angle P + \\angle PAD$. Como $\\angle PAD = \\angle CAD = 15^\\circ$, $\\angle P = 50^\\circ - 15^\\circ = 35^\\circ$.",
+  "answerHash": "d2d7ee79646ff4648e8c2ce9b17ffd84481aea05916887b8f02a26ac09d48680"
+}

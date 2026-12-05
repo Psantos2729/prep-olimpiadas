@@ -1,0 +1,23 @@
+{
+  "id": "M11-X08",
+  "kind": "proof",
+  "title": "Tangentes paralelas",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Dos circunferencias son tangentes exteriormente en $T$. Una recta por $T$ corta otra vez a las circunferencias en $A$ y $B$. Prueba que las tangentes en $A$ y en $B$ son paralelas.",
+  "rubric": [
+    {
+      "criterion": "Usa la tangente común en $T$.",
+      "points": 2
+    },
+    {
+      "criterion": "Aplica el ángulo semiinscrito en cada circunferencia.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye con ángulos alternos iguales.",
+      "points": 2
+    }
+  ],
+  "solution": "Sea $\\ell$ la tangente común en $T$. En la primera circunferencia, el ángulo entre la tangente en $A$ y la cuerda $AT$ es igual al ángulo entre $\\ell$ y $TA$ (los dos abarcan el arco $AT$). En la segunda, el ángulo entre la tangente en $B$ y $BT$ es igual al ángulo entre $\\ell$ y $TB$. Los ángulos entre $\\ell$ y $TA$ y entre $\\ell$ y $TB$ son opuestos por el vértice, así que son iguales. Por eso las tangentes en $A$ y $B$ forman ángulos alternos iguales con la recta $AB$, y son paralelas. $\\blacksquare$"
+}

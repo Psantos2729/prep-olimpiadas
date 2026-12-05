@@ -1,0 +1,14 @@
+{
+  "id": "M11-E01",
+  "kind": "numeric",
+  "title": "Altura y circunradio",
+  "source": "Clásico",
+  "statement": "En el triángulo acutángulo $ABC$, $\\angle A = 60^\\circ$ y $\\angle B = 70^\\circ$. Sea $H$ el ortocentro y $O$ el circuncentro. ¿Cuántos grados mide $\\angle HAO$?",
+  "hints": [
+    "Calcula $\\angle BAH$ en el triángulo rectángulo formado por $A$, $B$ y el pie de la altura.",
+    "Calcula $\\angle OAC$ con el triángulo isósceles $OAC$.",
+    "$\\angle HAO = \\angle A - \\angle BAH - \\angle OAC$."
+  ],
+  "solution": "**$20$.** $\\angle C = 50^\\circ$. $\\angle BAH = 90^\\circ - \\angle B = 20^\\circ$. En el isósceles $OAC$, $\\angle AOC = 2\\angle B = 140^\\circ$, así que $\\angle OAC = 20^\\circ$. Entonces $\\angle HAO = 60^\\circ - 20^\\circ - 20^\\circ = 20^\\circ = |\\angle B - \\angle C|$.",
+  "answerHash": "73f1df48349f95aafa8880e0ed157e02419e931c317cc88ea04280f5ce213d56"
+}

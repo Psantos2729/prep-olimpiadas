@@ -1,0 +1,26 @@
+{
+  "id": "M11-E06",
+  "kind": "proof",
+  "title": "El triángulo órtico",
+  "source": "Clásico",
+  "statement": "Sea $ABC$ acutángulo con alturas $AD$, $BE$, $CF$ y ortocentro $H$. Prueba que $H$ es el incentro del triángulo $DEF$.",
+  "hints": [
+    "Prueba que $AD$ biseca $\\angle EDF$: compara $\\angle ADE$ con $\\angle ADF$.",
+    "$HDCE$ es cíclico, así que $\\angle HDE = \\angle HCE$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Encuentra los cuadriláteros cíclicos $BDHF$ y $CDHE$.",
+      "points": 2
+    },
+    {
+      "criterion": "Obtiene $\\angle HDF = \\angle HBF = 90^\\circ - A$ y $\\angle HDE = \\angle HCE = 90^\\circ - A$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye que las alturas son bisectrices de $DEF$ y $H$ es su incentro.",
+      "points": 2
+    }
+  ],
+  "solution": "$\\angle BDH = \\angle BFH = 90^\\circ$, así que $BDHF$ es cíclico y $\\angle HDF = \\angle HBF = \\angle EBA = 90^\\circ - \\angle A$. Igual, $CDHE$ es cíclico y $\\angle HDE = \\angle HCE = \\angle FCA = 90^\\circ - \\angle A$. Así $DH$ biseca $\\angle EDF$. Lo mismo para $EH$ y $FH$, así que $H$, que está en las tres bisectrices, es el incentro de $DEF$. $\\blacksquare$"
+}

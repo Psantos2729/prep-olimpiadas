@@ -1,0 +1,26 @@
+{
+  "id": "M11-E09",
+  "kind": "proof",
+  "title": "Ortocentro y circuncentro son isogonales",
+  "source": "Clásico",
+  "statement": "Sea $ABC$ acutángulo con ortocentro $H$ y circuncentro $O$. Prueba que $\\angle BAH = \\angle OAC$.",
+  "hints": [
+    "$\\angle BAH = 90^\\circ - \\angle B$ por el triángulo rectángulo con el pie de la altura.",
+    "$\\angle OAC$ sale del isósceles $OAC$ con $\\angle AOC = 2\\angle B$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Calcula $\\angle BAH = 90^\\circ - B$.",
+      "points": 3
+    },
+    {
+      "criterion": "Calcula $\\angle OAC = 90^\\circ - B$ con el ángulo central.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Sea $D$ el pie de la altura desde $A$. En el triángulo rectángulo $ABD$, $\\angle BAH = \\angle BAD = 90^\\circ - \\angle B$. Por otro lado, $\\angle AOC = 2\\angle B$ (ángulo central) y $OA = OC$, así que $\\angle OAC = \\frac{180^\\circ - 2\\angle B}{2} = 90^\\circ - \\angle B$. $\\blacksquare$"
+}

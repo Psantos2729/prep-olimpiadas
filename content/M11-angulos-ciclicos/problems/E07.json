@@ -1,0 +1,12 @@
+{
+  "id": "M11-E07",
+  "kind": "numeric",
+  "title": "Altura sobre la hipotenusa",
+  "source": "Clásico",
+  "statement": "Un triángulo rectángulo tiene catetos $6$ y $8$. ¿Cuánto mide la altura sobre la hipotenusa?",
+  "hints": [
+    "Calcula el área de dos formas."
+  ],
+  "solution": "**$\\frac{24}{5}$.** La hipotenusa mide $10$ y el área $24$, así que $\\frac{10h}{2} = 24$ y $h = \\frac{24}{5}$.",
+  "answerHash": "cfe44543e613983dde74d697147ed45321cfc8e7843d18e6fa05f985de9bc6c9"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "M11-E05",
+  "kind": "proof",
+  "title": "Un ángulo que no cambia",
+  "source": "Clásico",
+  "statement": "Dos circunferencias se cortan en $P$ y $Q$. Una recta por $P$ corta otra vez a la primera circunferencia en $A$ y a la segunda en $B$ (con $P$ entre $A$ y $B$). Prueba que $\\angle AQB$ no depende de la recta elegida.",
+  "hints": [
+    "$\\angle QAP$ abarca el arco $QP$ de la primera circunferencia.",
+    "Los dos ángulos en la base del triángulo $QAB$ son fijos."
+  ],
+  "rubric": [
+    {
+      "criterion": "Ve que $\\angle QAB = \\angle QAP$ es un ángulo inscrito fijo de la primera circunferencia.",
+      "points": 2
+    },
+    {
+      "criterion": "Lo mismo con $\\angle QBA$ en la segunda.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye que $\\angle AQB = 180^\\circ - \\angle QAB - \\angle QBA$ es constante.",
+      "points": 3
+    }
+  ],
+  "solution": "$\\angle QAB = \\angle QAP$ es un ángulo inscrito en la primera circunferencia que abarca la cuerda fija $QP$ (desde el arco donde está $A$), así que no depende de la recta. Lo mismo $\\angle QBA = \\angle QBP$ en la segunda. Entonces $\\angle AQB = 180^\\circ - \\angle QAB - \\angle QBA$ es constante. (De hecho, todos los triángulos $QAB$ son semejantes.) $\\blacksquare$"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "M11-X01",
+  "kind": "numeric",
+  "title": "Ángulo central",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "En el triángulo acutángulo $ABC$ con circuncentro $O$, $\\angle A = 70^\\circ$. ¿Cuántos grados mide $\\angle BOC$?",
+  "solution": "**$140$.** El ángulo central es el doble del inscrito.",
+  "answerHash": "d4051362a733bcfa9eef106aaf751b1ec56103c0b5d6f417bed6d619eadbefee"
+}

@@ -38,6 +38,7 @@ export function HomePage() {
     <main className={`stage stage--${state}`} style={{ '--zone': z.color, '--bg': `url(${bgUrl(z.backgrounds[0])})` } as CSSProperties}>
       <div className="stage__blur" key={`b${z.n}`} aria-hidden="true" />
       <img className="stage__img" key={z.n} src={bgUrl(z.backgrounds[0])} alt="" />
+      <div className="stage__veil" key={`v${z.n}`} aria-hidden="true" />
       <Particles color={z.fx} />
 
       <header className="stage__title">

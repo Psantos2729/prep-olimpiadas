@@ -1,0 +1,13 @@
+{
+  "id": "M03-E10",
+  "kind": "numeric",
+  "title": "Un clásico de 1984",
+  "source": "Clásico",
+  "statement": "$P(x) = x^4 + ax^3 + bx^2 + cx + d$ cumple $P(1) = 10$, $P(2) = 20$ y $P(3) = 30$. Calcula $\\dfrac{P(12) + P(-8)}{10}$.",
+  "hints": [
+    "¿Qué raíces tiene $P(x) - 10x$?",
+    "$P(x) - 10x = (x-1)(x-2)(x-3)(x - r)$ para algún $r$ desconocido. ¿Se cancela $r$ en la suma pedida?"
+  ],
+  "solution": "**$1984$.** $P(x) - 10x$ es mónico de grado $4$ con raíces $1, 2, 3$: $P(x) = 10x + (x-1)(x-2)(x-3)(x-r)$. Entonces\n$$P(12) = 120 + 990(12 - r), \\qquad P(-8) = -80 + 990(8 + r),$$\ny la suma es $40 + 990 \\cdot 20 = 19\\,840$, sin importar $r$. Dividido entre $10$: $1984$.",
+  "answerHash": "1b07a4ab0acd11f2a127fa560ecbea3dee9b0197b535b0540cb8c6931193c179"
+}

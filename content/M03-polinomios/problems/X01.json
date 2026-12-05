@@ -1,0 +1,10 @@
+{
+  "id": "M03-X01",
+  "kind": "numeric",
+  "title": "Resto entre x² − 1",
+  "source": "Clásico",
+  "statement": "El resto de dividir $x^5 + x + 1$ entre $x^2 - 1$ es $ax + b$. Calcula $a + 10b$.",
+  "hints": [],
+  "solution": "**$12$.** En $x = 1$: $a + b = 3$; en $x = -1$: $-a + b = -1$. Así $a = 2$, $b = 1$ y $a + 10b = 12$.",
+  "answerHash": "4e55934440064a1cde1dc3cdcda123f217baea25f3a30926ed264200f8b02de1"
+}

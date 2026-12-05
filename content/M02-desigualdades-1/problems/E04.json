@@ -1,0 +1,13 @@
+{
+  "id": "M02-E04",
+  "kind": "numeric",
+  "title": "Uno, cuatro, nueve",
+  "source": "Clásico",
+  "statement": "Sean $a, b, c > 0$ con $a + b + c = 1$. Halla el mínimo de $\\dfrac1a + \\dfrac4b + \\dfrac9c$.",
+  "hints": [
+    "Escribe los numeradores como cuadrados: $1^2, 2^2, 3^2$.",
+    "Forma de fracciones de Cauchy-Schwarz. ¿Cuándo hay igualdad?"
+  ],
+  "solution": "**Respuesta: $36$.** $\\frac{1^2}{a} + \\frac{2^2}{b} + \\frac{3^2}{c} \\ge \\frac{(1+2+3)^2}{a+b+c} = 36$, con igualdad si $\\frac1a = \\frac2b = \\frac3c$, o sea $a = \\frac16$, $b = \\frac13$, $c = \\frac12$, donde vale $6 + 12 + 18 = 36$.",
+  "answerHash": "ab7f7cf3fc225017601293a689ab0fafbcd72adc609aa25ef2985ec2324dbc32"
+}

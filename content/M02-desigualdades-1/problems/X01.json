@@ -1,0 +1,10 @@
+{
+  "id": "M02-X01",
+  "kind": "numeric",
+  "title": "Un mínimo partido",
+  "source": "Clásico",
+  "statement": "Halla el mínimo de $x + \\dfrac{4}{x^2}$ para $x > 0$.",
+  "hints": [],
+  "solution": "**$3$.** $\\frac x2 + \\frac x2 + \\frac{4}{x^2} \\ge 3\\sqrt[3]{1} = 3$, con igualdad si $\\frac x2 = \\frac4{x^2}$, o sea $x = 2$: $2 + 1 = 3$.",
+  "answerHash": "1cf3eef49942f31a95b3e7a12e0b1c088879585a494c97ef240d07058a732bd0"
+}

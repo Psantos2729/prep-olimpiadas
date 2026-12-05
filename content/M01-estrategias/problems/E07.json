@@ -1,0 +1,13 @@
+{
+  "id": "M01-E07",
+  "kind": "numeric",
+  "title": "Cien fracciones",
+  "source": "Clásico",
+  "statement": "En el pizarrón están las fracciones $\\frac11, \\frac12, \\frac13, \\dots, \\frac1{100}$. En cada paso se borran dos números $a$ y $b$ y se escribe $a + b + ab$. Después de $99$ pasos queda un solo número. ¿Cuál es?",
+  "hints": [
+    "Busca un invariante. Prueba sumando $1$ a todo.",
+    "$a + b + ab = (1+a)(1+b) - 1$."
+  ],
+  "solution": "Como $a + b + ab = (1+a)(1+b) - 1$, el producto de los números $1 + x$ (uno por cada número $x$ del pizarrón) no cambia. Al inicio vale\n$$\\left(1+\\tfrac11\\right)\\left(1+\\tfrac12\\right)\\cdots\\left(1+\\tfrac1{100}\\right) = \\frac21 \\cdot \\frac32 \\cdots \\frac{101}{100} = 101.$$\nAl final queda un solo número $F$ con $1 + F = 101$: **$F = 100$**, sin importar el orden de las operaciones.",
+  "answerHash": "f772325e298bea0fc8062495a21dd78abc928dc55f5855b021a71a760661aa25"
+}

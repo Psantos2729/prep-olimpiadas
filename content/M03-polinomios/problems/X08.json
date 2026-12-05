@@ -1,0 +1,23 @@
+{
+  "id": "M03-X08",
+  "kind": "proof",
+  "title": "Sin término cuadrático",
+  "source": "Clásico",
+  "statement": "Las tres raíces de $x^3 + px + q$ son reales. Prueba que $p \\le 0$.",
+  "hints": [],
+  "rubric": [
+    {
+      "criterion": "Aplica Vieta: $r + s + t = 0$ y $rs + st + tr = p$.",
+      "points": 3
+    },
+    {
+      "criterion": "Calcula $r^2 + s^2 + t^2 = -2p$.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye usando que una suma de cuadrados de reales es $\\ge 0$.",
+      "points": 2
+    }
+  ],
+  "solution": "Por Vieta, $r + s + t = 0$ y $rs + st + tr = p$. Entonces $r^2 + s^2 + t^2 = 0^2 - 2p = -2p$, y como las raíces son reales, $-2p \\ge 0$: $p \\le 0$. $\\blacksquare$"
+}

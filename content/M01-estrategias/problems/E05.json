@@ -1,0 +1,26 @@
+{
+  "id": "M01-E05",
+  "kind": "choice",
+  "title": "Tarjetas pares",
+  "source": "Centroamericana 2018 P1",
+  "statement": "Hay $2018$ tarjetas numeradas del $1$ al $2018$, todas visibles. Tito y Pepe toman una tarjeta por turno, empezando por Tito, hasta que se acaban. Al final cada uno suma los números de sus tarjetas, y gana quien obtenga una suma **par**. ¿Quién tiene estrategia ganadora?",
+  "options": [
+    "Tito",
+    "Pepe",
+    "Ninguno: pueden empatar",
+    "Depende de la primera jugada de Pepe"
+  ],
+  "answer": 0,
+  "hints": [
+    "¿Pueden ganar los dos? ¿Pueden perder los dos? Mira la paridad de la suma total.",
+    "Hay $1009$ tarjetas impares y $1009$ pares, y cada uno toma $1009$. Tito gana si toma una cantidad **par** de impares.",
+    "Prueba que Tito tome primero una par y después copie la paridad de lo que tome Pepe."
+  ],
+  "solution": "**Gana Tito.** La suma total $1 + \\cdots + 2018 = 1009 \\cdot 2019$ es impar, así que exactamente uno de los dos tiene suma par. Tito gana si toma una cantidad par de tarjetas impares.\n\n**Estrategia.** Tito toma primero una tarjeta par. Después, si Pepe toma una impar, Tito toma una impar; si Pepe toma una par, Tito toma una par. Tras su primera jugada quedan $1009$ impares y $1008$ pares. Las pares se van de dos en dos, así que cuando Pepe toma una par siempre queda otra. Con las impares pasa lo mismo, salvo que Pepe tome la **última**.\n\nEso tiene que ocurrir: si Tito copiara todas, los dos tendrían la misma cantidad de impares y sumarían $1009$, que es impar. Cuando Pepe toma la última impar, las anteriores se repartieron por igual, así que Tito tiene $\\frac{1009 - 1}{2} = 504$ impares: una cantidad par. Tito gana.",
+  "links": [
+    {
+      "label": "Discusión en OMA Foros",
+      "url": "https://omaforos.com.ar/viewtopic.php?t=4956"
+    }
+  ]
+}

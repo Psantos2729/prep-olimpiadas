@@ -1,0 +1,27 @@
+{
+  "id": "M02-E11",
+  "kind": "proof",
+  "title": "Raíces contra productos",
+  "source": "Clásico (Rusia 2002)",
+  "statement": "Sean $a, b, c > 0$ con $a + b + c = 3$. Prueba que $\\sqrt a + \\sqrt b + \\sqrt c \\ge ab + bc + ca$.",
+  "hints": [
+    "$2(ab + bc + ca) = (a+b+c)^2 - (a^2+b^2+c^2) = 9 - (a^2+b^2+c^2)$.",
+    "Basta probar $a^2 + 2\\sqrt a \\ge 3a$ para cada variable.",
+    "AM-GM con $a^2$, $\\sqrt a$, $\\sqrt a$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Usa $a+b+c = 3$ para escribir $2(ab+bc+ca) = 9 - (a^2 + b^2 + c^2)$.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba $a^2 + \\sqrt a + \\sqrt a \\ge 3a$ con AM-GM.",
+      "points": 3
+    },
+    {
+      "criterion": "Suma las tres y concluye.",
+      "points": 2
+    }
+  ],
+  "solution": "Como $a + b + c = 3$, $2(ab + bc + ca) = 9 - (a^2 + b^2 + c^2)$, y la desigualdad equivale a\n$$a^2 + b^2 + c^2 + 2(\\sqrt a + \\sqrt b + \\sqrt c) \\ge 9.$$\nPor AM-GM, $a^2 + \\sqrt a + \\sqrt a \\ge 3\\sqrt[3]{a^2 \\cdot a} = 3a$, y lo mismo con $b$ y $c$. Sumando, el lado izquierdo es al menos $3(a + b + c) = 9$. $\\blacksquare$"
+}

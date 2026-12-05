@@ -1,0 +1,30 @@
+{
+  "id": "M02-E07",
+  "kind": "proof",
+  "title": "Nesbitt",
+  "source": "Clásico (Nesbitt, 1903)",
+  "statement": "Prueba que para $a, b, c > 0$,\n$$\\frac{a}{b+c} + \\frac{b}{c+a} + \\frac{c}{a+b} \\ge \\frac32.$$",
+  "hints": [
+    "Multiplica arriba y abajo por el numerador: $\\frac{a}{b+c} = \\frac{a^2}{ab + ac}$.",
+    "Forma de fracciones: queda $\\frac{(a+b+c)^2}{2(ab+bc+ca)}$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Reescribe cada fracción como $\\frac{a^2}{ab+ac}$ (o usa otro método válido, como sustituir $x = b+c$, etc.).",
+      "points": 2
+    },
+    {
+      "criterion": "Aplica correctamente la forma de fracciones de Cauchy-Schwarz y calcula el denominador $2(ab+bc+ca)$.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba $(a+b+c)^2 \\ge 3(ab+bc+ca)$.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye y señala la igualdad $a = b = c$.",
+      "points": 1
+    }
+  ],
+  "solution": "Por la forma de fracciones de Cauchy-Schwarz,\n$$\\sum \\frac{a}{b+c} = \\sum \\frac{a^2}{ab + ac} \\ge \\frac{(a+b+c)^2}{2(ab+bc+ca)}.$$\nY $(a+b+c)^2 \\ge 3(ab+bc+ca)$ equivale a $a^2+b^2+c^2 \\ge ab+bc+ca$, que es $\\frac12\\sum(a-b)^2 \\ge 0$. Así la suma es al menos $\\frac32$, con igualdad si $a = b = c$. $\\blacksquare$"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "M01-X08",
+  "kind": "proof",
+  "title": "Tetrominós T",
+  "source": "Clásico",
+  "statement": "Prueba que un tablero de $10 \\times 10$ no se puede cubrir, sin huecos ni superposiciones, con $25$ fichas en forma de **T** de cuatro casillas.",
+  "hints": [],
+  "rubric": [
+    {
+      "criterion": "Colorea como tablero de ajedrez y observa que hay $50$ casillas negras.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba que cada T cubre $3$ casillas de un color y $1$ del otro, o sea un número impar de negras.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye: $25$ números impares suman un impar, no $50$.",
+      "points": 2
+    }
+  ],
+  "solution": "Colorea como tablero de ajedrez: hay $50$ casillas negras. Una T ocupa una casilla central y sus tres vecinas; las vecinas son del color opuesto al centro, así que cubre $3$ de un color y $1$ del otro, es decir, $1$ o $3$ negras: una cantidad **impar**. Con $25$ fichas el total de negras cubiertas sería suma de $25$ impares, que es impar, y no puede ser $50$. $\\blacksquare$"
+}

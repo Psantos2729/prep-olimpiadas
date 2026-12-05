@@ -1,0 +1,10 @@
+{
+  "id": "M01-X06",
+  "kind": "numeric",
+  "title": "Contagio en el tablero",
+  "source": "Clásico",
+  "statement": "En un tablero de $8 \\times 8$ algunas casillas están infectadas. Cada minuto, toda casilla sana con **al menos dos** vecinas infectadas (que compartan un lado) se infecta, y las infectadas siguen infectadas. ¿Cuál es la menor cantidad de casillas infectadas al inicio que permite que se infecte todo el tablero?",
+  "hints": [],
+  "solution": "**Respuesta: $8$.** El **perímetro** de la región infectada no aumenta nunca: una casilla que se infecta tiene al menos $2$ de sus $4$ lados contra la región, así que el perímetro cambia en $4 - 2 \\cdot(\\text{lados compartidos}) \\le 0$. Al final el perímetro es $32$, y al inicio es a lo más $4k$ con $k$ casillas. Así $4k \\ge 32$, es decir $k \\ge 8$. Con las $8$ casillas de una diagonal se infecta todo.",
+  "answerHash": "0c4ee2ce31d7e7e3de55b152c59677265c3ba7d7406e0ab6d1dbfae4e778882e"
+}

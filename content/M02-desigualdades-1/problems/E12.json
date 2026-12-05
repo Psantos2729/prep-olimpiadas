@@ -1,0 +1,28 @@
+{
+  "id": "M02-E12",
+  "kind": "proof",
+  "title": "IMO 1995",
+  "source": "IMO 1995 P2",
+  "challenge": true,
+  "statement": "Sean $a, b, c > 0$ con $abc = 1$. Prueba que\n$$\\frac{1}{a^3(b+c)} + \\frac{1}{b^3(c+a)} + \\frac{1}{c^3(a+b)} \\ge \\frac32.$$",
+  "hints": [
+    "Cambia de variables: $x = \\frac1a$, $y = \\frac1b$, $z = \\frac1c$, con $xyz = 1$.",
+    "El primer término queda $\\frac{x^2}{y+z}$.",
+    "Forma de fracciones y luego AM-GM con $xyz = 1$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Sustituye $x = \\frac1a$, etc., y simplifica cada término a $\\frac{x^2}{y+z}$ usando $xyz = 1$.",
+      "points": 3
+    },
+    {
+      "criterion": "Aplica la forma de fracciones: la suma es al menos $\\frac{x+y+z}{2}$.",
+      "points": 2
+    },
+    {
+      "criterion": "Usa AM-GM: $x + y + z \\ge 3$, y concluye.",
+      "points": 2
+    }
+  ],
+  "solution": "Sean $x = \\frac1a$, $y = \\frac1b$, $z = \\frac1c$, con $xyz = 1$. Entonces\n$$\\frac{1}{a^3(b+c)} = \\frac{x^3}{\\frac1y + \\frac1z} = \\frac{x^3 yz}{y+z} = \\frac{x^2}{y+z},$$\nporque $x yz = 1$. Por la forma de fracciones,\n$$\\sum \\frac{x^2}{y+z} \\ge \\frac{(x+y+z)^2}{2(x+y+z)} = \\frac{x+y+z}{2} \\ge \\frac{3\\sqrt[3]{xyz}}{2} = \\frac32. \\;\\blacksquare$$"
+}

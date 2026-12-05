@@ -1,0 +1,31 @@
+{
+  "id": "M01-E09",
+  "kind": "proof",
+  "title": "Promedios en una cuadrícula finita",
+  "source": "Clásico",
+  "statement": "En cada casilla de un tablero de $10 \\times 10$ hay un número real. Cada casilla que **no** está en el borde tiene un número igual al promedio de los números de sus cuatro vecinas (arriba, abajo, izquierda, derecha). Prueba que el mayor número del tablero está en el borde.",
+  "hints": [
+    "Toma la casilla con el número mayor. Si no está en el borde, ¿qué dicen sus vecinas?",
+    "Si el promedio de cuatro números es igual al máximo, los cuatro son iguales al máximo.",
+    "Repite el argumento moviéndote hacia el borde."
+  ],
+  "rubric": [
+    {
+      "criterion": "Toma una casilla con el valor máximo $M$ (existe porque el tablero es finito).",
+      "points": 1
+    },
+    {
+      "criterion": "Prueba que si esa casilla es interior, sus cuatro vecinas valen $M$, justificando con el promedio.",
+      "points": 3
+    },
+    {
+      "criterion": "Propaga el argumento (por ejemplo, moviéndose en una dirección fija) hasta llegar al borde.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye que el máximo se alcanza en el borde.",
+      "points": 1
+    }
+  ],
+  "solution": "El tablero tiene finitas casillas, así que hay un valor máximo $M$, alcanzado en alguna casilla $C$. Si $C$ está en el borde, terminamos.\n\nSi $C$ es interior, su valor $M$ es el promedio de sus cuatro vecinas, y cada vecina vale a lo más $M$. Si alguna valiera menos que $M$, el promedio sería menor que $M$. Por eso las cuatro vecinas valen $M$; en particular, la vecina de la **derecha** vale $M$.\n\nRepite con esa casilla: si es interior, su vecina de la derecha también vale $M$. Moviéndose siempre a la derecha, en a lo más $9$ pasos se llega a una casilla del borde, y vale $M$. Así el mayor número del tablero está (también) en el borde. $\\blacksquare$"
+}

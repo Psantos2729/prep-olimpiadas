@@ -1,0 +1,13 @@
+{
+  "id": "M03-E08",
+  "kind": "numeric",
+  "title": "Cuartas potencias",
+  "source": "Clásico",
+  "statement": "Los reales $x, y, z$ cumplen $x + y + z = 6$, $xy + yz + zx = 11$ y $xyz = 6$. Calcula $x^4 + y^4 + z^4$.",
+  "hints": [
+    "Son las raíces de $t^3 - 6t^2 + 11t - 6$.",
+    "Factoriza ese polinomio, o usa $\\sum x^4 = (\\sum x^2)^2 - 2\\sum x^2y^2$."
+  ],
+  "solution": "**$98$.** Son las raíces de $t^3 - 6t^2 + 11t - 6 = (t-1)(t-2)(t-3)$, así que $\\{x, y, z\\} = \\{1, 2, 3\\}$ y $1 + 16 + 81 = 98$.",
+  "answerHash": "82ae3e5ed0408692c8b9f1a21a64a6315f97615f63cbfcc29271446c7cdd2f3b"
+}

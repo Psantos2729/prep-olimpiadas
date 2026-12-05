@@ -1,0 +1,32 @@
+{
+  "id": "M02-E02",
+  "kind": "proof",
+  "title": "Un polinomio de coeficientes no negativos",
+  "source": "Centroamericana 2020 P5",
+  "statement": "Sea $P(x)$ un polinomio con coeficientes reales no negativos, $k$ un entero positivo y $x_1, \\dots, x_k$ reales positivos con $x_1 x_2 \\cdots x_k = 1$. Demuestra que\n$$P(x_1) + P(x_2) + \\cdots + P(x_k) \\ge k\\,P(1).$$",
+  "hints": [
+    "Escribe $P(x) = c_0 + c_1 x + \\cdots + c_d x^d$ y agrupa la suma por potencias.",
+    "Para cada $j$, ¿qué dice AM-GM sobre $x_1^j + \\cdots + x_k^j$?"
+  ],
+  "rubric": [
+    {
+      "criterion": "Escribe $P(x) = \\sum c_j x^j$ con $c_j \\ge 0$ y reorganiza $\\sum_i P(x_i) = \\sum_j c_j \\left(\\sum_i x_i^j\\right)$.",
+      "points": 2
+    },
+    {
+      "criterion": "Aplica AM-GM: $\\sum_i x_i^j \\ge k\\,(x_1 \\cdots x_k)^{j/k} = k$.",
+      "points": 3
+    },
+    {
+      "criterion": "Usa $c_j \\ge 0$ para multiplicar sin cambiar el sentido y concluye $\\sum_j c_j k = kP(1)$.",
+      "points": 2
+    }
+  ],
+  "solution": "Sea $P(x) = c_0 + c_1 x + \\cdots + c_d x^d$ con todos los $c_j \\ge 0$. Entonces\n$$\\sum_{i=1}^k P(x_i) = \\sum_{j=0}^{d} c_j \\left(x_1^j + x_2^j + \\cdots + x_k^j\\right).$$\nPor AM-GM, para cada $j$,\n$$x_1^j + \\cdots + x_k^j \\ge k \\sqrt[k]{(x_1 x_2 \\cdots x_k)^j} = k.$$\nComo $c_j \\ge 0$, multiplicar por $c_j$ conserva la desigualdad, y sumando: $\\sum_i P(x_i) \\ge \\sum_j c_j k = k P(1)$. $\\blacksquare$",
+  "links": [
+    {
+      "label": "Discusión en OMA Foros",
+      "url": "https://omaforos.com.ar/viewtopic.php?t=6943"
+    }
+  ]
+}

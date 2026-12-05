@@ -1,13 +1,14 @@
 {
   "id": "M00-E05",
   "kind": "numeric",
-  "title": "Suma de impares",
+  "title": "¿Qué puede quedar?",
   "source": "Clásico",
-  "statement": "Calcula $1 + 3 + 5 + \\cdots + 99$.",
+  "statement": "En el pizarrón están $1, 2, 3, \\dots, 2025$. En cada paso se borran dos números $a$ y $b$ y se escribe $|a - b|$. Al final queda un solo número. ¿Cuántos valores **distintos** puede tener ese número final?",
   "hints": [
-    "¿Cuántos impares hay de 1 a 99?",
-    "Mira la lección de inducción: la suma de los primeros $n$ impares es $n^2$."
+    "Mira la paridad de la suma de todos los números: ¿cambia al cambiar $a, b$ por $|a - b|$?",
+    "Además, ningún número escrito supera al mayor que había. Eso da una lista de candidatos.",
+    "Para lograr cada candidato $k$: aparta $k$ y haz que todo lo demás termine en $0$. Cuatro consecutivos $m, m+1, m+2, m+3$ se convierten en $0$."
   ],
-  "solution": "Son los primeros $50$ impares ($2 \\cdot 50 - 1 = 99$), y su suma es $50^2 = 2500$.",
-  "answerHash": "d26ff0fdda096a8ff58dc519a3f3340f35a81721a29215541e697935e9e1992a"
+  "solution": "**Respuesta: $1013$** (todos los impares de $1$ a $2025$).\n\n**Cota.** $a + b$ y $|a - b|$ tienen la misma paridad, así que la paridad de la suma total no cambia. Al inicio la suma es $\\frac{2025 \\cdot 2026}{2}$, que es impar; el final es impar. Además $|a - b| \\le \\max(a, b)$, así que nunca aparece algo mayor que $2025$. Los candidatos son los $1013$ impares de $1$ a $2025$.\n\n**Construcción.** Sea $k$ impar. Aparta $k$; quedan $1, \\dots, k-1$ y $k+1, \\dots, 2025$, dos bloques de enteros consecutivos con cantidad par de elementos. Cuatro consecutivos $m, m+1, m+2, m+3$ dan $1, 1$ y luego $0$. Si un bloque tiene una cantidad múltiplo de $4$, se convierte entero en ceros. Si no, sobran dos consecutivos, que dan un $1$. Como $(k-1) + (2025-k) = 2024$ es múltiplo de $4$, o los dos bloques lo son o a ninguno le alcanza: en el segundo caso los dos $1$ sobrantes dan $0$. Los ceros se juntan en un solo $0$, y $|k - 0| = k$.",
+  "answerHash": "30496351f7c5e11094ad347dbbc065557a637b6d1136e5d774a6a15bed892f73"
 }

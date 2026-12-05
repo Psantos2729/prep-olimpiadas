@@ -1,0 +1,31 @@
+{
+  "id": "M03-E07",
+  "kind": "proof",
+  "title": "Un ciclo de tres",
+  "source": "Clásico",
+  "statement": "$P$ tiene coeficientes enteros y $a, b, c$ son enteros tales que $P(a) = b$, $P(b) = c$ y $P(c) = a$. Prueba que $a = b = c$.",
+  "hints": [
+    "Usa $x - y \\mid P(x) - P(y)$ con las tres parejas.",
+    "Obtienes $a - b \\mid b - c$, $b - c \\mid c - a$, $c - a \\mid a - b$. ¿Qué dicen sobre sus valores absolutos?",
+    "Tres números $\\pm d$ no pueden sumar $0$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Aplica el lema y obtiene las tres divisibilidades en cadena.",
+      "points": 2
+    },
+    {
+      "criterion": "Trata el caso en que alguna diferencia es $0$.",
+      "points": 1
+    },
+    {
+      "criterion": "Deduce que los tres valores absolutos son iguales.",
+      "points": 2
+    },
+    {
+      "criterion": "Llega a la contradicción con la suma $0$ y concluye.",
+      "points": 2
+    }
+  ],
+  "solution": "Por el lema $x - y \\mid P(x) - P(y)$: $\\;a - b \\mid b - c$, $\\;b - c \\mid c - a$ y $c - a \\mid a - b$.\n\nSi $a = b$, entonces $c = P(b) = P(a) = b$, y listo (igual si otra diferencia es $0$). Si ninguna es $0$, cada una divide a la siguiente, así que $|a - b| \\le |b - c| \\le |c - a| \\le |a - b|$: las tres tienen el mismo valor absoluto $d > 0$. Pero $(a - b) + (b - c) + (c - a) = 0$, y una suma de tres números iguales a $\\pm d$ vale $\\pm d$ o $\\pm 3d$, nunca $0$. Contradicción. $\\blacksquare$"
+}

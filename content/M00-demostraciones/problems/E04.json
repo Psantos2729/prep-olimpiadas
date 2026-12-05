@@ -1,13 +1,14 @@
 {
   "id": "M00-E04",
   "kind": "numeric",
-  "title": "Una sucesión misteriosa",
-  "source": "Clásico",
-  "statement": "Sea $a_1 = 1$ y $a_{n+1} = a_n + 2n + 1$ para $n \\ge 1$. Calcula $a_{20}$.",
+  "title": "Lo que no se puede pagar",
+  "source": "Clásico (Sylvester)",
+  "statement": "Solo hay estampillas de $7$ y de $11$ centavos. Un monto (entero positivo, en centavos) es **imposible** si no se puede pagar exactamente con ellas. Calcula la **suma** de todos los montos imposibles.",
   "hints": [
-    "Calcula $a_2, a_3, a_4, a_5$. ¿Los reconoces?",
-    "Parecen ser los cuadrados: $a_n = n^2$. Compruébalo con la recurrencia."
+    "Primero halla el mayor monto imposible. Si consigues $7$ montos seguidos posibles, ¿por qué todos los siguientes lo son (inducción fuerte)?",
+    "Para cada residuo $r$ módulo $7$, el menor monto posible con ese residuo usa solo estampillas de $11$: es $11k$ con $11k \\equiv r$. ¿Cuáles montos con ese residuo quedan por debajo?",
+    "Hay $30$ montos imposibles; súmalos residuo por residuo."
   ],
-  "solution": "Los primeros términos son $1, 4, 9, 16, 25$: parece que $a_n = n^2$. Se prueba por inducción: vale para $n=1$, y si $a_n = n^2$, entonces $a_{n+1} = n^2 + 2n + 1 = (n+1)^2$. Por lo tanto $a_{20} = 400$.",
-  "answerHash": "32f8f385c2221a9f5a5b48ea85fa2ff5e5babd12409e89bf5f5c8679076ac44c"
+  "solution": "**Respuesta: $675$.**\n\nUn monto es posible si es $7a + 11b$ con $a, b \\ge 0$. Agrupa por residuo módulo $7$. Para usar el residuo $r$ hacen falta $b$ estampillas de $11$ con $11b \\equiv r \\pmod 7$, y la menor forma es tomar ese $b$ entre $0$ y $6$; desde $11b$ en adelante, sumando sietes, todo el residuo es posible. Así los imposibles con ese residuo son los positivos menores que $11b$ que tienen el residuo:\n\n- $b = 0$ ($0$): ninguno.\n- $b = 1$ ($11$, residuo $4$): $4$. Suma $4$.\n- $b = 2$ ($22$, residuo $1$): $1, 8, 15$. Suma $24$.\n- $b = 3$ ($33$, residuo $5$): $5, 12, 19, 26$. Suma $62$.\n- $b = 4$ ($44$, residuo $2$): $2, 9, \\dots, 37$. Suma $117$.\n- $b = 5$ ($55$, residuo $6$): $6, 13, \\dots, 48$. Suma $189$.\n- $b = 6$ ($66$, residuo $3$): $3, 10, \\dots, 59$. Suma $279$.\n\nSon $0+1+3+4+6+7+9 = 30$ montos, el mayor es $59 = 7 \\cdot 11 - 7 - 11$, y la suma es $4 + 24 + 62 + 117 + 189 + 279 = 675$.",
+  "answerHash": "649d0ea5ee3dbe60c3b2ba78f173e0e977589e674a2898a4c8d6e61bafb1b38f"
 }

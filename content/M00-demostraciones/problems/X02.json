@@ -1,10 +1,10 @@
 {
   "id": "M00-X02",
   "kind": "numeric",
-  "title": "Divisores de 360",
+  "title": "Fracciones unitarias",
   "source": "Clásico",
-  "statement": "¿Cuántos divisores positivos tiene $360$?",
+  "statement": "¿Cuántos pares **ordenados** $(a, b)$ de enteros positivos cumplen $\\dfrac1a + \\dfrac1b = \\dfrac1{12}$?",
   "hints": [],
-  "solution": "$360 = 2^3 \\cdot 3^2 \\cdot 5$. Un divisor es $2^a 3^b 5^c$ con $0 \\le a \\le 3$, $0 \\le b \\le 2$, $0 \\le c \\le 1$: hay $4 \\cdot 3 \\cdot 2 = 24$.",
-  "answerHash": "95e086d2e3d1c3d0eec3bed8309ee68e0206562c619c501687293d85e087e82b"
+  "solution": "**$15$.** Multiplicando, $12b + 12a = ab$, o sea $(a - 12)(b - 12) = 144$. Como $a, b > 12$ (cada fracción es menor que $\\frac1{12}$), los dos factores son positivos. Cada divisor positivo de $144 = 2^4 3^2$ da un par: hay $5 \\cdot 3 = 15$.",
+  "answerHash": "fa6b0f97af6db408a228b5dd696b543de1f1e80744286cc3a6219bca7e07dcd3"
 }

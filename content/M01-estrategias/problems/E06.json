@@ -1,0 +1,14 @@
+{
+  "id": "M01-E06",
+  "kind": "numeric",
+  "title": "Uno divide al otro",
+  "source": "Clásico (Erdős)",
+  "statement": "¿Cuál es el menor entero $n$ tal que, entre cualesquiera $n$ números distintos de $\\{1, 2, \\dots, 100\\}$, siempre hay dos tales que uno divide al otro?",
+  "hints": [
+    "Busca un conjunto grande donde ningún número divida a otro. Prueba con los mayores que $50$.",
+    "Para el palomar: todo número se escribe como $2^a \\cdot m$ con $m$ impar. ¿Cuántos impares $m$ hay?",
+    "Dos números con la misma parte impar $m$: ¿uno divide al otro?"
+  ],
+  "solution": "**Respuesta: $51$.**\n\nCon $50$ no alcanza: en $\\{51, 52, \\dots, 100\\}$ ningún número divide a otro (el doble de cualquiera pasa de $100$).\n\nCon $51$ siempre hay dos: escribe cada número como $2^a m$ con $m$ impar. Las partes impares posibles son $1, 3, \\dots, 99$: $50$ casillas. Con $51$ números, dos tienen la misma parte impar, $2^a m$ y $2^b m$ con $a < b$, y el primero divide al segundo.",
+  "answerHash": "67509d80fc98bde52793f1f9b190980b1af10ea1d5d9b09487f26aadde8ae844"
+}

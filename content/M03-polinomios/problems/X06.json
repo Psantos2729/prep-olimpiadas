@@ -1,0 +1,16 @@
+{
+  "id": "M03-X06",
+  "kind": "choice",
+  "title": "Un valor imposible",
+  "source": "Clásico",
+  "statement": "$P$ tiene coeficientes enteros y $P(2) = 5$. ¿Cuál de estos valores **no** puede tomar $P(7)$?",
+  "options": [
+    "$0$",
+    "$10$",
+    "$13$",
+    "$20$"
+  ],
+  "answer": 2,
+  "hints": [],
+  "solution": "Debe cumplirse $7 - 2 \\mid P(7) - 5$. Con $13$ queda $5 \\mid 8$, falso. Los otros sí son posibles (por ejemplo $P(x) = 5 + m(x - 2)$ con $m = -1, 1, 3$)."
+}

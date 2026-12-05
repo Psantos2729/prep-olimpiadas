@@ -1,13 +1,14 @@
 {
   "id": "M00-E01",
   "kind": "numeric",
-  "title": "Múltiplos de 3 o de 5",
+  "title": "Un trinomio entre 7",
   "source": "Clásico",
-  "statement": "¿Cuántos enteros entre $1$ y $100$ (inclusive) son divisibles entre $3$ o entre $5$?",
+  "statement": "¿Cuántos enteros $n$ con $1 \\le n \\le 1000$ cumplen que $n^2 + n + 1$ es múltiplo de $7$?",
   "hints": [
-    "Cuenta por separado los múltiplos de 3 y los de 5. ¿Contaste alguno dos veces?",
-    "Los que se cuentan dos veces son los múltiplos de 15."
+    "Solo importa el residuo de $n$ al dividir entre $7$: hay $7$ casos.",
+    "Revisa $n \\equiv 0, 1, \\dots, 6 \\pmod 7$. ¿En cuáles da $0$?",
+    "Cuenta con cuidado cuántos números de cada residuo hay hasta $1000$."
   ],
-  "solution": "Hay $\\lfloor 100/3 \\rfloor = 33$ múltiplos de 3 y $\\lfloor 100/5 \\rfloor = 20$ múltiplos de 5. Los múltiplos de 15 ($\\lfloor 100/15 \\rfloor = 6$) se contaron dos veces, así que el total es $33 + 20 - 6 = 47$. Esta idea se llama **inclusión-exclusión**.",
-  "answerHash": "3ad79df85a18e2345609435c336ba3b6b2962fe4ab53d3a92ed8663dbed7ec78"
+  "solution": "**Respuesta: $286$.**\n\nEl residuo de $n^2 + n + 1$ entre $7$ solo depende del de $n$. Probando los siete casos: $0 \\to 1$, $1 \\to 3$, $2 \\to 7 \\equiv 0$, $3 \\to 13 \\equiv 6$, $4 \\to 21 \\equiv 0$, $5 \\to 31 \\equiv 3$, $6 \\to 43 \\equiv 1$. Sirven exactamente $n \\equiv 2$ y $n \\equiv 4 \\pmod 7$.\n\nLos $n \\equiv 2$ hasta $1000$ son $2, 9, \\dots, 996$: $143$ números. Los $n \\equiv 4$ son $4, 11, \\dots, 998$: $143$ números. Total $286$.",
+  "answerHash": "2ee292448810a6bc684682b95e95e8b8228d05f1f07bb3f0cdb1136c2fddeac5"
 }

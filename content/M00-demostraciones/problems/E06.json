@@ -1,13 +1,31 @@
 {
   "id": "M00-E06",
-  "kind": "numeric",
-  "title": "Diagonales de un polígono",
+  "kind": "proof",
+  "title": "Descenso infinito",
   "source": "Clásico",
-  "statement": "¿Cuántas diagonales tiene un polígono convexo de $20$ lados?",
+  "statement": "Prueba que la única solución en enteros de $$x^2 + y^2 + z^2 = 2xyz$$ es $x = y = z = 0$.",
   "hints": [
-    "Desde cada vértice, ¿a cuántos vértices sale una diagonal?",
-    "Desde cada vértice salen $20 - 3 = 17$ diagonales, pero así cada una se cuenta dos veces."
+    "Mira la ecuación módulo $2$ y luego módulo $4$: ¿cuántos de $x, y, z$ pueden ser impares?",
+    "Los tres resultan pares. Escribe $x = 2x_1$, etc. ¿Qué ecuación cumplen $x_1, y_1, z_1$?",
+    "La nueva ecuación es $x_1^2 + y_1^2 + z_1^2 = 4x_1y_1z_1$. Repite con $2^k$ en lugar de $2$: si una solución no nula existe, toma la de $|x| + |y| + |z|$ mínimo, o muestra que todos son divisibles por cualquier potencia de $2$."
   ],
-  "solution": "De cada vértice salen diagonales a todos los vértices menos a sí mismo y a sus dos vecinos: $17$. Contando desde los $20$ vértices, cada diagonal aparece dos veces (una por cada extremo), así que hay $\\frac{20 \\cdot 17}{2} = 170$. En general, $\\frac{n(n-3)}{2}$.",
-  "answerHash": "7ef4f67edd0d5b66a88fe621b4d9191ff3ce83d9d193fd8dd1f8765179f74a52"
+  "rubric": [
+    {
+      "criterion": "Generaliza a $x^2 + y^2 + z^2 = 2^k xyz$ (o equivalente) para poder iterar.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba con paridad y residuos módulo $4$ que $x, y, z$ son pares.",
+      "points": 2
+    },
+    {
+      "criterion": "Hace el descenso: de una solución obtiene otra con $x/2, y/2, z/2$ y $k+2$.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye que los tres son divisibles entre toda potencia de $2$, así que son $0$.",
+      "points": 1
+    }
+  ],
+  "solution": "Probamos algo más fuerte: si $x^2 + y^2 + z^2 = 2^k xyz$ con $k \\ge 1$ y $x, y, z$ enteros, entonces $x, y, z$ son pares.\n\n**Paridad.** El lado derecho es par, así que entre $x, y, z$ hay $0$ o $2$ impares. Si hay dos impares, el lado izquierdo es $\\equiv 1 + 1 + 0 = 2 \\pmod 4$ (un cuadrado impar es $\\equiv 1$, uno par $\\equiv 0$). Pero el lado derecho tiene un factor par ($z$) y el factor $2^k$, así que es múltiplo de $4$. Contradicción: los tres son pares.\n\n**Descenso.** Con $x = 2x_1$, $y = 2y_1$, $z = 2z_1$: $4(x_1^2 + y_1^2 + z_1^2) = 2^{k+3}x_1y_1z_1$, o sea $x_1^2 + y_1^2 + z_1^2 = 2^{k+1}x_1y_1z_1$. Es la misma forma con $k+1$, así que $x_1, y_1, z_1$ también son pares, y así sucesivamente.\n\nPartiendo de $k = 1$, por inducción $2^m$ divide a $x, y, z$ para todo $m$. El único entero divisible entre todas las potencias de $2$ es el $0$. $\\blacksquare$"
 }

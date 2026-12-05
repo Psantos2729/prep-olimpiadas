@@ -1,0 +1,13 @@
+{
+  "id": "M02-E06",
+  "kind": "numeric",
+  "title": "Un producto con pesos",
+  "source": "Clásico",
+  "statement": "Sean $x, y, z > 0$ con $x + y + z = 6$. Halla el máximo de $x\\,y^2 z^3$.",
+  "hints": [
+    "Quieres que la suma de los factores sea constante: escribe $x \\cdot \\frac y2 \\cdot \\frac y2 \\cdot \\frac z3 \\cdot \\frac z3 \\cdot \\frac z3$.",
+    "AM-GM con esos seis factores: su suma es $x + y + z = 6$."
+  ],
+  "solution": "**Respuesta: $108$.** Por AM-GM con seis factores,\n$$x \\cdot \\frac y2 \\cdot \\frac y2 \\cdot \\frac z3 \\cdot \\frac z3 \\cdot \\frac z3 \\le \\left(\\frac{x + y + z}{6}\\right)^6 = 1,$$\nasí que $x y^2 z^3 \\le 4 \\cdot 27 = 108$, con igualdad si $x = \\frac y2 = \\frac z3$, o sea $x = 1$, $y = 2$, $z = 3$, donde vale $1 \\cdot 4 \\cdot 27 = 108$.",
+  "answerHash": "4599052a352a596bd1d9691557e6319ea8ed7016f336d54426c5d4d5b95ef099"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "M01-X05",
+  "kind": "numeric",
+  "title": "Quitar 1, 3 o 4",
+  "source": "Clásico",
+  "statement": "Hay una pila de $n$ piedras y dos jugadores quitan por turnos $1$, $3$ o $4$ piedras. Gana quien quita la última. ¿Para cuántos $n$ con $1 \\le n \\le 100$ gana el **segundo** jugador?",
+  "hints": [],
+  "solution": "**Respuesta: $29$.** Calculando posiciones, las perdedoras para quien mueve son $0, 2, 7, 9, 14, 16, \\dots$: las que dejan residuo $0$ o $2$ entre $7$. Desde ellas, quitar $1$, $3$ o $4$ lleva a residuos $6, 4, 3$ o $1, 6, 5$, todos ganadores; desde los demás residuos se vuelve a $0$ o $2$ ($1 \\to 0$, $3 \\to 2$, $4 \\to 0$, $5 \\to 2$, $6 \\to 2$). Entre $1$ y $100$ hay $14$ con residuo $0$ y $15$ con residuo $2$: $29$.",
+  "answerHash": "d9e76b7c5a00fb385ec9ee1483902d1e20eb58b5e4c611fed66f70ac142ce608"
+}

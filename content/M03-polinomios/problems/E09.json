@@ -1,0 +1,26 @@
+{
+  "id": "M03-E09",
+  "kind": "proof",
+  "title": "Raíces positivas",
+  "source": "Clásico",
+  "statement": "Las tres raíces de $x^3 + ax^2 + bx + c$ son reales positivas. Prueba que $a^2 \\ge 3b$.",
+  "hints": [
+    "Escribe $a$ y $b$ con Vieta.",
+    "$a^2 = (r+s+t)^2$ y $b = rs + st + tr$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Aplica Vieta: $a = -(r+s+t)$, $b = rs+st+tr$.",
+      "points": 3
+    },
+    {
+      "criterion": "Prueba $(r+s+t)^2 \\ge 3(rs+st+tr)$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Por Vieta, $a = -(r + s + t)$ y $b = rs + st + tr$. Entonces $a^2 - 3b = (r+s+t)^2 - 3(rs+st+tr) = r^2 + s^2 + t^2 - rs - st - tr = \\frac12\\left[(r-s)^2 + (s-t)^2 + (t-r)^2\\right] \\ge 0$. $\\blacksquare$ (De hecho basta que las raíces sean reales.)"
+}

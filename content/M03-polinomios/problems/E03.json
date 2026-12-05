@@ -1,0 +1,38 @@
+{
+  "id": "M03-E03",
+  "kind": "proof",
+  "title": "Una ecuación con corrimiento",
+  "source": "Iberoamericana 2014 P2",
+  "challenge": true,
+  "statement": "Halla todos los polinomios $P(x)$ con coeficientes reales tales que $P(2014) = 1$ y, para algún entero $c$, se cumple\n$$x\\,P(x - c) = (x - 2014)\\,P(x) \\quad \\text{para todo real } x.$$",
+  "hints": [
+    "Evalúa en $x = 0$. Luego en $x = c$, $x = 2c$, …",
+    "Si $kc \\ne 2014$ para todo $k \\ge 1$, $P$ tendría infinitas raíces. ¿Qué dice eso de $c$?",
+    "Con $c > 0$ y $c \\mid 2014$, escribe $P(x) = x(x-c)\\cdots(x-(n-1)c)\\,R(x)$ con $n = 2014/c$ y prueba que $R$ es constante."
+  ],
+  "rubric": [
+    {
+      "criterion": "Obtiene $P(0) = 0$ y, por inducción, $P(kc) = 0$ mientras $kc \\ne 2014$.",
+      "points": 2
+    },
+    {
+      "criterion": "Descarta $c \\le 0$ y $c \\nmid 2014$ (infinitas raíces contradicen $P(2014) = 1$).",
+      "points": 2
+    },
+    {
+      "criterion": "Factoriza $P$ con las raíces $0, c, \\dots, (n-1)c$ y prueba que el cociente es constante (por ejemplo, porque $R(x - c) = R(x)$).",
+      "points": 2
+    },
+    {
+      "criterion": "Da la respuesta completa, con la constante que hace $P(2014) = 1$, y verifica que funciona.",
+      "points": 1
+    }
+  ],
+  "solution": "**Respuesta:** $c$ debe ser un divisor positivo de $2014$, y con $n = \\frac{2014}{c}$,\n$$P(x) = \\frac{x(x - c)(x - 2c)\\cdots(x - (n-1)c)}{2014\\,(2014 - c)\\cdots(2014 - (n-1)c)}.$$\n\n**Raíces.** $P$ no es nulo porque $P(2014) = 1$. Con $x = 0$: $0 = -2014\\,P(0)$, así que $P(0) = 0$. Con $x = kc$ ($k \\ge 1$): $kc\\,P((k-1)c) = (kc - 2014)\\,P(kc)$. Si $P((k-1)c) = 0$ y $kc \\ne 2014$, entonces $P(kc) = 0$. Si $c = 0$, la ecuación da $2014P(x) = 0$, absurdo. Si $c < 0$ o $c \\nmid 2014$, nunca se llega a $kc = 2014$ y $P$ tendría infinitas raíces $0, c, 2c, \\dots$: absurdo. Así $c > 0$, $c \\mid 2014$, y $0, c, \\dots, (n-1)c$ son raíces.\n\n**Forma.** Sea $T(x) = x(x - c)\\cdots(x - (n-1)c)$ y $P = T\\cdot R$. Se comprueba que $x\\,T(x - c) = x(x-c)\\cdots(x - nc) = (x - 2014)\\,T(x)$. Sustituyendo en la ecuación, $(x - 2014)T(x)\\,R(x - c) = (x - 2014)T(x)\\,R(x)$, así que $R(x - c) = R(x)$ para infinitos $x$, y por lo tanto como polinomios. Un polinomio con $R(x - c) = R(x)$ y $c \\ne 0$ toma el mismo valor en $0, c, 2c, \\dots$, así que es constante. La constante se fija con $P(2014) = 1$, y la verificación es la identidad de arriba. $\\blacksquare$",
+  "links": [
+    {
+      "label": "Discusión en OMA Foros",
+      "url": "https://omaforos.com.ar/viewtopic.php?t=2981"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "M02-X06",
+  "kind": "numeric",
+  "title": "Fracciones cíclicas",
+  "source": "Clásico",
+  "statement": "Sean $x, y, z > 0$ con $x + y + z = 1$. Halla el mínimo de $\\dfrac{x^2}{x+y} + \\dfrac{y^2}{y+z} + \\dfrac{z^2}{z+x}$.",
+  "hints": [],
+  "solution": "**$\\frac12$.** Por la forma de fracciones, la suma es al menos $\\frac{(x+y+z)^2}{2(x+y+z)} = \\frac12$, con igualdad en $x = y = z = \\frac13$.",
+  "answerHash": "231e0d218e78457050e2492679ee38520480a74217b55d98d6e076eab96aeea9"
+}

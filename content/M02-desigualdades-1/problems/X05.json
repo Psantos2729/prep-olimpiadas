@@ -1,0 +1,10 @@
+{
+  "id": "M02-X05",
+  "kind": "numeric",
+  "title": "Lineal y cuadrática",
+  "source": "Clásico",
+  "statement": "Sean $a, b, c$ reales con $a + 2b + 3c = 14$. Halla el mínimo de $a^2 + b^2 + c^2$.",
+  "hints": [],
+  "solution": "**$14$.** Por Cauchy-Schwarz, $(1 + 4 + 9)(a^2 + b^2 + c^2) \\ge (a + 2b + 3c)^2 = 196$, así que $a^2 + b^2 + c^2 \\ge 14$, con igualdad en $(a, b, c) = (1, 2, 3)$.",
+  "answerHash": "9b20c72185ca9dc886afd1fcdc878a6476624a5c27d0d091fd8ab68f13b00c78"
+}

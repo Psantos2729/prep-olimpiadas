@@ -1,0 +1,10 @@
+{
+  "id": "M00-X02",
+  "kind": "numeric",
+  "title": "Divisores de 360",
+  "source": "Clásico",
+  "statement": "¿Cuántos divisores positivos tiene $360$?",
+  "hints": [],
+  "solution": "$360 = 2^3 \\cdot 3^2 \\cdot 5$. Un divisor es $2^a 3^b 5^c$ con $0 \\le a \\le 3$, $0 \\le b \\le 2$, $0 \\le c \\le 1$: hay $4 \\cdot 3 \\cdot 2 = 24$.",
+  "answerHash": "95e086d2e3d1c3d0eec3bed8309ee68e0206562c619c501687293d85e087e82b"
+}

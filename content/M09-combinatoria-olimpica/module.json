@@ -1,0 +1,19 @@
+{
+  "id": "M09",
+  "position": 9,
+  "island": "Combinatoria",
+  "title": "Combinatoria olímpica",
+  "summary": "Global y local, invariantes, algoritmos, juegos y construcciones.",
+  "prerequisites": [
+    "M08"
+  ],
+  "sources": [
+    "ec-excerpts",
+    "ext-mathur",
+    "yz-tiling",
+    "ext-sriram",
+    "yz-algcomb"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

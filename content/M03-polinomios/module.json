@@ -1,0 +1,18 @@
+{
+  "id": "M03",
+  "position": 3,
+  "island": "Álgebra",
+  "title": "Polinomios",
+  "summary": "Vieta, raíces, teorema del resto, interpolación y polinomios enteros.",
+  "prerequisites": [
+    "M02"
+  ],
+  "sources": [
+    "yz-poly",
+    "yz-intpoly",
+    "ec-summation",
+    "oma-teoria-alg"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

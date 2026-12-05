@@ -1,0 +1,21 @@
+{
+  "id": "M11",
+  "position": 11,
+  "island": "Geometría",
+  "title": "Ángulos y cíclicos",
+  "summary": "Ángulos inscritos, cuadriláteros cíclicos, ángulos dirigidos y semejanza.",
+  "prerequisites": [
+    "M01"
+  ],
+  "sources": [
+    "yz-cyclic",
+    "yz-sim",
+    "ec-directed",
+    "ec-constructions",
+    "ec-guessr",
+    "ec-egmo",
+    "oma-teoria-geo"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

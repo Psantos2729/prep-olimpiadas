@@ -1,0 +1,20 @@
+{
+  "id": "M08",
+  "position": 8,
+  "island": "Combinatoria",
+  "title": "Conteo",
+  "summary": "Biyecciones, binomiales, doble conteo, Catalan y recurrencias.",
+  "prerequisites": [
+    "M01"
+  ],
+  "sources": [
+    "ext-rocks",
+    "yz-bij",
+    "yz-dc",
+    "yz-wc08comb",
+    "yz-comb3",
+    "oma-teoria-comb"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

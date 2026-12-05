@@ -1,0 +1,18 @@
+{
+  "id": "M07",
+  "position": 7,
+  "island": "Teoría de números",
+  "title": "Órdenes y exponentes",
+  "summary": "Órdenes, raíces primitivas, valuaciones p-ádicas, LTE y ecuaciones diofánticas.",
+  "prerequisites": [
+    "M06"
+  ],
+  "sources": [
+    "ec-orpr",
+    "yz-lte",
+    "ext-mont",
+    "ec-excerpts"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

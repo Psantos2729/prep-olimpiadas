@@ -1,0 +1,17 @@
+{
+  "id": "M00",
+  "position": 0,
+  "island": "Fundamentos",
+  "title": "Demostraciones y redacción",
+  "summary": "Qué es una prueba, contradicción, contrapositiva, inducción y cómo redactar una solución.",
+  "prerequisites": [],
+  "sources": [
+    "ec-naturalproof",
+    "ec-english",
+    "ec-wherestart",
+    "ec-welcome-jmo",
+    "ext-zeitz"
+  ],
+  "passScore": 85,
+  "examMinutes": 30
+}

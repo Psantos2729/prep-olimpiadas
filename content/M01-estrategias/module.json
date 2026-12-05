@@ -1,0 +1,18 @@
+{
+  "id": "M01",
+  "position": 1,
+  "island": "Fundamentos",
+  "title": "Estrategias generales",
+  "summary": "Palomar, invariantes, principio extremal, casos pequeños y trabajar hacia atrás.",
+  "prerequisites": [
+    "M00"
+  ],
+  "sources": [
+    "yz-comb1",
+    "ext-engel",
+    "ext-zeitz",
+    "yz-tiling"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

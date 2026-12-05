@@ -1,0 +1,18 @@
+{
+  "id": "M00-E02",
+  "kind": "choice",
+  "title": "Todos los caballos son del mismo color",
+  "source": "Clásico (paradoja de Pólya)",
+  "statement": "\"Prueba\" por inducción de que en todo grupo de $n \\ge 1$ caballos, todos son del mismo color:\n\n1. **Base:** con $n = 1$ hay un solo caballo, así que todos son del mismo color.\n2. **Paso:** supón que vale para $n$. Toma $n+1$ caballos. Quita el primero: quedan $n$, que por hipótesis son del mismo color. Quita el último: quedan $n$, también del mismo color. Como los dos grupos comparten caballos, los $n+1$ son del mismo color.\n\n¿Dónde falla?",
+  "options": [
+    "En la base: con un caballo no tiene sentido hablar de color.",
+    "En el paso de $n = 1$ a $n = 2$: los dos grupos de un caballo no comparten ninguno.",
+    "En el paso para $n$ grande: la hipótesis de inducción solo vale para $n$ pequeño.",
+    "No falla: la prueba es correcta."
+  ],
+  "answer": 1,
+  "hints": [
+    "Escribe el paso con $n + 1 = 2$ caballos, uno por uno."
+  ],
+  "solution": "La base es correcta y el paso funciona cuando $n \\ge 2$, porque los dos grupos de $n$ caballos se traslapan. Pero con $n+1 = 2$, al quitar el primero queda $\\{B\\}$ y al quitar el último queda $\\{A\\}$: no comparten ningún caballo, así que no se puede concluir que $A$ y $B$ son del mismo color. **El paso inductivo debe valer para todo $n$ desde la base**, y aquí la cadena se rompe en el primer eslabón."
+}

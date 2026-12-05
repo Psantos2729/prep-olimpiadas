@@ -1,0 +1,12 @@
+{
+  "id": "M09-E02",
+  "kind": "numeric",
+  "title": "Reyes en un tablero grande",
+  "source": "Clásico",
+  "statement": "¿Cuántos reyes se pueden poner como máximo en un tablero de $10 \\times 10$ sin que dos se ataquen?",
+  "hints": [
+    "Bloques de $2 \\times 2$."
+  ],
+  "solution": "**$25$.** En cada uno de los $25$ bloques de $2 \\times 2$ cabe a lo más un rey, y poniendo un rey en cada casilla de fila y columna impares se logran $25$.",
+  "answerHash": "8654fbb2df9cbf8ead5e781900d4a2f22ded7b5b004a28069fbd5b4f79131fa2"
+}

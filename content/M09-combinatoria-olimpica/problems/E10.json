@@ -1,0 +1,13 @@
+{
+  "id": "M09-E10",
+  "kind": "numeric",
+  "title": "Ramsey pequeño",
+  "source": "Clásico",
+  "statement": "¿Cuál es el mayor $n$ tal que se pueden pintar los segmentos entre $n$ puntos (todos los pares) de rojo o azul sin formar un triángulo con los tres lados del mismo color?",
+  "hints": [
+    "Con $6$ puntos, uno tiene $3$ segmentos del mismo color.",
+    "Para $5$ puntos, usa un pentágono: lados rojos y diagonales azules."
+  ],
+  "solution": "**$5$.** Con $5$ puntos en pentágono, los lados rojos forman un ciclo de $5$ y las diagonales azules otro ciclo de $5$ (el pentagrama): ninguno tiene triángulos. Con $6$ puntos, un punto $P$ tiene $5$ segmentos y por palomar $3$ del mismo color, digamos rojos hacia $A, B, C$. Si algún lado de $ABC$ es rojo hay triángulo rojo con $P$; si no, $ABC$ es azul.",
+  "answerHash": "ea7f7ada29d2d3cfe305fd105963e69423f891e29c6adbd5522604f1904050a9"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "M09-X02",
+  "kind": "numeric",
+  "title": "Reyes en 9 × 9",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Cuántos reyes se pueden poner como máximo en un tablero de $9 \\times 9$ sin que dos se ataquen?",
+  "solution": "**$25$.** Parte el tablero en $25$ regiones: $16$ bloques de $2 \\times 2$, $8$ de $1 \\times 2$ en el borde y la esquina $1 \\times 1$; en cada una cabe a lo más un rey. Reyes en fila y columna impares dan $5 \\cdot 5 = 25$.",
+  "answerHash": "a856953e44f02d8e3ae43d5f621203ab28927f2502a1d75bfdc5468b7b5d8efe"
+}

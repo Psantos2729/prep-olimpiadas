@@ -1,0 +1,10 @@
+{
+  "id": "M09-X01",
+  "kind": "numeric",
+  "title": "Sin divisores, versión corta",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Cuántos números se pueden elegir como máximo de $\\{1, 2, \\dots, 60\\}$ de modo que ninguno divida a otro?",
+  "solution": "**$30$.** Hay $30$ impares, y cada número está en la cadena de su parte impar: a lo más $30$. Los números $31, \\dots, 60$ lo logran.",
+  "answerHash": "c75cf1d3efcd255e12210f2402457f6fefa2be72159303f54cfb294095be809e"
+}

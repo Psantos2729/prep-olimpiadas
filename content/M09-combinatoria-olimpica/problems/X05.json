@@ -1,0 +1,16 @@
+{
+  "id": "M09-X05",
+  "kind": "choice",
+  "title": "¿Cuál se puede cubrir?",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Cuál de estos tableros **se puede** cubrir con fichas rectas de $1 \\times 4$?",
+  "options": [
+    "$10 \\times 10$",
+    "$6 \\times 6$",
+    "$6 \\times 10$",
+    "$4 \\times 9$"
+  ],
+  "answer": 3,
+  "solution": "$4 \\times 9$ se cubre con fichas verticales. Para los otros, la coloración por bloques de $2 \\times 2$ (como en la lección) da colores desbalanceados. En general, un rectángulo se cubre con fichas de $1 \\times k$ solo si $k$ divide a uno de sus lados."
+}

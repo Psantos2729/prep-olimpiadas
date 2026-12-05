@@ -1,0 +1,13 @@
+{
+  "id": "M09-E07",
+  "kind": "numeric",
+  "title": "Atrapar trominós",
+  "source": "Clásico",
+  "statement": "¿Cuál es el menor número de casillas que hay que marcar en un tablero de $6 \\times 6$ para que toda ficha recta de $1 \\times 3$ (horizontal o vertical) cubra al menos una casilla marcada?",
+  "hints": [
+    "Cota: ¿cuántas fichas de $1 \\times 3$ disjuntas caben?",
+    "Construcción: usa $i + j \\bmod 3$."
+  ],
+  "solution": "**$12$.** El tablero se parte en $12$ fichas de $1 \\times 3$ disjuntas, y cada una necesita su marca: al menos $12$. Marcando las casillas con $i + j \\equiv 0 \\pmod 3$ (que son $12$) toda ficha recta cubre una, porque cubre un color de cada uno.",
+  "answerHash": "fc3c577e439ab58b412d7c936d1668c1c939725199ee7f3daa2dc76631a1b707"
+}

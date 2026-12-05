@@ -23,22 +23,42 @@ export interface ExamRecord {
   lastFailAt?: string;
   best: number; // mejor % obtenido
   run?: ExamRun;
+  reopened?: boolean; // falló un repaso: hay que volver a presentar el examen (los módulos siguientes siguen abiertos)
+}
+
+/** Un examen o repaso terminado, para el historial y su revisión. */
+export interface Attempt {
+  kind: 'exam' | 'review';
+  moduleId: string;
+  at: string; // ISO; sirve también de id
+  percent: number;
+  passed: boolean;
+  answers: Record<string, string>;
+  scores: Record<string, number>; // en el orden en que salieron los problemas
 }
 
 export interface ProgressData {
-  version: 1;
+  version: 2;
   lessonsRead: string[];
   problems: Record<string, ProblemResult>;
   exams: Record<string, ExamRecord>;
+  history: Attempt[];
+  reviews: Record<string, ExamRun>; // repaso en curso por módulo
   lastBackupAt?: string;
 }
 
-export const EMPTY: ProgressData = { version: 1, lessonsRead: [], problems: {}, exams: {} };
+export const EMPTY: ProgressData = { version: 2, lessonsRead: [], problems: {}, exams: {}, history: [], reviews: {} };
+
+/** Versión 1 → 2: se agregan historial y repasos vacíos. */
+export const migrate = (old: Record<string, unknown>): ProgressData =>
+  ({ ...EMPTY, ...old, version: 2, history: (old.history as Attempt[]) ?? [], reviews: (old.reviews as ProgressData['reviews']) ?? {} });
 
 interface Actions {
   markLesson: (id: string) => void;
   saveProblem: (id: string, r: Omit<ProblemResult, 'at' | 'attempts'>) => void;
   setExam: (moduleId: string, e: ExamRecord) => void;
+  setReview: (moduleId: string, run: ExamRun | undefined) => void;
+  addAttempt: (a: Attempt) => void;
   markBackup: () => void;
   replaceAll: (data: ProgressData) => void;
 }
@@ -62,15 +82,23 @@ export const useProgress = create<ProgressData & Actions>()(
           return { problems: { ...s.problems, [id]: next } };
         }),
       setExam: (moduleId, e) => set((s) => ({ exams: { ...s.exams, [moduleId]: e } })),
+      setReview: (moduleId, run) =>
+        set((s) => {
+          const reviews = { ...s.reviews };
+          if (run) reviews[moduleId] = run;
+          else delete reviews[moduleId];
+          return { reviews };
+        }),
+      addAttempt: (a) => set((s) => ({ history: [...s.history, a] })),
       markBackup: () => set({ lastBackupAt: now() }),
       replaceAll: (data) => set(data),
     }),
-    { name: 'prep-olimpiadas', version: 1 },
+    { name: 'prep-olimpiadas', version: 2, migrate: (old) => migrate(old as Record<string, unknown>) },
   ),
 );
 
 /** Solo los datos (sin las funciones), para el respaldo. */
 export function snapshot(s: ProgressData): ProgressData {
-  const { version, lessonsRead, problems, exams, lastBackupAt } = s;
-  return { version, lessonsRead, problems, exams, ...(lastBackupAt ? { lastBackupAt } : {}) };
+  const { version, lessonsRead, problems, exams, history, reviews, lastBackupAt } = s;
+  return { version, lessonsRead, problems, exams, history, reviews, ...(lastBackupAt ? { lastBackupAt } : {}) };
 }

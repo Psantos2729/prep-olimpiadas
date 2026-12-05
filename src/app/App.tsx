@@ -11,6 +11,11 @@ const ModulePage = page(() => import('@/features/module/ModulePage'), 'ModulePag
 const LessonPage = page(() => import('@/features/lesson/LessonPage'), 'LessonPage');
 const ProblemPage = page(() => import('@/features/problem/ProblemPage'), 'ProblemPage');
 const ExamPage = page(() => import('@/features/exam/ExamPage'), 'ExamPage');
+const ReviewsPage = page(() => import('@/features/review/ReviewsPage'), 'ReviewsPage');
+const ReviewPage = page(() => import('@/features/review/ReviewPage'), 'ReviewPage');
+const HistoryPage = page(() => import('@/features/history/HistoryPage'), 'HistoryPage');
+const AttemptPage = page(() => import('@/features/history/AttemptPage'), 'AttemptPage');
+const PracticePage = page(() => import('@/features/practice/PracticePage'), 'PracticePage');
 const BackupPage = page(() => import('@/features/backup/BackupPage'), 'BackupPage');
 
 export function App() {
@@ -23,6 +28,11 @@ export function App() {
           <Route path="leccion/:lessonId" element={<LessonPage />} />
           <Route path="problema/:problemId" element={<ProblemPage />} />
           <Route path="examen/:moduleId" element={<ExamPage />} />
+          <Route path="repasos" element={<ReviewsPage />} />
+          <Route path="repaso/:moduleId" element={<ReviewPage />} />
+          <Route path="historial" element={<HistoryPage />} />
+          <Route path="historial/:at" element={<AttemptPage />} />
+          <Route path="practica" element={<PracticePage />} />
           <Route path="respaldo" element={<BackupPage />} />
           <Route path="*" element={<p className="center muted">404 · esa ruta no existe</p>} />
         </Route>

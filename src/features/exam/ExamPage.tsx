@@ -14,7 +14,7 @@ import { ExamRun } from './ExamRun';
 
 export function ExamPage() {
   const { moduleId = '' } = useParams();
-  const { exams, setExam } = useProgress();
+  const { exams, setExam, addAttempt } = useProgress();
   const [grading, setGrading] = useState(false);
   const [result, setResult] = useState<{ percent: number; scores: Record<string, number> } | null>(null);
   const mod = getModule(moduleId);
@@ -30,14 +30,20 @@ export function ExamPage() {
       const at = new Date().toISOString();
       const prev = useProgress.getState().exams[mod.id] ?? { best: 0 };
       // Se guarda sin `run`: el examen terminó.
+      // Aprobar tras un repaso fallido vuelve a empezar el calendario de repasos.
+      const passedAt = passed && (prev.reopened || !prev.passedAt) ? at : prev.passedAt;
       setExam(mod.id, {
         best: Math.max(prev.best, percent),
-        ...(prev.passedAt || passed ? { passedAt: prev.passedAt ?? at } : {}),
+        ...(passedAt ? { passedAt } : {}),
+        ...(prev.reopened && !passed ? { reopened: true } : {}),
         ...(passed ? {} : { lastFailAt: at }),
       });
+      const run = prev.run;
+      addAttempt({ kind: 'exam', moduleId: mod.id, at, percent, passed, answers: run?.answers ?? {},
+        scores: Object.fromEntries((run?.problemIds ?? Object.keys(scores)).map((id) => [id, scores[id] ?? 0])) });
       setResult({ percent, scores });
     },
-    [mod, setExam],
+    [mod, setExam, addAttempt],
   );
 
   if (!mod) return <p className="center muted">No existe el módulo {moduleId}.</p>;

@@ -1,0 +1,20 @@
+{
+  "id": "M01-E08",
+  "kind": "choice",
+  "title": "Camaleones",
+  "source": "Clásico",
+  "statement": "En una isla hay $13$ camaleones rojos, $15$ verdes y $17$ azules. Cuando se encuentran dos de colores **distintos**, ambos cambian al tercer color (por ejemplo, un rojo y un verde se vuelven azules). ¿Es posible que en algún momento todos tengan el mismo color?",
+  "options": [
+    "Sí, todos rojos",
+    "Sí, todos verdes",
+    "Sí, todos azules",
+    "No, nunca"
+  ],
+  "answer": 3,
+  "hints": [
+    "Mira las **diferencias** entre las cantidades de cada color. ¿Cómo cambian en un encuentro?",
+    "En cada encuentro, cada diferencia cambia en $0$ o en $\\pm 3$.",
+    "Si todos fueran de un color, dos cantidades serían $0$ y su diferencia también."
+  ],
+  "solution": "Sean $r, v, a$ las cantidades. En un encuentro, dos cantidades bajan en $1$ y la otra sube en $2$, así que cada diferencia $r - v$, $v - a$, $a - r$ cambia en $0$ o en $\\pm 3$: su residuo entre $3$ es invariante.\n\nAl inicio $r - v = -2$, $v - a = -2$ y $a - r = 4$, ninguna múltiplo de $3$. Si al final todos tuvieran un color, las otras dos cantidades serían $0$ y su diferencia sería $0$, múltiplo de $3$. Imposible: **nunca** pasa."
+}

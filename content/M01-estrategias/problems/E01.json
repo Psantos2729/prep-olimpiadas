@@ -1,0 +1,20 @@
+{
+  "id": "M01-E01",
+  "kind": "numeric",
+  "title": "Números buenos",
+  "source": "OMA 2014 Nacional N3 P2",
+  "statement": "Dados varios números, se elige uno de ellos, $a$, y se reemplaza por los tres números $\\frac{a}{3}, \\frac{a}{3}, \\frac{a}{3}$. Luego se aplica la misma operación a la nueva colección, y así sucesivamente. El proceso empieza con $1000$ números iguales a $1$.\n\nUn entero positivo $m$ es **bueno** si, después de cada paso, hay $m$ o más números iguales entre sí, sin importar cuántas ni qué operaciones se hayan hecho. Halla el mayor número bueno.",
+  "hints": [
+    "¿Qué cantidad no cambia nunca con la operación?",
+    "La **suma** de todos los números siempre vale $1000$. Los números que aparecen son de la forma $3^{-k}$.",
+    "Si cada valor $3^{-k}$ aparece a lo más $c$ veces, la suma es menor que $c\\,(1 + \\frac13 + \\frac19 + \\cdots) = \\frac{3c}{2}$. Para ver que la cota es justa, construye un estado donde ningún valor aparezca más de esa cantidad de veces."
+  ],
+  "solution": "**Respuesta: $667$.**\n\n**$667$ es bueno.** La suma de todos los números es siempre $1000$ (cambiar $a$ por tres $\\frac a3$ no la altera), y todos los números son de la forma $3^{-k}$. Si en algún momento cada valor apareciera a lo más $666$ veces, la suma sería menor que $666\\left(1 + \\frac13 + \\frac19 + \\cdots\\right) = 666 \\cdot \\frac32 = 999 < 1000$. Absurdo: algún valor aparece al menos $667$ veces.\n\n**$668$ no es bueno.** Hay que mostrar un estado alcanzable donde ningún valor aparece $668$ veces. Si $c_k$ es cuántas veces aparece $3^{-k}$ y $s_k$ cuántas veces partimos un $3^{-k}$, se cumple $c_0 = 1000 - s_0$ y $c_k = 3s_{k-1} - s_k$. Partiendo $s_0 = 333$, $s_1 = 332$, $s_2 = 329$, $s_3 = 320$, $s_4 = 293$, $s_5 = 212$ veces se obtiene\n$$c_0 = c_1 = c_2 = c_3 = c_4 = c_5 = 667, \\qquad c_6 = 636.$$\nAhí ningún valor aparece $668$ veces. Así que el mayor número bueno es $667$.",
+  "links": [
+    {
+      "label": "Discusión en OMA Foros",
+      "url": "https://omaforos.com.ar/viewtopic.php?t=3079"
+    }
+  ],
+  "answerHash": "507267e9203f595376982075000374cca8ac7870522ac288d05cf923fd5ae5e1"
+}

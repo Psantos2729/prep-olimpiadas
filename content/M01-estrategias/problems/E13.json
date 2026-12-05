@@ -1,0 +1,32 @@
+{
+  "id": "M01-E13",
+  "kind": "proof",
+  "title": "Subsucesiones monótonas",
+  "source": "Clásico (Erdős–Szekeres)",
+  "challenge": true,
+  "statement": "Prueba que toda sucesión de $n^2 + 1$ números reales distintos tiene una subsucesión creciente de $n + 1$ términos o una decreciente de $n + 1$ términos.",
+  "hints": [
+    "A cada término $a_i$ asígnale $\\ell_i$: la longitud de la subsucesión creciente más larga que **empieza** en $a_i$.",
+    "Si algún $\\ell_i \\ge n+1$, listo. Si no, los $\\ell_i$ toman valores en $\\{1, \\dots, n\\}$.",
+    "Con $n^2 + 1$ términos y $n$ valores, hay $n+1$ términos con el mismo $\\ell$. ¿Cómo están ordenados entre sí?"
+  ],
+  "rubric": [
+    {
+      "criterion": "Define para cada término la longitud $\\ell_i$ de la subsucesión creciente más larga que empieza en él (o una etiqueta equivalente).",
+      "points": 2
+    },
+    {
+      "criterion": "Si no hay creciente de largo $n+1$, aplica el palomar para obtener $n+1$ términos con la misma etiqueta.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba que términos con la misma etiqueta forman una subsucesión decreciente (si $i<j$ y $a_i<a_j$, entonces $\\ell_i > \\ell_j$).",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Para cada $i$, sea $\\ell_i$ la longitud de la subsucesión creciente más larga que empieza en $a_i$. Si algún $\\ell_i \\ge n+1$, hay una creciente de $n+1$ términos.\n\nSi no, cada $\\ell_i \\in \\{1, \\dots, n\\}$. Hay $n^2 + 1$ términos y $n$ valores, así que por el palomar hay al menos $\\lceil (n^2+1)/n \\rceil = n + 1$ términos con el mismo valor $\\ell$: $a_{i_1}, \\dots, a_{i_{n+1}}$ con $i_1 < \\cdots < i_{n+1}$.\n\nAfirmamos que son decrecientes. Si $i < j$ y $a_i < a_j$, pon $a_i$ delante de la creciente más larga que empieza en $a_j$: obtienes una creciente de largo $\\ell_j + 1$ que empieza en $a_i$, así que $\\ell_i > \\ell_j$. Por eso, si $\\ell_i = \\ell_j$ con $i < j$, debe ser $a_i > a_j$ (son distintos). Entonces $a_{i_1} > a_{i_2} > \\cdots > a_{i_{n+1}}$. $\\blacksquare$"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "M01-X03",
+  "kind": "choice",
+  "title": "El último fósforo pierde",
+  "source": "Clásico",
+  "statement": "Hay $2026$ fósforos. Dos jugadores, por turnos, quitan entre $1$ y $5$ fósforos. **Pierde** quien quita el último. ¿Qué pasa?",
+  "options": [
+    "Gana el primero, quitando $3$ en su primera jugada",
+    "Gana el primero, quitando $1$ en su primera jugada",
+    "Gana el segundo",
+    "Depende de cómo juegue el segundo"
+  ],
+  "answer": 0,
+  "hints": [],
+  "solution": "Las posiciones perdedoras para quien mueve son las de $1, 7, 13, \\dots$ fósforos (residuo $1$ entre $6$): desde ahí cualquier jugada deja un residuo distinto de $1$, y desde cualquier otra posición se puede volver a residuo $1$. Como $2026 \\equiv 4 \\pmod 6$, el primero gana quitando $3$ (deja $2023 \\equiv 1$) y después completando $6$ con lo que quite el rival."
+}

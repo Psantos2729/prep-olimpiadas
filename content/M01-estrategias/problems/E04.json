@@ -1,0 +1,41 @@
+{
+  "id": "M01-E04",
+  "kind": "proof",
+  "title": "La moneda y el codo",
+  "source": "OMA 2018 Nacional N3 P3 (parte a)",
+  "statement": "Se tiene un tablero de $7 \\times 7$. Mateo coloca una moneda en una casilla. Luego Emi quiere cubrir las $48$ casillas restantes, sin huecos ni superposiciones, con $15$ rectángulos de $3 \\times 1$ (horizontales o verticales) y **un codo**: una ficha en forma de L que ocupa tres casillas de un cuadrado de $2 \\times 2$.\n\nProbar que Mateo puede colocar la moneda de modo que a Emi le resulte imposible.",
+  "hints": [
+    "Pinta la casilla $(i, j)$ con el color $(i + j)$ módulo $3$. ¿Cuántas casillas de cada color cubre un rectángulo de $3 \\times 1$?",
+    "Un codo puede cubrir los tres colores o dos casillas de un mismo color. Un solo coloreo no basta: usa también $(i - j)$ módulo $3$.",
+    "Muestra que todo codo cubre dos casillas del mismo color en **alguno** de los dos coloreos, y pon la moneda en una casilla que tenga color $0$ en ambos."
+  ],
+  "rubric": [
+    {
+      "criterion": "Usa un coloreo módulo $3$ (por ejemplo $(i+j) \\bmod 3$) y observa que cada $3 \\times 1$ cubre una casilla de cada color.",
+      "points": 1
+    },
+    {
+      "criterion": "Cuenta las casillas de cada color en el $7\\times7$ ($17, 16, 16$) y el efecto de quitar la moneda.",
+      "points": 1
+    },
+    {
+      "criterion": "Analiza el codo: en un coloreo cubre tres colores distintos o dos iguales según qué esquina del $2\\times2$ falta.",
+      "points": 2
+    },
+    {
+      "criterion": "Introduce el segundo coloreo $(i-j) \\bmod 3$ y prueba que todo codo queda desbalanceado en al menos uno de los dos.",
+      "points": 2
+    },
+    {
+      "criterion": "Elige la casilla de la moneda (por ejemplo una esquina) y concluye la contradicción.",
+      "points": 1
+    }
+  ],
+  "solution": "Numera filas y columnas de $0$ a $6$ y usa dos coloreos: $A(i,j) = (i + j) \\bmod 3$ y $B(i,j) = (i - j) \\bmod 3$.\n\n**Conteo.** Entre $0, \\dots, 6$ hay tres números con residuo $0$ y dos con cada uno de los residuos $1$ y $2$. Por eso en el coloreo $A$ el color $0$ aparece $3\\cdot3 + 2\\cdot2 + 2\\cdot2 = 17$ veces y los colores $1$ y $2$, $16$ veces cada uno. Cambiando $j$ por $6 - j$ se ve que el coloreo $B$ tiene los mismos conteos.\n\n**La moneda.** Mateo la pone en la esquina $(0,0)$, que tiene color $0$ en ambos coloreos. Quedan $16$ casillas de cada color en $A$ y en $B$.\n\n**Las fichas.** Un rectángulo de $3 \\times 1$ cubre una casilla de cada color en los dos coloreos. Un codo ocupa un cuadrado de $2\\times 2$ con casillas $(a,b), (a+1,b), (a,b+1), (a+1,b+1)$, menos una. En $A$ tienen el mismo color $(a+1,b)$ y $(a,b+1)$; en $B$, $(a,b)$ y $(a+1,b+1)$. Al codo le falta una sola casilla, así que contiene completa al menos una de esas dos parejas: en el coloreo correspondiente cubre **dos casillas de un mismo color** y una de otro.\n\n**Contradicción.** Supón que Emi lo logra. En el coloreo donde el codo está desbalanceado, los $15$ rectángulos cubren $15$ casillas de cada color y el codo agrega $2$ de un color y $1$ de otro: los conteos serían $17, 16, 15$ en algún orden, no $16, 16, 16$. Imposible. $\\blacksquare$",
+  "links": [
+    {
+      "label": "Discusión en OMA Foros",
+      "url": "https://omaforos.com.ar/viewtopic.php?t=5157"
+    }
+  ]
+}

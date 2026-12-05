@@ -1,0 +1,13 @@
+{
+  "id": "M01-E12",
+  "kind": "numeric",
+  "title": "Puntos medios enteros",
+  "source": "Clásico",
+  "statement": "¿Cuál es el menor $n$ tal que, entre cualesquiera $n$ puntos del espacio con las tres coordenadas enteras, siempre hay dos cuyo punto medio también tiene las tres coordenadas enteras?",
+  "hints": [
+    "El punto medio de $(x_1,y_1,z_1)$ y $(x_2,y_2,z_2)$ es entero si y solo si $x_1, x_2$ tienen la misma paridad, y lo mismo con $y$ y $z$.",
+    "¿Cuántos \"patrones de paridad\" $(x \\bmod 2, y \\bmod 2, z \\bmod 2)$ hay?"
+  ],
+  "solution": "**Respuesta: $9$.**\n\nEl punto medio es entero si y solo si los dos puntos tienen las coordenadas de la misma paridad, una por una. Hay $2^3 = 8$ patrones de paridad, así que con $9$ puntos dos comparten patrón (palomar). Con $8$ no basta: los $8$ puntos con coordenadas en $\\{0, 1\\}$ tienen patrones distintos.",
+  "answerHash": "7b8771dfd0793c329ddf4a45b11f7f606f53a46299d5d95790ca0b61bd561ab5"
+}

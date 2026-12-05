@@ -1,0 +1,31 @@
+{
+  "id": "M01-E10",
+  "kind": "proof",
+  "title": "La pesa que sobra",
+  "source": "Clásico",
+  "statement": "Se tienen $13$ pesas de pesos enteros (no necesariamente distintos). Si se quita **cualquiera** de ellas, las $12$ restantes se pueden repartir en dos grupos de $6$ pesas con el mismo peso total. Prueba que las $13$ pesas pesan lo mismo.",
+  "hints": [
+    "Si las pesas cumplen la propiedad, también la cumplen si a todas les restas el mismo número.",
+    "Resta el menor peso: ahora hay una pesa de peso $0$. ¿Qué paridad tienen todos los pesos?",
+    "Si todos son pares, divide entre $2$ y repite. ¿Qué pasa si el mayor peso no es $0$?"
+  ],
+  "rubric": [
+    {
+      "criterion": "Observa que la propiedad se conserva al restar a todas las pesas un mismo número y al dividir todas entre $2$ cuando son pares.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba que todos los pesos tienen la misma paridad (la suma total menos cualquier pesa es par).",
+      "points": 2
+    },
+    {
+      "criterion": "Tras restar el mínimo, deduce que todos son pares y usa descenso (o el mayor exponente de $2$) para concluir que todos son $0$.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye que todas las pesas pesan lo mismo.",
+      "points": 1
+    }
+  ],
+  "solution": "Sean $w_1, \\dots, w_{13}$ los pesos y $S$ su suma.\n\n**Paridad.** Al quitar $w_i$, el resto se reparte en dos grupos iguales, así que $S - w_i$ es par. Por eso todos los $w_i$ tienen la paridad de $S$: **todos son pares o todos impares**.\n\n**La propiedad se conserva.** Si a todos se les resta el mismo número $c$, cada grupo de $6$ baja $6c$ y los grupos siguen iguales. Si todos son pares, al dividirlos entre $2$ los grupos siguen iguales.\n\n**Descenso.** Resta a todos el menor peso: quedan enteros no negativos, alguno igual a $0$, que siguen cumpliendo la propiedad. Como hay un $0$ y todos tienen la misma paridad, **todos son pares**; al dividirlos entre $2$ sigue habiendo un $0$ y la propiedad se mantiene, así que otra vez todos son pares, y así para siempre. Un entero que se puede dividir entre $2$ indefinidamente es $0$. Por eso, después de restar el mínimo, todos los pesos son $0$: las $13$ pesas originales pesan lo mismo. $\\blacksquare$"
+}

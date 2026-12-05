@@ -1,0 +1,10 @@
+{
+  "id": "M01-X02",
+  "kind": "numeric",
+  "title": "Raíz de la suma de cuadrados",
+  "source": "Clásico",
+  "statement": "En el pizarrón están $1, 2, \\dots, 24$. En cada paso se borran dos números $a, b$ y se escribe $\\sqrt{a^2 + b^2}$. Al final queda un solo número. ¿Cuál es?",
+  "hints": [],
+  "solution": "La suma de los cuadrados de los números del pizarrón no cambia: $a^2 + b^2 = \\left(\\sqrt{a^2+b^2}\\right)^2$. Al inicio vale $1^2 + \\cdots + 24^2 = \\frac{24 \\cdot 25 \\cdot 49}{6} = 4900$, así que el último número es $\\sqrt{4900} = 70$.",
+  "answerHash": "e5d8388b07775fa6d1d632a2f6e61a38bd93c395a89309a50f957467b509b44b"
+}

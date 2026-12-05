@@ -1,0 +1,20 @@
+{
+  "id": "M01-E02",
+  "kind": "numeric",
+  "title": "La última diferencia",
+  "source": "OMA 2010 Nacional N3 P1 (adaptado)",
+  "statement": "En el pizarrón están los números $1, 2, \\dots, 2010$. La operación permitida es borrar dos de ellos y escribir su diferencia no negativa. Se repite hasta que queda un solo número. ¿Cuántos valores **distintos** puede tomar ese último número?",
+  "hints": [
+    "¿Qué le pasa a la paridad de la suma cuando cambias $a, b$ por $|a - b|$?",
+    "La suma empieza impar, así que el último número es impar. ¿Puede pasar de $2010$?",
+    "Para construir un impar $k$, aparta $k+1$ y convierte todo lo demás en un solo $1$ usando parejas de consecutivos."
+  ],
+  "solution": "**Respuesta: $1005$** (todos los impares de $1$ a $2009$).\n\n**Invariante.** $a + b$ y $|a - b|$ tienen la misma paridad, así que la paridad de la suma total no cambia. Al inicio la suma es $\\frac{2010 \\cdot 2011}{2} = 2\\,021\\,055$, impar: el último número es impar. Además ningún número escrito supera al mayor que había, así que el último es a lo más $2010$, es decir, a lo más $2009$.\n\n**Construcción.** Sea $k$ impar con $1 \\le k \\le 2009$. Aparta el número $k+1$. Con los demás haz unos: las parejas de consecutivos $(2,3), (4,5), \\dots, (k-1, k)$ y $(k+2, k+3), \\dots, (2009, 2010)$ dan un $1$ cada una, y además está el $1$ original. En total son $\\frac{k-1}{2} + \\frac{2009-k}{2} + 1 = 1005$ unos. Juntando unos de dos en dos se obtienen ceros, y un $0$ con cualquier $x$ da $x$, así que los $1005$ unos se reducen a un solo $1$. Por último, $(k+1) - 1 = k$.\n\nAsí se alcanzan exactamente los $1005$ impares de $1$ a $2009$.",
+  "links": [
+    {
+      "label": "Discusión en OMA Foros",
+      "url": "https://omaforos.com.ar/viewtopic.php?t=126"
+    }
+  ],
+  "answerHash": "c0e85d33b6415a407d8e7b7c648f2bd0753527b23a3b190d3edb1b21b331ea99"
+}

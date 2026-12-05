@@ -1,0 +1,37 @@
+{
+  "id": "M01-E03",
+  "kind": "proof",
+  "title": "Cincuenta y un sumandos",
+  "source": "OMA 2017 Nacional N3 P2",
+  "statement": "En una fila hay escritos $51$ enteros positivos cuya suma es $100$. Un entero es **representable** si es la suma de varios números **consecutivos** de la fila (uno solo también vale). Prueba que para cada $k$ con $1 \\le k \\le 100$, alguno de los números $k$ o $100 - k$ es representable.",
+  "hints": [
+    "Un bloque consecutivo es una diferencia de sumas parciales $S_j - S_i$.",
+    "Mira los $51$ números $S_1, \\dots, S_{51}$ y los $51$ números $S_0 + k, \\dots, S_{50} + k$.",
+    "Son $102$ números y solo hay $100$ residuos entre $100$. ¿Por qué dentro de cada grupo no hay residuos repetidos?"
+  ],
+  "rubric": [
+    {
+      "criterion": "Define las sumas parciales $S_0 = 0 < S_1 < \\cdots < S_{51} = 100$ y traduce \"representable\" a una diferencia $S_j - S_i$.",
+      "points": 1
+    },
+    {
+      "criterion": "Considera los $102$ números $S_1, \\dots, S_{51}$ y $S_0 + k, \\dots, S_{50} + k$ y justifica que dentro de cada grupo los residuos entre $100$ son distintos.",
+      "points": 2
+    },
+    {
+      "criterion": "Aplica el palomar y obtiene $S_j \\equiv S_i + k \\pmod{100}$, analizando las diferencias posibles $0, \\pm 100$.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye que $k$ o $100 - k$ es representable en cada caso, incluyendo $k = 100$.",
+      "points": 2
+    }
+  ],
+  "solution": "Sean $S_0 = 0$ y $S_m$ la suma de los primeros $m$ números, de modo que $0 = S_0 < S_1 < \\cdots < S_{51} = 100$ (crecen estrictamente porque los números son positivos). Un entero es representable si y solo si es igual a $S_j - S_i$ con $i < j$.\n\nPara $k = 100$ basta $100 = S_{51} - S_0$. Sea $1 \\le k \\le 99$. Considera los $51$ números $S_1, \\dots, S_{51}$ y los $51$ números $S_0 + k, \\dots, S_{50} + k$, y míralos **módulo $100$**.\n\n- $S_1, \\dots, S_{50}$ son distintos y están entre $1$ y $99$, y $S_{51} = 100 \\equiv 0$: los $51$ residuos son distintos.\n- $S_{50} \\le 99$ (porque el último número es al menos $1$), así que $S_0 + k, \\dots, S_{50} + k$ son $51$ números distintos en el intervalo $[k, k+99]$, de largo $100$: también tienen residuos distintos.\n\nSon $102$ números y $100$ residuos, así que algún $S_j$ coincide módulo $100$ con algún $S_i + k$. Como $|S_j - S_i - k| < 200$, la diferencia es $0$ o $\\pm100$:\n\n- Si $S_j = S_i + k$, entonces $j > i$ y $k = S_j - S_i$ es representable.\n- Si $S_j = S_i + k - 100$, entonces $S_i - S_j = 100 - k > 0$, así que $i > j$ y $100 - k$ es representable.\n- $S_j = S_i + k + 100 \\ge 101$ es imposible, porque $S_j \\le 100$.\n\nEn todos los casos, $k$ o $100 - k$ es representable. $\\blacksquare$",
+  "links": [
+    {
+      "label": "Discusión en OMA Foros",
+      "url": "https://omaforos.com.ar/viewtopic.php?t=4545"
+    }
+  ]
+}

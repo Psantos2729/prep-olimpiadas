@@ -1,0 +1,14 @@
+{
+  "id": "M01-E11",
+  "kind": "numeric",
+  "title": "Quitar potencias de 2",
+  "source": "Clásico",
+  "statement": "Hay una pila de $n$ piedras. Dos jugadores, por turnos, quitan una cantidad de piedras que sea una potencia de $2$ ($1, 2, 4, 8, \\dots$). Gana quien quita la última piedra. ¿Para cuántos valores de $n$ con $1 \\le n \\le 2026$ tiene estrategia ganadora el **segundo** jugador?",
+  "hints": [
+    "Calcula a mano las posiciones perdedoras (P) para $n = 0, 1, \\dots, 10$.",
+    "Las P parecen ser los múltiplos de $3$. ¿Qué residuos entre $3$ tienen las potencias de $2$?",
+    "Ninguna potencia de $2$ es múltiplo de $3$, y $1$ o $2$ siempre están disponibles."
+  ],
+  "solution": "**Respuesta: $675$.**\n\nLas posiciones perdedoras para quien mueve son los múltiplos de $3$:\n\n- Desde un múltiplo de $3$, cualquier jugada quita una potencia de $2$, que no es múltiplo de $3$, y deja un no múltiplo.\n- Desde un no múltiplo, quitando $1$ o $2$ se deja un múltiplo de $3$.\n\nEl segundo gana exactamente cuando $n$ es múltiplo de $3$. Entre $1$ y $2026$ hay $\\lfloor 2026/3 \\rfloor = 675$.",
+  "answerHash": "b385740e716e2cadc0376713a87feaaae6d884888cb7ca0c49be59a211a9cd40"
+}

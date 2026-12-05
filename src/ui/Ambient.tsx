@@ -8,8 +8,13 @@ const LOAD: Record<number, () => Promise<FxModule>> = {
   2: () => import('pixelfx/fx/weather/fireflies'),
   3: () => import('pixelfx/fx/weather/falling-leaves'),
   4: () => import('pixelfx/fx/weather/god-rays'),
-  5: () => import('pixelfx/fx/weather/storm'),
+  5: () => import('pixelfx/fx/weather/fog'), // interior: humo de velas en tonos brasa, sin lluvia
   6: () => import('pixelfx/fx/weather/aurora'),
+};
+
+// Colores propios por zona (rampa de oscuro a claro); las demás usan los del efecto.
+const OPTS: Record<number, Record<string, unknown>> = {
+  5: { palette: ['#140a08', '#2a120c', '#42190f', '#5e2414', '#7d3418', '#a04a20', '#c8703a', '#e8a070'] },
 };
 
 /** El clima animado de la zona, a pantalla completa detrás del contenido. */
@@ -18,7 +23,7 @@ export function Ambient({ zone, className = 'ambient-fx' }: { zone: number; clas
   useEffect(() => {
     let live = true;
     setSteps([]);
-    LOAD[zone]?.().then((mod) => live && setSteps([{ mod }]));
+    LOAD[zone]?.().then((mod) => live && setSteps([{ mod, opts: OPTS[zone] }]));
     return () => { live = false; };
   }, [zone]);
   return <Fx steps={steps} w={320} h={180} className={className} />;

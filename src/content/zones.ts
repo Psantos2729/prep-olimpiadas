@@ -15,7 +15,7 @@ export interface Zone {
 export const ZONES: Zone[] = [
   { n: 1, name: 'Valle de los Condenados', enemy: 'Caballero Perdido', color: '#b9c0c8', backgrounds: ['valle-1', 'valle-2'], bossBackground: 'valle-2' },
   { n: 2, name: 'Selva de la Perdición', enemy: 'Bestia de la Jungla', color: '#ff5d73', backgrounds: ['selva-2', 'selva-1'], bossBackground: 'selva-1' },
-  { n: 3, name: 'Entrada al Palacio', enemy: 'Guardia Real', color: '#b69cff', backgrounds: ['entrada-2', 'entrada-1'], bossBackground: 'entrada-3' },
+  { n: 3, name: 'Entrada al Palacio', enemy: 'Guardia Real', color: '#b69cff', backgrounds: ['entrada-1', 'entrada-2'], bossBackground: 'entrada-2' },
   { n: 4, name: 'Salones Reales', enemy: 'Caballero del Rey', color: '#ffc45a', backgrounds: ['salones-2', 'salones-1'], bossBackground: 'salones-1' },
   { n: 5, name: 'Pilares del Rey', enemy: 'El Rey (eres tú, en paralelo)', color: '#ff7a45', backgrounds: ['pilares-1'], bossBackground: 'pilares-rey' },
   { n: 6, name: 'Valhalla', enemy: 'Tú mismo, en el interior', color: '#8fe3f0', backgrounds: ['valhalla-1', 'valhalla-2'], bossBackground: 'valhalla-1' },

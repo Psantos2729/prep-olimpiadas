@@ -60,7 +60,7 @@
   .stage__hero, .stage__cards { grid-row: auto; }
   .stage { min-height: 0; padding: 26px 14px 24px; grid-template-rows: none; gap: 14px; }
   .stage__hud { position: static; flex-direction: row; flex-wrap: wrap; justify-content: center; }
-  .stage__hero { justify-self: start; margin: 40px 0 0 14%; width: 56px; height: auto; }
+  .stage__hero { justify-self: start; margin: 40px 0 0 14%; width: 72px; height: auto; }
   .stage__cards { width: 100%; flex-direction: column; }
   .mcard { max-width: none; flex-basis: auto; }
   .tower { position: static; transform: none; flex-direction: row; gap: 6px; align-items: center; justify-content: center; }

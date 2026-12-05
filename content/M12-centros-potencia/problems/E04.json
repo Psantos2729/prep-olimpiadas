@@ -1,0 +1,13 @@
+{
+  "id": "M12-E04",
+  "kind": "numeric",
+  "title": "La distancia OH",
+  "source": "Clásico",
+  "statement": "En el triángulo de lados $13$, $14$, $15$, sean $O$ el circuncentro y $H$ el ortocentro. Calcula $OH^2$.",
+  "hints": [
+    "$R = \\frac{65}{8}$ (lo calculaste en el módulo anterior).",
+    "$OH^2 = 9R^2 - (a^2 + b^2 + c^2)$."
+  ],
+  "solution": "**$\\frac{265}{64}$.** $9R^2 = \\frac{9 \\cdot 4225}{64} = \\frac{38025}{64}$ y $a^2 + b^2 + c^2 = 590 = \\frac{37760}{64}$. La diferencia es $\\frac{265}{64}$.",
+  "answerHash": "55ac49bae8db338a3d18bcff58480aacfc864bbddbc5817490b5c50818c05a52"
+}

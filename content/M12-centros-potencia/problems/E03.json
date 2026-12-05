@@ -1,0 +1,12 @@
+{
+  "id": "M12-E03",
+  "kind": "numeric",
+  "title": "Cuerdas cruzadas",
+  "source": "Clásico",
+  "statement": "Las cuerdas $AB$ y $CD$ de una circunferencia se cortan en $P$, con $AP = 5$, $PB = 8$ y $CP = 4$. Calcula $PD$.",
+  "hints": [
+    "Potencia de $P$."
+  ],
+  "solution": "**$10$.** $4 \\cdot PD = 5 \\cdot 8$.",
+  "answerHash": "62cc0a7fb5ceb271c9f9442a119d4143d4c798d4cfeb057382428bc0cd867768"
+}

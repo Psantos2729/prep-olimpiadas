@@ -1,0 +1,26 @@
+{
+  "id": "M12-E07",
+  "kind": "proof",
+  "title": "Incentro y excentro multiplicados",
+  "source": "Clásico",
+  "statement": "Sea $I$ el incentro e $I_A$ el excentro opuesto a $A$ del triángulo $ABC$. Prueba que $AI \\cdot AI_A = AB \\cdot AC$.",
+  "hints": [
+    "Busca triángulos semejantes: $ABI_A$ y $AIC$.",
+    "$\\angle ABI_A = 90^\\circ + \\frac B2 = \\angle AIC$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Calcula $\\angle ABI_A = 90^\\circ + \\frac B2$.",
+      "points": 2
+    },
+    {
+      "criterion": "Calcula $\\angle AIC = 90^\\circ + \\frac B2$.",
+      "points": 2
+    },
+    {
+      "criterion": "Obtiene la semejanza de $ABI_A$ y $AIC$ y la proporción.",
+      "points": 3
+    }
+  ],
+  "solution": "$\\angle BAI_A = \\angle IAC = \\frac A2$. La bisectriz exterior en $B$ forma con $BC$ un ángulo de $\\frac{180^\\circ - B}{2}$, así que $\\angle ABI_A = B + 90^\\circ - \\frac B2 = 90^\\circ + \\frac B2$. Y $\\angle AIC = 180^\\circ - \\frac A2 - \\frac C2 = 90^\\circ + \\frac B2$. Por AA, los triángulos $ABI_A$ y $AIC$ son semejantes: $\\frac{AB}{AI} = \\frac{AI_A}{AC}$, o sea $AI \\cdot AI_A = AB \\cdot AC$. $\\blacksquare$"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "M11-X03",
+  "kind": "numeric",
+  "title": "Ángulo del incentro",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "En el triángulo $ABC$, $\\angle A = 40^\\circ$. Sea $I$ el incentro. ¿Cuántos grados mide $\\angle BIC$?",
+  "solution": "**$110$.** $\\angle BIC = 90^\\circ + \\frac{\\angle A}{2}$.",
+  "answerHash": "fe2b4a6e320a4833474e332ecdb3f277e1b0d27606523e2483ca5cc9341fa484"
+}

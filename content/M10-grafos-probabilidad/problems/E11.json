@@ -1,0 +1,26 @@
+{
+  "id": "M10-E11",
+  "kind": "proof",
+  "title": "Siempre hay un camino",
+  "source": "Clásico (Rédei)",
+  "statement": "Prueba que todo torneo (todos contra todos, sin empates) tiene un camino hamiltoniano: un orden de todos los equipos en que cada uno le ganó al siguiente.",
+  "hints": [
+    "Inducción: quita un equipo $v$ y toma el camino $T_1, \\dots, T_{n-1}$ de los demás.",
+    "Si $v$ le gana a $T_1$ o pierde con $T_{n-1}$, es fácil. Si no, busca el primer $T_i$ al que $v$ le gana."
+  ],
+  "rubric": [
+    {
+      "criterion": "Plantea la inducción quitando un equipo.",
+      "points": 2
+    },
+    {
+      "criterion": "Trata los casos en que $v$ va al principio o al final.",
+      "points": 2
+    },
+    {
+      "criterion": "En el caso restante, inserta $v$ entre $T_{i-1}$ y $T_i$ con $i$ mínimo.",
+      "points": 3
+    }
+  ],
+  "solution": "Por inducción en $n$; con $n = 1$ es trivial. Quita un equipo $v$; los demás tienen un camino $T_1, \\dots, T_{n-1}$. Si $v$ le ganó a $T_1$, ponlo al principio. Si no, sea $i$ el menor índice con $v$ ganándole a $T_i$; si no existe, $T_{n-1}$ le ganó a $v$ y lo pones al final. Si existe, $i \\ge 2$ y $T_{i-1}$ le ganó a $v$ (por minimalidad), así que $T_1, \\dots, T_{i-1}, v, T_i, \\dots, T_{n-1}$ sirve. $\\blacksquare$"
+}

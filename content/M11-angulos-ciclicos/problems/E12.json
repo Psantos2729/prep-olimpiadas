@@ -1,0 +1,32 @@
+{
+  "id": "M11-E12",
+  "kind": "proof",
+  "title": "Dos circunferencias que se encuentran en un lado",
+  "source": "IMO 2004 P1",
+  "challenge": true,
+  "statement": "Sea $ABC$ un triángulo acutángulo con $AB \\ne AC$. La circunferencia de diámetro $BC$ corta a los lados $AB$ y $AC$ en $M$ y $N$. Sea $O$ el punto medio de $BC$. Las bisectrices de $\\angle BAC$ y $\\angle MON$ se cortan en $R$. Prueba que las circunferencias circunscritas de $BMR$ y $CNR$ tienen un punto común sobre $BC$.",
+  "hints": [
+    "$OM = ON$, así que la bisectriz de $\\angle MON$ es la mediatriz de $MN$.",
+    "La bisectriz de $\\angle MAN$ y la mediatriz de $MN$ se cortan en la circunferencia $AMN$ (en el punto medio del arco $MN$), porque $AM \\ne AN$.",
+    "Sea $L$ el corte de $AR$ con $BC$. Prueba que $BMRL$ es cíclico usando $\\angle ARM = \\angle ANM = \\angle ABC$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Identifica la bisectriz de $\\angle MON$ con la mediatriz de $MN$.",
+      "points": 1
+    },
+    {
+      "criterion": "Prueba que $R$ está en la circunferencia $AMN$.",
+      "points": 2
+    },
+    {
+      "criterion": "Con $L = AR \\cap BC$, prueba que $BMRL$ es cíclico.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye por simetría que también $CNRL$ lo es.",
+      "points": 1
+    }
+  ],
+  "solution": "$M, N$ están en la circunferencia de centro $O$, así que $OM = ON$ y la bisectriz de $\\angle MON$ es la mediatriz de $MN$. Como $BCNM$ es cíclico, $AMN$ es semejante a $ACB$ y $AM \\ne AN$ (porque $AB \\ne AC$). Entonces la bisectriz de $\\angle MAN$ y la mediatriz de $MN$ son distintas y se cortan en el punto medio del arco $MN$ de la circunferencia $AMN$ que no contiene a $A$. Ese punto es $R$.\n\nSea $L = AR \\cap BC$. En la circunferencia $AMRN$, $\\angle ARM = \\angle ANM$, y por el cíclico $BCNM$, $\\angle ANM = \\angle ABC$. Así $\\angle MRL = 180^\\circ - \\angle ARM = 180^\\circ - \\angle MBL$, de modo que $BMRL$ es cíclico. De la misma forma ($\\angle ARN = \\angle AMN = \\angle ACB$), $CNRL$ es cíclico. Las dos circunferencias pasan por $L$, que está en $BC$. $\\blacksquare$"
+}

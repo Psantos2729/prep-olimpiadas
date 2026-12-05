@@ -1,0 +1,13 @@
+{
+  "id": "M11-E10",
+  "kind": "numeric",
+  "title": "El circunradio de 13, 14, 15",
+  "source": "Clásico",
+  "statement": "Un triángulo tiene lados $13$, $14$ y $15$. Calcula el radio de su circunferencia circunscrita.",
+  "hints": [
+    "El área sale con Herón: $84$.",
+    "Con la ley de senos y $\\text{área} = \\frac12 ab\\sin C$: $R = \\frac{abc}{4 \\cdot \\text{área}}$."
+  ],
+  "solution": "**$\\frac{65}{8}$.** Por Herón, con $s = 21$, el área es $\\sqrt{21 \\cdot 8 \\cdot 7 \\cdot 6} = 84$. Como $\\text{área} = \\frac12 ab \\sin C$ y $c = 2R\\sin C$, $R = \\frac{abc}{4 \\cdot \\text{área}} = \\frac{2730}{336} = \\frac{65}{8}$.",
+  "answerHash": "6595042ba5c520a383f28280744dcd64de45adc366805668213c4933db7934fc"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "M11-X06",
+  "kind": "numeric",
+  "title": "Bisectriz",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "En el triángulo $ABC$, $AB = 9$, $AC = 6$ y $BC = 10$. La bisectriz desde $A$ corta a $BC$ en $D$. Calcula $BD$.",
+  "solution": "**$6$.** $BD = 10 \\cdot \\frac{9}{15} = 6$.",
+  "answerHash": "d5951585652ba51b225c44a77d9cba2c1de0d4b653ed7649086a3284edac938b"
+}

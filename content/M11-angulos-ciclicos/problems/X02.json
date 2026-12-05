@@ -1,0 +1,10 @@
+{
+  "id": "M11-X02",
+  "kind": "numeric",
+  "title": "Ángulo del ortocentro",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "En el triángulo acutángulo $ABC$, $\\angle A = 50^\\circ$ y $\\angle B = 60^\\circ$. Sea $H$ el ortocentro. ¿Cuántos grados mide $\\angle BHC$?",
+  "solution": "**$130$.** $\\angle BHC = 180^\\circ - \\angle A$.",
+  "answerHash": "c8093f92c5f4460b9b64001649bf4331fde9be4a9e21c6193bd8f56f42ea17c8"
+}

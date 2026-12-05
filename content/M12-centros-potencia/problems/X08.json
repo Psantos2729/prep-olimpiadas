@@ -1,0 +1,23 @@
+{
+  "id": "M12-X08",
+  "kind": "proof",
+  "title": "El circuncentro de BIC",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Sea $I$ el incentro de $ABC$ y $M$ el segundo corte de la bisectriz $AI$ con la circunferencia circunscrita. Prueba que $M$ es el circuncentro del triángulo $BIC$.",
+  "rubric": [
+    {
+      "criterion": "Calcula $\\angle MBI = \\frac A2 + \\frac B2$.",
+      "points": 2
+    },
+    {
+      "criterion": "Calcula $\\angle MIB = \\frac A2 + \\frac B2$ como ángulo exterior.",
+      "points": 2
+    },
+    {
+      "criterion": "Deduce $MB = MI$, y por simetría $MC = MI$.",
+      "points": 3
+    }
+  ],
+  "solution": "$\\angle MBI = \\angle MBC + \\angle CBI = \\angle MAC + \\frac B2 = \\frac A2 + \\frac B2$, y $\\angle MIB$ es exterior al triángulo $ABI$, así que también vale $\\frac A2 + \\frac B2$. Entonces $MB = MI$. Del mismo modo $MC = MI$. Así $M$ equidista de $B$, $I$, $C$. $\\blacksquare$"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "M10-E05",
+  "kind": "proof",
+  "title": "Hall con grados",
+  "source": "Clásico",
+  "statement": "En un grafo bipartito con lados $A$ y $B$, cada vértice de $A$ tiene grado al menos $d \\ge 1$ y cada vértice de $B$ tiene grado a lo más $d$. Prueba que hay un emparejamiento que cubre todo $A$.",
+  "hints": [
+    "Verifica Hall: para $S \\subseteq A$, cuenta las aristas entre $S$ y $N(S)$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Plantea verificar la condición de Hall.",
+      "points": 2
+    },
+    {
+      "criterion": "Cuenta: al menos $d|S|$ aristas salen de $S$ y a lo más $d|N(S)|$ llegan a $N(S)$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye $|N(S)| \\ge |S|$ y aplica Hall.",
+      "points": 2
+    }
+  ],
+  "solution": "Sea $S \\subseteq A$. De $S$ salen al menos $d|S|$ aristas, y todas llegan a $N(S)$. A $N(S)$ llegan en total a lo más $d|N(S)|$ aristas. Así $d|S| \\le d|N(S)|$, o sea $|N(S)| \\ge |S|$. Por Hall hay un emparejamiento que cubre $A$. $\\blacksquare$"
+}

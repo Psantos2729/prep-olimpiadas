@@ -1,0 +1,12 @@
+{
+  "id": "M11-E04",
+  "kind": "numeric",
+  "title": "La bisectriz parte el lado",
+  "source": "Clásico",
+  "statement": "En el triángulo $ABC$, $AB = 7$, $AC = 5$ y $BC = 6$. La bisectriz desde $A$ corta a $BC$ en $D$. Calcula $BD$.",
+  "hints": [
+    "$\\frac{BD}{DC} = \\frac{AB}{AC}$."
+  ],
+  "solution": "**$\\frac72$.** $BD = 6 \\cdot \\frac{7}{12} = \\frac72$.",
+  "answerHash": "df26b4641c272a71a8f66b5f2e8029b35c08ff889324e3094f9543cce2c688e3"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "M10-E12",
+  "kind": "proof",
+  "title": "Un tercio sin sumas",
+  "source": "Clásico (Erdős)",
+  "challenge": true,
+  "statement": "Prueba que todo conjunto de $n$ enteros no nulos tiene un subconjunto de más de $\\frac n3$ elementos que es **libre de sumas**: no contiene $a, b, c$ (no necesariamente distintos) con $a + b = c$.",
+  "hints": [
+    "Toma un primo $p = 3k + 2$ mayor que todos los $|a_i|$. El conjunto $C = \\{k + 1, \\dots, 2k + 1\\}$ es libre de sumas módulo $p$.",
+    "Elige $x \\in \\{1, \\dots, p - 1\\}$ al azar. Para cada $a_i$, $x a_i \\bmod p$ es uniforme entre los residuos no nulos.",
+    "El número esperado de $a_i$ con $x a_i \\bmod p \\in C$ es $n\\frac{k+1}{3k+1} > \\frac n3$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Elige $p = 3k + 2$ grande y el conjunto $C$, y prueba que $C$ es libre de sumas módulo $p$.",
+      "points": 2
+    },
+    {
+      "criterion": "Elige $x$ al azar y ve que $xa_i \\bmod p$ es uniforme.",
+      "points": 2
+    },
+    {
+      "criterion": "Calcula la esperanza $> \\frac n3$.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye que el subconjunto correspondiente es libre de sumas.",
+      "points": 1
+    }
+  ],
+  "solution": "Hay infinitos primos de la forma $3k + 2$ (todo número $\\equiv 2 \\pmod 3$ tiene un factor primo así); toma uno, $p$, mayor que todos los $|a_i|$. Sea $C = \\{k + 1, \\dots, 2k + 1\\}$, con $k + 1$ elementos. La suma de dos elementos de $C$ está entre $2k + 2$ y $4k + 2$, que módulo $p$ cae en $\\{2k + 2, \\dots, 3k + 1\\} \\cup \\{0, \\dots, k\\}$: fuera de $C$. Así $C$ es libre de sumas módulo $p$.\n\nElige $x \\in \\{1, \\dots, p - 1\\}$ al azar. Como $p \\nmid a_i$, $x a_i \\bmod p$ recorre todos los residuos no nulos con la misma probabilidad, y cae en $C$ con probabilidad $\\frac{k + 1}{3k + 1} > \\frac13$. El número esperado de $i$ con $x a_i \\bmod p \\in C$ es mayor que $\\frac n3$; fija un $x$ con al menos ese número y sea $B$ ese conjunto de $a_i$. Si $a + b = c$ en $B$, entonces $xa + xb \\equiv xc \\pmod p$ con los tres en $C$: imposible. $\\blacksquare$"
+}

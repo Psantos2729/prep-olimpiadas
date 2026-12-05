@@ -1,0 +1,25 @@
+{
+  "id": "M10-E08",
+  "kind": "proof",
+  "title": "Un solo trazo abierto",
+  "source": "Clásico",
+  "statement": "Un grafo conexo tiene exactamente dos vértices de grado impar, $u$ y $v$. Prueba que hay un camino que empieza en $u$, termina en $v$ y usa cada arista exactamente una vez. (Puedes usar el teorema de Euler para circuitos.)",
+  "hints": [
+    "Agrega una arista nueva entre $u$ y $v$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Agrega una arista $uv$ (o un vértice auxiliar) para que todos los grados sean pares.",
+      "points": 3
+    },
+    {
+      "criterion": "Aplica Euler al grafo nuevo.",
+      "points": 2
+    },
+    {
+      "criterion": "Quita la arista agregada del circuito y obtiene el camino.",
+      "points": 2
+    }
+  ],
+  "solution": "Agrega una arista nueva $e = uv$ (si ya existe, agrégala como arista paralela, o bien agrega un vértice $w$ unido a $u$ y $v$). Ahora todos los grados son pares y el grafo es conexo, así que hay un circuito de Euler. Rompiéndolo en la arista $e$ (o en $w$) queda un recorrido de $u$ a $v$ que usa cada arista original exactamente una vez. $\\blacksquare$"
+}

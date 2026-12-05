@@ -1,0 +1,14 @@
+{
+  "id": "M10-E01",
+  "kind": "numeric",
+  "title": "Árboles con nombre",
+  "source": "Clásico (Cayley)",
+  "statement": "¿Cuántos árboles distintos hay con vértices $\\{1, 2, 3, 4, 5\\}$? (Dos árboles son distintos si tienen distintas aristas.)",
+  "hints": [
+    "Cuenta por la forma: camino, estrella, y la forma intermedia (\"T\" con una rama de largo $2$).",
+    "Para cada forma, ¿de cuántas maneras se ponen las etiquetas?",
+    "La fórmula de Cayley dice $n^{n-2}$."
+  ],
+  "solution": "**$125$.** Formas con $5$ vértices: camino ($\\frac{5!}{2} = 60$ etiquetados), estrella ($5$, por el centro) y la forma con un vértice de grado $3$ (centro $5$ opciones, el vecino que sigue la rama larga $4$, la hoja al final de esa rama $3$: $60$). Total $60 + 5 + 60 = 125 = 5^3$, de acuerdo con la fórmula de Cayley $n^{n-2}$.",
+  "answerHash": "5ffa8e3b0779db6e6ea6d90a99a45957bb5519a1b3adc67508eacf15c509d4ca"
+}

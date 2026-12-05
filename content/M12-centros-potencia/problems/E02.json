@@ -1,0 +1,12 @@
+{
+  "id": "M12-E02",
+  "kind": "numeric",
+  "title": "Punto de tangencia",
+  "source": "Clásico",
+  "statement": "En el triángulo con $BC = 14$, $CA = 15$ y $AB = 13$, la circunferencia inscrita toca $BC$ en $D$. Calcula $BD$.",
+  "hints": [
+    "$BD = s - b$, con $b = CA$."
+  ],
+  "solution": "**$6$.** $s = 21$ y $BD = s - CA = 6$.",
+  "answerHash": "509459ba41b1148670d7d64f325259b4057629aebde3f18cd363f2529c9d7677"
+}

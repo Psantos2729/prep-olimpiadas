@@ -1,0 +1,23 @@
+{
+  "id": "M10-X07",
+  "kind": "proof",
+  "title": "Dos hojas",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Prueba que todo árbol con $n \\ge 2$ vértices tiene al menos dos hojas (vértices de grado $1$).",
+  "rubric": [
+    {
+      "criterion": "Toma un camino de longitud máxima.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba que cada extremo tiene grado $1$ (si no, el camino se alarga o hay un ciclo).",
+      "points": 4
+    },
+    {
+      "criterion": "Concluye que hay dos hojas distintas.",
+      "points": 1
+    }
+  ],
+  "solution": "Toma un camino $v_0 \\cdots v_m$ de longitud máxima ($m \\ge 1$ porque hay una arista, al ser conexo con $n \\ge 2$). Si $v_0$ tuviera otro vecino $w \\ne v_1$: si $w$ está en el camino, habría un ciclo; si no, el camino se alargaría. Así $v_0$ es hoja, y lo mismo $v_m$. $\\blacksquare$"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "M10-E03",
+  "kind": "numeric",
+  "title": "Inversiones esperadas",
+  "source": "Clásico",
+  "statement": "Se elige al azar una permutación de $\\{1, \\dots, 10\\}$. ¿Cuál es el número esperado de **inversiones** (pares $i < j$ con el número en la posición $i$ mayor que el de la posición $j$)?",
+  "hints": [
+    "Indicador por cada par de posiciones."
+  ],
+  "solution": "**$\\frac{45}{2}$.** Cada uno de los $\\binom{10}{2} = 45$ pares de posiciones es una inversión con probabilidad $\\frac12$. Por linealidad, $\\frac{45}{2}$.",
+  "answerHash": "b0df05021632ddcdf072e52323d4184a479604ed9398d5bd2e2706cbd88f933f"
+}

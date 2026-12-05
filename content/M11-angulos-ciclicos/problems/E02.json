@@ -1,0 +1,13 @@
+{
+  "id": "M11-E02",
+  "kind": "numeric",
+  "title": "Perseguir ángulos en un cíclico",
+  "source": "Clásico",
+  "statement": "$ABCD$ es un cuadrilátero cíclico con $\\angle BAC = 30^\\circ$, $\\angle CAD = 40^\\circ$ y $\\angle ABD = 50^\\circ$. ¿Cuántos grados mide $\\angle ACB$?",
+  "hints": [
+    "$\\angle ACD = \\angle ABD$ y $\\angle CBD = \\angle CAD$.",
+    "Calcula $\\angle ABC$ y usa el triángulo $ABC$."
+  ],
+  "solution": "**$60$.** $\\angle CBD = \\angle CAD = 40^\\circ$, así que $\\angle ABC = 50^\\circ + 40^\\circ = 90^\\circ$. En el triángulo $ABC$: $\\angle ACB = 180^\\circ - 30^\\circ - 90^\\circ = 60^\\circ$.",
+  "answerHash": "1473e8208e16f9a2826344e68dfa6514fbf86697ca0bd3b5eaf7ff0515c73885"
+}

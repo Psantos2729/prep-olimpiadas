@@ -1,0 +1,26 @@
+{
+  "id": "M10-E06",
+  "kind": "proof",
+  "title": "Grados al menos dos",
+  "source": "Clásico",
+  "statement": "Prueba que si todos los vértices de un grafo (finito) tienen grado al menos $2$, el grafo tiene un ciclo. Más aún: si todos tienen grado al menos $k \\ge 2$, tiene un ciclo de longitud al menos $k + 1$.",
+  "hints": [
+    "Toma un camino de longitud máxima $v_0 v_1 \\dots v_m$.",
+    "Todos los vecinos de $v_0$ están en el camino (si no, se alarga)."
+  ],
+  "rubric": [
+    {
+      "criterion": "Toma un camino de longitud máxima.",
+      "points": 2
+    },
+    {
+      "criterion": "Argumenta que todos los vecinos de un extremo están en el camino.",
+      "points": 2
+    },
+    {
+      "criterion": "Usa el vecino más lejano para cerrar un ciclo de longitud $\\ge k + 1$.",
+      "points": 3
+    }
+  ],
+  "solution": "Sea $v_0v_1\\cdots v_m$ un camino de longitud máxima. Todo vecino de $v_0$ está en el camino (si no, el camino se podría alargar). $v_0$ tiene al menos $k$ vecinos entre $v_1, \\dots, v_m$; sea $v_j$ el de mayor índice, con $j \\ge k$. Entonces $v_0v_1\\cdots v_jv_0$ es un ciclo de longitud $j + 1 \\ge k + 1$. Con $k = 2$ se obtiene que hay un ciclo. $\\blacksquare$"
+}

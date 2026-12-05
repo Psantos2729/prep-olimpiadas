@@ -1,0 +1,16 @@
+{
+  "id": "M10-X05",
+  "kind": "choice",
+  "title": "¿Cuál tiene circuito de Euler?",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Cuál de estos grafos tiene un circuito que usa cada arista exactamente una vez?",
+  "options": [
+    "$K_4$ (4 vértices, todos unidos)",
+    "$K_5$ (5 vértices, todos unidos)",
+    "El grafo del cubo",
+    "Un camino de $5$ vértices"
+  ],
+  "answer": 1,
+  "solution": "En $K_5$ todos los grados son $4$, pares, y es conexo. $K_4$ y el cubo tienen grados $3$, y el camino tiene dos vértices de grado $1$."
+}

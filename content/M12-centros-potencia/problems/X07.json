@@ -1,0 +1,23 @@
+{
+  "id": "M12-X07",
+  "kind": "proof",
+  "title": "Tangentes desde un vértice",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "La circunferencia inscrita del triángulo $ABC$ toca $BC$ en $D$. Prueba que $BD = \\frac{AB + BC - CA}{2}$.",
+  "rubric": [
+    {
+      "criterion": "Usa que las dos tangentes desde cada vértice son iguales.",
+      "points": 3
+    },
+    {
+      "criterion": "Plantea el sistema $x + y = c$, $y + z = a$, $z + x = b$.",
+      "points": 2
+    },
+    {
+      "criterion": "Despeja $BD$.",
+      "points": 2
+    }
+  ],
+  "solution": "Sean $D, E, F$ los puntos de tangencia en $BC, CA, AB$. Las tangentes desde un punto son iguales: $AE = AF = x$, $BF = BD = y$, $CD = CE = z$. Entonces $x + y = AB$, $y + z = BC$, $z + x = CA$. Sumando las dos primeras y restando la tercera: $2y = AB + BC - CA$. $\\blacksquare$"
+}

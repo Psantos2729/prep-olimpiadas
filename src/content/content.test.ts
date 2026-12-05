@@ -1,6 +1,8 @@
 import katex from 'katex';
 import { describe, expect, it } from 'vitest';
 import { LESSONS, MODULES, PROBLEMS } from './load';
+import { ZONES } from './zones';
+import { splitLesson } from '@/lib/examples';
 
 /** Todas las fórmulas $...$ de un texto deben compilar en KaTeX. */
 function checkMath(text: string) {
@@ -10,6 +12,15 @@ function checkMath(text: string) {
 }
 
 describe('módulos', () => {
+  it('progresión lineal: cada módulo pide solo el anterior y las zonas suben de 1 a 6', () => {
+    MODULES.forEach((m, i) => {
+      expect(m.prerequisites, m.id).toEqual(i ? [MODULES[i - 1].id] : []);
+      expect(m.zone, m.id).toBeGreaterThanOrEqual(i ? MODULES[i - 1].zone : 1);
+      expect(m.zone, m.id).toBeLessThanOrEqual(i ? MODULES[i - 1].zone + 1 : 1);
+    });
+    expect(MODULES.at(-1)?.zone).toBe(ZONES.length);
+  });
+
   it('ids únicos y requisitos que existen y van antes', () => {
     const ids = MODULES.map((m) => m.id);
     expect(new Set(ids).size).toBe(ids.length);
@@ -23,6 +34,9 @@ describe('módulos', () => {
 
 describe('lecciones', () => {
   it.each(LESSONS.map((l) => [l.id, l]))('%s: sus fórmulas compilan', (_, l) => checkMath(l.body));
+  // Pedido de Paolo: muchos ejemplos trabajados por lección.
+  it.each(LESSONS.map((l) => [l.id, l]))('%s trae al menos 4 ejemplos', (_, l) =>
+    expect(splitLesson(l.body).examples.length).toBeGreaterThanOrEqual(4));
 });
 
 describe('problemas', () => {

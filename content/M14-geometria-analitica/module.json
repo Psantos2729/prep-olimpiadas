@@ -1,11 +1,11 @@
 {
   "id": "M14",
   "position": 14,
-  "island": "Geometría",
+  "zone": 5,
   "title": "Geometría analítica",
   "summary": "Complejos y baricéntricas como plan B.",
   "prerequisites": [
-    "M12"
+    "M13"
   ],
   "sources": [
     "ec-cmplx",

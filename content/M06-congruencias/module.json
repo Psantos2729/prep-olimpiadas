@@ -1,11 +1,11 @@
 {
   "id": "M06",
   "position": 6,
-  "island": "Teoría de números",
+  "zone": 3,
   "title": "Divisibilidad y congruencias",
   "summary": "mcd, Euclides, Fermat, Euler, Wilson y teorema chino del resto.",
   "prerequisites": [
-    "M01"
+    "M05"
   ],
   "sources": [
     "ext-stevens",

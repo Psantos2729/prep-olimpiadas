@@ -1,8 +1,8 @@
 {
   "id": "M05",
   "position": 5,
-  "island": "Álgebra",
-  "title": "Desigualdades II (reto)",
+  "zone": 2,
+  "title": "Desigualdades II",
   "summary": "Jensen, Hölder, SOS y tangent line trick.",
   "prerequisites": [
     "M04"

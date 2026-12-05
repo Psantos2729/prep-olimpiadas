@@ -1,11 +1,11 @@
 {
   "id": "M11",
   "position": 11,
-  "island": "Geometría",
+  "zone": 5,
   "title": "Ángulos y cíclicos",
   "summary": "Ángulos inscritos, cuadriláteros cíclicos, ángulos dirigidos y semejanza.",
   "prerequisites": [
-    "M01"
+    "M10"
   ],
   "sources": [
     "yz-cyclic",

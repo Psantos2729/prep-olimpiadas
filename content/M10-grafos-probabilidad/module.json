@@ -1,7 +1,7 @@
 {
   "id": "M10",
   "position": 10,
-  "island": "Combinatoria",
+  "zone": 4,
   "title": "Grafos y probabilidad",
   "summary": "Grados, caminos, Hall, esperanza y método probabilístico.",
   "prerequisites": [

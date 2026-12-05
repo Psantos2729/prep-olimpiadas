@@ -18,10 +18,10 @@ export function Layout() {
     <div className="shell">
       <header className="topbar">
         <NavLink to="/" className="brand" aria-label="Prep Olimpiadas, ir al inicio">
-          ∑ prep<span className="accent">olimpiadas</span>
+          El <span className="accent">Ascenso</span>
         </NavLink>
         <nav className="topbar__nav" aria-label="Principal">
-          <NavLink to="/" end>ruta</NavLink>
+          <NavLink to="/" end>ascenso</NavLink>
           <NavLink to="/respaldo">respaldo</NavLink>
         </nav>
         {remind && (

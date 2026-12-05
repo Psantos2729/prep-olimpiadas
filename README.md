@@ -12,3 +12,7 @@ npm run dev
 ```
 
 Fuentes: handouts de Yufei Zhao y Evan Chen, y el archivo de enunciados de OMA Foros. Se enlazan, no se copian.
+
+## Créditos
+
+- Efectos de pixel art (clima de cada zona, pelea del examen, cofre y medalla): [pixelfx](https://github.com/patch-gg/pixelfx), licencia MIT, de Patch y Hugo Duprez (Sprite Fusion).

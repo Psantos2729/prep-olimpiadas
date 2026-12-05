@@ -28,17 +28,3 @@ export function Hero({ px = 6, className }: { px?: number; className?: string })
     </svg>
   );
 }
-
-/** Partículas que flotan sobre la escena; posiciones fijas para que no salten en cada render. */
-export function Particles({ color, n = 36 }: { color: string; n?: number }) {
-  return (
-    <div className="fx" aria-hidden="true">
-      {Array.from({ length: n }, (_, i) => (
-        <i key={i} style={{
-          left: `${(i * 37) % 100}%`, top: `${(i * 53) % 100}%`, width: 2 + (i % 3), height: 2 + (i % 3), background: color,
-          animationDuration: `${6 + ((i * 7) % 9)}s`, animationDelay: `${-((i * 13) % 12)}s`,
-        }} />
-      ))}
-    </div>
-  );
-}

@@ -1,0 +1,18 @@
+{
+  "id": "M00-E07",
+  "kind": "choice",
+  "title": "La contrapositiva correcta",
+  "source": "Clásico",
+  "statement": "¿Cuál es la **contrapositiva** de \"si $n^2$ es impar, entonces $n$ es impar\"?",
+  "options": [
+    "Si $n$ es impar, entonces $n^2$ es impar.",
+    "Si $n$ es par, entonces $n^2$ es par.",
+    "Si $n^2$ es par, entonces $n$ es par.",
+    "Si $n$ es impar, entonces $n^2$ es par."
+  ],
+  "answer": 1,
+  "hints": [
+    "La contrapositiva de \"si $P$, entonces $Q$\" es \"si no $Q$, entonces no $P$\"."
+  ],
+  "solution": "Con $P$: \"$n^2$ es impar\" y $Q$: \"$n$ es impar\", la contrapositiva es \"si $n$ no es impar, entonces $n^2$ no es impar\", o sea **si $n$ es par, entonces $n^2$ es par**. La primera opción es la recíproca, que no es equivalente al enunciado (aunque aquí también sea verdadera)."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "M00-E06",
+  "kind": "numeric",
+  "title": "Diagonales de un polígono",
+  "source": "Clásico",
+  "statement": "¿Cuántas diagonales tiene un polígono convexo de $20$ lados?",
+  "hints": [
+    "Desde cada vértice, ¿a cuántos vértices sale una diagonal?",
+    "Desde cada vértice salen $20 - 3 = 17$ diagonales, pero así cada una se cuenta dos veces."
+  ],
+  "solution": "De cada vértice salen diagonales a todos los vértices menos a sí mismo y a sus dos vecinos: $17$. Contando desde los $20$ vértices, cada diagonal aparece dos veces (una por cada extremo), así que hay $\\frac{20 \\cdot 17}{2} = 170$. En general, $\\frac{n(n-3)}{2}$.",
+  "answerHash": "7ef4f67edd0d5b66a88fe621b4d9191ff3ce83d9d193fd8dd1f8765179f74a52"
+}

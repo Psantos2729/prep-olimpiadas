@@ -1,0 +1,10 @@
+{
+  "id": "M00-X04",
+  "kind": "numeric",
+  "title": "Ni pares ni múltiplos de 5",
+  "source": "Clásico",
+  "statement": "¿Cuántos enteros entre $1$ y $1000$ (inclusive) no son divisibles ni entre $2$ ni entre $5$?",
+  "hints": [],
+  "solution": "Hay $500$ pares, $200$ múltiplos de 5 y $100$ múltiplos de 10 (contados dos veces). Divisibles entre 2 o 5: $500 + 200 - 100 = 600$. Los demás: $1000 - 600 = 400$.",
+  "answerHash": "e859585b9297d38995771c75f32fe36e9790acbf0004fcb0552c7cff762b10e8"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "M00-X06",
+  "kind": "numeric",
+  "title": "Suma de productos",
+  "source": "Clásico",
+  "statement": "Calcula $1 \\cdot 2 + 2 \\cdot 3 + 3 \\cdot 4 + \\cdots + 10 \\cdot 11$.",
+  "hints": [],
+  "solution": "Como $k(k+1) = k^2 + k$, la suma es $\\sum k^2 + \\sum k = 385 + 55 = 440$. (También: $\\sum_{k=1}^{n} k(k+1) = \\frac{n(n+1)(n+2)}{3} = \\frac{10 \\cdot 11 \\cdot 12}{3}$.)",
+  "answerHash": "687729f7d18ec893dcec2e1b2ea224c9b3b6c299445ed80673ebc684348285d8"
+}

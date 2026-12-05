@@ -1,0 +1,10 @@
+{
+  "id": "M00-X07",
+  "kind": "numeric",
+  "title": "Dígitos de un número enorme",
+  "source": "Clásico",
+  "statement": "¿Cuánto vale la suma de los dígitos de $10^{20} - 1$?",
+  "hints": [],
+  "solution": "$10^{20} - 1 = 99\\ldots9$ con $20$ nueves, así que la suma de sus dígitos es $9 \\cdot 20 = 180$.",
+  "answerHash": "fff635089eb8e461ae4178b8190a2c273e937d5b567a3d9704a2c621d2b10ed8"
+}

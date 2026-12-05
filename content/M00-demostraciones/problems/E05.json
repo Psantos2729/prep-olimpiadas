@@ -1,0 +1,13 @@
+{
+  "id": "M00-E05",
+  "kind": "numeric",
+  "title": "Suma de impares",
+  "source": "Clásico",
+  "statement": "Calcula $1 + 3 + 5 + \\cdots + 99$.",
+  "hints": [
+    "¿Cuántos impares hay de 1 a 99?",
+    "Mira la lección de inducción: la suma de los primeros $n$ impares es $n^2$."
+  ],
+  "solution": "Son los primeros $50$ impares ($2 \\cdot 50 - 1 = 99$), y su suma es $50^2 = 2500$.",
+  "answerHash": "d26ff0fdda096a8ff58dc519a3f3340f35a81721a29215541e697935e9e1992a"
+}

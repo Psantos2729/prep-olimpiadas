@@ -1,0 +1,30 @@
+{
+  "id": "M00-E09",
+  "kind": "proof",
+  "title": "Suma de cuadrados",
+  "source": "Clásico",
+  "statement": "Prueba que para todo entero $n \\ge 1$,\n$$1^2 + 2^2 + \\cdots + n^2 = \\frac{n(n+1)(2n+1)}{6}.$$",
+  "hints": [
+    "Usa inducción. Primero comprueba $n = 1$.",
+    "En el paso, suma $(n+1)^2$ a ambos lados y factoriza $(n+1)$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Prueba la base $n = 1$.",
+      "points": 1
+    },
+    {
+      "criterion": "Plantea bien la hipótesis de inducción y lo que hay que probar para $n+1$.",
+      "points": 2
+    },
+    {
+      "criterion": "Hace el álgebra del paso: $\\frac{n(n+1)(2n+1)}{6} + (n+1)^2 = \\frac{(n+1)(n+2)(2n+3)}{6}$, con los pasos visibles.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye por inducción.",
+      "points": 1
+    }
+  ],
+  "solution": "**Base.** Con $n=1$: $1 = \\frac{1 \\cdot 2 \\cdot 3}{6}$. ✓\n\n**Paso.** Supongamos que vale para $n$. Entonces\n$$1^2 + \\cdots + n^2 + (n+1)^2 = \\frac{n(n+1)(2n+1)}{6} + (n+1)^2 = \\frac{(n+1)\\left(2n^2 + n + 6n + 6\\right)}{6} = \\frac{(n+1)(n+2)(2n+3)}{6},$$\nporque $2n^2 + 7n + 6 = (n+2)(2n+3)$. Esa es la fórmula para $n+1$. Por inducción, vale para todo $n \\ge 1$. $\\blacksquare$"
+}

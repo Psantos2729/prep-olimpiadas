@@ -1,0 +1,30 @@
+{
+  "id": "M00-E10",
+  "kind": "proof",
+  "title": "2ⁿ contra n²",
+  "source": "Clásico",
+  "statement": "Prueba que $2^n > n^2$ para todo entero $n \\ge 5$.",
+  "hints": [
+    "La base es $n = 5$, no $n = 1$. ¿Por qué?",
+    "En el paso: $2^{n+1} = 2 \\cdot 2^n > 2n^2$. Basta ver que $2n^2 \\ge (n+1)^2$ cuando $n \\ge 5$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Prueba la base $n = 5$ ($32 > 25$).",
+      "points": 1
+    },
+    {
+      "criterion": "Usa la hipótesis: $2^{n+1} = 2 \\cdot 2^n > 2n^2$.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba que $2n^2 \\ge (n+1)^2$ para $n \\ge 5$, por ejemplo con $n^2 - 2n - 1 = (n-1)^2 - 2 > 0$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye por inducción.",
+      "points": 1
+    }
+  ],
+  "solution": "**Base.** $2^5 = 32 > 25 = 5^2$.\n\n**Paso.** Supongamos $2^n > n^2$ con $n \\ge 5$. Entonces $2^{n+1} = 2 \\cdot 2^n > 2n^2$. Además $2n^2 - (n+1)^2 = n^2 - 2n - 1 = (n-1)^2 - 2 > 0$ porque $n - 1 \\ge 4$. Así $2^{n+1} > 2n^2 > (n+1)^2$. Por inducción vale para todo $n \\ge 5$. $\\blacksquare$\n\n(Para $n = 2, 3, 4$ la desigualdad es falsa: $4 = 4$, $8 < 9$, $16 = 16$.)"
+}

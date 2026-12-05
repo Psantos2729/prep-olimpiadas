@@ -1,0 +1,10 @@
+{
+  "id": "M00-X05",
+  "kind": "numeric",
+  "title": "Recurrencia",
+  "source": "Clásico",
+  "statement": "Sea $a_1 = 2$ y $a_{n+1} = 2a_n - 1$ para $n \\ge 1$. Calcula $a_{10}$.",
+  "hints": [],
+  "solution": "Los primeros términos son $2, 3, 5, 9, 17$: parece que $a_n = 2^{n-1} + 1$, y por inducción $a_{n+1} = 2(2^{n-1}+1) - 1 = 2^n + 1$. Así $a_{10} = 2^9 + 1 = 513$.",
+  "answerHash": "0ec85a76ae488b151b7933a8152b0d2ee2b86fac89f4b305aa2aa12c559a9cec"
+}

@@ -1,0 +1,74 @@
+/* Detalle del módulo: un camino que serpentea por la escena, de las lecciones al examen. */
+.mod { width: min(920px, 100%); margin: 0 auto; padding: 32px 16px 72px; display: flex; flex-direction: column; gap: 14px; }
+.ambient { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+.mod__head { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px; padding-bottom: 8px; }
+.mod__title { font: 700 clamp(28px, 4.4vw, 44px)/1.1 var(--pixel); margin: 0; text-shadow: 4px 4px 0 #000; }
+.mod__summary { color: var(--text); max-width: 620px; text-shadow: 1px 1px 0 #000; }
+.mod__chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.mod__note { width: min(640px, 100%); align-self: center; }
+
+.trail { position: relative; list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; }
+.trail__chapter { position: relative; display: flex; justify-content: center; padding: 26px 0 18px; }
+.trail__chapter span { position: relative; z-index: 1; font: 600 16px var(--pixel); letter-spacing: 3px; text-transform: uppercase;
+  color: var(--zone); background: #0b0a0e; border: 3px solid #000; box-shadow: 4px 4px 0 #000, inset 0 0 0 2px #ffffff10; padding: 6px 16px; }
+
+/* La espina del camino: punteada por delante, del color de la zona por lo ya recorrido */
+.trail__chapter::before, .step::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 4px; transform: translateX(-50%);
+  background: repeating-linear-gradient(180deg, #6b6275 0 8px, transparent 8px 16px); }
+.trail__chapter:first-child::before { top: 50%; }
+.step--done::before { background: var(--zone); box-shadow: 0 0 10px color-mix(in srgb, var(--zone) 50%, transparent); }
+
+.step { position: relative; display: flex; align-items: center; min-height: 92px; padding: 8px 0; }
+.step--left { justify-content: flex-start; }
+.step--right { justify-content: flex-end; }
+.step--center { justify-content: center; padding-top: 56px; }
+.step--exam::before { bottom: auto; height: 30px; }
+
+.step__node { position: absolute; left: 50%; top: 50%; z-index: 1; width: 34px; height: 34px; transform: translate(-50%, -50%) rotate(45deg);
+  display: grid; place-items: center; background: #1b1722; border: 3px solid #000; box-shadow: 3px 3px 0 #000, inset 0 0 0 2px #ffffff18;
+  font: 700 13px var(--pixel); color: var(--muted); }
+.step__node > span { transform: rotate(-45deg); line-height: 1; }
+.step--done .step__node { background: var(--zone); color: #0b0a0e; }
+.step--next .step__node { background: var(--amber); color: #0b0a0e; box-shadow: 3px 3px 0 #000, 0 0 18px var(--amber); animation: pulse 1.6s ease-in-out infinite; }
+.step--locked .step__node { background: #0e0c12; }
+.step--challenge .step__node { border-style: dashed; }
+.step--exam .step__node { top: 28px; width: 46px; height: 46px; font-size: 18px; background: #3a0d12; color: var(--red); }
+.step--exam.step--done .step__node { background: var(--green); color: #0b0a0e; }
+@keyframes pulse { 50% { box-shadow: 3px 3px 0 #000, 0 0 30px var(--amber); } }
+
+.step__card { width: calc(50% - 44px); display: flex; flex-direction: column; gap: 4px; padding: 12px 16px; color: var(--text);
+  background: rgba(10, 9, 14, 0.88); border: 3px solid #000; box-shadow: 5px 5px 0 #000, inset 0 0 0 2px #ffffff10; }
+a.step__card:hover { text-decoration: none; border-color: var(--zone); transform: translate(-1px, -1px); box-shadow: 6px 6px 0 #000; }
+.step--left .step__card { text-align: right; align-items: flex-end; }
+.step__kicker { font: 13px var(--pixel); letter-spacing: 1px; color: var(--muted); text-transform: uppercase; }
+.step__title { font: 600 19px/1.25 var(--pixel); }
+.step--done .step__kicker { color: var(--zone); }
+.step--next .step__card { border-color: var(--amber); box-shadow: 5px 5px 0 #000, 0 0 26px color-mix(in srgb, var(--amber) 30%, transparent); }
+.step--next .step__kicker { color: var(--amber); }
+.step--locked .step__card { opacity: 0.55; }
+.step--challenge .step__card { border-style: dashed; border-color: #5b4a78; }
+
+.step--exam .step__card { width: min(520px, 100%); text-align: center; align-items: center; padding: 18px 20px;
+  border-color: color-mix(in srgb, var(--red) 60%, #000); background: rgba(16, 6, 9, 0.9); }
+.step--exam .step__kicker { color: var(--red); letter-spacing: 3px; }
+.step--exam .step__title { font-size: 26px; }
+.step__meta { display: flex; flex-direction: column; align-items: center; gap: 10px; font: 14px var(--pixel); color: var(--muted); }
+.step__go { font: 700 16px var(--pixel); background: var(--red); color: #0b0a0e; padding: 7px 16px; border: 3px solid #000; box-shadow: 4px 4px 0 #000; }
+.step--done .step__go { background: var(--green); }
+
+.step__hero { position: absolute; top: 50%; transform: translateY(-62%); filter: drop-shadow(3px 3px 0 #000); animation: stepBob 1.4s steps(2) infinite; }
+.step--left .step__hero { left: calc(50% + 34px); }
+.step--right .step__hero, .step--center .step__hero { right: calc(50% + 34px); }
+.step--center .step__hero { top: 28px; transform: translateY(-50%); }
+@keyframes stepBob { 50% { margin-top: -4px; } }
+
+@media (max-width: 700px) {
+  .trail__chapter::before, .step::before, .step__node { left: 22px; }
+  .trail__chapter { justify-content: flex-start; padding-left: 48px; }
+  .step, .step--right, .step--center { justify-content: flex-end; padding-top: 8px; }
+  .step__card, .step--exam .step__card { width: calc(100% - 52px); text-align: left; align-items: flex-start; }
+  .step--left .step__card { text-align: left; align-items: flex-start; }
+  .step--exam .step__node { top: 50%; }
+  .step--exam::before { bottom: 50%; height: auto; }
+  .step__hero { display: none; }
+}

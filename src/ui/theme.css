@@ -37,7 +37,9 @@ img, .scene { image-rendering: pixelated; }
 .enter { animation: rise 0.2s steps(4); }
 
 /* Escena: el fondo pixel de la zona, fijo detrás de todo y oscurecido para leer */
-.scene { position: fixed; inset: 0; z-index: -1; background: center / cover no-repeat; }
+.scene { position: fixed; inset: 0; z-index: -1; background: center / cover no-repeat; animation: fromDark 0.9s ease-out; }
+@keyframes fromDark { from { filter: brightness(0); } }
+.scene--soft::after { background: radial-gradient(ellipse at 50% 40%, rgba(8, 7, 11, 0.35), rgba(8, 7, 11, 0.85)) !important; }
 .scene::after { content: ''; position: absolute; inset: 0;
   background: linear-gradient(90deg, rgba(8, 7, 11, 0.55), rgba(8, 7, 11, 0.9) 22%, rgba(8, 7, 11, 0.9) 78%, rgba(8, 7, 11, 0.55)); }
 

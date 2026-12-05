@@ -3,7 +3,7 @@
   display: grid; grid-template-rows: auto 1fr auto; justify-items: center; gap: 16px; }
 /* Los fondos son casi todos verticales: la imagen nítida va a lo alto y una copia borrosa llena los lados */
 /* Los fondos son casi todos verticales: la imagen nítida va a lo alto, con bordes que se funden en una copia borrosa */
-.stage__img, .stage__blur { position: absolute; z-index: -2; image-rendering: pixelated; animation: zoneIn 0.5s steps(6); }
+.stage__img, .stage__blur { position: absolute; z-index: -2; image-rendering: pixelated; }
 .stage__img { top: 0; left: 50%; height: 100%; min-width: 100%; max-width: none; object-fit: cover; transform: translateX(-50%);
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent); mask-image: linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent); }
 .stage__blur { inset: -40px; background: var(--bg) center / cover; filter: blur(14px) brightness(0.7); }
@@ -12,7 +12,8 @@
   background: radial-gradient(ellipse at 50% 60%, transparent 40%, rgba(8, 7, 11, 0.75)),
     linear-gradient(180deg, rgba(8, 7, 11, 0.6), transparent 30%, transparent 55%, rgba(8, 7, 11, 0.95)); }
 .stage--locked .stage__img, .stage--locked .stage__blur { filter: grayscale(0.5) brightness(0.55); }
-@keyframes zoneIn { from { opacity: 0; transform: scale(1.04); } }
+.stage__veil { position: absolute; inset: 0; z-index: -1; background: #08070b; opacity: 0; pointer-events: none; animation: veil 0.9s ease-out; }
+@keyframes veil { from { opacity: 1; } }
 
 .stage__title { text-align: center; }
 .stage__zn { font: 16px var(--pixel); letter-spacing: 6px; color: var(--zone); text-shadow: 2px 2px 0 #000; }
@@ -24,9 +25,6 @@
 .hp > span { display: block; height: 100%; background: var(--red); }
 
 .stage__hud { position: absolute; left: 22px; top: 22px; display: flex; flex-direction: column; gap: 8px; }
-.chip { font: 14px var(--pixel); background: rgba(0, 0, 0, 0.65); border: 2px solid #000; padding: 4px 10px; color: var(--text); }
-.chip b { color: var(--amber); }
-.chip--warn { border-color: var(--amber); color: var(--amber); }
 
 .stage__hero { grid-row: 2; align-self: end; justify-self: start; margin-left: 18%; filter: drop-shadow(4px 4px 0 #000); animation: bob 1.4s steps(2) infinite; }
 @keyframes bob { 50% { transform: translateY(-4px); } }
@@ -57,9 +55,6 @@
 .tower__zone--on .tower__label, .tower__zone:hover .tower__label, .tower__zone:focus-visible .tower__label { opacity: 1; color: var(--text); }
 .tower__zone--here .tower__thumb { box-shadow: 3px 3px 0 #000, 0 0 0 2px var(--amber); }
 
-.fx { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
-.fx > i { position: absolute; opacity: 0; animation: drift linear infinite; }
-@keyframes drift { 0% { opacity: 0; transform: translate(0, 20px); } 25%, 75% { opacity: 0.8; } 100% { opacity: 0; transform: translate(-12px, -60px); } }
 
 @media (max-width: 700px) {
   .stage__hero, .stage__cards { grid-row: auto; }

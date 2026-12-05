@@ -1,6 +1,5 @@
 /* Detalle del módulo: un camino que serpentea por la escena, de las lecciones al examen. */
 .mod { width: min(920px, 100%); margin: 0 auto; padding: 32px 16px 72px; display: flex; flex-direction: column; gap: 14px; }
-.ambient { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
 .mod__head { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px; padding-bottom: 8px; }
 .mod__title { font: 700 clamp(28px, 4.4vw, 44px)/1.1 var(--pixel); margin: 0; text-shadow: 4px 4px 0 #000; }
 .mod__summary { color: var(--text); max-width: 620px; text-shadow: 1px 1px 0 #000; }

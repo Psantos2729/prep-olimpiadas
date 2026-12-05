@@ -3,6 +3,7 @@ import { getProblem } from '@/content/load';
 import type { ModuleDef } from '@/content/types';
 import { Markdown } from '@/ui/primitives/Markdown';
 import { Panel } from '@/ui/primitives/Panel';
+import { BossFight } from './Rewards';
 
 /** Nota final y, por problema, tus puntos con la solución modelo para repasar. */
 export function ExamResult({ mod, percent, scores }: { mod: ModuleDef; percent: number; scores: Record<string, number> }) {
@@ -10,6 +11,7 @@ export function ExamResult({ mod, percent, scores }: { mod: ModuleDef; percent: 
   return (
     <>
       <h1 className="display">{passed ? `¡Dominaste ${mod.id}!` : 'Todavía no'}</h1>
+      <BossFight hits={Object.values(scores).filter((s) => s >= 4).length} passed={passed} />
       <p className={`verdict verdict--${passed ? 'ok' : 'bad'}`}>
         {percent} % (necesitas {mod.passScore} %). {passed ? 'Se abren los módulos que dependen de este.' : 'Repasa las soluciones; podrás reintentarlo en 1 hora.'}
       </p>

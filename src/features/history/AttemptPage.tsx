@@ -1,9 +1,10 @@
-import { Link, useParams } from 'react-router-dom';
+import { Link, useLocation, useParams } from 'react-router-dom';
 import { getModule, getProblem } from '@/content/load';
 import type { ProblemDef } from '@/content/types';
 import { useProgress } from '@/state/progress';
 import { Markdown } from '@/ui/primitives/Markdown';
 import { Panel } from '@/ui/primitives/Panel';
+import { ReviewBadge } from '@/features/exam/Rewards';
 import { KIND, when } from './HistoryPage';
 
 /** Lo que respondiste, como texto legible. */
@@ -17,6 +18,7 @@ function Answer({ p, value }: { p: ProblemDef; value: string | undefined }) {
 /** Revisión de un examen o repaso: tu respuesta, tus puntos y la solución modelo. */
 export function AttemptPage() {
   const { at = '' } = useParams();
+  const fresh = (useLocation().state as { fresh?: boolean } | null)?.fresh;
   const attempt = useProgress((s) => s.history.find((a) => a.at === at));
   if (!attempt) return <p className="center muted">No encontré ese intento.</p>;
   const mod = getModule(attempt.moduleId);
@@ -28,6 +30,7 @@ export function AttemptPage() {
       <p className={`verdict verdict--${attempt.passed ? 'ok' : 'bad'}`}>
         {attempt.percent} % · {attempt.passed ? 'aprobado' : 'no aprobado'} <span className="muted small">· {when(attempt.at)}</span>
       </p>
+      {fresh && attempt.kind === 'review' && attempt.passed && <ReviewBadge />}
       {attempt.kind === 'review' && !attempt.passed && mod && (
         <Panel tone="warn">
           <p>{mod.id} quedó reabierto. <Link to={`/examen/${mod.id}`}>Vuelve a presentar su examen →</Link></p>

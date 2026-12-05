@@ -6,7 +6,8 @@ import { bgUrl, isBoss, ZONES } from '@/content/zones';
 import { moduleStatus, type ModuleStatus } from '@/state/mastery';
 import { useProgress } from '@/state/progress';
 import { reviewState } from '@/state/reviews';
-import { Hero, Particles } from '@/ui/Hero';
+import { Ambient } from '@/ui/Ambient';
+import { Hero } from '@/ui/Hero';
 import { ProgressBar } from '@/ui/primitives/ProgressBar';
 import './home.css';
 
@@ -39,7 +40,7 @@ export function HomePage() {
       <div className="stage__blur" key={`b${z.n}`} aria-hidden="true" />
       <img className="stage__img" key={z.n} src={bgUrl(z.backgrounds[0])} alt="" />
       <div className="stage__veil" key={`v${z.n}`} aria-hidden="true" />
-      <Particles color={z.fx} />
+      <Ambient zone={z.n} />
 
       <header className="stage__title">
         <p className="stage__zn">ZONA {z.n} DE {ZONES.length}</p>

@@ -31,7 +31,7 @@ export function ReviewPage() {
         scores: Object.fromEntries(run.problemIds.map((id) => [id, scores[id] ?? 0])) });
       if (!passed) setExam(mod.id, { ...useProgress.getState().exams[mod.id], reopened: true });
       setReview(mod.id, undefined);
-      navigate(`/historial/${encodeURIComponent(at)}`);
+      navigate(`/historial/${encodeURIComponent(at)}`, { state: { fresh: true } }); // fresh: recién terminado, muestra la medalla
     },
     [mod, run, addAttempt, setExam, setReview, navigate],
   );

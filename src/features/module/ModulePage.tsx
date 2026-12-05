@@ -5,7 +5,8 @@ import { isExamOnly } from '@/content/types';
 import { isBoss, sceneOf, zoneOf } from '@/content/zones';
 import { moduleStatus } from '@/state/mastery';
 import { useProgress } from '@/state/progress';
-import { Hero, Particles } from '@/ui/Hero';
+import { Ambient } from '@/ui/Ambient';
+import { Hero } from '@/ui/Hero';
 import { Panel } from '@/ui/primitives/Panel';
 import { Scene } from '@/ui/Scene';
 import { pathSteps, type Step } from './path';
@@ -49,7 +50,7 @@ export function ModulePage() {
   return (
     <main className="mod">
       <Scene zone={mod.zone} background={sceneOf(mod)} soft />
-      <div className="ambient" aria-hidden="true"><Particles color={zone.fx} n={24} /></div>
+      <Ambient zone={mod.zone} className="ambient-fx ambient-fx--fixed" />
 
       <header className="mod__head">
         <Link to="/" className="crumbs">← El Ascenso · Zona {zone.n} · {zone.name}</Link>

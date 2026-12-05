@@ -10,16 +10,15 @@ export interface Zone {
   color: string; // acento de la interfaz en esa zona
   backgrounds: string[]; // uno por módulo, en orden; se repiten si hay más módulos
   bossBackground: string;
-  fx: string; // color de las partículas de la portada (ceniza, luciérnagas, brasas…)
 }
 
 export const ZONES: Zone[] = [
-  { n: 1, name: 'Valle de los Condenados', enemy: 'Caballero Perdido', color: '#b9c0c8', backgrounds: ['valle-1', 'valle-2'], bossBackground: 'valle-2', fx: '#cfd3da' },
-  { n: 2, name: 'Selva de la Perdición', enemy: 'Bestia de la Jungla', color: '#ff5d73', backgrounds: ['selva-2', 'selva-1'], bossBackground: 'selva-1', fx: '#d6ff7a' },
-  { n: 3, name: 'Entrada al Palacio', enemy: 'Guardia Real', color: '#b69cff', backgrounds: ['entrada-2', 'entrada-1'], bossBackground: 'entrada-3', fx: '#d9cfff' },
-  { n: 4, name: 'Salones Reales', enemy: 'Caballero del Rey', color: '#ffc45a', backgrounds: ['salones-2', 'salones-1'], bossBackground: 'salones-1', fx: '#ffb347' },
-  { n: 5, name: 'Pilares del Rey', enemy: 'El Rey (eres tú, en paralelo)', color: '#ff7a45', backgrounds: ['pilares-1'], bossBackground: 'pilares-rey', fx: '#ff8a5c' },
-  { n: 6, name: 'Valhalla', enemy: 'Tú mismo, en el interior', color: '#8fe3f0', backgrounds: ['valhalla-1', 'valhalla-2'], bossBackground: 'valhalla-1', fx: '#c9f6ff' },
+  { n: 1, name: 'Valle de los Condenados', enemy: 'Caballero Perdido', color: '#b9c0c8', backgrounds: ['valle-1', 'valle-2'], bossBackground: 'valle-2' },
+  { n: 2, name: 'Selva de la Perdición', enemy: 'Bestia de la Jungla', color: '#ff5d73', backgrounds: ['selva-2', 'selva-1'], bossBackground: 'selva-1' },
+  { n: 3, name: 'Entrada al Palacio', enemy: 'Guardia Real', color: '#b69cff', backgrounds: ['entrada-2', 'entrada-1'], bossBackground: 'entrada-3' },
+  { n: 4, name: 'Salones Reales', enemy: 'Caballero del Rey', color: '#ffc45a', backgrounds: ['salones-2', 'salones-1'], bossBackground: 'salones-1' },
+  { n: 5, name: 'Pilares del Rey', enemy: 'El Rey (eres tú, en paralelo)', color: '#ff7a45', backgrounds: ['pilares-1'], bossBackground: 'pilares-rey' },
+  { n: 6, name: 'Valhalla', enemy: 'Tú mismo, en el interior', color: '#8fe3f0', backgrounds: ['valhalla-1', 'valhalla-2'], bossBackground: 'valhalla-1' },
 ];
 
 export const zoneOf = (n: number) => ZONES[n - 1];

@@ -1,0 +1,32 @@
+{
+  "id": "M00-E13",
+  "kind": "proof",
+  "title": "Infinitos primos de la forma 4k + 3",
+  "source": "Clásico",
+  "statement": "Prueba que hay infinitos primos que dejan residuo $3$ al dividirse entre $4$.",
+  "hints": [
+    "Imita a Euclides: supón que $p_1, \\dots, p_k$ son todos y construye un número nuevo.",
+    "Prueba con $N = 4p_1p_2\\cdots p_k - 1$. ¿Qué residuo deja entre 4?",
+    "Un producto de números de la forma $4k+1$ es de la forma $4k+1$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Supone finitos y define un número como $N = 4p_1\\cdots p_k - 1$ (o equivalente).",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba que un producto de factores $\\equiv 1 \\pmod 4$ es $\\equiv 1 \\pmod 4$.",
+      "points": 2
+    },
+    {
+      "criterion": "Deduce que $N$ tiene un factor primo $\\equiv 3 \\pmod 4$ (notando que $N$ es impar).",
+      "points": 2
+    },
+    {
+      "criterion": "Ve que ese primo no está en la lista y concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Supongamos que $p_1, \\dots, p_k$ son todos los primos $\\equiv 3 \\pmod 4$, y sea $N = 4p_1 p_2 \\cdots p_k - 1$. Entonces $N \\equiv 3 \\pmod 4$ y $N$ es impar.\n\nLos factores primos de $N$ son impares, así que son $\\equiv 1$ o $\\equiv 3 \\pmod 4$. Si todos fueran $\\equiv 1$, su producto $N$ sería $\\equiv 1 \\pmod 4$ (porque $(4a+1)(4b+1) = 4(4ab+a+b)+1$). Entonces $N$ tiene un factor primo $q \\equiv 3 \\pmod 4$.\n\nPero ningún $p_i$ divide a $N$, porque $N \\equiv -1 \\pmod{p_i}$. Así $q$ no está en la lista: contradicción. $\\blacksquare$",
+  "challenge": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "M00-X08",
+  "kind": "proof",
+  "title": "Suma de cubos",
+  "source": "Clásico",
+  "statement": "Prueba que para todo entero $n \\ge 1$,\n$$1^3 + 2^3 + \\cdots + n^3 = \\left(\\frac{n(n+1)}{2}\\right)^2.$$",
+  "hints": [],
+  "rubric": [
+    {
+      "criterion": "Prueba la base $n=1$.",
+      "points": 1
+    },
+    {
+      "criterion": "Plantea la hipótesis y lo que hay que probar para $n+1$.",
+      "points": 2
+    },
+    {
+      "criterion": "Hace el álgebra: $\\frac{n^2(n+1)^2}{4} + (n+1)^3 = \\frac{(n+1)^2(n+2)^2}{4}$, con los pasos visibles.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye por inducción.",
+      "points": 1
+    }
+  ],
+  "solution": "**Base.** $1^3 = 1 = \\left(\\frac{1 \\cdot 2}{2}\\right)^2$.\n\n**Paso.** Si vale para $n$,\n$$1^3 + \\cdots + n^3 + (n+1)^3 = \\frac{n^2(n+1)^2}{4} + (n+1)^3 = \\frac{(n+1)^2\\left(n^2 + 4n + 4\\right)}{4} = \\left(\\frac{(n+1)(n+2)}{2}\\right)^2.$$\nPor inducción vale para todo $n \\ge 1$. $\\blacksquare$"
+}

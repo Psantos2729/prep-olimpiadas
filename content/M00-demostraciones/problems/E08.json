@@ -1,0 +1,30 @@
+{
+  "id": "M00-E08",
+  "kind": "proof",
+  "title": "√3 es irracional",
+  "source": "Clásico",
+  "statement": "Prueba que $\\sqrt{3}$ es irracional.",
+  "hints": [
+    "Imita la prueba de $\\sqrt{2}$ de la lección 2: supón $\\sqrt{3} = \\frac{a}{b}$ simplificada.",
+    "Necesitas: si $3 \\mid a^2$, entonces $3 \\mid a$. Pruébalo con los residuos de $a$ módulo 3."
+  ],
+  "rubric": [
+    {
+      "criterion": "Supone $\\sqrt{3} = \\frac{a}{b}$ con $\\gcd(a,b) = 1$ y llega a $a^2 = 3b^2$.",
+      "points": 2
+    },
+    {
+      "criterion": "Justifica que $3 \\mid a^2$ implica $3 \\mid a$ (por ejemplo, revisando $a \\equiv 1, 2 \\pmod 3$).",
+      "points": 2
+    },
+    {
+      "criterion": "Sustituye $a = 3c$ y deduce que $3 \\mid b$.",
+      "points": 2
+    },
+    {
+      "criterion": "Señala la contradicción con $\\gcd(a,b)=1$.",
+      "points": 1
+    }
+  ],
+  "solution": "Supongamos, por contradicción, que $\\sqrt{3} = \\frac{a}{b}$ con $a, b$ enteros positivos y $\\gcd(a,b) = 1$. Entonces $a^2 = 3b^2$, así que $3 \\mid a^2$.\n\n**Lema:** si $3 \\mid a^2$, entonces $3 \\mid a$. Si $a = 3k+1$, $a^2 = 3(3k^2+2k)+1$; si $a = 3k+2$, $a^2 = 3(3k^2+4k+1)+1$. En ambos casos $a^2$ deja residuo $1$, así que si $3 \\mid a^2$ debe ser $a = 3c$.\n\nEntonces $9c^2 = 3b^2$, o sea $b^2 = 3c^2$, y por el lema $3 \\mid b$. Así $3$ divide a $a$ y a $b$, contra $\\gcd(a,b) = 1$. $\\blacksquare$"
+}

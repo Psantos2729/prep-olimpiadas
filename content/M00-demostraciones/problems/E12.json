@@ -1,0 +1,32 @@
+{
+  "id": "M00-E12",
+  "kind": "proof",
+  "title": "Tablero de ajedrez mutilado",
+  "source": "Clásico",
+  "statement": "A un tablero de ajedrez de $8 \\times 8$ se le quitan dos casillas en esquinas opuestas. Prueba que las $62$ casillas restantes no se pueden cubrir con $31$ fichas de dominó de $1 \\times 2$ (cada ficha cubre exactamente dos casillas vecinas).",
+  "hints": [
+    "Usa los colores blanco y negro del tablero.",
+    "¿De qué color son las dos esquinas opuestas? ¿Qué colores cubre siempre un dominó?"
+  ],
+  "rubric": [
+    {
+      "criterion": "Observa que cada dominó cubre una casilla blanca y una negra.",
+      "points": 2
+    },
+    {
+      "criterion": "Observa que las esquinas opuestas son del mismo color y cuenta: quedan $30$ de un color y $32$ del otro.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye que $31$ dominós cubrirían $31$ y $31$, lo cual es imposible.",
+      "points": 2
+    }
+  ],
+  "solution": "Colorea el tablero como el de ajedrez: $32$ casillas blancas y $32$ negras. Dos esquinas opuestas son del **mismo** color (digamos blancas), así que quedan $30$ blancas y $32$ negras.\n\nCada dominó cubre dos casillas vecinas, que siempre son de colores distintos: una blanca y una negra. Por lo tanto $31$ dominós cubren exactamente $31$ blancas y $31$ negras. Como solo hay $30$ blancas, es imposible. $\\blacksquare$",
+  "links": [
+    {
+      "label": "Apunte de tableros y coloraciones (OMA Foros)",
+      "url": "https://omaforos.com.ar/viewtopic.php?t=650"
+    }
+  ]
+}

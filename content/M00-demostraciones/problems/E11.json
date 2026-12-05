@@ -1,0 +1,26 @@
+{
+  "id": "M00-E11",
+  "kind": "proof",
+  "title": "Cuatro consecutivos más uno",
+  "source": "Clásico",
+  "statement": "Prueba que el producto de cuatro enteros consecutivos, más $1$, es siempre un cuadrado perfecto.",
+  "hints": [
+    "Prueba con $1 \\cdot 2 \\cdot 3 \\cdot 4 + 1$ y $2 \\cdot 3 \\cdot 4 \\cdot 5 + 1$. ¿De qué números son cuadrados?",
+    "Agrupa $n(n+3)$ y $(n+1)(n+2)$: los dos son $n^2 + 3n$ más algo."
+  ],
+  "rubric": [
+    {
+      "criterion": "Escribe el producto como $n(n+1)(n+2)(n+3) + 1$ con $n$ entero.",
+      "points": 1
+    },
+    {
+      "criterion": "Agrupa $n(n+3) = m$ y $(n+1)(n+2) = m + 2$ (o algo equivalente).",
+      "points": 3
+    },
+    {
+      "criterion": "Llega a $m(m+2) + 1 = (m+1)^2$, es decir, $(n^2+3n+1)^2$, y concluye.",
+      "points": 3
+    }
+  ],
+  "solution": "Sean los números $n, n+1, n+2, n+3$. Agrupando, $n(n+3) = n^2 + 3n$ y $(n+1)(n+2) = n^2 + 3n + 2$. Con $m = n^2 + 3n$,\n$$n(n+1)(n+2)(n+3) + 1 = m(m+2) + 1 = m^2 + 2m + 1 = (m+1)^2 = (n^2 + 3n + 1)^2,$$\nque es un cuadrado perfecto. $\\blacksquare$"
+}

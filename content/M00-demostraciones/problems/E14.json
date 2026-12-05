@@ -1,0 +1,27 @@
+{
+  "id": "M00-E14",
+  "kind": "proof",
+  "title": "√2 + √3 es irracional",
+  "source": "Clásico",
+  "statement": "Prueba que $\\sqrt{2} + \\sqrt{3}$ es irracional.",
+  "hints": [
+    "Supón que $\\sqrt{2} + \\sqrt{3} = r$ racional y eleva al cuadrado.",
+    "Llegas a $\\sqrt{6} = \\frac{r^2 - 5}{2}$. Basta ver que $\\sqrt{6}$ es irracional."
+  ],
+  "rubric": [
+    {
+      "criterion": "Supone $\\sqrt{2} + \\sqrt{3} = r$ racional y despeja $\\sqrt{6} = \\frac{r^2 - 5}{2}$.",
+      "points": 3
+    },
+    {
+      "criterion": "Prueba que $\\sqrt{6}$ es irracional (como la de $\\sqrt{2}$, con paridad).",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye la contradicción.",
+      "points": 1
+    }
+  ],
+  "solution": "Supongamos que $\\sqrt{2} + \\sqrt{3} = r$ con $r$ racional. Elevando al cuadrado, $5 + 2\\sqrt{6} = r^2$, así que $\\sqrt{6} = \\frac{r^2 - 5}{2}$ sería racional.\n\nPero $\\sqrt{6}$ es irracional: si $\\sqrt{6} = \\frac{a}{b}$ con $\\gcd(a,b) = 1$, entonces $a^2 = 6b^2$ es par, así que $a = 2c$ y $4c^2 = 6b^2$, o sea $2c^2 = 3b^2$. Entonces $3b^2$ es par, luego $b$ es par, y $2$ divide a $a$ y a $b$: contradicción.\n\nPor lo tanto $\\sqrt{2} + \\sqrt{3}$ es irracional. $\\blacksquare$",
+  "challenge": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": "M04-E03",
+  "kind": "numeric",
+  "title": "Haz cero el argumento",
+  "source": "Clásico",
+  "statement": "Halla todas las $f: \\mathbb R \\to \\mathbb R$ con $f(x - f(y)) = 1 - x - y$ para todo $x, y$. Escribe el valor de $f(2025)$.",
+  "hints": [
+    "¿Qué valor de $x$ hace que el argumento de la izquierda sea $0$?",
+    "Con $x = f(y)$ sale $f(y)$ en función de $y$ y de $f(0)$."
+  ],
+  "solution": "**$-\\frac{4049}{2}$.** Con $x = f(y)$: $f(0) = 1 - f(y) - y$, así que $f(y) = c - y$ con $c = 1 - f(0)$. Con $y = 0$, $f(0) = c$, así que $c = 1 - c$ y $c = \\frac12$. Verificación: $f(x - \\frac12 + y) = \\frac12 - x + \\frac12 - y = 1 - x - y$. ✓ Entonces $f(2025) = \\frac12 - 2025 = -\\frac{4049}{2}$.",
+  "answerHash": "5b715fedd339de729f11e99d1f540b90e70225b25f9454100c318acc8819a45e"
+}

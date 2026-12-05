@@ -1,0 +1,27 @@
+{
+  "id": "M04-X07",
+  "kind": "proof",
+  "title": "Lineal por sobreyectividad",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Halla todas las $f: \\mathbb R \\to \\mathbb R$ tales que $f(x f(y) + x) = xy + f(x)$ para todos los reales $x, y$.",
+  "rubric": [
+    {
+      "criterion": "Prueba que $f$ es sobreyectiva (por ejemplo con $x = 1$).",
+      "points": 2
+    },
+    {
+      "criterion": "Toma $a$ con $f(a) = -1$ y deduce $f(x) = f(0) - ax$.",
+      "points": 2
+    },
+    {
+      "criterion": "Sustituye $f(x) = kx + c$ y obtiene $k^2 = 1$, $c = 0$.",
+      "points": 2
+    },
+    {
+      "criterion": "Da las dos soluciones y verifica.",
+      "points": 1
+    }
+  ],
+  "solution": "**Respuesta:** $f(x) = x$ y $f(x) = -x$.\n\nCon $x = 1$: $f(f(y) + 1) = y + f(1)$, que recorre todos los reales, así que $f$ es sobreyectiva. Sea $a$ con $f(a) = -1$. Con $y = a$: $f(0) = xa + f(x)$, es decir $f(x) = c - ax$ con $c = f(0)$. Sustituyendo $f(x) = kx + c$: $k(x(ky + c) + x) + c = xy + kx + c$, o sea $k^2xy + kcx = xy$ para todos $x, y$. Así $k^2 = 1$ y $kc = 0$, de donde $c = 0$ y $k = \\pm1$. Las dos cumplen: $\\pm(\\pm xy + x) = xy \\pm x$. ✓ $\\blacksquare$"
+}

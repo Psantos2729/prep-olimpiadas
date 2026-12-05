@@ -1,0 +1,16 @@
+{
+  "id": "M04-X04",
+  "kind": "choice",
+  "title": "Composición que suma 1",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "$f: \\mathbb R \\to \\mathbb R$ cumple $f(f(x)) = x + 1$ para todo $x$. ¿Cuál afirmación es **verdadera**?",
+  "options": [
+    "$f$ es inyectiva",
+    "$f(0) = 0$",
+    "$f$ es constante",
+    "No existe tal $f$"
+  ],
+  "answer": 0,
+  "solution": "Si $f(a) = f(b)$, entonces $a + 1 = f(f(a)) = f(f(b)) = b + 1$: $f$ es inyectiva. $f(0) = 0$ daría $f(f(0)) = 0 \\ne 1$; constante daría $f(f(x))$ constante; y $f(x) = x + \\frac12$ muestra que sí existe."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "M04-X08",
+  "kind": "proof",
+  "title": "Dos soluciones afines",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Halla todas las $f: \\mathbb R \\to \\mathbb R$ tales que $f(x)\\,f(y) = f(x + y) + xy$ para todos los reales $x, y$.",
+  "rubric": [
+    {
+      "criterion": "Obtiene $f(0) = 1$ (descartando $f(0) = 0$).",
+      "points": 2
+    },
+    {
+      "criterion": "Con $x = -1, y = 1$ obtiene $f(-1) f(1) = 0$.",
+      "points": 2
+    },
+    {
+      "criterion": "Resuelve cada caso: $f(x) = 1 - x$ o $f(x) = 1 + x$.",
+      "points": 2
+    },
+    {
+      "criterion": "Verifica las dos.",
+      "points": 1
+    }
+  ],
+  "solution": "**Respuesta:** $f(x) = 1 + x$ y $f(x) = 1 - x$.\n\nCon $x = y = 0$: $f(0)^2 = f(0)$. Si $f(0) = 0$, con $y = 0$ sale $0 = f(x)$ para todo $x$, pero entonces $0 = 0 + xy$ falla. Así $f(0) = 1$. Con $x = -1$, $y = 1$: $f(-1)f(1) = f(0) - 1 = 0$.\n\n- Si $f(1) = 0$: con $y = 1$, $0 = f(x + 1) + x$, así que $f(x) = 1 - x$.\n- Si $f(-1) = 0$: con $y = -1$, $0 = f(x - 1) - x$, así que $f(x) = 1 + x$.\n\nVerificación: $(1 \\pm x)(1 \\pm y) = 1 \\pm (x + y) + xy$. ✓ $\\blacksquare$"
+}

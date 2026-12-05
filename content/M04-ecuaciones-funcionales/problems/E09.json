@@ -1,0 +1,31 @@
+{
+  "id": "M04-E09",
+  "kind": "proof",
+  "title": "Aditiva y con cuadrados",
+  "source": "Clásico",
+  "statement": "Halla todas las $f: \\mathbb R \\to \\mathbb R$ tales que $f(x + y) = f(x) + f(y)$ y $f(x^2) = f(x)^2$ para todos los reales $x, y$.",
+  "hints": [
+    "¿Qué signo tiene $f(t)$ si $t \\ge 0$?",
+    "Con Cauchy y $f \\ge 0$ en $[0, \\infty)$, $f$ es creciente.",
+    "$f(x) = cx$ y $c = c^2$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Prueba que $f(t) \\ge 0$ para $t \\ge 0$.",
+      "points": 2
+    },
+    {
+      "criterion": "Deduce que $f$ es creciente.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye $f(x) = cx$ usando los racionales.",
+      "points": 2
+    },
+    {
+      "criterion": "Obtiene $c \\in \\{0, 1\\}$ y verifica.",
+      "points": 1
+    }
+  ],
+  "solution": "**Respuesta:** $f(x) = 0$ y $f(x) = x$.\n\nSi $t \\ge 0$, $f(t) = f(\\sqrt t)^2 \\ge 0$. Si $x \\le y$, $f(y) = f(x) + f(y - x) \\ge f(x)$: $f$ es creciente. Por Cauchy, $f(q) = cq$ en los racionales ($c = f(1)$), y apretando con racionales a ambos lados, $f(x) = cx$ para todo real. Entonces $cx^2 = c^2x^2$, así que $c = 0$ o $c = 1$. Las dos cumplen. $\\blacksquare$"
+}

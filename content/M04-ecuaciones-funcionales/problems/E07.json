@@ -1,0 +1,31 @@
+{
+  "id": "M04-E07",
+  "kind": "proof",
+  "title": "No existe",
+  "source": "IMO 1987 P4",
+  "statement": "Prueba que no existe ninguna función $f: \\mathbb N_0 \\to \\mathbb N_0$ (enteros $\\ge 0$) tal que $f(f(n)) = n + 1987$ para todo $n$.",
+  "hints": [
+    "Calcula $f(n + 1987)$ aplicando $f$ a la ecuación.",
+    "$f(n + 1987) = f(n) + 1987$: el residuo de $f(n)$ módulo $1987$ solo depende del de $n$.",
+    "Eso define una función $g$ en los residuos con $g(g(r)) = r$. Como $1987$ es impar, $g$ tiene un punto fijo."
+  ],
+  "rubric": [
+    {
+      "criterion": "Prueba $f(n + 1987) = f(n) + 1987$.",
+      "points": 2
+    },
+    {
+      "criterion": "Define la función en residuos y ve que es una involución.",
+      "points": 2
+    },
+    {
+      "criterion": "Usa que $1987$ es impar para hallar un residuo fijo.",
+      "points": 2
+    },
+    {
+      "criterion": "Obtiene $2k = 1$ (o equivalente) y concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Aplicando $f$: $f(n + 1987) = f(f(f(n))) = f(n) + 1987$. Así, para todo $k \\ge 0$, $f(n + 1987k) = f(n) + 1987k$, y el residuo de $f(n)$ módulo $1987$ solo depende del residuo de $n$. Sea $g$ esa función en los residuos. Como $f(f(n)) \\equiv n$, $g(g(r)) = r$: $g$ empareja residuos distintos o los deja fijos. Hay $1987$ residuos, un número impar, así que algún $r$ cumple $g(r) = r$.\n\nTomemos $0 \\le r < 1987$ con $f(r) = r + 1987k$. Como $f(r) \\ge 0$, $k \\ge 0$. Entonces $r + 1987 = f(f(r)) = f(r + 1987k) = f(r) + 1987k = r + 2 \\cdot 1987k$, así que $2k = 1$. Absurdo. $\\blacksquare$"
+}

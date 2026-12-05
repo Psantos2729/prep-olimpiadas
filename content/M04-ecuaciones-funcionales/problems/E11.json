@@ -1,0 +1,32 @@
+{
+  "id": "M04-E11",
+  "kind": "proof",
+  "title": "Mayor que la compuesta",
+  "source": "IMO 1977 P6",
+  "challenge": true,
+  "statement": "$f: \\mathbb N \\to \\mathbb N$ cumple $f(n + 1) > f(f(n))$ para todo $n \\ge 1$. Prueba que $f(n) = n$ para todo $n$.",
+  "hints": [
+    "Prueba por inducción en $k$: \"para todo $n \\ge k$, $f(n) \\ge k$\".",
+    "Con eso $f(n) \\ge n$, y entonces $f(n+1) > f(f(n)) \\ge f(n)$: $f$ es estrictamente creciente.",
+    "De $f(f(n)) < f(n + 1)$ y creciente: $f(n) < n + 1$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Enuncia la afirmación auxiliar \"$n \\ge k \\Rightarrow f(n) \\ge k$\".",
+      "points": 2
+    },
+    {
+      "criterion": "La prueba por inducción correctamente.",
+      "points": 2
+    },
+    {
+      "criterion": "Deduce que $f$ es estrictamente creciente.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye $f(n) = n$.",
+      "points": 1
+    }
+  ],
+  "solution": "**Afirmación:** para todo $k \\ge 1$, si $n \\ge k$ entonces $f(n) \\ge k$. Para $k = 1$ es obvio. Si vale para $k$ y $n \\ge k + 1$, entonces $n - 1 \\ge k$, así que $f(n-1) \\ge k$, y aplicando la afirmación a $f(n-1)$, $f(f(n-1)) \\ge k$. Luego $f(n) > f(f(n - 1)) \\ge k$, o sea $f(n) \\ge k + 1$.\n\nCon $k = n$: $f(n) \\ge n$. Entonces $f(n + 1) > f(f(n)) \\ge f(n)$, así que $f$ es estrictamente creciente. Como $f(f(n)) < f(n + 1)$ y $f$ es creciente, $f(n) < n + 1$. Junto con $f(n) \\ge n$: $f(n) = n$. $\\blacksquare$"
+}

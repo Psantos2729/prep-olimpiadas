@@ -1,0 +1,10 @@
+{
+  "id": "M12-X06",
+  "kind": "numeric",
+  "title": "OH en un rectángulo",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "En el triángulo rectángulo de catetos $6$ y $8$, calcula la distancia entre el circuncentro y el ortocentro.",
+  "solution": "**$5$.** El ortocentro es el vértice del ángulo recto y el circuncentro es el punto medio de la hipotenusa: la distancia es la mitad de la hipotenusa, $5$.",
+  "answerHash": "458127a0d54c20a4aba68b4387c80cab0e60373cea758a3cddc305c483624077"
+}

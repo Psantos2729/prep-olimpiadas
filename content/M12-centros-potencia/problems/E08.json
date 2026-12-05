@@ -1,0 +1,12 @@
+{
+  "id": "M12-E08",
+  "kind": "numeric",
+  "title": "Secante y tangente",
+  "source": "Clásico",
+  "statement": "Desde un punto $P$ se traza una tangente $PT$ con $PT = 12$ y una secante que corta a la circunferencia en $A$ y $B$, con $PA = 8$. Calcula la longitud de la cuerda $AB$.",
+  "hints": [
+    "$PT^2 = PA \\cdot PB$."
+  ],
+  "solution": "**$10$.** $PB = \\frac{144}{8} = 18$ y $AB = 18 - 8 = 10$.",
+  "answerHash": "d5a1d931b3d1b5a94585cfcc5b3fa772290666d2a2e102597afae0946b0fa026"
+}

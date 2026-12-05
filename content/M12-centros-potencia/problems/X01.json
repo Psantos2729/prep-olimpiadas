@@ -1,0 +1,10 @@
+{
+  "id": "M12-X01",
+  "kind": "numeric",
+  "title": "Inscrita en 5-12-13",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Calcula el radio de la circunferencia inscrita en el triángulo de lados $5$, $12$ y $13$.",
+  "solution": "**$2$.** Área $30$, $s = 15$, $r = 2$.",
+  "answerHash": "de50b3306b185559bc31d58b1748af7d85e1e7e083cc525fce0883d5a848af8f"
+}

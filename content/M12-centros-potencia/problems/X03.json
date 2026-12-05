@@ -1,0 +1,10 @@
+{
+  "id": "M12-X03",
+  "kind": "numeric",
+  "title": "Cuerdas",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Las cuerdas $AB$ y $CD$ se cortan en $P$ con $AP = 3$, $PB = 8$ y $CP = 4$. Calcula $PD$.",
+  "solution": "**$6$.** $4\\,PD = 24$.",
+  "answerHash": "08019094564f3573748ec805c8b1c55189bb20b9988531bcb7c64e5c6178f5de"
+}

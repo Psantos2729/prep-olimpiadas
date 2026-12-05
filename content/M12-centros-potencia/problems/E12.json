@@ -1,0 +1,32 @@
+{
+  "id": "M12-E12",
+  "kind": "proof",
+  "title": "La fórmula de Euler",
+  "source": "Clásico",
+  "challenge": true,
+  "statement": "Sean $O$ e $I$ el circuncentro y el incentro de un triángulo con radios $R$ y $r$. Prueba que $OI^2 = R^2 - 2Rr$. (En particular, $R \\ge 2r$.)",
+  "hints": [
+    "La bisectriz $AI$ corta a la circunferencia circunscrita en $M$. La potencia de $I$ es $OI^2 - R^2 = -AI \\cdot IM$.",
+    "Por el lema del incentro-excentro, $IM = MB = 2R\\sin\\frac A2$.",
+    "$AI = \\frac{r}{\\sin(A/2)}$, mirando el triángulo rectángulo con el punto de tangencia en $AB$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Escribe la potencia de $I$ como $R^2 - OI^2 = AI \\cdot IM$.",
+      "points": 2
+    },
+    {
+      "criterion": "Usa $IM = MB = 2R\\sin\\frac A2$.",
+      "points": 2
+    },
+    {
+      "criterion": "Usa $AI = \\frac{r}{\\sin(A/2)}$.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye $OI^2 = R^2 - 2Rr$.",
+      "points": 1
+    }
+  ],
+  "solution": "Sea $M$ el segundo corte de $AI$ con la circunferencia circunscrita. $I$ está dentro, así que $R^2 - OI^2 = AI \\cdot IM$ (potencia de un punto). Por el lema del incentro-excentro, $IM = MB$, y por la ley de senos en el triángulo $ABM$, $MB = 2R\\sin\\angle BAM = 2R\\sin\\frac A2$. Si $F$ es el punto de tangencia en $AB$, el triángulo $AFI$ es rectángulo en $F$ con $IF = r$, así que $AI = \\frac{r}{\\sin(A/2)}$. Entonces $AI \\cdot IM = 2Rr$ y $OI^2 = R^2 - 2Rr$. Como $OI^2 \\ge 0$, $R \\ge 2r$. $\\blacksquare$"
+}

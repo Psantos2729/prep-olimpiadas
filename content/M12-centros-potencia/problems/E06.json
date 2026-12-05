@@ -1,0 +1,12 @@
+{
+  "id": "M12-E06",
+  "kind": "numeric",
+  "title": "Eje radical",
+  "source": "Clásico",
+  "statement": "Una circunferencia tiene centro $(0, 0)$ y radio $5$; otra, centro $(8, 0)$ y radio $3$. Su eje radical es la recta $x = k$. Calcula $k$.",
+  "hints": [
+    "Iguala las potencias de $(x, y)$."
+  ],
+  "solution": "**$5$.** $x^2 + y^2 - 25 = (x - 8)^2 + y^2 - 9$ da $16x = 80$. (Las circunferencias son tangentes en $(5, 0)$.)",
+  "answerHash": "a44fe8b23b81cc957612c514ab27f0e5a4a037f7a03125a265866b97b2597e32"
+}

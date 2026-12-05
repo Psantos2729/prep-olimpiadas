@@ -1,0 +1,26 @@
+{
+  "id": "M12-E11",
+  "kind": "proof",
+  "title": "El triángulo de los excentros",
+  "source": "Clásico",
+  "statement": "Sean $I_A$, $I_B$, $I_C$ los excentros del triángulo $ABC$ e $I$ su incentro. Prueba que $A$, $B$, $C$ son los pies de las alturas del triángulo $I_AI_BI_C$ y que $I$ es su ortocentro.",
+  "hints": [
+    "$I_B$ e $I_C$ están en la bisectriz exterior de $A$.",
+    "La bisectriz interior y la exterior de un ángulo son perpendiculares."
+  ],
+  "rubric": [
+    {
+      "criterion": "Ve que $I_B, A, I_C$ están alineados (bisectriz exterior de $A$) y que $I_A, I, A$ también (bisectriz interior).",
+      "points": 3
+    },
+    {
+      "criterion": "Usa que la bisectriz interior es perpendicular a la exterior.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye para los tres vértices y para $I$.",
+      "points": 1
+    }
+  ],
+  "solution": "$I_B$ e $I_C$ están en la bisectriz exterior de $A$, así que $A \\in I_BI_C$; e $I_A$, $I$ están en la bisectriz interior de $A$. Como la bisectriz interior y la exterior son perpendiculares, $I_AA \\perp I_BI_C$: $I_AA$ es la altura desde $I_A$, con pie $A$. Igual para $B$ y $C$. Las tres alturas pasan por $I$ (que está en las tres bisectrices interiores), así que $I$ es el ortocentro. $\\blacksquare$"
+}

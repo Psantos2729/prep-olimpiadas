@@ -1,0 +1,25 @@
+{
+  "id": "M12-E05",
+  "kind": "proof",
+  "title": "Tangentes iguales",
+  "source": "Clásico",
+  "statement": "Dos circunferencias se cortan en $A$ y $B$. Sea $P$ un punto de la recta $AB$ fuera del segmento $AB$, y sean $PC$ y $PD$ tangentes a la primera y a la segunda circunferencia. Prueba que $PC = PD$.",
+  "hints": [
+    "Calcula $PC^2$ y $PD^2$ con la secante $PAB$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Usa la potencia de $P$ respecto a la primera: $PC^2 = PA \\cdot PB$.",
+      "points": 3
+    },
+    {
+      "criterion": "Lo mismo con la segunda: $PD^2 = PA \\cdot PB$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "La recta $PAB$ corta a las dos circunferencias en $A$ y $B$. Por potencia de un punto, $PC^2 = PA \\cdot PB$ y $PD^2 = PA \\cdot PB$. Así $PC = PD$. $\\blacksquare$"
+}

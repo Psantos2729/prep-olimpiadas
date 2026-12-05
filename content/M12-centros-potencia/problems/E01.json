@@ -1,0 +1,13 @@
+{
+  "id": "M12-E01",
+  "kind": "numeric",
+  "title": "Radio inscrito",
+  "source": "Clásico",
+  "statement": "Calcula el radio de la circunferencia inscrita en el triángulo de lados $5$, $5$ y $6$.",
+  "hints": [
+    "$\\text{área} = rs$.",
+    "La altura sobre el lado $6$ mide $4$."
+  ],
+  "solution": "**$\\frac32$.** El área es $\\frac{6 \\cdot 4}{2} = 12$ y $s = 8$, así que $r = \\frac{12}{8} = \\frac32$.",
+  "answerHash": "ecf3407793813fe06b58de7eb399135f10f43e1a8eb17cdc6b35c68ab76ad94f"
+}

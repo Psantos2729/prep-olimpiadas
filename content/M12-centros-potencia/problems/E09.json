@@ -1,0 +1,12 @@
+{
+  "id": "M12-E09",
+  "kind": "numeric",
+  "title": "Radio exinscrito",
+  "source": "Clásico",
+  "statement": "En el triángulo con $BC = 14$, $CA = 15$ y $AB = 13$, calcula el radio de la circunferencia exinscrita opuesta a $B$.",
+  "hints": [
+    "$r_b = \\frac{\\text{área}}{s - b}$ con $b = CA$."
+  ],
+  "solution": "**$14$.** $r_b = \\frac{84}{21 - 15} = 14$.",
+  "answerHash": "40bde2d1d3d8f75311f3705986ea69a3a9b8956ef2069657f3748c7aebaa2ba0"
+}

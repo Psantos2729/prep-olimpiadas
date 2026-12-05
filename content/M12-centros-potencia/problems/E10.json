@@ -1,0 +1,12 @@
+{
+  "id": "M12-E10",
+  "kind": "numeric",
+  "title": "Distancia entre los toques",
+  "source": "Clásico",
+  "statement": "En el triángulo con $BC = 14$, $CA = 15$ y $AB = 13$, la circunferencia inscrita toca $BC$ en $D$ y la exinscrita opuesta a $A$ toca $BC$ en $D'$. Calcula $DD'$.",
+  "hints": [
+    "$BD = s - b$ y $BD' = s - c$."
+  ],
+  "solution": "**$2$.** $BD = s - b = 6$ y $BD' = s - c = 8$, así que $DD' = |b - c| = 2$.",
+  "answerHash": "23f2f9c9bdb5c25df63e09024f3ffb72d47cf36962e825f795bcbf55beac127e"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "M12-X05",
+  "kind": "choice",
+  "title": "¿Qué centro?",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Qué punto notable de un triángulo está a la misma distancia de los tres **vértices**?",
+  "options": [
+    "El incentro",
+    "El circuncentro",
+    "El baricentro",
+    "El ortocentro"
+  ],
+  "answer": 1,
+  "solution": "El circuncentro es el centro de la circunferencia que pasa por los vértices. El incentro equidista de los **lados**."
+}

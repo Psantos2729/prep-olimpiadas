@@ -1,0 +1,10 @@
+{
+  "id": "M10-X06",
+  "kind": "numeric",
+  "title": "Árboles con 4 vértices",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Cuántos árboles distintos hay con vértices $\\{1, 2, 3, 4\\}$?",
+  "solution": "**$16$.** Caminos: $\\frac{4!}{2} = 12$; estrellas: $4$. Total $16 = 4^2$.",
+  "answerHash": "47edb17a46383e2c4863219a5842dae7e6943ef79a6d45cfe77566e466cde3a5"
+}

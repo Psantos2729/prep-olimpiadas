@@ -1,0 +1,10 @@
+{
+  "id": "M10-X04",
+  "kind": "numeric",
+  "title": "Desconectado con 8",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Un grafo con $8$ vértices no es conexo. ¿Cuál es el mayor número posible de aristas?",
+  "solution": "**$21$.** Como en la práctica: $\\binom72 = 21$, con un $K_7$ y un vértice aislado.",
+  "answerHash": "438dc878ab53b31cd4546b900dbce1474f4c86a8a08eca2247227398f53a1514"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "M10-X08",
+  "kind": "proof",
+  "title": "Marcas en el tablero",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "En un tablero de $n \\times n$ se marcan casillas de modo que cada fila y cada columna tiene exactamente $k \\ge 1$ marcas. Prueba que se pueden elegir $n$ marcas sin dos en la misma fila ni en la misma columna.",
+  "rubric": [
+    {
+      "criterion": "Arma el grafo bipartito filas–columnas con las marcas como aristas.",
+      "points": 3
+    },
+    {
+      "criterion": "Nota que es $k$-regular y verifica Hall contando aristas.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye con el emparejamiento perfecto.",
+      "points": 1
+    }
+  ],
+  "solution": "Grafo bipartito: filas de un lado, columnas del otro, una arista por cada marca. Todo vértice tiene grado $k$. Para un conjunto $S$ de filas, salen $k|S|$ aristas hacia $N(S)$, que recibe en total $k|N(S)|$: $|N(S)| \\ge |S|$. Por Hall hay un emparejamiento perfecto, que son $n$ marcas en filas y columnas distintas. $\\blacksquare$"
+}

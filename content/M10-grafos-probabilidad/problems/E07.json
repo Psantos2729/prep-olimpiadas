@@ -1,0 +1,12 @@
+{
+  "id": "M10-E07",
+  "kind": "numeric",
+  "title": "Rachas de una moneda",
+  "source": "Clásico",
+  "statement": "Se lanza una moneda $10$ veces. Una **racha** es un bloque máximo de resultados iguales seguidos (CCSCCC tiene $3$ rachas). ¿Cuál es el número esperado de rachas?",
+  "hints": [
+    "Las rachas son $1$ más el número de cambios entre lanzamientos consecutivos."
+  ],
+  "solution": "**$\\frac{11}{2}$.** El número de rachas es $1 + $ (número de $i$ con el lanzamiento $i$ distinto del $i + 1$). Cada una de las $9$ posiciones cambia con probabilidad $\\frac12$, así que la esperanza es $1 + \\frac92 = \\frac{11}{2}$.",
+  "answerHash": "20b7e1b8a2babccb5cc406697451c3925d3c27ab3e95b261cdde62c7b9e06846"
+}

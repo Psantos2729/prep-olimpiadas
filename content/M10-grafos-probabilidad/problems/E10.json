@@ -1,0 +1,12 @@
+{
+  "id": "M10-E10",
+  "kind": "numeric",
+  "title": "Caminos en un torneo al azar",
+  "source": "Clásico",
+  "statement": "En un torneo de $5$ equipos (todos contra todos, sin empates), cada partido lo gana cualquiera de los dos con probabilidad $\\frac12$, independientemente. Un **camino hamiltoniano** es un orden $T_1, T_2, \\dots, T_5$ de los equipos en que cada uno le ganó al siguiente. ¿Cuál es el número esperado de caminos hamiltonianos?",
+  "hints": [
+    "Indicador por cada uno de los $5!$ órdenes."
+  ],
+  "solution": "**$\\frac{15}{2}$.** Cada uno de los $5! = 120$ órdenes es un camino si se cumplen $4$ resultados independientes: probabilidad $\\frac1{16}$. La esperanza es $\\frac{120}{16} = \\frac{15}{2}$. (Así, algún torneo tiene al menos $8$ caminos hamiltonianos.)",
+  "answerHash": "c8c73e18d830c5f4d8e13238ad63b13ed19529752eed64e2a282a36bb1330c30"
+}

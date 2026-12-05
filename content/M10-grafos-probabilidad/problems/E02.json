@@ -1,0 +1,12 @@
+{
+  "id": "M10-E02",
+  "kind": "numeric",
+  "title": "Muchas aristas y desconectado",
+  "source": "Clásico",
+  "statement": "Un grafo con $10$ vértices **no** es conexo. ¿Cuál es el mayor número posible de aristas?",
+  "hints": [
+    "Si hay dos partes de tamaños $a$ y $10 - a$ sin aristas entre ellas, hay a lo más $\\binom a2 + \\binom{10-a}{2}$."
+  ],
+  "solution": "**$36$.** Si el grafo se parte en dos grupos de $a$ y $10 - a$ vértices sin aristas entre ellos, tiene a lo más $\\binom a2 + \\binom{10-a}2$, que es máximo con $a = 1$: $\\binom92 = 36$. Un $K_9$ más un vértice aislado lo logra.",
+  "answerHash": "7f37dea94241e0c2bce14b6b7ecf005fb181452ec7167890298464ac1257a272"
+}

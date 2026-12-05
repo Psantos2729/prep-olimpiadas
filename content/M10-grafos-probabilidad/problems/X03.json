@@ -1,0 +1,10 @@
+{
+  "id": "M10-X03",
+  "kind": "numeric",
+  "title": "Valores distintos en cuatro dados",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Se lanzan $4$ dados. ¿Cuál es el número esperado de valores **distintos** que aparecen?",
+  "solution": "**$\\frac{671}{216}$.** Cada valor aparece con probabilidad $1 - (\\frac56)^4 = \\frac{671}{1296}$, y hay $6$ valores: $\\frac{671}{216}$.",
+  "answerHash": "176a17bbb7859dfec2f30460ec43fbeeccb842ebf9ce3187939914a6e675fc3e"
+}

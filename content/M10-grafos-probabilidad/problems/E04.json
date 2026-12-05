@@ -1,0 +1,13 @@
+{
+  "id": "M10-E04",
+  "kind": "numeric",
+  "title": "Dos seis seguidos",
+  "source": "Clásico",
+  "statement": "Se lanza un dado hasta que salen dos $6$ **seguidos**. ¿Cuál es el número esperado de lanzamientos?",
+  "hints": [
+    "Sea $a$ la esperanza desde el inicio y $b$ la esperanza si el último lanzamiento fue un $6$.",
+    "$a = 1 + \\frac16 b + \\frac56 a$ y $b = 1 + \\frac16 \\cdot 0 + \\frac56 a$."
+  ],
+  "solution": "**$42$.** Con $a$ y $b$ como en la pista: $a = 1 + \\frac16 b + \\frac56 a$ da $a = 6 + b$, y $b = 1 + \\frac56 a$. Así $a = 7 + \\frac56 a$, es decir $a = 42$.",
+  "answerHash": "5f4b21ac1b7cae35400e81b2e90e8c005e24299c61ce4ae9b6e9b2a853cae9d2"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "M10-E09",
+  "kind": "numeric",
+  "title": "Bipartito máximo",
+  "source": "Clásico",
+  "statement": "¿Cuál es el mayor número de aristas que puede tener un grafo bipartito con $11$ vértices?",
+  "hints": [
+    "Con lados de $a$ y $11 - a$ vértices, hay a lo más $a(11 - a)$ aristas."
+  ],
+  "solution": "**$30$.** Con lados $a$ y $11 - a$, a lo más $a(11 - a)$ aristas, máximo en $a = 5$ o $6$: $30$.",
+  "answerHash": "70f3f184459f3b11525f921f4082437c6f7ed3a1e5b3578543d87c6cf305d3c8"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "M00-X01",
+  "kind": "numeric",
+  "title": "Suma de Gauss",
+  "source": "Clásico",
+  "statement": "Calcula $1 + 2 + 3 + \\cdots + 100$.",
+  "hints": [],
+  "solution": "Emparejando el primero con el último, $1 + 100 = 2 + 99 = \\cdots = 101$, hay $50$ parejas: $50 \\cdot 101 = 5050$. En general $1 + \\cdots + n = \\frac{n(n+1)}{2}$.",
+  "answerHash": "415cbe8c21a0761d05307157fcfd68f5f9ed162310189614f5b4b10ae1d11b1f"
+}

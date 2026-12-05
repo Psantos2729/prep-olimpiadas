@@ -1,0 +1,28 @@
+import { describe, expect, it } from 'vitest';
+import type { ModuleDef } from '@/content/types';
+import { examPercent, moduleStatus, retryWaitMs, RETRY_WAIT_MS } from './mastery';
+
+const mod = (id: string, prerequisites: string[] = []) => ({ id, prerequisites }) as ModuleDef;
+
+describe('moduleStatus', () => {
+  it('abre un módulo solo cuando todos sus requisitos están dominados', () => {
+    expect(moduleStatus(mod('M00'), {})).toBe('open');
+    expect(moduleStatus(mod('M02', ['M00', 'M01']), { M00: { best: 90, passedAt: 'x' } })).toBe('locked');
+    expect(moduleStatus(mod('M02', ['M00']), { M00: { best: 90, passedAt: 'x' } })).toBe('open');
+    expect(moduleStatus(mod('M00'), { M00: { best: 90, passedAt: 'x' } })).toBe('mastered');
+  });
+});
+
+describe('retryWaitMs', () => {
+  const fail = '2026-12-05T10:00:00Z';
+  it('cuenta la hora de espera tras reprobar', () => {
+    expect(retryWaitMs({ best: 50, lastFailAt: fail }, Date.parse(fail) + 1000)).toBe(RETRY_WAIT_MS - 1000);
+    expect(retryWaitMs({ best: 50, lastFailAt: fail }, Date.parse(fail) + RETRY_WAIT_MS)).toBe(0);
+    expect(retryWaitMs(undefined)).toBe(0);
+  });
+});
+
+it('examPercent: 7 puntos por problema', () => {
+  expect(examPercent([7, 7, 5, 0])).toBe(68);
+  expect(examPercent([])).toBe(0);
+});

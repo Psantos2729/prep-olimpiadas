@@ -1,0 +1,20 @@
+{
+  "id": "M00-E03",
+  "kind": "proof",
+  "title": "n³ − n es múltiplo de 6",
+  "source": "Clásico",
+  "statement": "Prueba que para todo entero $n$, el número $n^3 - n$ es divisible entre $6$.",
+  "hints": [
+    "Calcula $n^3 - n$ para $n = 2, 3, 4, 5$. ¿Ves algún patrón? Prueba a factorizar.",
+    "$n^3 - n = (n-1)\\,n\\,(n+1)$: el producto de tres enteros consecutivos.",
+    "Entre tres consecutivos siempre hay un par y uno múltiplo de 3. ¿Por qué basta eso para el 6?"
+  ],
+  "rubric": [
+    { "criterion": "Factoriza $n^3 - n = (n-1)n(n+1)$ como producto de tres enteros consecutivos.", "points": 2 },
+    { "criterion": "Justifica que uno de los tres es par (no solo lo afirma).", "points": 2 },
+    { "criterion": "Justifica que uno de los tres es múltiplo de 3, por ejemplo con los residuos módulo 3.", "points": 2 },
+    { "criterion": "Concluye la divisibilidad entre 6 usando que 2 y 3 son primos entre sí.", "points": 1 }
+  ],
+  "solution": "Factorizamos: $n^3 - n = n(n^2-1) = (n-1)\\,n\\,(n+1)$, producto de tres enteros consecutivos.\n\n**Divisible entre 2.** De dos enteros consecutivos, uno es par, así que el producto es par.\n\n**Divisible entre 3.** Los residuos de $n-1, n, n+1$ al dividir entre 3 son tres residuos consecutivos, así que uno de ellos es $0$: ese factor es múltiplo de 3.\n\nComo $2 \\mid n^3-n$, $3 \\mid n^3-n$ y $\\gcd(2,3) = 1$, se sigue que $6 \\mid n^3 - n$. $\\blacksquare$",
+  "links": [{ "label": "Apunte de congruencias (OMA Foros)", "url": "https://omaforos.com.ar/viewtopic.php?t=811" }]
+}

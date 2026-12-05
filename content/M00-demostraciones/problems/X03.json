@@ -1,0 +1,14 @@
+{
+  "id": "M00-X03",
+  "kind": "proof",
+  "title": "Si n² es par, n es par",
+  "source": "Clásico",
+  "statement": "Prueba que si $n$ es un entero y $n^2$ es par, entonces $n$ es par.",
+  "hints": [],
+  "rubric": [
+    { "criterion": "Plantea la contrapositiva (si $n$ es impar, $n^2$ es impar) o una contradicción, y dice por qué basta.", "points": 3 },
+    { "criterion": "Escribe $n = 2k+1$ con $k$ entero.", "points": 1 },
+    { "criterion": "Calcula $n^2 = 2(2k^2+2k)+1$ y concluye que es impar.", "points": 3 }
+  ],
+  "solution": "Probamos la **contrapositiva**: si $n$ es impar, entonces $n^2$ es impar (es equivalente al enunciado). Si $n$ es impar, $n = 2k+1$ con $k$ entero, y $n^2 = 4k^2+4k+1 = 2(2k^2+2k)+1$ es impar. Por lo tanto, si $n^2$ es par, $n$ no puede ser impar: es par. $\\blacksquare$"
+}

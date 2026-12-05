@@ -1,0 +1,13 @@
+{
+  "id": "M00-E01",
+  "kind": "numeric",
+  "title": "Múltiplos de 3 o de 5",
+  "source": "Clásico",
+  "statement": "¿Cuántos enteros entre $1$ y $100$ (inclusive) son divisibles entre $3$ o entre $5$?",
+  "hints": [
+    "Cuenta por separado los múltiplos de 3 y los de 5. ¿Contaste alguno dos veces?",
+    "Los que se cuentan dos veces son los múltiplos de 15."
+  ],
+  "solution": "Hay $\\lfloor 100/3 \\rfloor = 33$ múltiplos de 3 y $\\lfloor 100/5 \\rfloor = 20$ múltiplos de 5. Los múltiplos de 15 ($\\lfloor 100/15 \\rfloor = 6$) se contaron dos veces, así que el total es $33 + 20 - 6 = 47$. Esta idea se llama **inclusión-exclusión**.",
+  "answerHash": "3ad79df85a18e2345609435c336ba3b6b2962fe4ab53d3a92ed8663dbed7ec78"
+}

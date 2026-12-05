@@ -1,0 +1,17 @@
+{
+  "id": "M05",
+  "position": 5,
+  "island": "Álgebra",
+  "title": "Desigualdades II (reto)",
+  "summary": "Jensen, Hölder, SOS y tangent line trick.",
+  "prerequisites": [
+    "M04"
+  ],
+  "sources": [
+    "ec-ineq",
+    "ec-sos",
+    "ec-lm"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

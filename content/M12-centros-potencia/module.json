@@ -1,0 +1,19 @@
+{
+  "id": "M12",
+  "position": 12,
+  "island": "Geometría",
+  "title": "Centros y potencia",
+  "summary": "Incentro y excentro, ortocentro, potencia de un punto y eje radical.",
+  "prerequisites": [
+    "M11"
+  ],
+  "sources": [
+    "yz-3lemmas",
+    "ec-fact5",
+    "yz-pop",
+    "yz-geolemmas",
+    "ec-geoslang"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

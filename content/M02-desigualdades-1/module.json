@@ -1,0 +1,18 @@
+{
+  "id": "M02",
+  "position": 2,
+  "island": "Álgebra",
+  "title": "Desigualdades I",
+  "summary": "AM-GM, Cauchy-Schwarz, reordenamiento y homogeneizar.",
+  "prerequisites": [
+    "M01"
+  ],
+  "sources": [
+    "ec-ineq",
+    "yz-ineq",
+    "ec-excerpts",
+    "oma-teoria-alg"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

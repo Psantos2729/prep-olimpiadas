@@ -1,0 +1,32 @@
+import { lazy, type ComponentType } from 'react';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { Layout } from './Layout';
+import { HomePage } from '@/features/home/HomePage';
+
+/** Cada página baja en su propio archivo al abrirla. */
+const page = <K extends string>(load: () => Promise<Record<K, ComponentType>>, name: K) =>
+  lazy(() => load().then((m) => ({ default: m[name] })));
+
+const ModulePage = page(() => import('@/features/module/ModulePage'), 'ModulePage');
+const LessonPage = page(() => import('@/features/lesson/LessonPage'), 'LessonPage');
+const ProblemPage = page(() => import('@/features/problem/ProblemPage'), 'ProblemPage');
+const ExamPage = page(() => import('@/features/exam/ExamPage'), 'ExamPage');
+const BackupPage = page(() => import('@/features/backup/BackupPage'), 'BackupPage');
+
+export function App() {
+  return (
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route index element={<HomePage />} />
+          <Route path="modulo/:moduleId" element={<ModulePage />} />
+          <Route path="leccion/:lessonId" element={<LessonPage />} />
+          <Route path="problema/:problemId" element={<ProblemPage />} />
+          <Route path="examen/:moduleId" element={<ExamPage />} />
+          <Route path="respaldo" element={<BackupPage />} />
+          <Route path="*" element={<p className="center muted">404 · esa ruta no existe</p>} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  );
+}

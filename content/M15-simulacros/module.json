@@ -1,0 +1,25 @@
+{
+  "id": "M15",
+  "position": 15,
+  "island": "Simulacros",
+  "title": "Simulacros con tiempo",
+  "summary": "Exámenes completos: OMA, Rioplatense, Centroamericana, Cono Sur, Ibero, USAMO e IMO.",
+  "prerequisites": [
+    "M04",
+    "M07",
+    "M10",
+    "M12"
+  ],
+  "sources": [
+    "oma-nacional",
+    "oma-rioplatense",
+    "oma-omcc",
+    "oma-conosur",
+    "oma-ibero",
+    "ec-problems",
+    "ext-imo",
+    "ext-aops"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

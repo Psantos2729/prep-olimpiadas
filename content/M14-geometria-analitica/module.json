@@ -1,0 +1,16 @@
+{
+  "id": "M14",
+  "position": 14,
+  "island": "Geometría",
+  "title": "Geometría analítica",
+  "summary": "Complejos y baricéntricas como plan B.",
+  "prerequisites": [
+    "M12"
+  ],
+  "sources": [
+    "ec-cmplx",
+    "ec-bary"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

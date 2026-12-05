@@ -1,0 +1,18 @@
+{
+  "id": "M04",
+  "position": 4,
+  "island": "Álgebra",
+  "title": "Ecuaciones funcionales",
+  "summary": "Sustituciones, inyectividad, sobreyectividad y Cauchy.",
+  "prerequisites": [
+    "M03"
+  ],
+  "sources": [
+    "ec-fe-intro",
+    "ec-excerpts",
+    "ec-monsters",
+    "oma-teoria-alg"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

@@ -1,0 +1,31 @@
+import { Link } from 'react-router-dom';
+import { getProblem } from '@/content/load';
+import type { ModuleDef } from '@/content/types';
+import { Markdown } from '@/ui/primitives/Markdown';
+import { Panel } from '@/ui/primitives/Panel';
+
+/** Nota final y, por problema, tus puntos con la solución modelo para repasar. */
+export function ExamResult({ mod, percent, scores }: { mod: ModuleDef; percent: number; scores: Record<string, number> }) {
+  const passed = percent >= mod.passScore;
+  return (
+    <>
+      <h1 className="display">{passed ? `¡Dominaste ${mod.id}!` : 'Todavía no'}</h1>
+      <p className={`verdict verdict--${passed ? 'ok' : 'bad'}`}>
+        {percent} % (necesitas {mod.passScore} %). {passed ? 'Se abren los módulos que dependen de este.' : 'Repasa las soluciones; podrás reintentarlo en 1 hora.'}
+      </p>
+      {Object.entries(scores).map(([id, s]) => {
+        const p = getProblem(id);
+        return p ? (
+          <Panel key={id}>
+            <div className="row between"><strong>{p.title}</strong><span className="tag">{s}/7</span></div>
+            <details>
+              <summary className="small">Ver solución modelo</summary>
+              <Markdown text={p.solution} />
+            </details>
+          </Panel>
+        ) : null;
+      })}
+      <Link to="/" className="btn btn--primary">Volver a la ruta</Link>
+    </>
+  );
+}

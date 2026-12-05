@@ -1,0 +1,18 @@
+{
+  "id": "M13",
+  "position": 13,
+  "island": "Geometría",
+  "title": "Transformaciones y proyectiva (reto)",
+  "summary": "Homotecia, semejanza espiral, inversión, polo y polar.",
+  "prerequisites": [
+    "M12"
+  ],
+  "sources": [
+    "yz-circles",
+    "yz-sim",
+    "ext-remorov",
+    "ec-mixt"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

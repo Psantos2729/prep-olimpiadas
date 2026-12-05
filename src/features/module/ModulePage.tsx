@@ -27,6 +27,11 @@ export function ModulePage() {
       <Link to="/" className="crumbs">← El Ascenso · {zone.name}</Link>
       <h1 className="display">{mod.id} · {mod.title}</h1>
       <p className="muted">{mod.summary}</p>
+      {exams[mod.id]?.reopened && (
+        <Panel tone="warn">
+          <p>Fallaste un repaso de este módulo: vuelve a presentar el examen para dominarlo otra vez. Los módulos siguientes siguen abiertos.</p>
+        </Panel>
+      )}
       {status === 'locked' && (
         <Panel tone="warn">
           <p>

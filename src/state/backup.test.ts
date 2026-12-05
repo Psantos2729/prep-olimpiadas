@@ -8,9 +8,15 @@ describe('parseBackup', () => {
     expect(parseBackup(JSON.stringify(data))).toEqual(data);
   });
 
+  it('migra un respaldo de la versión 1', () => {
+    const v1 = { version: 1, lessonsRead: ['M00-L01'], problems: {}, exams: {} };
+    expect(parseBackup(JSON.stringify(v1))).toEqual({ ...EMPTY, lessonsRead: ['M00-L01'] });
+  });
+
   it.each([
     ['no JSON', 'hola'],
-    ['otra versión', '{"version":2}'],
+    ['otra versión', '{"version":3}'],
+    ['historial dañado', '{"version":2,"lessonsRead":[],"problems":{},"exams":{},"history":[{}]}'],
     ['lecciones dañadas', '{"version":1,"lessonsRead":[1],"problems":{},"exams":{}}'],
     ['problemas dañados', '{"version":1,"lessonsRead":[],"problems":{"a":{}},"exams":{}}'],
     ['exámenes dañados', '{"version":1,"lessonsRead":[],"problems":{},"exams":{"M00":{}}}'],

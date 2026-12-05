@@ -5,13 +5,15 @@ import { isExamOnly } from '@/content/types';
 import { bgUrl, ZONES } from '@/content/zones';
 import { moduleStatus } from '@/state/mastery';
 import { useProgress } from '@/state/progress';
+import { reviewState } from '@/state/reviews';
 import { ProgressBar } from '@/ui/primitives/ProgressBar';
 
 const LABEL = { locked: '🔒', open: 'abierto', mastered: '✓' } as const;
 
 /** Portada: El Ascenso. Las 6 zonas apiladas de abajo (Valle) hacia arriba (Valhalla). */
 export function HomePage() {
-  const { exams, lessonsRead, problems } = useProgress();
+  const { exams, lessonsRead, problems, history } = useProgress();
+  const due = MODULES.filter((m) => reviewState(m.id, exams[m.id], history)?.due || exams[m.id]?.reopened).length;
   const current = MODULES.find((m) => moduleStatus(m, exams) !== 'mastered');
   const hereZone = current?.zone ?? ZONES.length + 1;
 
@@ -22,6 +24,11 @@ export function HomePage() {
         Sube zona por zona. Cada módulo se abre al dominar el anterior (examen al 85 %), y el último módulo de cada zona
         termina con la pelea contra su enemigo.
       </p>
+      {due > 0 && (
+        <Link to="/repasos" className="panel try">
+          <strong className="warn">Tienes {due} {due === 1 ? 'repaso pendiente' : 'repasos pendientes'} →</strong>
+        </Link>
+      )}
       {[...ZONES].reverse().map((z) => {
         const state = z.n < hereZone ? 'won' : z.n === hereZone ? 'here' : 'locked';
         return (

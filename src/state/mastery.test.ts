@@ -10,6 +10,10 @@ describe('moduleStatus', () => {
     expect(moduleStatus(mod('M02', ['M00', 'M01']), { M00: { best: 90, passedAt: 'x' } })).toBe('locked');
     expect(moduleStatus(mod('M02', ['M00']), { M00: { best: 90, passedAt: 'x' } })).toBe('open');
     expect(moduleStatus(mod('M00'), { M00: { best: 90, passedAt: 'x' } })).toBe('mastered');
+    // Un repaso fallido reabre el módulo, pero el siguiente sigue abierto.
+    const reopened = { M00: { best: 90, passedAt: 'x', reopened: true } };
+    expect(moduleStatus(mod('M00'), reopened)).toBe('open');
+    expect(moduleStatus(mod('M01', ['M00']), reopened)).toBe('open');
   });
 });
 

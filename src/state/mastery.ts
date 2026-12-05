@@ -6,7 +6,7 @@ export const RETRY_WAIT_MS = 60 * 60 * 1000; // si repruebas, esperas 1 hora (co
 export type ModuleStatus = 'locked' | 'open' | 'mastered';
 
 export function moduleStatus(m: ModuleDef, exams: Record<string, ExamRecord>): ModuleStatus {
-  if (exams[m.id]?.passedAt) return 'mastered';
+  if (exams[m.id]?.passedAt) return exams[m.id].reopened ? 'open' : 'mastered'; // reabierto por un repaso fallido
   return m.prerequisites.every((p) => exams[p]?.passedAt) ? 'open' : 'locked';
 }
 

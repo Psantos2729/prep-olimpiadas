@@ -1,12 +1,17 @@
 import { Suspense, useEffect } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import { daysSinceBackup } from '@/state/backup';
+import { MODULES } from '@/content/load';
 import { useProgress } from '@/state/progress';
+import { reviewState } from '@/state/reviews';
 
 export function Layout() {
   const { pathname } = useLocation();
   const lastBackupAt = useProgress((s) => s.lastBackupAt);
   const hasWork = useProgress((s) => Object.keys(s.problems).length > 0);
+  const exams = useProgress((s) => s.exams);
+  const history = useProgress((s) => s.history);
+  const due = MODULES.filter((m) => reviewState(m.id, exams[m.id], history)?.due || exams[m.id]?.reopened).length;
   const days = daysSinceBackup(lastBackupAt);
   const remind = hasWork && (days === null || days >= 7);
 
@@ -22,6 +27,9 @@ export function Layout() {
         </NavLink>
         <nav className="topbar__nav" aria-label="Principal">
           <NavLink to="/" end>ascenso</NavLink>
+          <NavLink to="/repasos">repasos{due > 0 && <span className="badge">{due}</span>}</NavLink>
+          <NavLink to="/practica">práctica</NavLink>
+          <NavLink to="/historial">historial</NavLink>
           <NavLink to="/respaldo">respaldo</NavLink>
         </nav>
         {remind && (

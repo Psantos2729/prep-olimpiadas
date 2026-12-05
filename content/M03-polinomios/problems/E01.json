@@ -1,0 +1,20 @@
+{
+  "id": "M03-E01",
+  "kind": "numeric",
+  "title": "Permutar las raíces",
+  "source": "Centroamericana 2016 P3",
+  "statement": "El polinomio $Q(x) = x^3 - 21x + 35$ tiene tres raíces reales distintas. Existen reales $a$ y $b$ tales que $P(x) = x^2 + ax + b$ **permuta cíclicamente** las raíces de $Q$: si $r, s, t$ son las raíces (en cierto orden), entonces $P(r) = s$, $P(s) = t$ y $P(t) = r$. Calcula $a - b$.",
+  "hints": [
+    "Suma las tres igualdades $r^2 + ar + b = s$, etc. ¿Qué sabes de $r + s + t$ y de $r^2 + s^2 + t^2$ por Vieta?",
+    "Con eso sale $b$. Para $a$, multiplica cada igualdad por su raíz: $r^3 + ar^2 + br = rs$, y suma.",
+    "Usa que cada raíz cumple $r^3 = 21r - 35$."
+  ],
+  "solution": "**Respuesta: $16$** ($a = 2$, $b = -14$).\n\nPor Vieta, $r + s + t = 0$, $rs + st + tr = -21$, $rst = -35$, y $r^2 + s^2 + t^2 = 0 - 2(-21) = 42$.\n\nSumando $r^2 + ar + b = s$, $s^2 + as + b = t$, $t^2 + at + b = r$: $\\;42 + a \\cdot 0 + 3b = 0$, así que $b = -14$.\n\nMultiplicando cada igualdad por su raíz ($r^3 + ar^2 + br = rs$, etc.) y sumando: $\\sum r^3 + 42a + b \\cdot 0 = rs + st + tr = -21$. Como $r^3 = 21r - 35$, $\\sum r^3 = 21 \\cdot 0 - 105 = -105$. Entonces $-105 + 42a = -21$ y $a = 2$.\n\n(Se puede comprobar numéricamente que $x^2 + 2x - 14$ sí manda cada raíz a la siguiente.) Así $a - b = 16$.",
+  "links": [
+    {
+      "label": "Discusión en OMA Foros",
+      "url": "https://omaforos.com.ar/viewtopic.php?t=3849"
+    }
+  ],
+  "answerHash": "a6b25765b6bd9ed8991ae5475072dc792726e27280c216bdc44416ad1a2386a8"
+}

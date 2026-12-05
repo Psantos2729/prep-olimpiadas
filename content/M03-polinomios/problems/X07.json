@@ -1,0 +1,23 @@
+{
+  "id": "M03-X07",
+  "kind": "proof",
+  "title": "Nunca cero en 4",
+  "source": "Clásico",
+  "statement": "$P$ tiene coeficientes enteros y $P(1) = P(2) = P(3) = 1$. Prueba que $P(4) \\ne 0$.",
+  "hints": [],
+  "rubric": [
+    {
+      "criterion": "Escribe $P(x) - 1 = (x-1)(x-2)(x-3)Q(x)$ con $Q$ de coeficientes enteros.",
+      "points": 3
+    },
+    {
+      "criterion": "Evalúa en $4$: $P(4) - 1 = 6Q(4)$.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye que $P(4) \\equiv 1 \\pmod 6$, así que no es $0$.",
+      "points": 2
+    }
+  ],
+  "solution": "$P(x) - 1$ se anula en $1, 2, 3$, así que $P(x) - 1 = (x-1)(x-2)(x-3)Q(x)$ con $Q$ de coeficientes enteros. Entonces $P(4) = 1 + 6Q(4)$ deja residuo $1$ entre $6$ y no puede ser $0$. $\\blacksquare$"
+}

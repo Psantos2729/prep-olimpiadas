@@ -1,0 +1,13 @@
+{
+  "id": "M03-E06",
+  "kind": "numeric",
+  "title": "Resto con raíces de la unidad",
+  "source": "Clásico",
+  "statement": "Sea $R(x)$ el resto de dividir $x^{100} + x^{50} + x^{10}$ entre $x^2 + x + 1$. Calcula $R(10)$.",
+  "hints": [
+    "Evalúa en una raíz $\\omega$ de $x^2 + x + 1$, que cumple $\\omega^3 = 1$ y $\\omega^2 = -1 - \\omega$.",
+    "Reduce los exponentes módulo $3$."
+  ],
+  "solution": "**$9$.** Con $\\omega^3 = 1$: $\\omega^{100} = \\omega$, $\\omega^{50} = \\omega^2$, $\\omega^{10} = \\omega$. La suma vale $2\\omega + \\omega^2 = 2\\omega - 1 - \\omega = \\omega - 1$, y lo mismo con la otra raíz. El resto $ax + b$ coincide con $x - 1$ en las dos raíces, así que $R(x) = x - 1$ y $R(10) = 9$.",
+  "answerHash": "6881258e2ba6ffebf0b3c63084f1548fe21b3a5a5ec87d030d118c82141b8f02"
+}

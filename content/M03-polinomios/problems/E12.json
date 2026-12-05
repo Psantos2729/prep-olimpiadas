@@ -1,0 +1,32 @@
+{
+  "id": "M03-E12",
+  "kind": "proof",
+  "title": "Potencias de 2 que se acaban",
+  "source": "Clásico",
+  "challenge": true,
+  "statement": "$P$ tiene grado $n$ y cumple $P(k) = 2^k$ para $k = 0, 1, \\dots, n$. Prueba que $P(n+1) = 2^{n+1} - 1$.",
+  "hints": [
+    "Piensa en $\\binom{x}{j} = \\frac{x(x-1)\\cdots(x-j+1)}{j!}$ como polinomio en $x$ de grado $j$.",
+    "$\\sum_{j=0}^{k} \\binom{k}{j} = 2^k$.",
+    "Prueba que $P(x) = \\sum_{j=0}^{n} \\binom{x}{j}$ por unicidad de la interpolación."
+  ],
+  "rubric": [
+    {
+      "criterion": "Propone $Q(x) = \\sum_{j=0}^n \\binom{x}{j}$ (u otra construcción equivalente) y explica que es un polinomio de grado $n$.",
+      "points": 2
+    },
+    {
+      "criterion": "Verifica que $Q(k) = 2^k$ para $k = 0, \\dots, n$, notando que $\\binom kj = 0$ si $j > k$.",
+      "points": 2
+    },
+    {
+      "criterion": "Usa la unicidad (dos polinomios de grado $\\le n$ iguales en $n+1$ puntos) para concluir $P = Q$.",
+      "points": 2
+    },
+    {
+      "criterion": "Calcula $P(n+1) = \\sum_{j=0}^n \\binom{n+1}{j} = 2^{n+1} - 1$.",
+      "points": 1
+    }
+  ],
+  "solution": "Sea $Q(x) = \\sum_{j=0}^{n} \\binom{x}{j}$, donde $\\binom{x}{j} = \\frac{x(x-1)\\cdots(x-j+1)}{j!}$ es un polinomio de grado $j$. Para $0 \\le k \\le n$, $\\binom kj = 0$ si $j > k$, así que $Q(k) = \\sum_{j=0}^{k} \\binom kj = 2^k = P(k)$. $P$ y $Q$ tienen grado $\\le n$ y coinciden en $n + 1$ puntos: son iguales. Por lo tanto\n$$P(n+1) = \\sum_{j=0}^{n} \\binom{n+1}{j} = 2^{n+1} - \\binom{n+1}{n+1} = 2^{n+1} - 1. \\;\\blacksquare$$"
+}

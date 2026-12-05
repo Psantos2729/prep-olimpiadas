@@ -1,0 +1,10 @@
+{
+  "id": "M03-X02",
+  "kind": "numeric",
+  "title": "Inversos de las raíces",
+  "source": "Clásico",
+  "statement": "Sean $r, s, t$ las raíces de $x^3 - 6x^2 + 5x - 1$. Calcula $\\frac1r + \\frac1s + \\frac1t$.",
+  "hints": [],
+  "solution": "**$5$.** $\\frac{rs + st + tr}{rst} = \\frac{5}{1} = 5$.",
+  "answerHash": "5d44f1da202e54a7ceb68ddc1501761dd96d093b3b6c951ee08a48ab89845109"
+}

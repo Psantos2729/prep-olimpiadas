@@ -1,0 +1,10 @@
+{
+  "id": "M03-X04",
+  "kind": "numeric",
+  "title": "Mónico de grado 3",
+  "source": "Clásico",
+  "statement": "$P$ es mónico de grado $3$ con $P(1) = 2$, $P(2) = 4$ y $P(3) = 6$. Calcula $P(4)$.",
+  "hints": [],
+  "solution": "**$14$.** $P(x) - 2x = (x-1)(x-2)(x-3)$, así que $P(4) = 8 + 6 = 14$.",
+  "answerHash": "899de6d63e1a686fb78a0b766aebe33d43e1662b578c358fd47762a9777f5b45"
+}

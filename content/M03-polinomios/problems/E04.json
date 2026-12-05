@@ -1,0 +1,13 @@
+{
+  "id": "M03-E04",
+  "kind": "numeric",
+  "title": "Suma de cubos de las raíces",
+  "source": "Clásico",
+  "statement": "Sean $r, s, t$ las raíces de $x^3 - 3x^2 + 1$. Calcula $r^3 + s^3 + t^3$.",
+  "hints": [
+    "Cada raíz cumple $r^3 = 3r^2 - 1$.",
+    "Necesitas $\\sum r^2 = e_1^2 - 2e_2$."
+  ],
+  "solution": "**$24$.** Por Vieta, $e_1 = 3$, $e_2 = 0$, $e_3 = -1$, y $\\sum r^2 = 9 - 0 = 9$. Como $r^3 = 3r^2 - 1$, $\\sum r^3 = 3 \\cdot 9 - 3 = 24$.",
+  "answerHash": "b570d81b6058390e4877089ce814d4045d34947d9babeac0d8121b80d46657cc"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "M03-E02",
+  "kind": "proof",
+  "title": "Muchas parábolas",
+  "source": "Centroamericana 2018 P5",
+  "statement": "Sea $n$ un entero con $1 < n < 2018$. Para cada $i = 1, 2, \\dots, n$ se define $S_i(x) = x^2 - 2018x + l_i$, donde $l_1, l_2, \\dots, l_n$ son enteros positivos **distintos**. Si el polinomio $S_1(x) + S_2(x) + \\cdots + S_n(x)$ tiene al menos una raíz entera, demuestra que al menos uno de los $l_i$ es mayor o igual que $2018$.",
+  "hints": [
+    "La suma es $n x^2 - 2018 n x + L$ con $L = l_1 + \\cdots + l_n$. Si $r$ es raíz entera, ¿cuánto vale $L$?",
+    "$L = n\\,r(2018 - r)$, y $L > 0$ obliga a $1 \\le r \\le 2017$.",
+    "¿Cuánto vale como mínimo $r(2018 - r)$ en ese rango? Compáralo con la suma máxima de $n$ enteros distintos menores que $2018$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Escribe la suma como $nx^2 - 2018nx + L$ y despeja $L = n\\,r(2018-r)$ para una raíz entera $r$.",
+      "points": 2
+    },
+    {
+      "criterion": "Deduce $1 \\le r \\le 2017$ y $r(2018 - r) \\ge 2017$, así que $L \\ge 2017n$.",
+      "points": 2
+    },
+    {
+      "criterion": "Si todos los $l_i \\le 2017$, acota $L \\le 2017 + 2016 + \\cdots + (2018 - n) < 2017n$ usando que son distintos y $n > 1$.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye la contradicción.",
+      "points": 1
+    }
+  ],
+  "solution": "Sea $L = l_1 + \\cdots + l_n$. La suma de los polinomios es $nx^2 - 2018nx + L$. Si $r$ es una raíz entera, $L = n\\,r(2018 - r)$. Como $L > 0$, $0 < r < 2018$, y para $1 \\le r \\le 2017$ vale $r(2018 - r) \\ge 2017$ (el producto de dos enteros positivos que suman $2018$ es mínimo cuando uno es $1$). Así $L \\ge 2017n$.\n\nSupón que todos los $l_i$ son menores que $2018$. Como son enteros positivos distintos y a lo más $2017$, su suma es a lo más $2017 + 2016 + \\cdots + (2018 - n) = 2017n - \\frac{n(n-1)}{2} < 2017n$, porque $n > 1$. Contradicción. Por eso algún $l_i \\ge 2018$. $\\blacksquare$",
+  "links": [
+    {
+      "label": "Discusión en OMA Foros",
+      "url": "https://omaforos.com.ar/viewtopic.php?t=4960"
+    }
+  ]
+}

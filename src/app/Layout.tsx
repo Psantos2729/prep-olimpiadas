@@ -23,6 +23,7 @@ export function Layout() {
     <div className="shell">
       <header className="topbar">
         <NavLink to="/" className="brand" aria-label="Prep Olimpiadas, ir al inicio">
+          <img className="brand__logo" src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" width={28} height={28} />
           El <span className="accent">Ascenso</span>
         </NavLink>
         <nav className="topbar__nav" aria-label="Principal">

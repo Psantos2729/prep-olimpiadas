@@ -64,7 +64,8 @@ a.btn:hover { text-decoration: none; }
 
 .shell { min-height: 100vh; display: flex; flex-direction: column; }
 .topbar { display: flex; align-items: center; gap: 24px; padding: 10px 24px; background: rgba(8, 7, 11, 0.92); border-bottom: 3px solid #000; position: sticky; top: 0; z-index: 10; }
-.brand { font: 700 20px var(--pixel); color: var(--text); letter-spacing: 2px; }
+.brand { font: 700 20px var(--pixel); color: var(--text); letter-spacing: 2px; display: inline-flex; align-items: center; gap: 10px; }
+.brand__logo { image-rendering: pixelated; }
 .topbar__nav { display: flex; gap: 18px; font: 16px var(--pixel); }
 .topbar__nav a { color: var(--muted); }
 .topbar__nav a.active { color: var(--text); }

@@ -1,0 +1,10 @@
+{
+  "id": "M02-X03",
+  "kind": "numeric",
+  "title": "Suma de productos",
+  "source": "Clásico",
+  "statement": "Sean $x, y, z$ reales positivos con $x + y + z = 6$. Halla el máximo de $xy + yz + zx$.",
+  "hints": [],
+  "solution": "**$12$.** $(x+y+z)^2 \\ge 3(xy+yz+zx)$ da $xy + yz + zx \\le 12$, con igualdad en $x = y = z = 2$.",
+  "answerHash": "aedaa1279f5312ef301e17847d36c19a3721cb556a27a5b35c713608cdef2473"
+}

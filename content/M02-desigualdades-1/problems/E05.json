@@ -1,0 +1,13 @@
+{
+  "id": "M02-E05",
+  "kind": "numeric",
+  "title": "Un mínimo con cuadrado",
+  "source": "Clásico",
+  "statement": "Halla el mínimo de $x^2 + \\dfrac{16}{x}$ para $x > 0$.",
+  "hints": [
+    "Parte $\\frac{16}{x}$ en dos sumandos iguales para que el producto sea constante.",
+    "$x^2 + \\frac8x + \\frac8x \\ge 3\\sqrt[3]{64}$."
+  ],
+  "solution": "**Respuesta: $12$.** $x^2 + \\frac8x + \\frac8x \\ge 3\\sqrt[3]{x^2 \\cdot \\frac{64}{x^2}} = 12$, con igualdad si $x^2 = \\frac8x$, es decir $x = 2$, donde vale $4 + 8 = 12$.",
+  "answerHash": "213dde0c3232b9e70809a110fd1c8b811da677f0f362306a6e844e0bfeea2b06"
+}

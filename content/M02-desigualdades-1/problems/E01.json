@@ -1,0 +1,20 @@
+{
+  "id": "M02-E01",
+  "kind": "numeric",
+  "title": "Dos sucesiones que suman 1",
+  "source": "OMA 2019 Nacional N3 P2",
+  "statement": "Sea $n \\ge 1$. Se tienen $n$ reales positivos $a_1, \\dots, a_n$ con suma $1$ y otros $n$ reales positivos $b_1, \\dots, b_n$ con suma $1$. Halla el menor valor posible de\n$$\\frac{a_1^2}{a_1+b_1} + \\frac{a_2^2}{a_2+b_2} + \\cdots + \\frac{a_n^2}{a_n+b_n}.$$",
+  "hints": [
+    "Los numeradores son cuadrados y los denominadores positivos: ¿qué forma de Cauchy-Schwarz conoces?",
+    "Por la forma de fracciones, la suma es al menos $\\frac{(a_1 + \\cdots + a_n)^2}{(a_1 + b_1) + \\cdots + (a_n + b_n)}$.",
+    "¿Se alcanza? Prueba con $a_i = b_i$."
+  ],
+  "solution": "**Respuesta: $\\frac12$.** Por la forma de fracciones de Cauchy-Schwarz,\n$$\\sum \\frac{a_i^2}{a_i + b_i} \\ge \\frac{(\\sum a_i)^2}{\\sum a_i + \\sum b_i} = \\frac{1}{2}.$$\nCon $a_i = b_i$ (por ejemplo, todos iguales a $\\frac1n$) cada término vale $\\frac{a_i}{2}$ y la suma es $\\frac12$. El mínimo es $\\frac12$.",
+  "links": [
+    {
+      "label": "Discusión en OMA Foros",
+      "url": "https://omaforos.com.ar/viewtopic.php?t=6229"
+    }
+  ],
+  "answerHash": "4767ec5963080bc7b7e2f0beb6453396999382a56d2b14be3f0db0800deea3a8"
+}

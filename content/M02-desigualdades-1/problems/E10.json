@@ -1,0 +1,13 @@
+{
+  "id": "M02-E10",
+  "kind": "numeric",
+  "title": "Dos factores",
+  "source": "Clásico",
+  "statement": "Sean $x, y > 0$ con $x + y = 1$. Halla el mínimo de $\\left(1 + \\dfrac1x\\right)\\left(1 + \\dfrac1y\\right)$.",
+  "hints": [
+    "Desarrolla: $1 + \\frac1x + \\frac1y + \\frac{1}{xy}$, y usa $\\frac1x + \\frac1y = \\frac{x+y}{xy}$.",
+    "Todo queda en función de $xy$. ¿Cuánto puede valer $xy$ como máximo?"
+  ],
+  "solution": "**Respuesta: $9$.** Desarrollando y usando $x + y = 1$: $\\;1 + \\frac{x+y}{xy} + \\frac{1}{xy} = 1 + \\frac{2}{xy}$. Por AM-GM, $xy \\le \\left(\\frac{x+y}{2}\\right)^2 = \\frac14$, así que la expresión es al menos $1 + 8 = 9$, con igualdad en $x = y = \\frac12$.",
+  "answerHash": "c39e42795037a074b8e45b3f08af9f8bc2a8bba4d52cb05be40559e1ee556061"
+}

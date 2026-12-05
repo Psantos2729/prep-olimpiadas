@@ -1,0 +1,31 @@
+{
+  "id": "M02-E09",
+  "kind": "proof",
+  "title": "Potencias de sí mismos",
+  "source": "Clásico",
+  "statement": "Prueba que para $a, b, c > 0$,\n$$a^a\\, b^b\\, c^c \\ge (abc)^{\\frac{a+b+c}{3}}.$$",
+  "hints": [
+    "Toma logaritmos: queda una desigualdad entre sumas de productos.",
+    "$a \\ln a + b \\ln b + c \\ln c \\ge \\frac{(a+b+c)(\\ln a + \\ln b + \\ln c)}{3}$. ¿Las listas $(a,b,c)$ y $(\\ln a, \\ln b, \\ln c)$ están ordenadas igual?",
+    "Desigualdad de Chebyshev (ejemplo 4 de la lección 3)."
+  ],
+  "rubric": [
+    {
+      "criterion": "Toma logaritmos y obtiene la desigualdad equivalente $3\\sum a\\ln a \\ge (\\sum a)(\\sum \\ln a)$.",
+      "points": 2
+    },
+    {
+      "criterion": "Observa que $(a, b, c)$ y $(\\ln a, \\ln b, \\ln c)$ están ordenadas en el mismo sentido.",
+      "points": 2
+    },
+    {
+      "criterion": "Aplica Chebyshev o suma tres reordenamientos correctamente.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye (el logaritmo es creciente).",
+      "points": 1
+    }
+  ],
+  "solution": "Como $\\ln$ es creciente, basta probar\n$$3(a\\ln a + b \\ln b + c \\ln c) \\ge (a + b + c)(\\ln a + \\ln b + \\ln c).$$\nLas listas $(a, b, c)$ y $(\\ln a, \\ln b, \\ln c)$ están ordenadas en el mismo sentido (el mayor número tiene el mayor logaritmo). Por reordenamiento, $a\\ln a + b\\ln b + c\\ln c$ es mayor o igual que $a\\ln b + b \\ln c + c \\ln a$ y que $a \\ln c + b \\ln a + c \\ln b$. Sumando las tres sumas se obtiene exactamente $(a+b+c)(\\ln a + \\ln b + \\ln c)$, y queda probada la desigualdad. $\\blacksquare$"
+}

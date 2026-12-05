@@ -1,0 +1,26 @@
+{
+  "id": "M02-E08",
+  "kind": "proof",
+  "title": "Cuadrados contra la suma",
+  "source": "Clásico",
+  "statement": "Sean $a, b, c > 0$ con $abc = 1$. Prueba que $a^2 + b^2 + c^2 \\ge a + b + c$.",
+  "hints": [
+    "La desigualdad no es homogénea. ¿Qué sabes de $a + b + c$ si $abc = 1$?",
+    "$a^2 + b^2 + c^2 \\ge \\frac{(a+b+c)^2}{3} = (a+b+c) \\cdot \\frac{a+b+c}{3}$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Prueba $a^2 + b^2 + c^2 \\ge \\frac{(a+b+c)^2}{3}$.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba $a + b + c \\ge 3$ con AM-GM usando $abc = 1$.",
+      "points": 3
+    },
+    {
+      "criterion": "Combina ambas correctamente y concluye.",
+      "points": 2
+    }
+  ],
+  "solution": "Por Cauchy-Schwarz (o media cuadrática), $a^2 + b^2 + c^2 \\ge \\frac{(a+b+c)^2}{3} = (a+b+c) \\cdot \\frac{a+b+c}{3}$. Por AM-GM, $a + b + c \\ge 3\\sqrt[3]{abc} = 3$, así que $\\frac{a+b+c}{3} \\ge 1$ y, como $a + b + c > 0$, $a^2 + b^2 + c^2 \\ge a + b + c$. $\\blacksquare$"
+}

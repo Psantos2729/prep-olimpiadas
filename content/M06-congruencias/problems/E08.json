@@ -1,0 +1,31 @@
+{
+  "id": "M06-E08",
+  "kind": "proof",
+  "title": "Coprimos con toda la sucesión",
+  "source": "IMO 2005 P4",
+  "challenge": true,
+  "statement": "Se define $a_n = 2^n + 3^n + 6^n - 1$ para $n \\ge 1$. Halla todos los enteros positivos que son primos relativos con **todos** los términos de la sucesión.",
+  "hints": [
+    "Basta ver que cada primo $p$ divide a algún $a_n$. Revisa $p = 2$ y $p = 3$ a mano.",
+    "Para $p \\ge 5$, prueba con $n = p - 2$ y multiplica $a_{p-2}$ por $6$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Reduce a probar que todo primo divide a algún término.",
+      "points": 1
+    },
+    {
+      "criterion": "Trata $p = 2$ y $p = 3$.",
+      "points": 1
+    },
+    {
+      "criterion": "Para $p \\ge 5$ toma $n = p - 2$ y calcula $6a_{p-2}$ módulo $p$ con Fermat.",
+      "points": 4
+    },
+    {
+      "criterion": "Concluye que la respuesta es $1$.",
+      "points": 1
+    }
+  ],
+  "solution": "**Respuesta: solo el $1$.** Basta probar que cada primo $p$ divide a algún $a_n$ (así ningún entero mayor que $1$ es primo con todos). $a_1 = 10$ es par y $a_2 = 48$ es múltiplo de $3$. Si $p \\ge 5$, por Fermat:\n$$6\\,a_{p-2} = 3 \\cdot 2^{p-1} + 2 \\cdot 3^{p-1} + 6^{p-1} - 6 \\equiv 3 + 2 + 1 - 6 = 0 \\pmod p.$$\nComo $\\gcd(6, p) = 1$, $p \\mid a_{p-2}$. $\\blacksquare$"
+}

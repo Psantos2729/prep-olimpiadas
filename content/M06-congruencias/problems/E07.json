@@ -1,0 +1,12 @@
+{
+  "id": "M06-E07",
+  "kind": "numeric",
+  "title": "Cuadrados módulo 24",
+  "source": "Clásico",
+  "statement": "¿Cuántos enteros $n$ con $1 \\le n \\le 1000$ cumplen $n^2 \\equiv 1 \\pmod{24}$?",
+  "hints": [
+    "$24 = 8 \\cdot 3$. ¿Cuándo es $n^2 \\equiv 1 \\pmod 8$? ¿Y módulo $3$?"
+  ],
+  "solution": "**$333$.** Módulo $8$, $n^2 \\equiv 1$ exactamente si $n$ es impar; módulo $3$, exactamente si $3 \\nmid n$. Así hay que contar los $n$ primos con $6$: $1000 - 500 - 333 + 166 = 333$.",
+  "answerHash": "541d24af6b36403ba1b30062f41b44cc0f2db5a7b6fd1b76b4e7082a5798cd02"
+}

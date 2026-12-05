@@ -1,0 +1,14 @@
+{
+  "id": "M06-E03",
+  "kind": "numeric",
+  "title": "Tres últimas cifras",
+  "source": "Clásico",
+  "statement": "Halla el resto de $2^{2025}$ al dividir entre $1000$.",
+  "hints": [
+    "$1000 = 8 \\cdot 125$. Módulo $8$ es fácil.",
+    "Módulo $125$: $\\varphi(125) = 100$, así que $2^{2025} \\equiv 2^{25}$.",
+    "Junta con el teorema chino."
+  ],
+  "solution": "**$432$.** Módulo $8$: $2^{2025} \\equiv 0$. Módulo $125$: por Euler, $2^{100} \\equiv 1$, así que $2^{2025} \\equiv 2^{25}$. $2^{10} = 1024 \\equiv 24$, $2^{20} \\equiv 576 \\equiv 76$, $2^{25} \\equiv 76 \\cdot 32 = 2432 \\equiv 57$. Buscamos $x \\equiv 0 \\pmod 8$, $x \\equiv 57 \\pmod{125}$: $x = 57 + 125t$ con $57 + 125t \\equiv 1 + 5t \\equiv 0 \\pmod 8$, así que $t \\equiv 3$ y $x = 432$.",
+  "answerHash": "c8a0e539a39bc10cbfb0e4a8a053d5f13182e1dadabd51be982453f32c69ffbb"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "M06-E05",
+  "kind": "proof",
+  "title": "Fracción irreducible",
+  "source": "IMO 1959 P1",
+  "statement": "Prueba que la fracción $\\dfrac{21n + 4}{14n + 3}$ es irreducible para todo entero positivo $n$.",
+  "hints": [
+    "Busca una combinación de $21n + 4$ y $14n + 3$ en la que desaparezca $n$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Plantea que un divisor común divide a cualquier combinación.",
+      "points": 2
+    },
+    {
+      "criterion": "Encuentra $3(14n + 3) - 2(21n + 4) = 1$.",
+      "points": 4
+    },
+    {
+      "criterion": "Concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Si $d$ divide a $21n + 4$ y a $14n + 3$, divide a $3(14n + 3) - 2(21n + 4) = 1$. Así el mcd es $1$ y la fracción es irreducible. $\\blacksquare$"
+}

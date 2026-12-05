@@ -1,0 +1,10 @@
+{
+  "id": "M06-X06",
+  "kind": "numeric",
+  "title": "Raíces de uno",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Cuántos $x \\in \\{0, 1, \\dots, 104\\}$ cumplen $x^2 \\equiv 1 \\pmod{105}$?",
+  "solution": "**$8$.** $105 = 3 \\cdot 5 \\cdot 7$. Módulo cada primo hay dos soluciones ($\\pm 1$), y por el teorema chino $2^3 = 8$.",
+  "answerHash": "9ca71f58cb690bf47fd9865c99d69638bdfad196de15aff0abcc76c6040a17dc"
+}

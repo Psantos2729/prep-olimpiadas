@@ -1,0 +1,32 @@
+{
+  "id": "M06-E12",
+  "kind": "proof",
+  "title": "n divide a 2ⁿ + 1",
+  "source": "Clásico",
+  "challenge": true,
+  "statement": "Prueba que existen infinitos enteros positivos $n$ tales que $n \\mid 2^n + 1$.",
+  "hints": [
+    "Prueba con potencias de $3$.",
+    "Si $a = 2^{3^k}$, entonces $2^{3^{k+1}} + 1 = a^3 + 1 = (a + 1)(a^2 - a + 1)$.",
+    "¿Qué pasa con $a^2 - a + 1$ módulo $3$ si $a \\equiv -1$?"
+  ],
+  "rubric": [
+    {
+      "criterion": "Propone $n = 3^k$.",
+      "points": 1
+    },
+    {
+      "criterion": "Plantea la inducción con $a^3 + 1 = (a + 1)(a^2 - a + 1)$.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba que $3 \\mid a^2 - a + 1$ usando $a \\equiv -1 \\pmod 3$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye la inducción.",
+      "points": 1
+    }
+  ],
+  "solution": "Probamos que $3^k \\mid 2^{3^k} + 1$ por inducción. Para $k = 1$: $9 = 2^3 + 1$. Si vale para $k$, sea $a = 2^{3^k}$; entonces $3^k \\mid a + 1$ y\n$$2^{3^{k+1}} + 1 = a^3 + 1 = (a + 1)(a^2 - a + 1).$$\nComo $a \\equiv -1 \\pmod 3$, $a^2 - a + 1 \\equiv 1 + 1 + 1 \\equiv 0 \\pmod 3$. Así $3^{k+1} \\mid 2^{3^{k+1}} + 1$, y todos los $n = 3^k$ sirven. $\\blacksquare$"
+}

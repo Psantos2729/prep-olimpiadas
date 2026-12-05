@@ -1,0 +1,13 @@
+{
+  "id": "M06-E09",
+  "kind": "numeric",
+  "title": "Dos potencias módulo 7",
+  "source": "Clásico",
+  "statement": "¿Cuántos enteros $n$ con $1 \\le n \\le 100$ cumplen que $2^n + 3^n$ es múltiplo de $7$?",
+  "hints": [
+    "Las potencias de $2$ y de $3$ módulo $7$ se repiten con periodo que divide a $6$.",
+    "Haz la tabla para $n = 1, \\dots, 6$."
+  ],
+  "solution": "**$17$.** Módulo $7$, $2^n$ tiene ciclo $2, 4, 1$ y $3^n$ tiene ciclo $3, 2, 6, 4, 5, 1$. Para $n = 1, \\dots, 6$, $2^n + 3^n \\equiv 5, 6, 0, 6, 2, 2$: solo $n \\equiv 3 \\pmod 6$. De $1$ a $100$: $3, 9, \\dots, 99$, que son $17$.",
+  "answerHash": "65d3236f76925d7ad5ee4ca8960fc8b7742ca5a0c5411c6de83ff3433b5b628d"
+}

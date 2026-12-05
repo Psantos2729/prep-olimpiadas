@@ -1,0 +1,13 @@
+{
+  "id": "M06-E01",
+  "kind": "numeric",
+  "title": "Cuadrados más uno vecinos",
+  "source": "Clásico",
+  "statement": "Para cada entero positivo $n$ sea $d_n = \\gcd(n^2 + 1, (n+1)^2 + 1)$. ¿Cuál es el mayor valor que toma $d_n$?",
+  "hints": [
+    "$d_n$ divide a la diferencia, $2n + 1$.",
+    "Si $d \\mid 2n + 1$ y $d \\mid n^2 + 1$, entonces $d \\mid 4n^2 + 4$ y $d \\mid (2n+1)(2n-1) = 4n^2 - 1$."
+  ],
+  "solution": "**$5$.** $d$ divide a $(n+1)^2 + 1 - (n^2 + 1) = 2n + 1$. Entonces divide a $4(n^2 + 1) - (2n + 1)(2n - 1) = 5$. Con $n = 2$: $\\gcd(5, 10) = 5$.",
+  "answerHash": "00844cf1162422526025b16e388f0654a6e5aaff575657e59365da8b46f9afe9"
+}

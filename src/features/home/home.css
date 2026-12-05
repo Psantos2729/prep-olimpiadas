@@ -1,0 +1,75 @@
+/* Portada: la zona a pantalla completa, con héroe, enemigo, tarjetas de módulos y la torre de zonas. */
+.stage { position: relative; isolation: isolate; overflow: hidden; min-height: calc(100svh - 100px); padding: 34px 24px 34px;
+  display: grid; grid-template-rows: auto 1fr auto; justify-items: center; gap: 16px; }
+/* Los fondos son casi todos verticales: la imagen nítida va a lo alto y una copia borrosa llena los lados */
+/* Los fondos son casi todos verticales: la imagen nítida va a lo alto, con bordes que se funden en una copia borrosa */
+.stage__img, .stage__blur { position: absolute; z-index: -2; image-rendering: pixelated; animation: zoneIn 0.5s steps(6); }
+.stage__img { top: 0; left: 50%; height: 100%; min-width: 100%; max-width: none; object-fit: cover; transform: translateX(-50%);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent); mask-image: linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent); }
+.stage__blur { inset: -40px; background: var(--bg) center / cover; filter: blur(14px) brightness(0.7); }
+@media (min-width: 701px) { .stage__img { min-width: 0; } }
+.stage::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 60%, transparent 40%, rgba(8, 7, 11, 0.75)),
+    linear-gradient(180deg, rgba(8, 7, 11, 0.6), transparent 30%, transparent 55%, rgba(8, 7, 11, 0.95)); }
+.stage--locked .stage__img, .stage--locked .stage__blur { filter: grayscale(0.5) brightness(0.55); }
+@keyframes zoneIn { from { opacity: 0; transform: scale(1.04); } }
+
+.stage__title { text-align: center; }
+.stage__zn { font: 16px var(--pixel); letter-spacing: 6px; color: var(--zone); text-shadow: 2px 2px 0 #000; }
+.stage__name { font: 700 clamp(34px, 5.5vw, 64px)/1.05 var(--pixel); margin: 8px 0 14px; letter-spacing: 2px; text-shadow: 5px 5px 0 #000; }
+.stage__boss { display: inline-flex; gap: 10px; align-items: center; font: 18px var(--pixel); color: var(--red);
+  background: rgba(0, 0, 0, 0.65); border: 3px solid #000; padding: 4px 14px; }
+.stage__boss--won { color: var(--muted); text-decoration: line-through; }
+.hp { width: 160px; height: 10px; border: 2px solid #000; background: #3a0d12; }
+.hp > span { display: block; height: 100%; background: var(--red); }
+
+.stage__hud { position: absolute; left: 22px; top: 22px; display: flex; flex-direction: column; gap: 8px; }
+.chip { font: 14px var(--pixel); background: rgba(0, 0, 0, 0.65); border: 2px solid #000; padding: 4px 10px; color: var(--text); }
+.chip b { color: var(--amber); }
+.chip--warn { border-color: var(--amber); color: var(--amber); }
+
+.stage__hero { grid-row: 2; align-self: end; justify-self: start; margin-left: 18%; filter: drop-shadow(4px 4px 0 #000); animation: bob 1.4s steps(2) infinite; }
+@keyframes bob { 50% { transform: translateY(-4px); } }
+
+.stage__cards { grid-row: 3; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; width: min(1000px, calc(100% - 180px)); }
+.stage__lock { width: 100%; text-align: center; font: 16px var(--pixel); color: var(--amber); text-shadow: 2px 2px 0 #000; }
+.mcard { flex: 1 1 210px; max-width: 480px; display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; color: var(--text);
+  background: rgba(10, 9, 14, 0.9); border: 3px solid #000; box-shadow: 5px 5px 0 #000, inset 0 0 0 2px #ffffff12; }
+.mcard:hover { text-decoration: none; border-color: var(--zone); }
+.mcard--open { border-color: var(--zone); box-shadow: 5px 5px 0 #000, 0 0 30px color-mix(in srgb, var(--zone) 35%, transparent); }
+.mcard--locked { opacity: 0.78; }
+.mcard--boss:not(.mcard--mastered) { border-color: color-mix(in srgb, var(--red) 55%, #000); }
+.mcard__tag { font: 600 14px var(--pixel); letter-spacing: 2px; color: var(--zone); }
+.mcard--boss:not(.mcard--mastered) .mcard__tag { color: var(--red); }
+.mcard--mastered .mcard__tag { color: var(--green); }
+.mcard__title { font: 600 21px/1.2 var(--pixel); }
+.mcard__cta { align-self: flex-start; margin-top: 4px; font: 700 15px var(--pixel); padding: 6px 14px; border: 3px solid #000;
+  box-shadow: 4px 4px 0 #000; background: #2a2430; color: var(--muted); }
+.mcard--open .mcard__cta { background: var(--zone); color: #0b0a0e; }
+
+.tower { position: absolute; right: 22px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 8px; align-items: flex-end; }
+.tower__zone { position: relative; display: flex; align-items: center; gap: 10px; background: none; border: 0; padding: 0; cursor: pointer; font: 13px var(--pixel); color: var(--muted); }
+.tower__thumb { width: 64px; height: 46px; border: 3px solid #000; background: center / cover; image-rendering: pixelated; box-shadow: 3px 3px 0 #000; }
+.tower__zone--locked .tower__thumb { filter: grayscale(0.7) brightness(0.5); }
+.tower__zone:hover .tower__thumb, .tower__zone--on .tower__thumb { border-color: var(--zone); filter: none; }
+.tower__zone--on .tower__thumb { width: 84px; height: 60px; }
+.tower__label { opacity: 0; text-shadow: 2px 2px 0 #000; transition: opacity 0.15s steps(2); }
+.tower__zone--on .tower__label, .tower__zone:hover .tower__label, .tower__zone:focus-visible .tower__label { opacity: 1; color: var(--text); }
+.tower__zone--here .tower__thumb { box-shadow: 3px 3px 0 #000, 0 0 0 2px var(--amber); }
+
+.fx { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.fx > i { position: absolute; opacity: 0; animation: drift linear infinite; }
+@keyframes drift { 0% { opacity: 0; transform: translate(0, 20px); } 25%, 75% { opacity: 0.8; } 100% { opacity: 0; transform: translate(-12px, -60px); } }
+
+@media (max-width: 700px) {
+  .stage__hero, .stage__cards { grid-row: auto; }
+  .stage { min-height: 0; padding: 26px 14px 24px; grid-template-rows: none; gap: 14px; }
+  .stage__hud { position: static; flex-direction: row; flex-wrap: wrap; justify-content: center; }
+  .stage__hero { justify-self: start; margin: 40px 0 0 14%; width: 56px; height: auto; }
+  .stage__cards { width: 100%; flex-direction: column; }
+  .mcard { max-width: none; flex-basis: auto; }
+  .tower { position: static; transform: none; flex-direction: row; gap: 6px; align-items: center; justify-content: center; }
+  .tower__label { display: none; }
+  .tower__thumb { width: 44px; height: 36px; } .tower__zone--on .tower__thumb { width: 56px; height: 44px; }
+  .hp { width: 100px; }
+}

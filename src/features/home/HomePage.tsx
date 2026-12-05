@@ -1,71 +1,92 @@
-import type { CSSProperties } from 'react';
+import { useState, type CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
 import { lessonsOf, MODULES, problemsOf } from '@/content/load';
-import { isExamOnly } from '@/content/types';
-import { bgUrl, ZONES } from '@/content/zones';
-import { moduleStatus } from '@/state/mastery';
+import { isExamOnly, type ModuleDef } from '@/content/types';
+import { bgUrl, isBoss, ZONES } from '@/content/zones';
+import { moduleStatus, type ModuleStatus } from '@/state/mastery';
 import { useProgress } from '@/state/progress';
 import { reviewState } from '@/state/reviews';
+import { Hero, Particles } from '@/ui/Hero';
 import { ProgressBar } from '@/ui/primitives/ProgressBar';
+import './home.css';
 
-const LABEL = { locked: '🔒', open: 'abierto', mastered: '✓' } as const;
+const TAG = { open: 'EN CURSO', mastered: 'DOMINADO ✓', locked: '🔒 CERRADO' } as const;
 
-/** Portada: El Ascenso. Las 6 zonas apiladas de abajo (Valle) hacia arriba (Valhalla). */
+/** Portada: la zona donde estás llena la pantalla; la torre de la derecha deja mirar las demás. */
 export function HomePage() {
   const { exams, lessonsRead, problems, history } = useProgress();
   const due = MODULES.filter((m) => reviewState(m.id, exams[m.id], history)?.due || exams[m.id]?.reopened).length;
+  const mastered = MODULES.filter((m) => moduleStatus(m, exams) === 'mastered').length;
+  const solved = Object.values(problems).filter((p) => p.solved).length;
   const current = MODULES.find((m) => moduleStatus(m, exams) !== 'mastered');
-  const hereZone = current?.zone ?? ZONES.length + 1;
+  const hereZone = current?.zone ?? ZONES.length + 1; // 7 = ya venciste todo
+  const [shown, setShown] = useState(Math.min(hereZone, ZONES.length));
+
+  const z = ZONES[shown - 1];
+  const state = z.n < hereZone ? 'won' : z.n === hereZone ? 'here' : 'locked';
+  const mods = MODULES.filter((m) => m.zone === z.n);
+
+  const progressOf = (m: ModuleDef) => {
+    const items = [
+      ...lessonsOf(m.id).map((l) => lessonsRead.includes(l.id)),
+      ...problemsOf(m.id).filter((p) => !isExamOnly(p) && !p.challenge).map((p) => !!problems[p.id]?.solved),
+    ];
+    return [items.filter(Boolean).length, items.length];
+  };
 
   return (
-    <main className="col">
-      <h1 className="display">El Ascenso</h1>
-      <p className="muted">
-        Sube zona por zona. Cada módulo se abre al dominar el anterior (examen al 85 %), y el último módulo de cada zona
-        termina con la pelea contra su enemigo.
-      </p>
-      {due > 0 && (
-        <Link to="/repasos" className="panel try">
-          <strong className="warn">Tienes {due} {due === 1 ? 'repaso pendiente' : 'repasos pendientes'} →</strong>
-        </Link>
-      )}
-      {[...ZONES].reverse().map((z) => {
-        const state = z.n < hereZone ? 'won' : z.n === hereZone ? 'here' : 'locked';
-        return (
-          <section key={z.n} className={`zone zone--${state}`} style={{ '--zone': z.color } as CSSProperties}
-            aria-label={`Zona ${z.n}: ${z.name}`}>
-            <div className="zone__bg" style={{ backgroundImage: `url(${bgUrl(z.bossBackground)})` }} aria-hidden="true" />
-            <div className="row between">
-              <h2 className="zone__name">{z.n} · {z.name}</h2>
-              <span className="zone__state">{state === 'won' ? 'VENCIDO ✓' : state === 'here' ? '▲ ESTÁS AQUÍ' : '🔒'}</span>
-            </div>
-            <p className="zone__enemy">☠ {z.enemy}</p>
-            <ul className="items">
-              {MODULES.filter((m) => m.zone === z.n).map((m) => {
-                const status = moduleStatus(m, exams);
-                const items = [
-                  ...lessonsOf(m.id).map((l) => lessonsRead.includes(l.id)),
-                  ...problemsOf(m.id).filter((p) => !isExamOnly(p) && !p.challenge).map((p) => !!problems[p.id]?.solved),
-                ];
-                return (
-                  <li key={m.id}>
-                    <Link to={`/modulo/${m.id}`} className={`modrow modrow--${status}`}>
-                      <span className="modrow__id">{m.id}</span>
-                      <span className="modrow__body">
-                        <span>{m.title}</span>
-                        {status === 'open' && items.length > 0 && (
-                          <ProgressBar value={items.filter(Boolean).length} max={items.length} label={`Avance de ${m.id}`} />
-                        )}
-                      </span>
-                      <span className={status === 'mastered' ? 'ok' : 'muted'}>{LABEL[status]}</span>
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-          </section>
-        );
-      })}
+    <main className={`stage stage--${state}`} style={{ '--zone': z.color, '--bg': `url(${bgUrl(z.backgrounds[0])})` } as CSSProperties}>
+      <div className="stage__blur" key={`b${z.n}`} aria-hidden="true" />
+      <img className="stage__img" key={z.n} src={bgUrl(z.backgrounds[0])} alt="" />
+      <Particles color={z.fx} />
+
+      <header className="stage__title">
+        <p className="stage__zn">ZONA {z.n} DE {ZONES.length}</p>
+        <h1 className="stage__name">{state === 'locked' && '🔒 '}{z.name}</h1>
+        <p className={`stage__boss ${state === 'won' ? 'stage__boss--won' : ''}`}>
+          ☠ {z.enemy}
+          <span className="hp" role="img" aria-label={state === 'won' ? 'enemigo vencido' : 'enemigo con vida completa'}>
+            <span style={{ width: state === 'won' ? 0 : '100%' }} />
+          </span>
+        </p>
+      </header>
+
+      <div className="stage__hud">
+        <span className="chip">Dominados <b>{mastered}</b>/{MODULES.length}</span>
+        <Link to="/repasos" className={`chip ${due > 0 ? 'chip--warn' : ''}`}>Repasos <b>{due}</b></Link>
+        <span className="chip">Resueltos <b>{solved}</b></span>
+      </div>
+
+      {state === 'here' && <Hero className="stage__hero" />}
+
+      <div className="stage__cards">
+        {state === 'locked' && <p className="stage__lock">Vence a {ZONES[z.n - 2].enemy} para entrar a esta zona.</p>}
+        {mods.map((m) => {
+          const status: ModuleStatus = moduleStatus(m, exams);
+          const [done, total] = progressOf(m);
+          const prev = m.prerequisites[0];
+          return (
+            <Link key={m.id} to={`/modulo/${m.id}`} className={`mcard mcard--${status} ${isBoss(m) ? 'mcard--boss' : ''}`}>
+              <span className="mcard__tag">{m.id} · {isBoss(m) && status !== 'mastered' ? 'PELEA DE ZONA' : TAG[status]}</span>
+              <span className="mcard__title">{m.title}</span>
+              {status === 'open' && total > 0 && <ProgressBar value={done} max={total} label={`Avance de ${m.id}`} />}
+              <span className="mcard__cta">
+                {status === 'open' ? 'Continuar ▸' : status === 'mastered' ? 'Volver a entrar' : `domina ${prev}`}
+              </span>
+            </Link>
+          );
+        })}
+      </div>
+
+      <nav className="tower" aria-label="Zonas de El Ascenso">
+        {[...ZONES].reverse().map((t) => (
+          <button key={t.n} type="button" className={`tower__zone ${t.n === shown ? 'tower__zone--on' : ''} ${t.n > hereZone ? 'tower__zone--locked' : ''} ${t.n === hereZone ? 'tower__zone--here' : ''}`}
+            aria-pressed={t.n === shown} aria-label={`Zona ${t.n}: ${t.name}${t.n === hereZone ? ' (estás aquí)' : ''}`} onClick={() => setShown(t.n)}>
+            <span className="tower__label">{t.n} · {t.name}</span>
+            <span className="tower__thumb" style={{ backgroundImage: `url(${bgUrl(t.backgrounds[0])})` }} />
+          </button>
+        ))}
+      </nav>
     </main>
   );
 }

@@ -1,0 +1,12 @@
+{
+  "id": "M07-E04",
+  "kind": "numeric",
+  "title": "Ceros de un factorial",
+  "source": "Clásico",
+  "statement": "¿En cuántos ceros termina $2025!$?",
+  "hints": [
+    "Fórmula de Legendre con $p = 5$."
+  ],
+  "solution": "**$505$.** $v_5(2025!) = 405 + 81 + 16 + 3 = 505$, y hay más factores $2$ que $5$.",
+  "answerHash": "9f1ab73a4331a90aeafb819166d37c0875f82edaa4c301e630b053ced95f442e"
+}

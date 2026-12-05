@@ -1,0 +1,25 @@
+{
+  "id": "M07-E06",
+  "kind": "proof",
+  "title": "Primos de n⁴ + 1",
+  "source": "Clásico",
+  "statement": "Prueba que todo primo impar $p$ que divide a $n^4 + 1$ (para algún entero $n$) cumple $p \\equiv 1 \\pmod 8$.",
+  "hints": [
+    "$n^4 \\equiv -1$, así que $n^8 \\equiv 1$. ¿Cuál es el orden de $n$?"
+  ],
+  "rubric": [
+    {
+      "criterion": "Obtiene $n^8 \\equiv 1$ y que el orden divide a $8$.",
+      "points": 2
+    },
+    {
+      "criterion": "Descarta órdenes $1, 2, 4$ usando $n^4 \\equiv -1 \\not\\equiv 1$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye $8 \\mid p - 1$.",
+      "points": 2
+    }
+  ],
+  "solution": "$n^4 \\equiv -1 \\pmod p$, así que $n^8 \\equiv 1$ y $d = \\operatorname{ord}_p(n)$ divide a $8$. Si $d$ fuera $1$, $2$ o $4$, entonces $d \\mid 4$ y $n^4 \\equiv 1$; pero $n^4 \\equiv -1$ y $-1 \\not\\equiv 1$ porque $p > 2$. Así $d = 8$, y como $d \\mid p - 1$, $p \\equiv 1 \\pmod 8$. $\\blacksquare$"
+}

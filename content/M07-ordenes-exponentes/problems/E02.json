@@ -1,0 +1,12 @@
+{
+  "id": "M07-E02",
+  "kind": "numeric",
+  "title": "Potencias de 2 en una resta",
+  "source": "Clásico",
+  "statement": "Halla el mayor $k$ tal que $2^k$ divide a $3^{2024} - 1$.",
+  "hints": [
+    "LTE para $p = 2$ con $n$ par."
+  ],
+  "solution": "**$5$.** $v_2(3^{2024} - 1) = v_2(3 - 1) + v_2(3 + 1) + v_2(2024) - 1 = 1 + 2 + 3 - 1 = 5$.",
+  "answerHash": "e1a27dfeb4c0d01abb53be7135550d85ad4cf34662e0692bb8d836ef33f4a06e"
+}

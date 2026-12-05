@@ -1,0 +1,12 @@
+{
+  "id": "M07-E03",
+  "kind": "numeric",
+  "title": "Sietes escondidos",
+  "source": "Clásico",
+  "statement": "Halla el mayor $k$ tal que $7^k$ divide a $2^{147} - 1$.",
+  "hints": [
+    "$7$ no divide a $2 - 1$, así que LTE no se aplica directo. Escribe $2^{147} = 8^{49}$."
+  ],
+  "solution": "**$3$.** $2^{147} - 1 = 8^{49} - 1$, con $7 \\mid 8 - 1$. Por LTE, $v_7 = v_7(7) + v_7(49) = 1 + 2 = 3$.",
+  "answerHash": "5da2c5a80025bddec5ef42d047538a860ad490ea1288163e8789364763674fd8"
+}

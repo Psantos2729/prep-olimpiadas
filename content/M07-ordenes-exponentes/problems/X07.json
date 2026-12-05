@@ -1,0 +1,23 @@
+{
+  "id": "M07-X07",
+  "kind": "proof",
+  "title": "Divisores de los números de Fermat",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Sea $p$ un primo que divide a $2^{2^n} + 1$, con $n \\ge 1$. Prueba que $p \\equiv 1 \\pmod{2^{n+1}}$.",
+  "rubric": [
+    {
+      "criterion": "Obtiene $2^{2^{n+1}} \\equiv 1$ y que el orden es potencia de $2$ que divide a $2^{n+1}$.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba que el orden es exactamente $2^{n+1}$.",
+      "points": 3
+    },
+    {
+      "criterion": "Usa que el orden divide a $p - 1$ y concluye.",
+      "points": 2
+    }
+  ],
+  "solution": "$p$ es impar. $2^{2^n} \\equiv -1$, así que $2^{2^{n+1}} \\equiv 1$ y $d = \\operatorname{ord}_p(2)$ divide a $2^{n+1}$. Si $d$ fuera un divisor menor, dividiría a $2^n$ y entonces $2^{2^n} \\equiv 1$, pero vale $-1 \\not\\equiv 1$. Así $d = 2^{n+1}$, y como $d \\mid p - 1$, $p \\equiv 1 \\pmod{2^{n+1}}$. $\\blacksquare$"
+}

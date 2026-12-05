@@ -1,0 +1,10 @@
+{
+  "id": "M07-X06",
+  "kind": "numeric",
+  "title": "Diferencia de cuadrados",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Cuántas parejas de enteros $(x, y)$ (positivos, negativos o cero) cumplen $x^2 - y^2 = 105$?",
+  "solution": "**$16$.** $(x - y)(x + y) = 105$, impar, así que toda factorización en enteros $d \\cdot e$ da una solución. $105$ tiene $8$ divisores positivos, y con signo, $16$.",
+  "answerHash": "9789b235f93f9e4da6c8b188d68411a2cb995962407b936e491215b0e584465d"
+}

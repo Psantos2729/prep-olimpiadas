@@ -1,0 +1,32 @@
+{
+  "id": "M07-E12",
+  "kind": "proof",
+  "title": "Uno más potencias de dos",
+  "source": "IMO 2006 P4",
+  "challenge": true,
+  "statement": "Halla todas las parejas de enteros $(x, y)$ tales que $1 + 2^x + 2^{2x+1} = y^2$.",
+  "hints": [
+    "Descarta $x < 0$ y revisa $x = 0, 1, 2$. Para $x \\ge 3$: $2^x(1 + 2^{x+1}) = (y - 1)(y + 1)$ con $y > 0$ impar.",
+    "Uno de $y \\pm 1$ es $\\equiv 2 \\pmod 4$, así que el otro es múltiplo de $2^{x-1}$: $y = 2^{x-1}m + \\varepsilon$ con $m$ impar y $\\varepsilon = \\pm 1$.",
+    "Sustituye: queda $1 - \\varepsilon m = 2^{x-2}(m^2 - 8)$. Separa los dos signos."
+  ],
+  "rubric": [
+    {
+      "criterion": "Trata $x < 0$ y los casos chicos ($x = 0$ da $y = \\pm 2$).",
+      "points": 1
+    },
+    {
+      "criterion": "Escribe $y = 2^{x-1}m + \\varepsilon$ justificando con las potencias de $2$ en $y \\pm 1$.",
+      "points": 2
+    },
+    {
+      "criterion": "Obtiene $1 - \\varepsilon m = 2^{x-2}(m^2 - 8)$.",
+      "points": 2
+    },
+    {
+      "criterion": "Resuelve los dos signos y llega a $x = 4$, $y = \\pm 23$.",
+      "points": 2
+    }
+  ],
+  "solution": "**Respuesta:** $(0, \\pm 2)$ y $(4, \\pm 23)$.\n\nSi $x \\le -2$ el lado izquierdo no es entero, y $x = -1$ da $2$. $x = 0$ da $4$ ($y = \\pm 2$); $x = 1$ da $11$ y $x = 2$ da $37$: no son cuadrados. Sea $x \\ge 3$ y $y > 0$ (el signo se agrega al final).\n\n$2^x(1 + 2^{x+1}) = (y - 1)(y + 1)$, así que $y$ es impar. $y - 1$ e $y + 1$ son pares consecutivos: uno es $\\equiv 2 \\pmod 4$, y el otro lleva el resto de los doses, al menos $2^{x-1}$. Así $y = 2^{x-1}m + \\varepsilon$ con $m$ impar positivo y $\\varepsilon = \\pm 1$. Sustituyendo:\n$$2^x + 2^{2x+1} = 2^{2x-2}m^2 + \\varepsilon\\,2^x m \\;\\Longrightarrow\\; 1 - \\varepsilon m = 2^{x-2}(m^2 - 8).$$\n- $\\varepsilon = 1$: $1 - m \\le 0$ obliga a $m^2 \\le 8$, o sea $m = 1$, pero entonces $0 = -7 \\cdot 2^{x-2}$. ✗\n- $\\varepsilon = -1$: $1 + m = 2^{x-2}(m^2 - 8) \\ge 2(m^2 - 8)$, así que $m \\le 3$; con $m^2 > 8$, $m = 3$ y $4 = 2^{x-2}$: $x = 4$, $y = 8 \\cdot 3 - 1 = 23$.\n\nComprobación: $1 + 16 + 512 = 529 = 23^2$. $\\blacksquare$"
+}

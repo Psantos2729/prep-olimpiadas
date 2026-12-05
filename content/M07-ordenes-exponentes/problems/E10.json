@@ -1,0 +1,13 @@
+{
+  "id": "M07-E10",
+  "kind": "numeric",
+  "title": "Diferencia de cuadrados",
+  "source": "Clásico",
+  "statement": "¿Cuántas parejas de enteros $(x, y)$ (positivos, negativos o cero) cumplen $x^2 - y^2 = 2025$?",
+  "hints": [
+    "$(x - y)(x + y) = 2025$. Cada factorización $2025 = d \\cdot e$ en enteros con $d, e$ de la misma paridad da una solución.",
+    "$2025$ es impar, así que todas sirven. Cuenta divisores, con signo."
+  ],
+  "solution": "**$30$.** Con $d = x - y$ y $e = x + y$: $de = 2025$, y $(x, y) = (\\frac{d + e}2, \\frac{e - d}2)$ es entero porque $d$ y $e$ son impares. $2025 = 3^4 \\cdot 5^2$ tiene $15$ divisores positivos, y $d$ puede ser positivo o negativo: $30$ parejas.",
+  "answerHash": "ceba7d447788d74dadd59bdfd7b2d3e8c7d9ae67749e7d3a0d4c5ea896693f08"
+}

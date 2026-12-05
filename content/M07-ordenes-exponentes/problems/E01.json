@@ -1,0 +1,13 @@
+{
+  "id": "M07-E01",
+  "kind": "numeric",
+  "title": "Cuándo vuelve a 1",
+  "source": "Clásico",
+  "statement": "Halla el menor entero positivo $n$ tal que $3^n \\equiv 1 \\pmod{1000}$.",
+  "hints": [
+    "$n$ es el orden de $3$ módulo $1000$, que es el mínimo común múltiplo de los órdenes módulo $8$ y módulo $125$.",
+    "Módulo $125$ el orden divide a $\\varphi(125) = 100$. Para ver que es $100$, revisa $3^{20}$ y $3^{50}$."
+  ],
+  "solution": "**$100$.** Por el teorema chino, $3^n \\equiv 1 \\pmod{1000}$ si y solo si vale módulo $8$ y módulo $125$. Módulo $8$, $3^2 = 9 \\equiv 1$: orden $2$. Módulo $125$, el orden divide a $100$; como $3^{20} \\equiv 26$ y $3^{50} \\equiv -1$ (no son $1$), el orden no divide a $20$ ni a $50$, así que es $100$. El orden módulo $1000$ es $\\operatorname{mcm}(2, 100) = 100$.",
+  "answerHash": "bd91c972ec30dc91db3997a5269d1f9a9da2aa8b6cceb7a559f629e9e5e749b5"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "M08-X05",
+  "kind": "choice",
+  "title": "¿Qué cuenta?",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Cuál de estas cantidades **no** es igual a $\\binom{10}{4}$?",
+  "options": [
+    "Las soluciones de $x_1 + \\cdots + x_5 = 6$ en enteros $\\ge 0$",
+    "Los caminos de $(0,0)$ a $(4,6)$ con pasos a la derecha o arriba",
+    "Los subconjuntos de $6$ elementos de $\\{1, \\dots, 10\\}$",
+    "Los subconjuntos de $4$ elementos de $\\{1, \\dots, 12\\}$ sin consecutivos"
+  ],
+  "answer": 3,
+  "solution": "Las tres primeras valen $\\binom{10}{4} = 210$ (estrellas y barras, caminos, y $\\binom{10}{6} = \\binom{10}{4}$). La última es $\\binom{12 - 4 + 1}{4} = \\binom94 = 126$."
+}

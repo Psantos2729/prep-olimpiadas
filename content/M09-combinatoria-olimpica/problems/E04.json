@@ -1,0 +1,31 @@
+{
+  "id": "M09-E04",
+  "kind": "proof",
+  "title": "Trominós y un monominó",
+  "source": "Clásico",
+  "statement": "Un tablero de $8 \\times 8$ se cubre con $21$ fichas rectas de $1 \\times 3$ y una ficha de $1 \\times 1$. Numerando filas y columnas de $1$ a $8$, prueba que la ficha de $1 \\times 1$ está en una de las casillas $(3, 3)$, $(3, 6)$, $(6, 3)$ o $(6, 6)$.",
+  "hints": [
+    "Pinta la casilla $(i, j)$ con el color $i + j \\bmod 3$. ¿Cuántas casillas tiene cada color? ¿Cuántas de cada color cubre una ficha de $1 \\times 3$?",
+    "El monominó tiene que estar en el color que sobra. Repite con $i - j \\bmod 3$.",
+    "Intersecta las dos condiciones."
+  ],
+  "rubric": [
+    {
+      "criterion": "Usa la coloración $i + j \\bmod 3$ y ve que cada ficha cubre un color de cada uno.",
+      "points": 2
+    },
+    {
+      "criterion": "Cuenta los colores ($22, 21, 21$) y deduce que el monominó está en el color $0$.",
+      "points": 2
+    },
+    {
+      "criterion": "Repite con $i - j \\bmod 3$.",
+      "points": 2
+    },
+    {
+      "criterion": "Intersecta y obtiene las cuatro casillas.",
+      "points": 1
+    }
+  ],
+  "solution": "Pinta $(i, j)$ con $i + j \\bmod 3$. Una ficha recta de $1 \\times 3$ cubre tres casillas seguidas, donde $i + j$ toma tres valores consecutivos: una de cada color. Contando, el color $0$ tiene $22$ casillas y los colores $1$ y $2$ tienen $21$. Las $21$ fichas cubren $21$ de cada color, así que el monominó está en una casilla con $i + j \\equiv 0 \\pmod 3$.\n\nLo mismo con $i - j \\bmod 3$ (es el tablero reflejado): el color $0$ tiene $22$ casillas, así que $i - j \\equiv 0 \\pmod 3$. Sumando y restando, $2i \\equiv 0$ y $2j \\equiv 0$, es decir $3 \\mid i$ y $3 \\mid j$: $i, j \\in \\{3, 6\\}$. $\\blacksquare$"
+}

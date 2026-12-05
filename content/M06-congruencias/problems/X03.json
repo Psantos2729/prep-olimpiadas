@@ -1,0 +1,10 @@
+{
+  "id": "M06-X03",
+  "kind": "numeric",
+  "title": "Sistema de restos",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Halla el menor entero positivo $x$ con $x \\equiv 1 \\pmod 4$, $x \\equiv 2 \\pmod 5$ y $x \\equiv 3 \\pmod 7$.",
+  "solution": "**$17$.** $x = 3 + 7t$; módulo $5$: $3 + 2t \\equiv 2$, $t \\equiv 2$, $x = 17 + 35s$; módulo $4$: $17 + 35s \\equiv 1 + 3s \\equiv 1$, $s \\equiv 0$. Así $x = 17$.",
+  "answerHash": "b2052afb7768cf2c429d089e474f722a3d03f4d734a4788ce82fcdf8577d11e5"
+}

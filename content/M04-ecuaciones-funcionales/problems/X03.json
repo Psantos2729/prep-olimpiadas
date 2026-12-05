@@ -1,0 +1,10 @@
+{
+  "id": "M04-X03",
+  "kind": "numeric",
+  "title": "Producto y suma",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "$f: \\mathbb Z \\to \\mathbb Z$ cumple $f(1) = 2$ y $f(xy) = f(x)f(y) - f(x + y) + 1$ para todos los enteros $x, y$. Calcula $f(-50)$.",
+  "solution": "**$-49$.** Con $y = 1$: $f(x) = 2f(x) - f(x+1) + 1$, así que $f(x + 1) = f(x) + 1$. Con $f(1) = 2$ (hacia arriba y hacia abajo), $f(n) = n + 1$, que cumple: $(x+1)(y+1) - (x+y+1) + 1 = xy + 1$. Así $f(-50) = -49$.",
+  "answerHash": "a0eace344cc80ea5fedd53c262231353515a91ac7a02376654727391cc06aa4f"
+}

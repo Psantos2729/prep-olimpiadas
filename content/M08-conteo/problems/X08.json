@@ -1,0 +1,23 @@
+{
+  "id": "M08-X08",
+  "kind": "proof",
+  "title": "Nueve conocidos",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "En un grupo de $9$ personas, ¿es posible que cada una conozca exactamente a $5$ de las otras? (Conocerse es mutuo.) Justifica.",
+  "rubric": [
+    {
+      "criterion": "Plantea el doble conteo de pares (persona, conocido).",
+      "points": 3
+    },
+    {
+      "criterion": "Obtiene $9 \\cdot 5 = 2A$ con $A$ el número de parejas que se conocen.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye que es imposible por paridad.",
+      "points": 1
+    }
+  ],
+  "solution": "**No.** Cuenta los pares ordenados (persona, alguien que conoce). Por personas son $9 \\cdot 5 = 45$. Por parejas que se conocen, cada pareja aporta $2$, así que el total es par. $45$ es impar: contradicción. $\\blacksquare$"
+}

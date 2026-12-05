@@ -1,0 +1,31 @@
+{
+  "id": "M09-E09",
+  "kind": "proof",
+  "title": "Tres colores no alcanzan",
+  "source": "Clásico",
+  "statement": "Cada punto del plano se pinta con uno de tres colores. Prueba que hay dos puntos a distancia $1$ del mismo color.",
+  "hints": [
+    "Supón que no. Dos triángulos equiláteros de lado $1$ que comparten un lado forman un rombo $ABCD$.",
+    "Prueba que los vértices opuestos $A$ y $D$ (a distancia $\\sqrt3$) tienen el mismo color.",
+    "Entonces toda la circunferencia de radio $\\sqrt3$ alrededor de un punto tiene su color. ¿Tiene esa circunferencia dos puntos a distancia $1$?"
+  ],
+  "rubric": [
+    {
+      "criterion": "Supone lo contrario y arma el rombo de dos triángulos equiláteros.",
+      "points": 2
+    },
+    {
+      "criterion": "Deduce que puntos a distancia $\\sqrt3$ tienen el mismo color.",
+      "points": 2
+    },
+    {
+      "criterion": "Usa una circunferencia de radio $\\sqrt3$ para encontrar dos puntos a distancia $1$ del mismo color.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Supón que dos puntos a distancia $1$ siempre tienen colores distintos. Sean $ABC$ y $BCD$ triángulos equiláteros de lado $1$, con $A \\ne D$ (así $AD = \\sqrt3$). $B$ y $C$ tienen colores distintos, y $A$ tiene el tercero; lo mismo $D$. Así $A$ y $D$ tienen el mismo color: dos puntos cualesquiera a distancia $\\sqrt3$ tienen el mismo color.\n\nFija $P$. Todos los puntos de la circunferencia de centro $P$ y radio $\\sqrt3$ tienen el color de $P$. Esa circunferencia tiene dos puntos a distancia $1$ (una cuerda de longitud $1$ cabe, pues $1 < 2\\sqrt3$). Contradicción. $\\blacksquare$"
+}

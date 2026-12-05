@@ -1,0 +1,14 @@
+{
+  "id": "M06-E11",
+  "kind": "numeric",
+  "title": "Cubos fijos módulo 1000",
+  "source": "Clásico",
+  "statement": "¿Cuántos $x \\in \\{0, 1, \\dots, 999\\}$ cumplen $x^3 \\equiv x \\pmod{1000}$?",
+  "hints": [
+    "Por el teorema chino, cuenta las soluciones módulo $8$ y módulo $125$ y multiplica.",
+    "Módulo $125$: $x(x-1)(x+1)$, y como mucho uno de los tres factores es múltiplo de $5$.",
+    "Módulo $8$: si $x$ es impar, $x^2 \\equiv 1$; si es par, $x^2 - 1$ es impar."
+  ],
+  "solution": "**$15$.** Módulo $125$: de $x, x - 1, x + 1$ a lo más uno es múltiplo de $5$, así que ese tiene que ser múltiplo de $125$: $x \\equiv 0, 1, -1$, tres soluciones. Módulo $8$: si $x$ es impar, $x^2 \\equiv 1$ y sirve (cuatro soluciones); si es par, $x^2 - 1$ es impar y hace falta $8 \\mid x$, o sea $x \\equiv 0$. Son $5$. Por el teorema chino, $3 \\cdot 5 = 15$.",
+  "answerHash": "e8c68e20053988f39f714da78031cdc46a1d2a46aebd79abb2c6bc06519c26e3"
+}

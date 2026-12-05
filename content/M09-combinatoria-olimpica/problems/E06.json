@@ -1,0 +1,12 @@
+{
+  "id": "M09-E06",
+  "kind": "numeric",
+  "title": "Fibonacci voraz",
+  "source": "Clásico (Zeckendorf)",
+  "statement": "Se escribe $2025$ como suma de números de Fibonacci distintos ($1, 2, 3, 5, 8, 13, \\dots$) eligiendo cada vez el mayor que cabe. ¿Cuántos sumandos se usan?",
+  "hints": [
+    "Los Fibonacci cerca de $2025$ son $987$ y $1597$."
+  ],
+  "solution": "**$6$.** $2025 = 1597 + 428$, $428 = 377 + 51$, $51 = 34 + 17$, $17 = 13 + 4$, $4 = 3 + 1$. Sumandos: $1597, 377, 34, 13, 3, 1$.",
+  "answerHash": "c66da21af6f075c4b5168ff39d0a71c79638d927dfed927d8217902c6966d6e9"
+}

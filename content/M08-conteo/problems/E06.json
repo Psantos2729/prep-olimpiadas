@@ -1,0 +1,29 @@
+{
+  "id": "M08-E06",
+  "kind": "proof",
+  "title": "Subconjuntos dentro de subconjuntos",
+  "source": "Clásico",
+  "statement": "Prueba que $\\displaystyle\\sum_{k=m}^{n}\\binom nk\\binom km = \\binom nm 2^{n-m}$.",
+  "hints": [
+    "Cuenta los pares $(B, A)$ con $A \\subseteq B \\subseteq \\{1, \\dots, n\\}$ y $|A| = m$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Plantea el conjunto de pares $(B, A)$ con $A \\subseteq B$, $|A| = m$.",
+      "points": 2
+    },
+    {
+      "criterion": "Cuenta eligiendo $B$ primero y obtiene el lado izquierdo.",
+      "points": 2
+    },
+    {
+      "criterion": "Cuenta eligiendo $A$ primero y obtiene el lado derecho.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Cuenta los pares $(B, A)$ con $A \\subseteq B \\subseteq \\{1, \\dots, n\\}$ y $|A| = m$. Si primero se elige $B$ con $|B| = k$ y luego $A$ dentro de $B$: $\\sum_k \\binom nk \\binom km$. Si primero se elige $A$ ($\\binom nm$ formas) y luego se decide, para cada uno de los otros $n - m$ elementos, si está en $B$: $\\binom nm 2^{n-m}$. $\\blacksquare$"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "M09-E03",
+  "kind": "numeric",
+  "title": "Sin triángulos",
+  "source": "Clásico (Mantel)",
+  "statement": "En un grupo de $10$ personas no hay tres que se conozcan mutuamente. ¿Cuál es el mayor número posible de parejas de conocidos?",
+  "hints": [
+    "Sigue la prueba de Mantel con el vértice de más conocidos."
+  ],
+  "solution": "**$25$.** Por Mantel hay a lo más $\\frac{10^2}{4} = 25$, y dos grupos de $5$ con todos los cruces dan $25$ sin triángulos.",
+  "answerHash": "f9744771ceb57684673b95e062c136e00dcf851cf5b1ee8cc2039d1e186744f9"
+}

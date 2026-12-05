@@ -1,0 +1,32 @@
+{
+  "id": "M07-E05",
+  "kind": "proof",
+  "title": "n² divide a 2ⁿ + 1",
+  "source": "IMO 1990 P3",
+  "challenge": true,
+  "statement": "Halla todos los enteros $n > 1$ tales que $\\dfrac{2^n + 1}{n^2}$ es entero.",
+  "hints": [
+    "$n$ es impar. Sea $p$ su menor primo: $\\operatorname{ord}_p(2)$ divide a $2n$ y a $p - 1$.",
+    "Así el orden divide a $2$ y $p = 3$. Con LTE, $v_3(2^n + 1) = 1 + v_3(n)$: ¿cuánto puede valer $v_3(n)$?",
+    "Escribe $n = 3m$ con $3 \\nmid m$. Si $m > 1$, repite con el menor primo $q$ de $m$: el orden de $2$ divide a $6$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Prueba que el menor primo de $n$ es $3$ usando órdenes.",
+      "points": 2
+    },
+    {
+      "criterion": "Usa LTE para obtener $v_3(n) = 1$.",
+      "points": 2
+    },
+    {
+      "criterion": "Con el menor primo $q$ de $n/3$, obtiene $q \\mid 63$, o sea $q = 7$.",
+      "points": 2
+    },
+    {
+      "criterion": "Descarta $q = 7$ y concluye $n = 3$.",
+      "points": 1
+    }
+  ],
+  "solution": "**Respuesta: $n = 3$.**\n\n$2^n + 1$ es impar, así que $n$ es impar. Sea $p$ el menor primo de $n$ y $d = \\operatorname{ord}_p(2)$. Como $2^{2n} \\equiv 1$, $d \\mid 2n$; además $d \\mid p - 1$. Todo primo de $n$ es $\\ge p$, así que $\\gcd(n, p - 1) = 1$ y $d \\mid 2$. Entonces $p \\mid 2^2 - 1 = 3$: $p = 3$.\n\nPor LTE ($3 \\mid 2 + 1$, $n$ impar): $v_3(2^n + 1) = 1 + v_3(n)$. Como $n^2 \\mid 2^n + 1$, $2v_3(n) \\le 1 + v_3(n)$, así que $v_3(n) = 1$. Sea $n = 3m$ con $3 \\nmid m$.\n\nSi $m > 1$, sea $q$ su menor primo ($q \\ge 5$) y $e = \\operatorname{ord}_q(2)$. Igual que antes, $e \\mid 2n = 6m$ y $e \\mid q - 1$, y $\\gcd(m, q - 1) = 1$, así que $e \\mid 6$ y $q \\mid 2^6 - 1 = 63$. Entonces $q = 7$. Pero las potencias de $2$ módulo $7$ son $1, 2, 4$, así que $2^n + 1 \\not\\equiv 0 \\pmod 7$. Contradicción: $m = 1$ y $n = 3$, que sirve ($9 \\mid 9$). $\\blacksquare$"
+}

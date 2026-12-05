@@ -1,0 +1,16 @@
+{
+  "id": "M07-X05",
+  "kind": "choice",
+  "title": "Dos exponentes",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Sea $p$ primo y $a$ un entero con $a^{12} \\equiv 1$ y $a^{8} \\equiv 1 \\pmod p$. ¿Qué se puede asegurar?",
+  "options": [
+    "$a \\equiv 1 \\pmod p$",
+    "$\\operatorname{ord}_p(a)$ divide a $4$",
+    "$\\operatorname{ord}_p(a) = 24$",
+    "$p = 2$"
+  ],
+  "answer": 1,
+  "solution": "El orden divide a $12$ y a $8$, así que divide a $\\gcd(12, 8) = 4$. No tiene por qué ser $1$: por ejemplo $a = -1$ con cualquier primo impar."
+}

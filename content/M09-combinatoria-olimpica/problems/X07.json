@@ -1,0 +1,23 @@
+{
+  "id": "M09-X07",
+  "kind": "proof",
+  "title": "Caballo en 7 × 7",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Prueba que en un tablero de $7 \\times 7$ no existe un recorrido de caballo que visite cada casilla exactamente una vez y vuelva a la casilla inicial.",
+  "rubric": [
+    {
+      "criterion": "Usa el coloreo de ajedrez y que el caballo cambia de color en cada salto.",
+      "points": 3
+    },
+    {
+      "criterion": "Deduce que un recorrido cerrado tiene un número par de casillas.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye con $49$ impar.",
+      "points": 1
+    }
+  ],
+  "solution": "En el coloreo de ajedrez, cada salto de caballo cambia de color. Un recorrido cerrado alterna colores y vuelve al inicio, así que tiene un número par de casillas. Pero $7 \\times 7 = 49$ es impar. $\\blacksquare$"
+}

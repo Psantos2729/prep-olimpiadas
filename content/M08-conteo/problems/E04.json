@@ -1,0 +1,14 @@
+{
+  "id": "M08-E04",
+  "kind": "numeric",
+  "title": "Dominós en tres filas",
+  "source": "Clásico",
+  "statement": "¿De cuántas formas se puede cubrir un tablero de $3 \\times 8$ con dominós de $1 \\times 2$?",
+  "hints": [
+    "Sea $a_n$ para $3 \\times n$ ($n$ par) y $b_n$ para $3 \\times n$ con una esquina de la izquierda ya cubierta.",
+    "Se obtiene $a_n = a_{n-2} + 2b_{n-1}$ y $b_n = a_{n-1} + b_{n-2}$.",
+    "De ahí $a_n = 4a_{n-2} - a_{n-4}$, con $a_0 = 1$, $a_2 = 3$."
+  ],
+  "solution": "**$153$.** Sea $a_n$ el número para $3 \\times n$ y $b_n$ el número para $3 \\times n$ al que le falta una casilla de esquina en la primera columna. Mirando la primera columna: $a_n = a_{n-2} + 2b_{n-1}$ (tres horizontales, o un vertical arriba o abajo que obliga a un horizontal) y $b_n = a_{n-1} + b_{n-2}$. Eliminando $b$: $a_n = 4a_{n-2} - a_{n-4}$. Con $a_0 = 1$, $a_2 = 3$: $a_4 = 11$, $a_6 = 41$, $a_8 = 153$.",
+  "answerHash": "e9949f126d5501a1a6fc9785774bdc3f1264a721902455e04d6e9ded32c5dd81"
+}

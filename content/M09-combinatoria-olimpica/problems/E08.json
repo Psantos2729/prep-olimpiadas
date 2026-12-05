@@ -1,0 +1,13 @@
+{
+  "id": "M09-E08",
+  "kind": "numeric",
+  "title": "Partidas obligadas",
+  "source": "Clásico",
+  "statement": "Ocho equipos van a jugar algunas partidas entre ellos (cada pareja a lo más una vez). Se quiere que, entre cualesquiera tres equipos, haya al menos una pareja que ya jugó. ¿Cuál es el menor número de partidas necesario?",
+  "hints": [
+    "Mira las parejas que **no** juegan: no pueden formar un triángulo.",
+    "Por Mantel, a lo más $16$ parejas no juegan."
+  ],
+  "solution": "**$12$.** El grafo de parejas que no juegan no tiene triángulos (si no, esos tres equipos no tendrían ninguna partida). Por Mantel tiene a lo más $\\frac{64}{4} = 16$ aristas, así que se juegan al menos $28 - 16 = 12$. Con dos grupos de $4$ donde se juega solo dentro de cada grupo ($6 + 6 = 12$) se cumple la condición: entre tres equipos, dos están en el mismo grupo.",
+  "answerHash": "93f5fb0ec8fd19a1fcfef29472f5d72a4df1ce6feb02b7e0067d3a0b7b292fa1"
+}

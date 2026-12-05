@@ -1,0 +1,26 @@
+{
+  "id": "M09-E11",
+  "kind": "proof",
+  "title": "Un rey en el torneo",
+  "source": "Clásico",
+  "statement": "En un torneo todos contra todos sin empates, prueba que hay un equipo $K$ tal que, para cualquier otro equipo $B$, o bien $K$ le ganó a $B$, o bien $K$ le ganó a algún equipo que le ganó a $B$.",
+  "hints": [
+    "Toma $K$ con el mayor número de victorias.",
+    "Si $B$ le ganó a $K$ y a todos los que $K$ venció, ¿cuántas victorias tiene $B$?"
+  ],
+  "rubric": [
+    {
+      "criterion": "Elige el equipo con más victorias.",
+      "points": 2
+    },
+    {
+      "criterion": "Supone un $B$ que falla y analiza a quién le ganó $B$.",
+      "points": 3
+    },
+    {
+      "criterion": "Obtiene que $B$ tiene más victorias que $K$ y concluye.",
+      "points": 2
+    }
+  ],
+  "solution": "Sea $K$ un equipo con el máximo número de victorias, $w$. Supón que un $B$ no cumple: entonces $B$ le ganó a $K$ y también a cada uno de los $w$ equipos que $K$ venció (si alguno de ellos le hubiera ganado a $B$, $K$ llegaría a $B$ en dos pasos). Así $B$ tiene al menos $w + 1$ victorias, contradiciendo la elección de $K$. $\\blacksquare$"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "M08-X04",
+  "kind": "numeric",
+  "title": "Siete desarreglos",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Cuántas permutaciones de $\\{1, 2, \\dots, 7\\}$ no dejan ningún número en su lugar?",
+  "solution": "**$1854$.** $D_5 = 44$, $D_6 = 265$, $D_7 = 6(265 + 44) = 1854$.",
+  "answerHash": "ac24beae8fd07cccd06c05044f74b77b8a8bf77ae21100741b518515d2443b9f"
+}

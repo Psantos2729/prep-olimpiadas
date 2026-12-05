@@ -1,0 +1,13 @@
+{
+  "id": "M07-E07",
+  "kind": "numeric",
+  "title": "Potencias de 2 y de 3",
+  "source": "Clásico",
+  "statement": "Halla todas las parejas de enteros positivos $(a, b)$ con $2^a + 1 = 3^b$. Escribe la suma de todos los valores $a + b$ de las soluciones.",
+  "hints": [
+    "Si $a \\ge 2$, mira módulo $4$: ¿qué paridad tiene $b$?",
+    "Con $b = 2c$: $2^a = (3^c - 1)(3^c + 1)$, dos potencias de $2$ que se diferencian en $2$."
+  ],
+  "solution": "**$7$.** Si $a = 1$: $3 = 3^b$, $b = 1$. Si $a \\ge 2$: $3^b \\equiv 1 \\pmod 4$, así que $b = 2c$ es par y $2^a = (3^c - 1)(3^c + 1)$. Los dos factores son potencias de $2$ que se diferencian en $2$: son $2$ y $4$, así que $c = 1$, $b = 2$, $a = 3$. Soluciones $(1, 1)$ y $(3, 2)$, y $2 + 5 = 7$.",
+  "answerHash": "f62fbeacbe86d3c8b2dfae26962e1575ec2b9dd89c52f98292f55e12f56467eb"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "M07-X03",
+  "kind": "numeric",
+  "title": "Ceros de 100!",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿En cuántos ceros termina $100!$?",
+  "solution": "**$24$.** $v_5(100!) = 20 + 4 = 24$.",
+  "answerHash": "323922e6deee2f8635163e645b456f05dc92d53ed9ea2d35a20c6e9002ad2268"
+}

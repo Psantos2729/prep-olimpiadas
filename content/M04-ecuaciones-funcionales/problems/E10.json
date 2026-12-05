@@ -1,0 +1,14 @@
+{
+  "id": "M04-E10",
+  "kind": "numeric",
+  "title": "Compuesta más función",
+  "source": "Clásico",
+  "statement": "$f$ va de los enteros positivos a los enteros positivos y cumple $f(f(n)) + f(n) = 2n + 3$ para todo $n \\ge 1$. Calcula $f(2025)$.",
+  "hints": [
+    "Sea $a = f(1)$. Con $n = 1$: $f(a) = 5 - a$, así que $a \\le 4$.",
+    "Descarta $a = 1, 3, 4$ usando la ecuación en $n = a$ y en el valor que salga.",
+    "Con $f(1) = 2$, prueba $f(n) = n + 1$ por inducción poniendo $n$ en la ecuación."
+  ],
+  "solution": "**$2026$.** Sea $a = f(1)$; con $n = 1$, $f(a) = 5 - a \\ge 1$, así que $a \\le 4$.\n\n- $a = 1$: $f(1) = 4 \\ne 1$. ✗\n- $a = 3$: $f(3) = 2$; con $n = 3$, $f(2) = 7$; con $n = 2$, $f(7) = 0$. ✗\n- $a = 4$: $f(4) = 1$; con $n = 4$, $f(1) = 10 \\ne 4$. ✗\n\nAsí $f(1) = 2$. Si $f(n) = n + 1$, la ecuación da $f(n + 1) = 2n + 3 - (n + 1) = n + 2$. Por inducción $f(n) = n + 1$ (que cumple), y $f(2025) = 2026$.",
+  "answerHash": "df312ab897ca0805882884002714ce6a46eb17dc9ba10a1d566b33c6d1b67cc9"
+}

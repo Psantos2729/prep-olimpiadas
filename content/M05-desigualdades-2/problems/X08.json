@@ -1,0 +1,23 @@
+{
+  "id": "M05-X08",
+  "kind": "proof",
+  "title": "Cuartas contra producto",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Prueba que $a^4 + b^4 + c^4 \\ge abc(a + b + c)$ para todos los reales $a, b, c$.",
+  "rubric": [
+    {
+      "criterion": "Usa $x^2 + y^2 + z^2 \\ge xy + yz + zx$ con $x = a^2$, etc.",
+      "points": 3
+    },
+    {
+      "criterion": "Usa la misma desigualdad con $x = ab$, $y = bc$, $z = ca$.",
+      "points": 3
+    },
+    {
+      "criterion": "Encadena y concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Por $x^2 + y^2 + z^2 \\ge xy + yz + zx$ (que es $\\frac12\\sum(x - y)^2 \\ge 0$):\n- con $(a^2, b^2, c^2)$: $a^4 + b^4 + c^4 \\ge a^2b^2 + b^2c^2 + c^2a^2$;\n- con $(ab, bc, ca)$: $a^2b^2 + b^2c^2 + c^2a^2 \\ge ab^2c + bc^2a + ca^2b = abc(a + b + c)$.\n\nEncadenando sale lo pedido. $\\blacksquare$"
+}

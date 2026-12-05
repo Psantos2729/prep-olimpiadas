@@ -1,0 +1,32 @@
+{
+  "id": "M04-E06",
+  "kind": "proof",
+  "title": "Cuadrados y valores",
+  "source": "IMO 1992 P2",
+  "challenge": true,
+  "statement": "Halla todas las $f: \\mathbb R \\to \\mathbb R$ tales que $$f(x^2 + f(y)) = y + f(x)^2$$ para todos los reales $x, y$.",
+  "hints": [
+    "Con $x = 0$: $f(f(y)) = y + f(0)^2$, así que $f$ es biyectiva. Sea $a$ con $f(a) = 0$.",
+    "Con $y = a$: $f(x^2) = a + f(x)^2$. Calcula $f(f(a^2))$ de dos maneras para obtener $a = f(0) = 0$.",
+    "Con $f(f(y)) = y$ y $f(x^2) = f(x)^2$, prueba $f(t + y) = f(t) + f(y)$ para $t \\ge 0$ y que $f \\ge 0$ en $[0, \\infty)$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Prueba que $f$ es biyectiva.",
+      "points": 1
+    },
+    {
+      "criterion": "Prueba que $f(0) = 0$, $f(f(y)) = y$ y $f(x^2) = f(x)^2$.",
+      "points": 2
+    },
+    {
+      "criterion": "Obtiene la ecuación de Cauchy (al menos para $t \\ge 0$) y la extiende a todos los reales.",
+      "points": 2
+    },
+    {
+      "criterion": "Deduce monotonía, $f(x) = cx$, $c = 1$, y verifica.",
+      "points": 2
+    }
+  ],
+  "solution": "**Respuesta:** $f(x) = x$.\n\nSea $c = f(0)$. Con $x = 0$: $f(f(y)) = y + c^2$, así que $f$ es biyectiva. Sea $a$ con $f(a) = 0$. Con $y = a$: $f(x^2) = a + f(x)^2$; en $x = a$ da $f(a^2) = a$. Entonces $f(f(a^2)) = f(a) = 0$, pero también $f(f(a^2)) = a^2 + c^2$. Así $a = c = 0$: $f(0) = 0$, $f(f(y)) = y$ y $f(x^2) = f(x)^2$.\n\nPara $t \\ge 0$ escribe $t = x^2$: $f(t + y) = f(x^2 + f(f(y))) = f(y) + f(x)^2 = f(y) + f(t)$. Además $f(t) = f(x)^2 \\ge 0$. Con $y = -t$: $f(-t) = -f(t)$, y de ahí $f(u + v) = f(u) + f(v)$ para todos los reales (si $u < 0$ y $v < 0$, usa la imparidad). Así $f$ cumple Cauchy y es no negativa en $[0, \\infty)$, luego creciente, luego $f(x) = kx$. De $f(f(x)) = x$, $k^2 = 1$, y de $f(1) = f(1)^2 \\ge 0$, $k = 1$. Verificación: $x^2 + y = y + x^2$. ✓ $\\blacksquare$"
+}

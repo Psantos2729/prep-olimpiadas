@@ -1,0 +1,13 @@
+{
+  "id": "M09-E01",
+  "kind": "numeric",
+  "title": "Sin divisores",
+  "source": "Clásico",
+  "statement": "¿Cuántos números se pueden elegir como máximo de $\\{1, 2, \\dots, 2025\\}$ de modo que ninguno divida a otro?",
+  "hints": [
+    "Agrupa cada número según su parte impar.",
+    "Cuenta los impares hasta $2025$, y busca una construcción con números \"grandes\"."
+  ],
+  "solution": "**$1013$.** Cada número es $2^k m$ con $m$ impar; hay $1013$ impares $m \\le 2025$, y dentro de cada grupo uno divide al otro, así que se eligen a lo más $1013$. Los números $1013, 1014, \\dots, 2025$ son $1013$ y ninguno divide a otro, porque el doble de cualquiera pasa de $2025$.",
+  "answerHash": "5a6953e522f1e364a6e1e075ed078306b9d1b75284312da00fd46b45b5e256f9"
+}

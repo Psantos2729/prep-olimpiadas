@@ -1,0 +1,31 @@
+{
+  "id": "M07-E08",
+  "kind": "proof",
+  "title": "Un cuadrado y un cubo",
+  "source": "Clásico (Lebesgue)",
+  "statement": "Prueba que la ecuación $x^2 = y^3 + 7$ no tiene soluciones enteras.",
+  "hints": [
+    "Si $y$ es par, mira módulo $8$.",
+    "Si $y$ es impar, suma $1$: $x^2 + 1 = y^3 + 8 = (y + 2)(y^2 - 2y + 4)$.",
+    "$y^2 - 2y + 4 = (y - 1)^2 + 3 \\equiv 3 \\pmod 4$ tiene un primo $p \\equiv 3 \\pmod 4$. ¿Puede $p$ dividir a $x^2 + 1$?"
+  ],
+  "rubric": [
+    {
+      "criterion": "Descarta $y$ par módulo $8$.",
+      "points": 1
+    },
+    {
+      "criterion": "Reescribe como $x^2 + 1 = (y + 2)(y^2 - 2y + 4)$.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba que $y^2 - 2y + 4 \\equiv 3 \\pmod 4$ y deduce un primo $p \\equiv 3 \\pmod 4$ que lo divide.",
+      "points": 2
+    },
+    {
+      "criterion": "Usa que $p \\nmid x^2 + 1$ para concluir.",
+      "points": 2
+    }
+  ],
+  "solution": "Si $y$ es par, $x^2 \\equiv 7 \\pmod 8$, imposible. Si $y$ es impar, $x^2 + 1 = y^3 + 8 = (y + 2)(y^2 - 2y + 4)$, y $y^2 - 2y + 4 = (y - 1)^2 + 3 \\equiv 3 \\pmod 4$ porque $y - 1$ es par. Un número positivo $\\equiv 3 \\pmod 4$ tiene un factor primo $p \\equiv 3 \\pmod 4$ (si todos fueran $\\equiv 1$, el producto también). Entonces $p \\mid x^2 + 1$, y como $p$ es impar, $p \\equiv 1 \\pmod 4$ (por la lección de órdenes). Contradicción. $\\blacksquare$"
+}

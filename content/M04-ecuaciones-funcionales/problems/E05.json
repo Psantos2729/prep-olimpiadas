@@ -1,0 +1,31 @@
+{
+  "id": "M04-E05",
+  "kind": "proof",
+  "title": "Doble y triple",
+  "source": "IMO 2019 P1",
+  "statement": "Halla todas las funciones $f: \\mathbb Z \\to \\mathbb Z$ tales que, para todos los enteros $a$ y $b$, $$f(2a) + 2f(b) = f(f(a + b)).$$",
+  "hints": [
+    "Con $a = 0$ obtienes $f(f(b))$ en términos de $f(b)$. Úsalo para reescribir el lado derecho.",
+    "Queda $f(2a) + 2f(b) = f(0) + 2f(a + b)$. Pon $a = 1$.",
+    "$f(b + 1) - f(b)$ es constante: $f$ es lineal. Sustituye $f(n) = mn + c$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Con $a = 0$ obtiene $f(f(n)) = f(0) + 2f(n)$ y reescribe la ecuación como $f(2a) + 2f(b) = f(0) + 2f(a+b)$.",
+      "points": 2
+    },
+    {
+      "criterion": "Deduce que $f(b+1) - f(b)$ es constante, así que $f(n) = mn + c$.",
+      "points": 2
+    },
+    {
+      "criterion": "Sustituye y obtiene $m^2 = 2m$ y $mc = 2c$.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye $f \\equiv 0$ o $f(n) = 2n + c$ y verifica.",
+      "points": 1
+    }
+  ],
+  "solution": "**Respuesta:** $f(n) = 0$ y $f(n) = 2n + c$ con $c$ entero.\n\nCon $a = 0$: $f(f(b)) = f(0) + 2f(b)$ para todo $b$. Así el lado derecho es $f(f(a+b)) = f(0) + 2f(a+b)$, y\n$$f(2a) + 2f(b) = f(0) + 2f(a + b).$$\nCon $a = 1$: $f(b + 1) - f(b) = \\frac{f(2) - f(0)}{2}$, constante. Así $f(n) = mn + c$ para todo entero $n$.\n\nSustituyendo en la ecuación original: $2ma + c + 2mb + 2c = m(m(a+b) + c) + c$, es decir $2m(a+b) + 3c = m^2(a+b) + mc + c$ para todos $a, b$. Entonces $m^2 = 2m$ y $2c = mc$. Si $m = 0$, $c = 0$; si $m = 2$, $c$ es libre. Las dos familias cumplen (se verifica directamente). $\\blacksquare$"
+}

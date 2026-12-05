@@ -1,0 +1,10 @@
+{
+  "id": "M08-X01",
+  "kind": "numeric",
+  "title": "Estrellas y barras",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Cuántas soluciones tiene $x + y + z + w = 12$ en enteros **positivos**?",
+  "solution": "**$165$.** Con $x' = x - 1$, etc., la suma es $8$ en enteros $\\ge 0$: $\\binom{11}{3} = 165$.",
+  "answerHash": "13b8919d3cdf1746c2e44997fa6c1b7cf4b51f01f8540d55a14bd50153923987"
+}

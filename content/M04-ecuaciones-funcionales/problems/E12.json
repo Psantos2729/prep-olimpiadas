@@ -1,0 +1,32 @@
+{
+  "id": "M04-E12",
+  "kind": "proof",
+  "title": "Pisos",
+  "source": "IMO 2010 P1",
+  "challenge": true,
+  "statement": "Halla todas las $f: \\mathbb R \\to \\mathbb R$ tales que $$f(\\lfloor x \\rfloor\\, y) = f(x)\\,\\lfloor f(y) \\rfloor$$ para todos los reales $x, y$.",
+  "hints": [
+    "Con $x = y = 0$: $f(0) = f(0)\\lfloor f(0) \\rfloor$. Separa $f(0) \\ne 0$ y $f(0) = 0$.",
+    "Si $f(0) \\ne 0$: con $x = 0$ obtienes $\\lfloor f(y) \\rfloor = 1$; luego pon $y = 0$.",
+    "Si $f(0) = 0$: con $x \\in [0, 1)$ e $y = 1$; y luego $x = 2$, $y = \\frac12$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Separa los casos según $f(0)$.",
+      "points": 1
+    },
+    {
+      "criterion": "Caso $f(0) \\ne 0$: llega a $f$ constante $C$ con $1 \\le C < 2$.",
+      "points": 2
+    },
+    {
+      "criterion": "Caso $f(0) = 0$: prueba que $f(1) = 0$ o llega a contradicción con $x = 2, y = \\frac12$.",
+      "points": 3
+    },
+    {
+      "criterion": "Junta la respuesta y verifica.",
+      "points": 1
+    }
+  ],
+  "solution": "**Respuesta:** $f \\equiv 0$ y $f \\equiv C$ con $1 \\le C < 2$. (Las constantes cumplen si $C = C\\lfloor C \\rfloor$.)\n\n**Si $f(0) \\ne 0$.** Con $x = 0$: $f(0) = f(0)\\lfloor f(y) \\rfloor$, así que $\\lfloor f(y) \\rfloor = 1$ para todo $y$. Con $y = 0$: $f(0) = f(x) \\cdot 1$, así que $f$ es constante $C = f(0)$ con $\\lfloor C \\rfloor = 1$.\n\n**Si $f(0) = 0$.** Con $x = 1$: $f(y) = f(1)\\lfloor f(y) \\rfloor$; en $y = 1$, $f(1) = 0$ o $\\lfloor f(1) \\rfloor = 1$. Si $f(1) = 0$, entonces $f(y) = 0$ para todo $y$. Si $\\lfloor f(1) \\rfloor = 1$: para $x \\in [0, 1)$ e $y = 1$, $0 = f(0) = f(x) \\cdot 1$, así que $f = 0$ en $[0, 1)$. Con $x = 2$, $y = \\frac12$: $f(1) = f(2)\\lfloor f(\\frac12) \\rfloor = 0$. Contradicción. $\\blacksquare$"
+}

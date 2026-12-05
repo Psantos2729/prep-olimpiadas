@@ -1,0 +1,12 @@
+{
+  "id": "M08-E03",
+  "kind": "numeric",
+  "title": "Dos charcos en el camino",
+  "source": "Clásico",
+  "statement": "¿Cuántos caminos de $(0, 0)$ a $(6, 6)$, con pasos a la derecha o arriba, no pasan ni por $(2, 2)$ ni por $(4, 4)$?",
+  "hints": [
+    "Inclusión-exclusión: total, menos los que pasan por cada punto, más los que pasan por los dos."
+  ],
+  "solution": "**$300$.** Total $\\binom{12}{6} = 924$. Por $(2, 2)$: $\\binom42\\binom84 = 420$. Por $(4, 4)$: también $420$. Por los dos: $\\binom42 \\cdot \\binom42 \\cdot \\binom42 = 216$. Quedan $924 - 840 + 216 = 300$.",
+  "answerHash": "f75ce0053bdbbfe460e83aca02c88370570b944d0be5440e134fd172d7aeb971"
+}

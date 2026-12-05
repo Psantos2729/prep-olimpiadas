@@ -1,0 +1,26 @@
+{
+  "id": "M07-E11",
+  "kind": "proof",
+  "title": "n no divide a 2ⁿ − 1",
+  "source": "Clásico",
+  "statement": "Prueba que $n \\nmid 2^n - 1$ para todo entero $n > 1$.",
+  "hints": [
+    "Supón lo contrario y sea $p$ el menor primo de $n$.",
+    "$\\operatorname{ord}_p(2)$ divide a $n$ y a $p - 1$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Toma el menor primo $p$ de $n$ (impar, pues $2^n - 1$ es impar).",
+      "points": 2
+    },
+    {
+      "criterion": "Obtiene que el orden divide a $\\gcd(n, p - 1) = 1$.",
+      "points": 3
+    },
+    {
+      "criterion": "Llega a $p \\mid 1$ y concluye.",
+      "points": 2
+    }
+  ],
+  "solution": "Supón $n \\mid 2^n - 1$ con $n > 1$. Como $2^n - 1$ es impar, $n$ es impar. Sea $p$ su menor primo y $d = \\operatorname{ord}_p(2)$. Entonces $d \\mid n$ y $d \\mid p - 1$. Todo primo de $n$ es $\\ge p$, así que $\\gcd(n, p - 1) = 1$ y $d = 1$: $p \\mid 2 - 1 = 1$. Absurdo. $\\blacksquare$"
+}

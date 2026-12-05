@@ -1,0 +1,13 @@
+{
+  "id": "M08-E05",
+  "kind": "numeric",
+  "title": "Suma con peso",
+  "source": "Clásico",
+  "statement": "Calcula $\\displaystyle\\sum_{k=0}^{10} k\\binom{10}{k}^2$.",
+  "hints": [
+    "$\\binom{10}{k}^2 = \\binom{10}{k}\\binom{10}{10-k}$: grupos de $10$ con $k$ chicas de $10$ chicas y $10$ chicos.",
+    "El factor $k$ elige una \"capitana\" entre las chicas del grupo."
+  ],
+  "solution": "**$923780$.** La suma cuenta los grupos de $10$ personas (entre $10$ chicas y $10$ chicos) con una capitana elegida entre las chicas del grupo. Eligiendo primero la capitana ($10$ formas) y luego las otras $9$ personas entre las $19$ restantes: $10\\binom{19}{9} = 10 \\cdot 92378 = 923780$.",
+  "answerHash": "9a0f232ab80556bfb772049d8ba9d43f492df1a66e3eacc231dc8192f80822ba"
+}

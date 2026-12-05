@@ -1,0 +1,13 @@
+{
+  "id": "M08-E07",
+  "kind": "numeric",
+  "title": "Triangular un octágono",
+  "source": "Clásico",
+  "statement": "¿De cuántas formas se puede dividir un octágono convexo en triángulos trazando diagonales que no se cortan en el interior?",
+  "hints": [
+    "Fija el lado $V_1V_8$: está en un único triángulo $V_1V_kV_8$, que parte el resto en dos polígonos.",
+    "La recurrencia es la de Catalan: un polígono de $n + 2$ lados tiene $C_n$ triangulaciones."
+  ],
+  "solution": "**$132$.** Sea $T_m$ el número para un polígono de $m$ lados ($T_2 = 1$ para un segmento, $T_3 = 1$). El lado $V_1V_m$ está en un triángulo $V_1V_kV_m$, que deja un polígono a cada lado: $T_m = \\sum_k T_k T_{m-k+1}$. Es la recurrencia de Catalan con $T_{n+2} = C_n$. Así $T_8 = C_6 = \\frac17\\binom{12}{6} = 132$.",
+  "answerHash": "42cb4d450828f77de36308dfa7f6e33fa696e0d69a2a3c3ee630ec1a543aaeab"
+}

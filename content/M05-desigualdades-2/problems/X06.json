@@ -1,0 +1,16 @@
+{
+  "id": "M05-X06",
+  "kind": "choice",
+  "title": "¿Cuál es convexa?",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Para aplicar Jensen y obtener que $f(a) + f(b) + f(c) \\ge 3f\\!\\left(\\frac{a + b + c}{3}\\right)$ para todos $a, b, c > 0$, ¿cuál función sirve?",
+  "options": [
+    "$f(x) = \\sqrt x$",
+    "$f(x) = \\ln x$",
+    "$f(x) = \\dfrac1x$",
+    "$f(x) = -x^2$"
+  ],
+  "answer": 2,
+  "solution": "$\\frac1x$ tiene segunda derivada $\\frac2{x^3} > 0$ en $(0, \\infty)$: es convexa. Las otras tres son cóncavas y dan la desigualdad al revés."
+}

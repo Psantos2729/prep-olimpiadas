@@ -1,0 +1,26 @@
+{
+  "id": "M09-E05",
+  "kind": "proof",
+  "title": "Amigos del otro lado",
+  "source": "Clásico",
+  "statement": "En una fiesta, cada persona tiene algunos amigos (la amistad es mutua). Prueba que se puede dividir a la gente en dos grupos de modo que cada persona tenga **al menos la mitad** de sus amigos en el otro grupo.",
+  "hints": [
+    "Considera la división que maximiza el número de parejas de amigos que quedan en grupos distintos.",
+    "Si alguien tuviera más de la mitad de sus amigos en su propio grupo, ¿qué pasa al cambiarlo?"
+  ],
+  "rubric": [
+    {
+      "criterion": "Elige la división que maximiza las parejas cruzadas (o usa un proceso con monovariante).",
+      "points": 3
+    },
+    {
+      "criterion": "Muestra que mover a una persona \"mala\" aumenta las parejas cruzadas.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Hay finitas divisiones; toma una que maximice el número $C$ de parejas de amigos en grupos distintos. Si alguien tuviera más amigos en su grupo ($a$) que en el otro ($b$), al cambiarlo de grupo $C$ cambia en $a - b > 0$, contradiciendo la maximalidad. Así cada persona tiene $b \\ge a$, es decir, al menos la mitad de sus amigos en el otro grupo. $\\blacksquare$"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "M05-E09",
+  "kind": "numeric",
+  "title": "Cauchy con pesos",
+  "source": "Clásico",
+  "statement": "Sean $a, b, c$ reales con $a + b + c = 1$. Halla el mínimo de $a^2 + 2b^2 + 3c^2$.",
+  "hints": [
+    "Cauchy-Schwarz con los vectores $(a, \\sqrt2\\, b, \\sqrt3\\, c)$ y $(1, \\frac1{\\sqrt2}, \\frac1{\\sqrt3})$."
+  ],
+  "solution": "**$\\frac{6}{11}$.** Por Cauchy-Schwarz, $(a^2 + 2b^2 + 3c^2)\\left(1 + \\frac12 + \\frac13\\right) \\ge (a + b + c)^2 = 1$, así que $a^2 + 2b^2 + 3c^2 \\ge \\frac{6}{11}$. Igualdad con $a = 2b = 3c$, es decir $(a, b, c) = (\\frac6{11}, \\frac3{11}, \\frac2{11})$.",
+  "answerHash": "85abdfeaa99597aae360bcda98623383964962f477cbbea1583c045d77751ccf"
+}

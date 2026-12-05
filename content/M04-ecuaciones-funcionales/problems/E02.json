@@ -1,0 +1,14 @@
+{
+  "id": "M04-E02",
+  "kind": "numeric",
+  "title": "Un ciclo de tres",
+  "source": "Clásico",
+  "statement": "$f$ está definida en los reales distintos de $0$ y $1$, y cumple $$f(x) + f\\!\\left(\\frac{x - 1}{x}\\right) = 1 + x.$$ Calcula $f(2)$.",
+  "hints": [
+    "Sea $g(x) = \\frac{x-1}{x}$. Calcula $g(g(x))$ y $g(g(g(x)))$.",
+    "$g$ tiene ciclo de longitud $3$: escribe tres ecuaciones con $f(x)$, $f(g(x))$ y $f(g(g(x)))$.",
+    "Con $x = 2$: $g(2) = \\frac12$ y $g(\\frac12) = -1$."
+  ],
+  "solution": "**$\\frac34$.** Con $g(x) = \\frac{x-1}{x}$: $g(2) = \\frac12$, $g(\\frac12) = -1$, $g(-1) = 2$. Sean $A = f(2)$, $B = f(\\frac12)$, $C = f(-1)$. La ecuación en $x = 2, \\frac12, -1$ da $A + B = 3$, $B + C = \\frac32$, $C + A = 0$. Sumando, $A + B + C = \\frac94$, y $A = \\frac94 - \\frac32 = \\frac34$.\n\n(En general $f(x) = \\frac{x^3 - x^2 - 1}{2x(x-1)}$.)",
+  "answerHash": "1a039094246f35b4514937929cdaddf1c59aba25675e25ee8e3cf0352b4e0295"
+}

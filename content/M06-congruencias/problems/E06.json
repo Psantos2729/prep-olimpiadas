@@ -1,0 +1,27 @@
+{
+  "id": "M06-E06",
+  "kind": "proof",
+  "title": "Raíz de menos uno",
+  "source": "Clásico",
+  "statement": "Sea $p$ un primo con $p \\equiv 1 \\pmod 4$. Prueba que $x = \\left(\\frac{p-1}{2}\\right)!$ cumple $x^2 \\equiv -1 \\pmod p$.",
+  "hints": [
+    "Parte el producto de Wilson en dos mitades: $1, 2, \\dots, \\frac{p-1}{2}$ y $\\frac{p+1}{2}, \\dots, p - 1$.",
+    "Cada $k$ de la segunda mitad es $\\equiv -(p - k)$.",
+    "Hay $\\frac{p-1}{2}$ signos menos, y ese número es par."
+  ],
+  "rubric": [
+    {
+      "criterion": "Usa el teorema de Wilson.",
+      "points": 2
+    },
+    {
+      "criterion": "Empareja $k$ con $p - k \\equiv -k$ y obtiene $(p-1)! \\equiv (-1)^{(p-1)/2} x^2$.",
+      "points": 3
+    },
+    {
+      "criterion": "Usa que $\\frac{p-1}{2}$ es par y concluye.",
+      "points": 2
+    }
+  ],
+  "solution": "Por Wilson, $-1 \\equiv (p-1)! = \\prod_{k=1}^{(p-1)/2} k \\cdot \\prod_{k=1}^{(p-1)/2} (p - k) \\equiv \\prod k \\cdot \\prod (-k) = (-1)^{\\frac{p-1}{2}} x^2 \\pmod p$. Como $p \\equiv 1 \\pmod 4$, $\\frac{p-1}{2}$ es par, así que $x^2 \\equiv -1$. $\\blacksquare$"
+}

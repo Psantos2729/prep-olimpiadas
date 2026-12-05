@@ -1,0 +1,27 @@
+{
+  "id": "M05-E07",
+  "kind": "proof",
+  "title": "Dos del mismo lado",
+  "source": "Clásico",
+  "statement": "Sean $a, b, c \\ge 0$. Prueba que $a^2 + b^2 + c^2 + 2abc + 1 \\ge 2(ab + bc + ca)$.",
+  "hints": [
+    "La igualdad está en $a = b = c = 1$. Mira los signos de $a - 1$, $b - 1$, $c - 1$.",
+    "Por palomar, dos tienen el mismo signo, digamos $(a - 1)(b - 1) \\ge 0$. Multiplica por $2c$.",
+    "Queda una suma de dos cuadrados."
+  ],
+  "rubric": [
+    {
+      "criterion": "Usa palomar para tener $(a-1)(b-1) \\ge 0$ (sin pérdida de generalidad).",
+      "points": 2
+    },
+    {
+      "criterion": "Deduce $2abc \\ge 2ac + 2bc - 2c$.",
+      "points": 2
+    },
+    {
+      "criterion": "Reduce a $(a - b)^2 + (c - 1)^2 \\ge 0$ y concluye.",
+      "points": 3
+    }
+  ],
+  "solution": "De los tres números $a - 1, b - 1, c - 1$, dos tienen el mismo signo (o son $0$); por simetría, $(a - 1)(b - 1) \\ge 0$. Multiplicando por $2c \\ge 0$: $2abc \\ge 2ac + 2bc - 2c$. Entonces\n$$a^2 + b^2 + c^2 + 2abc + 1 - 2(ab + bc + ca) \\ge a^2 + b^2 + c^2 - 2c + 1 - 2ab = (a - b)^2 + (c - 1)^2 \\ge 0. \\;\\blacksquare$$"
+}

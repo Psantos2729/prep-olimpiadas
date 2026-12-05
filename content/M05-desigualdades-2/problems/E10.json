@@ -1,0 +1,14 @@
+{
+  "id": "M05-E10",
+  "kind": "numeric",
+  "title": "Productos menos el triple",
+  "source": "Clásico",
+  "statement": "Sean $a, b, c \\ge 0$ con $a + b + c = 3$. Halla el valor máximo de $ab + bc + ca - abc$.",
+  "hints": [
+    "¡No está en $a = b = c$! Prueba $(\\frac32, \\frac32, 0)$.",
+    "Supón $c$ el menor, así que $c \\le 1$. Escribe la expresión como $ab(1 - c) + c(a + b)$.",
+    "Acota $ab \\le \\left(\\frac{3 - c}{2}\\right)^2$ y estudia la función de una variable que queda."
+  ],
+  "solution": "**$\\frac94$.** Sea $c$ el menor, así que $0 \\le c \\le 1$. La expresión es $ab(1 - c) + c(a + b)$, y como $1 - c \\ge 0$ y $ab \\le \\frac{(3 - c)^2}{4}$:\n$$ab + bc + ca - abc \\le \\frac{(3 - c)^2(1 - c)}{4} + c(3 - c) = \\frac{(3 - c)(3 + c^2)}{4}.$$\nLa función $g(c) = (3 - c)(3 + c^2) = 9 - 3c + 3c^2 - c^3$ tiene $g'(c) = -3(1 - c)^2 \\le 0$: es decreciente, y su máximo en $[0, 1]$ es $g(0) = 9$. Así la expresión es $\\le \\frac94$, con igualdad en $(\\frac32, \\frac32, 0)$.",
+  "answerHash": "e92bc14ed1c3501cf2e19fc0c176c76620ee5401301886c80090da3316165ec5"
+}

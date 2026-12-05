@@ -1,0 +1,10 @@
+{
+  "id": "M05-X02",
+  "kind": "numeric",
+  "title": "Cuartas potencias",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Sean $x, y, z$ reales con $x + y + z = 6$. Halla el mínimo de $x^4 + y^4 + z^4$.",
+  "solution": "**$48$.** $t^4$ es convexa: por Jensen, $x^4 + y^4 + z^4 \\ge 3 \\cdot 2^4 = 48$, con igualdad en $x = y = z = 2$.",
+  "answerHash": "1667491c1e600ed0edaa8975ee2e25a7d6e333cdfe9f1667091ffcac15245559"
+}

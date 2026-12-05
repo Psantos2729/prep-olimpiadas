@@ -1,0 +1,16 @@
+{
+  "id": "M05-X03",
+  "kind": "choice",
+  "title": "¿Cuál es falsa?",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Cuál de estas desigualdades es **falsa** para algunos $a, b, c \\ge 0$? (Aquí $T = ab(a+b) + bc(b+c) + ca(c+a)$.)",
+  "options": [
+    "$a^3 + b^3 + c^3 + 3abc \\ge T$",
+    "$a^3 + b^3 + c^3 \\ge 3abc$",
+    "$a^2 + b^2 + c^2 \\ge ab + bc + ca$",
+    "$a^3 + b^3 + c^3 \\ge T$"
+  ],
+  "answer": 3,
+  "solution": "Con $a = b = c = 1$, la última dice $3 \\ge 6$. Las otras son Schur, AM-GM y $\\frac12\\sum(a - b)^2 \\ge 0$."
+}

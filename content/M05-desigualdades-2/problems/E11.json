@@ -1,0 +1,31 @@
+{
+  "id": "M05-E11",
+  "kind": "proof",
+  "title": "Cuadrados contra cubos",
+  "source": "Clásico",
+  "statement": "Sean $a, b, c > 0$ con $a + b + c = 1$. Prueba que $$5(a^2 + b^2 + c^2) \\le 6(a^3 + b^3 + c^3) + 1.$$",
+  "hints": [
+    "La recta tangente en $\\frac13$ no funciona para todo $a$: ¿por qué?",
+    "Homogeneiza: $5(a + b + c)\\sum a^2 \\le 6\\sum a^3 + (a + b + c)^3$.",
+    "Desarrolla. Debe quedar Schur."
+  ],
+  "rubric": [
+    {
+      "criterion": "Homogeneiza correctamente con $a + b + c$.",
+      "points": 2
+    },
+    {
+      "criterion": "Desarrolla $(a+b+c)\\sum a^2$ y $(a+b+c)^3$.",
+      "points": 2
+    },
+    {
+      "criterion": "Reduce a la desigualdad de Schur.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye citando Schur.",
+      "points": 1
+    }
+  ],
+  "solution": "Con $s = a + b + c = 1$, la desigualdad homogénea es $5s\\sum a^2 \\le 6\\sum a^3 + s^3$. Llamando $T = ab(a + b) + bc(b + c) + ca(c + a)$:\n$$s\\sum a^2 = \\sum a^3 + T, \\qquad s^3 = \\sum a^3 + 3T + 6abc.$$\nLa desigualdad queda $5\\sum a^3 + 5T \\le 7\\sum a^3 + 3T + 6abc$, es decir $\\sum a^3 + 3abc \\ge T$: es Schur. $\\blacksquare$\n\n(Igualdad en $a = b = c = \\frac13$ y en $(0, \\frac12, \\frac12)$: por eso la recta tangente sola no alcanzaba.)"
+}

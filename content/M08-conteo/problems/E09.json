@@ -1,0 +1,32 @@
+{
+  "id": "M08-E09",
+  "kind": "proof",
+  "title": "Jueces que coinciden",
+  "source": "IMO 1998 P2",
+  "challenge": true,
+  "statement": "En una competencia hay $a$ concursantes y $b$ jueces, con $b \\ge 3$ impar. Cada juez califica a cada concursante como \"aprobado\" o \"reprobado\". Sea $k$ un entero tal que, para cualesquiera dos jueces, sus calificaciones coinciden en a lo más $k$ concursantes. Prueba que $$\\frac ka \\ge \\frac{b - 1}{2b}.$$",
+  "hints": [
+    "Cuenta las ternas (par de jueces, concursante) en las que los dos jueces coinciden.",
+    "Por pares de jueces: a lo más $k\\binom b2$.",
+    "Por concursante: si $x$ jueces lo aprueban, hay $\\binom x2 + \\binom{b - x}{2}$ pares que coinciden. Minimiza con $b$ impar."
+  ],
+  "rubric": [
+    {
+      "criterion": "Define el conjunto de ternas para el doble conteo.",
+      "points": 2
+    },
+    {
+      "criterion": "Acota por pares de jueces: $\\le k\\binom b2$.",
+      "points": 1
+    },
+    {
+      "criterion": "Acota por concursante: $\\binom x2 + \\binom{b-x}2 \\ge \\frac{(b-1)^2}{4}$.",
+      "points": 3
+    },
+    {
+      "criterion": "Junta y concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Sea $N$ el número de ternas $(\\{J, J'\\}, c)$ en que los jueces $J, J'$ dan la misma calificación al concursante $c$. Cada par de jueces coincide en a lo más $k$ concursantes, así que $N \\le k\\binom b2$.\n\nPara un concursante aprobado por $x$ jueces, los pares que coinciden son $\\binom x2 + \\binom{b - x}2 = \\frac{x^2 + (b-x)^2 - b}{2}$. Con $b = 2m + 1$, el mínimo sobre enteros está en $x = m$ o $m + 1$ y vale $\\binom m2 + \\binom{m+1}2 = m^2 = \\frac{(b-1)^2}{4}$. Así $N \\ge a\\frac{(b - 1)^2}{4}$.\n\nJuntando: $k\\frac{b(b-1)}{2} \\ge a\\frac{(b-1)^2}{4}$, es decir $\\frac ka \\ge \\frac{b - 1}{2b}$. $\\blacksquare$"
+}

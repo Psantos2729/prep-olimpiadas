@@ -1,0 +1,12 @@
+{
+  "id": "M08-E02",
+  "kind": "numeric",
+  "title": "Sin vecinos",
+  "source": "Clásico",
+  "statement": "¿Cuántos subconjuntos de $4$ elementos de $\\{1, 2, \\dots, 20\\}$ no contienen dos números consecutivos?",
+  "hints": [
+    "Aplasta los huecos: $a < b - 1 < c - 2 < d - 3$."
+  ],
+  "solution": "**$2380$.** Con $a < b < c < d$ sin consecutivos, $(a, b - 1, c - 2, d - 3)$ es un subconjunto cualquiera de $\\{1, \\dots, 17\\}$, y al revés. Hay $\\binom{17}{4} = 2380$.",
+  "answerHash": "128944d6ad084200d07d3841e48fd0e316cb663a036ac597db678015ee2cf14d"
+}

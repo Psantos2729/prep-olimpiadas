@@ -1,0 +1,10 @@
+{
+  "id": "M08-X02",
+  "kind": "numeric",
+  "title": "Caminos con un hueco",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "¿Cuántos caminos de $(0, 0)$ a $(4, 4)$, con pasos a la derecha o arriba, no pasan por $(2, 2)$?",
+  "solution": "**$34$.** $\\binom84 - \\binom42^2 = 70 - 36 = 34$.",
+  "answerHash": "fda98136a7493715292b0f8ad9ee0144e2771af1770d081d090ba2a9c0902375"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "M08-E11",
+  "kind": "numeric",
+  "title": "Escalones de uno, dos o tres",
+  "source": "Clásico",
+  "statement": "¿De cuántas formas se sube una escalera de $12$ escalones si en cada paso se suben $1$, $2$ o $3$ escalones?",
+  "hints": [
+    "$t_n = t_{n-1} + t_{n-2} + t_{n-3}$ con $t_0 = 1$, $t_1 = 1$, $t_2 = 2$."
+  ],
+  "solution": "**$927$.** Según el último paso, $t_n = t_{n-1} + t_{n-2} + t_{n-3}$. Con $t_0 = 1, t_1 = 1, t_2 = 2$: $4, 7, 13, 24, 44, 81, 149, 274, 504, 927$.",
+  "answerHash": "3731646de93dbead3d3d06fc09d79722a7c47182d49e353ff34d67094c7b2df9"
+}

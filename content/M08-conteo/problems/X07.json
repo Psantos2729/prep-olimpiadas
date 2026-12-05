@@ -1,0 +1,27 @@
+{
+  "id": "M08-X07",
+  "kind": "proof",
+  "title": "Elegir en dos pasos",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Prueba con un argumento de conteo que $\\binom nk\\binom kj = \\binom nj\\binom{n - j}{k - j}$ para $0 \\le j \\le k \\le n$.",
+  "rubric": [
+    {
+      "criterion": "Plantea el conteo de comités de $k$ con una subcomisión de $j$.",
+      "points": 2
+    },
+    {
+      "criterion": "Cuenta eligiendo primero el comité.",
+      "points": 2
+    },
+    {
+      "criterion": "Cuenta eligiendo primero la subcomisión.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Cuenta las formas de elegir, entre $n$ personas, un comité de $k$ y dentro de él una subcomisión de $j$. Eligiendo primero el comité y luego la subcomisión: $\\binom nk\\binom kj$. Eligiendo primero la subcomisión ($\\binom nj$) y luego los $k - j$ miembros restantes del comité entre las $n - j$ personas que quedan: $\\binom nj\\binom{n-j}{k-j}$. $\\blacksquare$"
+}

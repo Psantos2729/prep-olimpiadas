@@ -1,0 +1,13 @@
+{
+  "id": "M08-E01",
+  "kind": "numeric",
+  "title": "Cinco dados",
+  "source": "Clásico",
+  "statement": "Se lanzan cinco dados distinguibles. ¿Cuántos resultados $(x_1, \\dots, x_5)$, con cada $x_i \\in \\{1, \\dots, 6\\}$, suman exactamente $20$?",
+  "hints": [
+    "Con $y_i = x_i - 1$: $y_1 + \\cdots + y_5 = 15$ con $0 \\le y_i \\le 5$.",
+    "Estrellas y barras sin tope, y resta con inclusión-exclusión los que tienen algún $y_i \\ge 6$."
+  ],
+  "solution": "**$651$.** Con $y_i = x_i - 1 \\in [0, 5]$ y suma $15$. Sin tope: $\\binom{19}{4} = 3876$. Si $y_i \\ge 6$ para un $i$ fijo, restando $6$ quedan $\\binom{13}{4} = 715$; para dos índices, $\\binom74 = 35$; tres es imposible. Por inclusión-exclusión: $3876 - 5 \\cdot 715 + 10 \\cdot 35 = 651$.",
+  "answerHash": "3836a7fd29c2be4efb7eb462187715f11c76733f96eb27c9d507826e4e6d9ee5"
+}

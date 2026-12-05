@@ -1,0 +1,13 @@
+{
+  "id": "M08-E10",
+  "kind": "numeric",
+  "title": "Funciones que se deshacen",
+  "source": "Clásico",
+  "statement": "¿Cuántas funciones $f: \\{1, 2, 3, 4, 5\\} \\to \\{1, 2, 3, 4, 5\\}$ cumplen $f(f(x)) = x$ para todo $x$?",
+  "hints": [
+    "$f$ es una biyección que solo tiene puntos fijos y parejas intercambiadas.",
+    "Cuenta según el número de parejas: $0$, $1$ o $2$."
+  ],
+  "solution": "**$26$.** $f$ es biyectiva y está formada por puntos fijos y parejas $x \\leftrightarrow y$. Con $0$ parejas: $1$. Con $1$: $\\binom52 = 10$. Con $2$: $\\frac{\\binom52\\binom32}{2} = 15$. Total $26$.",
+  "answerHash": "89a44d2030366a4587f14f00a709d73ce636c95fef9ab4c5adb2cc905d1d3e2f"
+}

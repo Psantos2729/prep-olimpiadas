@@ -6,7 +6,7 @@ import { Fx, type FxStep } from './Fx';
 const LOAD: Record<number, () => Promise<FxModule>> = {
   1: () => import('pixelfx/fx/weather/fog'),
   2: () => import('pixelfx/fx/weather/fireflies'),
-  3: () => import('pixelfx/fx/weather/falling-leaves'),
+  3: () => import('pixelfx/fx/weather/rain'),
   4: () => import('pixelfx/fx/weather/god-rays'),
   5: () => import('pixelfx/fx/weather/fog'), // interior: humo de velas en tonos brasa, sin lluvia
   6: () => import('pixelfx/fx/weather/aurora'),
@@ -14,6 +14,7 @@ const LOAD: Record<number, () => Promise<FxModule>> = {
 
 // Colores propios por zona (rampa de oscuro a claro); las demás usan los del efecto.
 const OPTS: Record<number, Record<string, unknown>> = {
+  3: { density: 0.35 }, // lluvia suave sobre el castillo
   5: { palette: ['#140a08', '#2a120c', '#42190f', '#5e2414', '#7d3418', '#a04a20', '#c8703a', '#e8a070'] },
 };
 

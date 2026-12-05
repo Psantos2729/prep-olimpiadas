@@ -1,0 +1,13 @@
+{
+  "id": "M04-E01",
+  "kind": "numeric",
+  "title": "Un sistema con 1 − x",
+  "source": "Clásico",
+  "statement": "$f: \\mathbb R \\to \\mathbb R$ cumple $f(x) + 2f(1 - x) = x^2$ para todo $x$. Calcula $f(3)$.",
+  "hints": [
+    "Cambia $x$ por $1 - x$ y obtén una segunda ecuación.",
+    "Resuelve el sistema en $f(x)$ y $f(1 - x)$."
+  ],
+  "solution": "**$-\\frac13$.** Con $x \\to 1 - x$: $f(1-x) + 2f(x) = (1-x)^2$. Multiplicando por $2$ y restando la original: $3f(x) = 2(1-x)^2 - x^2$. Con $x = 3$: $3f(3) = 8 - 9 = -1$.",
+  "answerHash": "fe54599d4841656a39a7afa88f6a52f94c8f016e176d3accd915b3b7458ed7b3"
+}

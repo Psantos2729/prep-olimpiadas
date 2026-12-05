@@ -1,0 +1,23 @@
+{
+  "id": "M05-X07",
+  "kind": "proof",
+  "title": "Cauchy en el denominador",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Sean $a, b, c > 0$ con $a + b + c = 3$. Prueba que $$\\frac{1}{a^2 + b + c} + \\frac{1}{b^2 + c + a} + \\frac{1}{c^2 + a + b} \\le 1.$$",
+  "rubric": [
+    {
+      "criterion": "Usa Cauchy-Schwarz: $(a^2 + b + c)(1 + b + c) \\ge (a + b + c)^2 = 9$.",
+      "points": 3
+    },
+    {
+      "criterion": "Obtiene $\\frac{1}{a^2 + b + c} \\le \\frac{1 + b + c}{9}$.",
+      "points": 2
+    },
+    {
+      "criterion": "Suma y usa $a + b + c = 3$.",
+      "points": 2
+    }
+  ],
+  "solution": "Por Cauchy-Schwarz, $(a^2 + b + c)(1 + b + c) \\ge (a + b + c)^2 = 9$, así que $\\frac{1}{a^2 + b + c} \\le \\frac{1 + b + c}{9}$. Sumando las tres: $\\le \\frac{3 + 2(a + b + c)}{9} = \\frac{9}{9} = 1$. $\\blacksquare$"
+}

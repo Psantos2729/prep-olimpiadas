@@ -1,0 +1,10 @@
+{
+  "id": "M05-X05",
+  "kind": "numeric",
+  "title": "Cíclica con el producto",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Sean $a, b, c \\ge 0$ con $a + b + c = 3$. Halla el valor máximo de $a^2b + b^2c + c^2a + abc$.",
+  "solution": "**$4$.** Rotando, $b$ está entre $a$ y $c$, y entonces $a^2b + b^2c + c^2a + abc \\le b(a + c)^2 = 4\\,b \\cdot \\frac{a+c}{2} \\cdot \\frac{a+c}{2} \\le 4 \\cdot 1^3 = 4$. Igualdad en $(1, 1, 1)$ y en $(2, 1, 0)$.",
+  "answerHash": "09c20f3899f0443dcfb683c38fa27c25953537927a7ccf0c79442e939143e75c"
+}

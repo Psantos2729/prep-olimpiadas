@@ -1,0 +1,14 @@
+{
+  "id": "M04-E08",
+  "kind": "numeric",
+  "title": "Composición que triplica",
+  "source": "Clásico",
+  "statement": "$f: \\mathbb N \\to \\mathbb N$ es **estrictamente creciente** y $f(f(n)) = 3n$ para todo $n \\ge 1$. Calcula $f(2025)$.",
+  "hints": [
+    "Halla $f(1)$: no puede ser $1$ ni $3$ o más.",
+    "$f(1) = 2$, $f(2) = 3$, $f(3) = 6$, $f(6) = 9$… Entre $3$ y $6$ hay que meter $4, 5$ en valores entre $6$ y $9$.",
+    "En general $f(3^k + m) = 2 \\cdot 3^k + m$ para $0 \\le m \\le 3^k$ y $f(2 \\cdot 3^k + m) = 3^{k+1} + 3m$."
+  ],
+  "solution": "**$3888$.** Si $f(1) = 1$, $f(f(1)) = 1 \\ne 3$. Si $f(1) \\ge 3$, $3 = f(f(1)) > f(1) \\ge 3$ por ser creciente: absurdo. Así $f(1) = 2$, $f(2) = 3$, $f(3) = 6$, $f(6) = 9$, y por inducción $f(3^k) = 2\\cdot 3^k$, $f(2 \\cdot 3^k) = 3^{k+1}$. Entre $3^k$ y $2 \\cdot 3^k$ hay $3^k$ pasos y entre sus imágenes también $3^k$: como $f$ es estrictamente creciente, $f(3^k + m) = 2 \\cdot 3^k + m$. Aplicando $f$: $f(2 \\cdot 3^k + m) = 3(3^k + m)$.\n\nComo $2 \\cdot 729 = 1458 \\le 2025 < 2187$, $f(2025) = f(2 \\cdot 3^6 + 567) = 3(729 + 567) = 3888$.",
+  "answerHash": "86d8da8e550d1f3eef4c56de56b16b23de2a75b833b14361cfed52bd4ae0ecc6"
+}

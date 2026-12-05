@@ -1,0 +1,12 @@
+{
+  "id": "M05-E06",
+  "kind": "numeric",
+  "title": "Dos cuadrados convexos",
+  "source": "Clásico",
+  "statement": "Sean $x, y > 0$ con $x + y = 1$. Halla el mínimo de $\\left(x + \\frac1x\\right)^2 + \\left(y + \\frac1y\\right)^2$.",
+  "hints": [
+    "$f(t) = \\left(t + \\frac1t\\right)^2 = t^2 + 2 + \\frac1{t^2}$. ¿Es convexa en $(0, \\infty)$?"
+  ],
+  "solution": "**$\\frac{25}{2}$.** $f(t) = t^2 + 2 + t^{-2}$ tiene $f''(t) = 2 + 6t^{-4} > 0$. Por Jensen, $f(x) + f(y) \\ge 2f(\\frac12) = 2\\left(\\frac12 + 2\\right)^2 = \\frac{25}{2}$, con igualdad en $x = y = \\frac12$.",
+  "answerHash": "a82fbea445593a9e9fe5ef03695a3b0a25a9ed1ef43a8d46b953689d461c627f"
+}

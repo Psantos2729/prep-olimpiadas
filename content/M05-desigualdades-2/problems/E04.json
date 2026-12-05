@@ -1,0 +1,26 @@
+{
+  "id": "M05-E04",
+  "kind": "proof",
+  "title": "Senos de un triángulo",
+  "source": "Clásico",
+  "statement": "Sean $A, B, C$ los ángulos de un triángulo. Prueba que $\\sin A + \\sin B + \\sin C \\le \\dfrac{3\\sqrt3}{2}$.",
+  "hints": [
+    "¿Es $\\sin$ cóncava o convexa en $[0, \\pi]$?",
+    "$A + B + C = \\pi$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Prueba que $\\sin$ es cóncava en $[0, \\pi]$.",
+      "points": 3
+    },
+    {
+      "criterion": "Aplica Jensen con $A + B + C = \\pi$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye con $\\sin\\frac\\pi3 = \\frac{\\sqrt3}2$.",
+      "points": 1
+    }
+  ],
+  "solution": "$(\\sin x)'' = -\\sin x \\le 0$ en $[0, \\pi]$, así que $\\sin$ es cóncava ahí. Por Jensen, $\\frac{\\sin A + \\sin B + \\sin C}{3} \\le \\sin\\frac{A + B + C}{3} = \\sin\\frac\\pi3 = \\frac{\\sqrt 3}{2}$. Igualdad en el triángulo equilátero. $\\blacksquare$"
+}

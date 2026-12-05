@@ -1,0 +1,31 @@
+{
+  "id": "M05-E08",
+  "kind": "proof",
+  "title": "Recta tangente de libro",
+  "source": "USAMO 2003 P5",
+  "statement": "Sean $a, b, c > 0$. Prueba que $$\\frac{(2a + b + c)^2}{2a^2 + (b + c)^2} + \\frac{(2b + c + a)^2}{2b^2 + (c + a)^2} + \\frac{(2c + a + b)^2}{2c^2 + (a + b)^2} \\le 8.$$",
+  "hints": [
+    "Es homogénea: supón $a + b + c = 3$. Cada término es $f(a) = \\frac{(a + 3)^2}{2a^2 + (3 - a)^2}$.",
+    "La igualdad está en $a = b = c = 1$, con $f(1) = \\frac83$. Busca una recta $f(a) \\le \\alpha a + \\beta$.",
+    "Prueba $f(a) \\le \\frac{4a + 4}{3}$ para $0 < a < 3$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Normaliza $a + b + c = 3$ justificando la homogeneidad.",
+      "points": 1
+    },
+    {
+      "criterion": "Propone la cota tangente $f(x) \\le \\frac{4x + 4}{3}$.",
+      "points": 2
+    },
+    {
+      "criterion": "La prueba factorizando (aparece $(x - 1)^2(4x + 3)$).",
+      "points": 3
+    },
+    {
+      "criterion": "Suma las tres cotas y concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "La desigualdad es homogénea de grado $0$, así que podemos suponer $a + b + c = 3$. Entonces el primer término es $f(a) = \\frac{(a + 3)^2}{2a^2 + (3 - a)^2} = \\frac{a^2 + 6a + 9}{3(a^2 - 2a + 3)}$, y lo mismo con $b$ y $c$.\n\n**Cota tangente.** Para $a > 0$:\n$$\\frac{4a + 4}{3} - f(a) = \\frac{(4a + 4)(a^2 - 2a + 3) - (a^2 + 6a + 9)}{3(a^2 - 2a + 3)} = \\frac{(a - 1)^2(4a + 3)}{3(a^2 - 2a + 3)} \\ge 0,$$\nporque $a^2 - 2a + 3 = (a - 1)^2 + 2 > 0$.\n\nSumando: $\\sum f(a) \\le \\frac{4(a + b + c) + 12}{3} = 8$. $\\blacksquare$"
+}

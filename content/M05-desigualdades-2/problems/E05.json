@@ -1,0 +1,21 @@
+{
+  "id": "M05-E05",
+  "kind": "proof",
+  "title": "Uno más cubo",
+  "source": "Clásico",
+  "statement": "Prueba que $(1 + a^3)(1 + b^3)(1 + c^3) \\ge (1 + abc)^3$ para $a, b, c > 0$.",
+  "hints": [
+    "Es Hölder directo con tres sumas de dos términos."
+  ],
+  "rubric": [
+    {
+      "criterion": "Identifica Hölder con las tres sucesiones $(1, a^3), (1, b^3), (1, c^3)$.",
+      "points": 4
+    },
+    {
+      "criterion": "Calcula las raíces cúbicas y concluye.",
+      "points": 3
+    }
+  ],
+  "solution": "Por Hölder con $(1, a^3)$, $(1, b^3)$, $(1, c^3)$:\n$$(1 + a^3)(1 + b^3)(1 + c^3) \\ge \\left(\\sqrt[3]{1 \\cdot 1 \\cdot 1} + \\sqrt[3]{a^3b^3c^3}\\right)^3 = (1 + abc)^3. \\;\\blacksquare$$\n(También sale desarrollando y usando AM-GM en $a^3 + b^3 + c^3 \\ge 3abc$ y $a^3b^3 + b^3c^3 + c^3a^3 \\ge 3a^2b^2c^2$.)"
+}

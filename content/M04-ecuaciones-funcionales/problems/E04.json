@@ -1,0 +1,12 @@
+{
+  "id": "M04-E04",
+  "kind": "numeric",
+  "title": "Sumas con término cruzado",
+  "source": "Clásico",
+  "statement": "$f: \\mathbb N \\to \\mathbb N$ cumple $f(1) = 1$ y $f(m + n) = f(m) + f(n) + mn$ para todos $m, n \\ge 1$. Calcula $f(100)$.",
+  "hints": [
+    "Con $n = 1$: $f(m + 1) = f(m) + m + 1$."
+  ],
+  "solution": "**$5050$.** Con $n = 1$: $f(m+1) = f(m) + m + 1$, así que $f(m) = 1 + 2 + \\cdots + m = \\frac{m(m+1)}{2}$ (y esta fórmula sí cumple). $f(100) = 5050$.",
+  "answerHash": "7de4e091c5f1018c6b1a3e967ac5e98d9367eafcd86459ff6ce4d16a47cf4427"
+}

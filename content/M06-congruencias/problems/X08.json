@@ -1,0 +1,23 @@
+{
+  "id": "M06-X08",
+  "kind": "proof",
+  "title": "Números de Fermat",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Sea $F_k = 2^{2^k} + 1$. Prueba que $\\gcd(F_m, F_n) = 1$ si $m \\ne n$.",
+  "rubric": [
+    {
+      "criterion": "Prueba $F_0 F_1 \\cdots F_{n-1} = F_n - 2$ (por inducción o telescopiando).",
+      "points": 3
+    },
+    {
+      "criterion": "Deduce que un divisor común de $F_m$ y $F_n$ ($m < n$) divide a $2$.",
+      "points": 2
+    },
+    {
+      "criterion": "Usa que los $F_k$ son impares y concluye.",
+      "points": 2
+    }
+  ],
+  "solution": "**Identidad.** $F_0 F_1 \\cdots F_{n-1} = F_n - 2$. Por inducción: para $n = 1$, $F_0 = 3 = F_1 - 2$. Si vale para $n$, $F_0 \\cdots F_n = (F_n - 2)F_n = (2^{2^n} - 1)(2^{2^n} + 1) = 2^{2^{n+1}} - 1 = F_{n+1} - 2$.\n\nSi $m < n$ y $d$ divide a $F_m$ y a $F_n$, entonces $d$ divide al producto $F_0 \\cdots F_{n-1}$ (que contiene a $F_m$) y a $F_n$, así que divide a $2$. Como $F_n$ es impar, $d = 1$. $\\blacksquare$"
+}

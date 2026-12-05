@@ -1,0 +1,12 @@
+{
+  "id": "M06-E04",
+  "kind": "numeric",
+  "title": "Un sistema clásico",
+  "source": "Clásico",
+  "statement": "Halla el menor entero positivo que deja resto $2$ al dividirlo entre $3$, resto $3$ entre $5$ y resto $4$ entre $7$.",
+  "hints": [
+    "Resuelve una congruencia a la vez."
+  ],
+  "solution": "**$53$.** $x = 4 + 7t$; módulo $5$: $4 + 2t \\equiv 3$, así que $t \\equiv 2$ y $x = 18 + 35s$; módulo $3$: $18 + 35s \\equiv 2s \\equiv 2$, así que $s \\equiv 1$ y $x = 53$.",
+  "answerHash": "68157c36914e1d72f67c9b6a5352798913e9592843e4aa4a79c6ccae4f19622e"
+}

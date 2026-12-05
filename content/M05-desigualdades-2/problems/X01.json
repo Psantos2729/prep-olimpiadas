@@ -1,0 +1,10 @@
+{
+  "id": "M05-X01",
+  "kind": "numeric",
+  "title": "Recta tangente",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Sean $a, b, c \\ge 0$ con $a + b + c = 1$. Halla el valor máximo de $\\dfrac{a}{1 + a^2} + \\dfrac{b}{1 + b^2} + \\dfrac{c}{1 + c^2}$.",
+  "solution": "**$\\frac{9}{10}$.** Para $x \\ge 0$, $\\frac{36x + 3}{50} - \\frac{x}{1 + x^2} = \\frac{(3x - 1)^2(4x + 3)}{50(1 + x^2)} \\ge 0$. Sumando, la expresión es $\\le \\frac{36 + 9}{50} = \\frac9{10}$, con igualdad en $a = b = c = \\frac13$.",
+  "answerHash": "1b0a814fdf6563eb0fb2827961c109ddf7caae3dbac4376395988b16b802cf32"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "M05-E03",
+  "kind": "proof",
+  "title": "Los lados de un triángulo",
+  "source": "IMO 1964 P2",
+  "statement": "Sean $a, b, c$ los lados de un triángulo. Prueba que $$a^2(b + c - a) + b^2(c + a - b) + c^2(a + b - c) \\le 3abc.$$",
+  "hints": [
+    "Desarrolla el lado izquierdo.",
+    "Queda $\\sum ab(a+b) - (a^3 + b^3 + c^3) \\le 3abc$. ¿Te suena?"
+  ],
+  "rubric": [
+    {
+      "criterion": "Desarrolla el lado izquierdo correctamente.",
+      "points": 2
+    },
+    {
+      "criterion": "Reconoce la desigualdad como Schur.",
+      "points": 3
+    },
+    {
+      "criterion": "Justifica Schur (citándola con su enunciado o probándola) y concluye.",
+      "points": 2
+    }
+  ],
+  "solution": "El lado izquierdo es $ab(a + b) + bc(b + c) + ca(c + a) - (a^3 + b^3 + c^3)$. La desigualdad equivale a\n$$a^3 + b^3 + c^3 + 3abc \\ge ab(a+b) + bc(b+c) + ca(c+a),$$\nque es la desigualdad de Schur, válida para todos $a, b, c \\ge 0$ (en particular para lados de un triángulo). Igualdad si el triángulo es equilátero. $\\blacksquare$"
+}

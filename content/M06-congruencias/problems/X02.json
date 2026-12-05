@@ -1,0 +1,10 @@
+{
+  "id": "M06-X02",
+  "kind": "numeric",
+  "title": "Mcd de potencias",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Calcula $\\gcd(2^{60} - 1,\\; 2^{84} - 1)$.",
+  "solution": "**$4095$.** $\\gcd(2^m - 1, 2^n - 1) = 2^{\\gcd(m,n)} - 1 = 2^{12} - 1 = 4095$.",
+  "answerHash": "ce575d7ebcbc98796e3362e0a361feb1719e3cdebc15ffe8c39adb56494780bc"
+}

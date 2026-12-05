@@ -1,0 +1,10 @@
+{
+  "id": "M04-X02",
+  "kind": "numeric",
+  "title": "Casi aditiva",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "$f: \\mathbb Z \\to \\mathbb Z$ cumple $f(1) = 1$ y $f(x) + f(y) = f(x + y) - xy - 1$ para todos los enteros $x, y$. Calcula $f(10)$.",
+  "solution": "**$64$.** Con $y = 1$: $f(x + 1) = f(x) + x + 2$. Con $x = y = 0$, $f(0) = -1$. Sumando, $f(n) = -1 + \\sum_{k=0}^{n-1}(k + 2) = \\frac{n^2 + 3n - 2}{2}$, y $f(10) = \\frac{128}{2} = 64$.",
+  "answerHash": "16a53f06ce8daad738aedd86520acfc6df93022689ba1c212ddfeb63b5dcccba"
+}

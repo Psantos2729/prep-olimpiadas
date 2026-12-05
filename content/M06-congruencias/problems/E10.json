@@ -1,0 +1,30 @@
+{
+  "id": "M06-E10",
+  "kind": "proof",
+  "title": "Primos de la forma 4k + 3",
+  "source": "Clásico",
+  "statement": "Sea $p$ un primo con $p \\equiv 3 \\pmod 4$. Prueba que si $p \\mid a^2 + b^2$, entonces $p \\mid a$ y $p \\mid b$.",
+  "hints": [
+    "Si $p \\nmid a$, entonces $p \\nmid b$ y existe $c$ con $c^2 \\equiv -1 \\pmod p$ (toma $c = a b^{-1}$).",
+    "Eleva $c^2 \\equiv -1$ a la $\\frac{p-1}{2}$ y compara con Fermat."
+  ],
+  "rubric": [
+    {
+      "criterion": "Supone $p \\nmid a$ y deduce $p \\nmid b$.",
+      "points": 1
+    },
+    {
+      "criterion": "Construye $c = ab^{-1}$ con $c^2 \\equiv -1$.",
+      "points": 2
+    },
+    {
+      "criterion": "Eleva a $\\frac{p-1}{2}$, que es impar, y obtiene $c^{p-1} \\equiv -1$.",
+      "points": 3
+    },
+    {
+      "criterion": "Contradice Fermat y concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Supón $p \\nmid a$. Si $p \\mid b$, entonces $p \\mid a^2$ y $p \\mid a$: absurdo; así $p \\nmid b$ y $b$ tiene inverso módulo $p$. Con $c = a b^{-1}$, $c^2 \\equiv -1$. Como $p \\equiv 3 \\pmod 4$, $\\frac{p-1}{2}$ es impar, así que $c^{p-1} = (c^2)^{\\frac{p-1}{2}} \\equiv -1$. Pero por Fermat $c^{p-1} \\equiv 1$, y $p > 2$. Contradicción: $p \\mid a$, y entonces $p \\mid b^2$, $p \\mid b$. $\\blacksquare$"
+}

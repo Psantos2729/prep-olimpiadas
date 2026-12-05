@@ -1,0 +1,28 @@
+{
+  "id": "M05-E12",
+  "kind": "proof",
+  "title": "Raíces en el denominador",
+  "source": "IMO 2001 P2",
+  "challenge": true,
+  "statement": "Sean $a, b, c > 0$. Prueba que $$\\frac{a}{\\sqrt{a^2 + 8bc}} + \\frac{b}{\\sqrt{b^2 + 8ca}} + \\frac{c}{\\sqrt{c^2 + 8ab}} \\ge 1.$$",
+  "hints": [
+    "Hölder con dos copias de la suma $S$ y $\\sum a(a^2 + 8bc)$.",
+    "Queda $S^2 \\ge \\frac{(a + b + c)^3}{a^3 + b^3 + c^3 + 24abc}$.",
+    "Prueba $(a + b + c)^3 \\ge a^3 + b^3 + c^3 + 24abc$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Aplica Hölder correctamente con $S, S$ y $\\sum a(a^2 + 8bc)$.",
+      "points": 3
+    },
+    {
+      "criterion": "Reduce a $(a+b+c)^3 \\ge \\sum a^3 + 24abc$.",
+      "points": 1
+    },
+    {
+      "criterion": "Prueba esa desigualdad (por ejemplo con AM-GM).",
+      "points": 3
+    }
+  ],
+  "solution": "Sea $S$ la suma. Por Hölder,\n$$S \\cdot S \\cdot \\sum a(a^2 + 8bc) \\ge \\left(\\sum \\sqrt[3]{\\frac{a}{\\sqrt{a^2+8bc}} \\cdot \\frac{a}{\\sqrt{a^2+8bc}} \\cdot a(a^2 + 8bc)}\\right)^3 = (a + b + c)^3.$$\nComo $\\sum a(a^2 + 8bc) = a^3 + b^3 + c^3 + 24abc$, basta probar $(a + b + c)^3 \\ge a^3 + b^3 + c^3 + 24abc$. Desarrollando, $(a + b + c)^3 = \\sum a^3 + 3T + 6abc$ con $T = \\sum ab(a + b)$, y por AM-GM en sus seis términos, $T \\ge 6abc$. Así $(a+b+c)^3 \\ge \\sum a^3 + 24abc$, y $S^2 \\ge 1$. $\\blacksquare$"
+}

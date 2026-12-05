@@ -1,0 +1,27 @@
+{
+  "id": "M06-X07",
+  "kind": "proof",
+  "title": "Quinta potencia",
+  "source": "Clásico",
+  "hints": [],
+  "statement": "Prueba que $n^5 - n$ es múltiplo de $30$ para todo entero $n$.",
+  "rubric": [
+    {
+      "criterion": "Separa $30 = 2 \\cdot 3 \\cdot 5$.",
+      "points": 1
+    },
+    {
+      "criterion": "Prueba la divisibilidad entre $5$ con Fermat.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba la divisibilidad entre $2$ y $3$.",
+      "points": 3
+    },
+    {
+      "criterion": "Junta usando que son primos distintos.",
+      "points": 1
+    }
+  ],
+  "solution": "Por Fermat, $n^5 \\equiv n \\pmod 5$. Módulo $3$: $n^3 \\equiv n$, así que $n^5 = n^3 \\cdot n^2 \\equiv n^3 \\equiv n$. Módulo $2$: $n^5$ y $n$ tienen la misma paridad. Como $2, 3, 5$ son primos distintos, $30 \\mid n^5 - n$. $\\blacksquare$"
+}

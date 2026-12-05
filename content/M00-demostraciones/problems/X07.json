@@ -1,10 +1,10 @@
 {
   "id": "M00-X07",
   "kind": "numeric",
-  "title": "Dígitos de un número enorme",
+  "title": "Rectas en el plano",
   "source": "Clásico",
-  "statement": "¿Cuánto vale la suma de los dígitos de $10^{20} - 1$?",
+  "statement": "Se dibujan $10$ rectas en el plano, sin dos paralelas y sin tres que pasen por un mismo punto. ¿En cuántas regiones queda dividido el plano?",
   "hints": [],
-  "solution": "$10^{20} - 1 = 99\\ldots9$ con $20$ nueves, así que la suma de sus dígitos es $9 \\cdot 20 = 180$.",
-  "answerHash": "fff635089eb8e461ae4178b8190a2c273e937d5b567a3d9704a2c621d2b10ed8"
+  "solution": "**$56$.** Si $R_n$ es el número con $n$ rectas, la recta $n$ corta a las otras $n - 1$ en $n - 1$ puntos distintos, que la parten en $n$ trozos, y cada trozo divide una región en dos: $R_n = R_{n-1} + n$. Con $R_0 = 1$, $R_n = 1 + \\frac{n(n+1)}{2}$, y $R_{10} = 56$.",
+  "answerHash": "aada75259a975cb9c3577697d90907a790a90ec379d5b34880c1fb293d9b4ecc"
 }

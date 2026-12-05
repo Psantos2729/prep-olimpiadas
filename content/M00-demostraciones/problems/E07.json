@@ -1,18 +1,31 @@
 {
   "id": "M00-E07",
-  "kind": "choice",
-  "title": "La contrapositiva correcta",
+  "kind": "proof",
+  "title": "Potencias de 2 que dividen",
   "source": "Clásico",
-  "statement": "¿Cuál es la **contrapositiva** de \"si $n^2$ es impar, entonces $n$ es impar\"?",
-  "options": [
-    "Si $n$ es impar, entonces $n^2$ es impar.",
-    "Si $n$ es par, entonces $n^2$ es par.",
-    "Si $n^2$ es par, entonces $n$ es par.",
-    "Si $n$ es impar, entonces $n^2$ es par."
-  ],
-  "answer": 1,
+  "statement": "Prueba que para todo entero $n \\ge 1$, el número $3^{2^n} - 1$ es divisible entre $2^{n+2}$.",
   "hints": [
-    "La contrapositiva de \"si $P$, entonces $Q$\" es \"si no $Q$, entonces no $P$\"."
+    "Revisa $n = 1$: $3^2 - 1 = 8$.",
+    "$3^{2^{n+1}} - 1 = (3^{2^n} - 1)(3^{2^n} + 1)$.",
+    "¿Cuál es la mayor potencia de $2$ que divide a $3^{2^n} + 1$? Mira módulo $4$."
   ],
-  "solution": "Con $P$: \"$n^2$ es impar\" y $Q$: \"$n$ es impar\", la contrapositiva es \"si $n$ no es impar, entonces $n^2$ no es impar\", o sea **si $n$ es par, entonces $n^2$ es par**. La primera opción es la recíproca, que no es equivalente al enunciado (aunque aquí también sea verdadera)."
+  "rubric": [
+    {
+      "criterion": "Verifica el caso base $n = 1$.",
+      "points": 1
+    },
+    {
+      "criterion": "Factoriza $3^{2^{n+1}} - 1$ como diferencia de cuadrados.",
+      "points": 2
+    },
+    {
+      "criterion": "Justifica que $3^{2^n} + 1$ es par (de hecho $\\equiv 2 \\pmod 4$).",
+      "points": 2
+    },
+    {
+      "criterion": "Combina con la hipótesis para obtener $2^{n+3}$ y cierra la inducción.",
+      "points": 2
+    }
+  ],
+  "solution": "**Inducción en $n$.**\n\n**Base.** $n = 1$: $3^2 - 1 = 8 = 2^3$.\n\n**Paso.** Supón $2^{n+2} \\mid 3^{2^n} - 1$. Entonces\n$$3^{2^{n+1}} - 1 = (3^{2^n})^2 - 1 = (3^{2^n} - 1)(3^{2^n} + 1).$$\nEl primer factor es múltiplo de $2^{n+2}$ por hipótesis. El segundo es par, porque $3^{2^n}$ es impar. Así el producto es múltiplo de $2^{n+2} \\cdot 2 = 2^{n+3}$, que es lo pedido para $n + 1$. $\\blacksquare$\n\n(Como $3^{2^n} \\equiv 1 \\pmod 4$, el segundo factor es $\\equiv 2 \\pmod 4$: la potencia exacta es $2^{n+2}$.)"
 }

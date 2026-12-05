@@ -1,10 +1,10 @@
 {
   "id": "M00-X01",
   "kind": "numeric",
-  "title": "Suma de Gauss",
+  "title": "n³ − n entre 24",
   "source": "Clásico",
-  "statement": "Calcula $1 + 2 + 3 + \\cdots + 100$.",
+  "statement": "¿Cuántos enteros $n$ con $1 \\le n \\le 2025$ cumplen que $n^3 - n$ es múltiplo de $24$?",
   "hints": [],
-  "solution": "Emparejando el primero con el último, $1 + 100 = 2 + 99 = \\cdots = 101$, hay $50$ parejas: $50 \\cdot 101 = 5050$. En general $1 + \\cdots + n = \\frac{n(n+1)}{2}$.",
-  "answerHash": "415cbe8c21a0761d05307157fcfd68f5f9ed162310189614f5b4b10ae1d11b1f"
+  "solution": "**$1266$.** $n^3 - n = (n-1)n(n+1)$ siempre es múltiplo de $3$, así que basta el $8$. Si $n$ es impar, $n - 1$ y $n + 1$ son pares consecutivos y uno es múltiplo de $4$: el producto es múltiplo de $8$. Son $1013$ impares. Si $n$ es par, $n \\pm 1$ son impares y hace falta $8 \\mid n$: son $253$. Total $1013 + 253 = 1266$.",
+  "answerHash": "7967d9b3368f913baf1e226eeb8c39f5541534de41ac57d2e2d0a426feb073f1"
 }

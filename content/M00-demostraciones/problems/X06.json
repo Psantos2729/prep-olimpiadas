@@ -1,10 +1,10 @@
 {
   "id": "M00-X06",
   "kind": "numeric",
-  "title": "Suma de productos",
+  "title": "Un invariante multiplicativo",
   "source": "Clásico",
-  "statement": "Calcula $1 \\cdot 2 + 2 \\cdot 3 + 3 \\cdot 4 + \\cdots + 10 \\cdot 11$.",
+  "statement": "En el pizarrón están $1, 2, \\dots, 50$. En cada paso se borran $a$ y $b$ y se escribe $a + b + ab$. Al final queda un número $N$. ¿Cuál es el residuo de $N$ al dividirlo entre $1000$?",
   "hints": [],
-  "solution": "Como $k(k+1) = k^2 + k$, la suma es $\\sum k^2 + \\sum k = 385 + 55 = 440$. (También: $\\sum_{k=1}^{n} k(k+1) = \\frac{n(n+1)(n+2)}{3} = \\frac{10 \\cdot 11 \\cdot 12}{3}$.)",
-  "answerHash": "687729f7d18ec893dcec2e1b2ea224c9b3b6c299445ed80673ebc684348285d8"
+  "solution": "**$999$.** $a + b + ab + 1 = (a + 1)(b + 1)$, así que el producto de todos los $(x + 1)$ no cambia. Al inicio vale $2 \\cdot 3 \\cdots 51 = 51!$, y al final $N + 1$. Así $N = 51! - 1$. Como $1000 \\mid 51!$, $N \\equiv -1 \\equiv 999 \\pmod{1000}$.",
+  "answerHash": "6a698c8a64e049335642b6fa5c4a10ac94db6a32d7ecf7a37a3ae1b773a9df50"
 }

@@ -1,0 +1,30 @@
+{
+  "id": "M07-E13",
+  "kind": "proof",
+  "title": "pq divide a un producto de restas",
+  "source": "Bulgaria 1996",
+  "statement": "Halla todos los primos $p$, $q$ tales que $pq \\mid (5^p - 2^p)(5^q - 2^q)$.",
+  "hints": [
+    "Por Fermat, $5^p - 2^p \\equiv 3 \\pmod p$. ¿Cuándo divide $p$ a $5^p - 2^p$?",
+    "Si $p, q \\ne 3$, entonces $p \\mid 5^q - 2^q$. Mira el orden de $5 \\cdot 2^{-1}$ módulo $p$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Prueba que $p \\mid 5^p - 2^p$ solo si $p = 3$.",
+      "points": 1
+    },
+    {
+      "criterion": "Resuelve el caso $p = 3$ (o $q = 3$): salen $(3,3)$, $(3,13)$, $(13,3)$.",
+      "points": 2
+    },
+    {
+      "criterion": "Si $p, q \\ne 3$: con órdenes obtiene $q \\mid p - 1$ y $p \\mid q - 1$.",
+      "points": 3
+    },
+    {
+      "criterion": "Llega a la contradicción y presenta la respuesta completa.",
+      "points": 1
+    }
+  ],
+  "solution": "**Respuesta: $(3,3)$, $(3,13)$, $(13,3)$.**\n\nPor Fermat, $5^p - 2^p \\equiv 5 - 2 = 3 \\pmod p$, así que $p \\mid 5^p - 2^p$ solo si $p = 3$.\n\n**Caso $p = 3$.** $5^3 - 2^3 = 117 = 3^2 \\cdot 13$, así que $3q \\mid 117(5^q - 2^q)$ se cumple si $q \\mid 117$ (o sea $q = 3$ o $13$) o si $q \\mid 5^q - 2^q$ (o sea $q = 3$). Igual con $q = 3$.\n\n**Caso $p, q \\ne 3$.** Entonces $p \\mid 5^q - 2^q$ y $q \\mid 5^p - 2^p$ (además $p, q \\ne 2, 5$, porque $5^n - 2^n$ es impar y no es múltiplo de $5$). Sea $r = 5 \\cdot 2^{-1} \\bmod p$: $r^q \\equiv 1$, así que su orden divide al primo $q$; no es $1$ porque $5 \\not\\equiv 2 \\pmod p$. El orden es $q$ y divide a $p - 1$: $q < p$. Por simetría $p < q$. Contradicción. $\\blacksquare$"
+}

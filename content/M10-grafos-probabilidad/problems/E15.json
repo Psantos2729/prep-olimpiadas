@@ -1,0 +1,14 @@
+{
+  "id": "M10-E15",
+  "kind": "numeric",
+  "title": "Amigos y enemigos",
+  "source": "Jóvenes Talento El Salvador 2015 (guía 1 de grafos)",
+  "statement": "En un grupo de $n$ personas cada par es de amigos o de enemigos, y cada persona tiene exactamente $10$ enemigos. Además se cumple: \"los enemigos de mis amigos son mis enemigos\". Halla la **suma** de todos los valores posibles de $n$.",
+  "hints": [
+    "Prueba que \"ser amigos o la misma persona\" es transitivo.",
+    "Entonces el grupo se parte en clanes de amigos, todos del mismo tamaño $k$.",
+    "Cada persona tiene $n - k = 10$ enemigos y $k \\mid n$."
+  ],
+  "answerHash": "55775f093059e708d2e2784d8a92617fc408edecf3d5e19751049bc35b8abc61",
+  "solution": "**$58$.** Si $A$ es amigo de $B$, $B$ es amigo de $C$ y $A$, $C$ fueran enemigos, la regla aplicada a $B$ diría: $C$ es enemigo de mi amigo $A$, así que es mi enemigo. Pero $C$ es amigo de $B$. Luego \"amigo o igual\" es una relación de equivalencia y el grupo se parte en clanes; cada persona es amiga exactamente de su clan, así que todos los clanes tienen tamaño $k = n - 10$, y $k \\mid n$, o sea $k \\mid 10$. Con $k \\in \\{1, 2, 5, 10\\}$, $n \\in \\{11, 12, 15, 20\\}$ (todos funcionan). Suma $58$."
+}

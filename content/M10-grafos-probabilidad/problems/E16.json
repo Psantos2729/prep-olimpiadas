@@ -1,0 +1,13 @@
+{
+  "id": "M10-E16",
+  "kind": "numeric",
+  "title": "Aeropuertos sin triángulos",
+  "source": "Jóvenes Talento El Salvador 2015 (guía A de grafos)",
+  "statement": "Un país tiene $1998$ aeropuertos. Entre cualesquiera tres, hay dos que no tienen vuelo directo entre sí. ¿Cuál es el máximo número de vuelos directos (aristas) posible?",
+  "hints": [
+    "Es un grafo sin triángulos. Toma el vértice de grado máximo $\\Delta$: sus vecinos no tienen aristas entre sí.",
+    "Cuenta las aristas desde los vértices que **no** son vecinos de ese vértice."
+  ],
+  "answerHash": "100733212c6bf0f478f88bc7c0af376f184ece4d9291b89947445b0e8244e2fa",
+  "solution": "**$999^2 = 998001$** (teorema de Mantel). Sea $v$ de grado máximo $\\Delta$ y $A$ su vecindad: $A$ no tiene aristas internas (habría triángulo). Toda arista toca a $B = V \\setminus A$, que tiene $1998 - \\Delta$ vértices, cada uno de grado $\\le \\Delta$. Así $e \\le \\Delta(1998 - \\Delta) \\le 999^2$. El bipartito completo $K_{999,999}$ no tiene triángulos y alcanza la cota."
+}

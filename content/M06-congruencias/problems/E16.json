@@ -1,0 +1,13 @@
+{
+  "id": "M06-E16",
+  "kind": "numeric",
+  "title": "Última cifra de diez sumas",
+  "source": "Entrenamiento para la Centroamericana 2019 (hoja 1)",
+  "statement": "Para $0 \\le d \\le 9$ sea $S_d = 1 + d + d^2 + \\dots + d^{2000}$. ¿Cuál es la última cifra de $S_0 + S_1 + \\dots + S_9$?",
+  "hints": [
+    "Intercambia el orden: es $\\sum_{k=0}^{2000} (0^k + 1^k + \\dots + 9^k)$.",
+    "Las últimas cifras de $d^k$ tienen periodo que divide a $4$. ¿Cuánto vale $\\sum_d d^k \\bmod 10$ según $k \\bmod 4$?"
+  ],
+  "answerHash": "a2144065e9e5c9fa7e3ae4d5395c2d8a6efa8b9f9f8638dbe8c3a2c3d1e91476",
+  "solution": "**$0$.** Con $0^0 = 1$, la suma es $\\sum_{k=0}^{2000} T_k$ con $T_k = \\sum_{d=0}^9 d^k$. $T_0 = 10$. Para $k \\ge 1$, la última cifra de $d^k$ solo depende de $k \\bmod 4$; calculando: $T_k \\equiv 45 \\equiv 5$ si $k$ es impar, $T_k \\equiv 285 \\equiv 5$ si $k \\equiv 2$ y $T_k \\equiv 0+1+6+1+6+5+6+1+6+1 = 33 \\equiv 3$ si $k \\equiv 0 \\pmod 4$. De $k = 1$ a $2000$ hay $1000$ impares, $500$ con $k \\equiv 2$ y $500$ con $k \\equiv 0$: $5000 + 2500 + 1500 \\equiv 0$. Más $T_0 = 10$: última cifra $0$."
+}

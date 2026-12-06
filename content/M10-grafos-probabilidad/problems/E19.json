@@ -1,0 +1,26 @@
+{
+  "id": "M10-E19",
+  "kind": "proof",
+  "title": "Isomorfo a su complemento",
+  "source": "Jóvenes Talento El Salvador 2015 (guía 2 de grafos)",
+  "statement": "Sea $G$ un grafo simple con $n$ vértices isomorfo a su complemento $\\overline G$. Prueba que $n \\equiv 0$ o $1 \\pmod 4$. Da además un ejemplo con $n = 4$ y otro con $n = 5$.",
+  "hints": [
+    "$G$ y $\\overline G$ tienen el mismo número de aristas, y juntos forman $K_n$.",
+    "Para los ejemplos: el camino $P_4$ y el ciclo $C_5$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Observa que $e(G) + e(\\overline G) = \\binom n2$ y $e(G) = e(\\overline G)$.",
+      "points": 2
+    },
+    {
+      "criterion": "Deduce $4 \\mid n(n-1)$ y de ahí $n \\equiv 0, 1 \\pmod 4$ (porque $n$ y $n-1$ son coprimos y uno es impar).",
+      "points": 3
+    },
+    {
+      "criterion": "Da y verifica los ejemplos $P_4$ y $C_5$.",
+      "points": 2
+    }
+  ],
+  "solution": "Un isomorfismo conserva el número de aristas, y cada par de vértices es arista de exactamente uno de $G$, $\\overline G$. Entonces $2e(G) = \\binom n2$, así que $4 \\mid n(n-1)$. Como uno de $n$, $n - 1$ es impar, el otro es múltiplo de $4$: $n \\equiv 0$ o $1 \\pmod 4$.\n\nEjemplos: el complemento del camino $1-2-3-4$ es el camino $2-4-1-3$; el complemento del ciclo $1-2-3-4-5-1$ es el ciclo $1-3-5-2-4-1$. $\\blacksquare$"
+}

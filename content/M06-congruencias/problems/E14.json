@@ -1,0 +1,13 @@
+{
+  "id": "M06-E14",
+  "kind": "numeric",
+  "title": "Unos y doses sin doses juntos",
+  "source": "Jóvenes Talento El Salvador 2015 (teoría de números)",
+  "statement": "¿Cuántos enteros positivos de $14$ cifras, escritos solo con las cifras $1$ y $2$ y sin dos $2$ seguidos, son divisibles por $18$?",
+  "hints": [
+    "Divisible por $18$ = par y divisible por $9$.",
+    "La suma de cifras está entre $14$ y $21$. ¿Cuántos $2$ hacen falta?"
+  ],
+  "answerHash": "5a703bfe74af8e02da1d5bae6b8ccfa30d6a4426852521a008441e4e17fcf951",
+  "solution": "**$120$.** Ser par obliga a terminar en $2$, y entonces la cifra $13$ es $1$. La suma de cifras es $14 + t$ con $t$ el número de doses; con $t \\le 7$ el único múltiplo de $9$ es $18$, así que $t = 4$. Faltan $3$ doses no consecutivos entre las posiciones $1$ a $12$: $\\binom{12 - 3 + 1}{3} = \\binom{10}{3} = 120$."
+}

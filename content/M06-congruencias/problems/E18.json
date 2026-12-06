@@ -1,0 +1,31 @@
+{
+  "id": "M06-E18",
+  "kind": "proof",
+  "title": "Uno de ab − 1 no es cuadrado",
+  "source": "IMO 1986 P1",
+  "statement": "Sea $d$ un entero positivo distinto de $2$, $5$ y $13$. Prueba que hay dos números distintos $a$, $b$ en $\\{2, 5, 13, d\\}$ tales que $ab - 1$ no es un cuadrado perfecto.",
+  "hints": [
+    "$2\\cdot 5 - 1$, $2 \\cdot 13 - 1$ y $5 \\cdot 13 - 1$ son cuadrados. Supón que $2d-1$, $5d-1$, $13d-1$ también.",
+    "$2d - 1$ es un cuadrado impar: ¿qué dice eso de $d$ módulo $4$?",
+    "Resta $13d - 1$ y $5d - 1$ y mira módulo $4$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Reduce el problema a que $2d-1$, $5d-1$, $13d-1$ no pueden ser los tres cuadrados.",
+      "points": 1
+    },
+    {
+      "criterion": "De $2d - 1 = x^2$ deduce que $d$ es impar.",
+      "points": 2
+    },
+    {
+      "criterion": "Escribe $5d - 1 = y^2$, $13d - 1 = z^2$ con $y$, $z$ pares.",
+      "points": 1
+    },
+    {
+      "criterion": "Llega a $(z/2)^2 - (y/2)^2 = 2d \\equiv 2 \\pmod 4$ y concluye que es imposible.",
+      "points": 3
+    }
+  ],
+  "solution": "Los pares con $2$, $5$, $13$ dan $9$, $25$ y $64$, todos cuadrados. Supón que $2d-1 = x^2$, $5d-1 = y^2$ y $13d-1 = z^2$. Como $x$ es impar, $x^2 \\equiv 1 \\pmod 8$ y $d = \\frac{x^2+1}{2}$ es impar. Entonces $5d - 1$ y $13d - 1$ son pares; al ser cuadrados, $y = 2y'$ y $z = 2z'$. Restando, $4(z'^2 - y'^2) = 8d$, o sea $z'^2 - y'^2 = 2d \\equiv 2 \\pmod 4$ porque $d$ es impar. Pero una diferencia de cuadrados es $\\equiv 0, 1, 3 \\pmod 4$, nunca $2$. Contradicción. $\\blacksquare$"
+}

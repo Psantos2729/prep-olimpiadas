@@ -1,0 +1,26 @@
+{
+  "id": "M02-E16",
+  "kind": "proof",
+  "title": "Ochenta raíces",
+  "source": "China 1992",
+  "statement": "Prueba que $$16 < \\sum_{k=1}^{80} \\frac{1}{\\sqrt k} < 17.$$",
+  "hints": [
+    "La suma no se calcula: se acota por una suma telescópica.",
+    "$2(\\sqrt{k+1} - \\sqrt k) = \\frac{2}{\\sqrt{k+1} + \\sqrt k}$. Compárala con $\\frac1{\\sqrt k}$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Prueba $2(\\sqrt{k+1}-\\sqrt k) < \\frac1{\\sqrt k} < 2(\\sqrt k - \\sqrt{k-1})$.",
+      "points": 3
+    },
+    {
+      "criterion": "Suma la cota inferior y obtiene $16$.",
+      "points": 2
+    },
+    {
+      "criterion": "Suma la superior desde $k = 2$ (dejando $k = 1$ aparte) y obtiene menos de $17$.",
+      "points": 2
+    }
+  ],
+  "solution": "Racionalizando, $2(\\sqrt{k+1}-\\sqrt k) = \\frac{2}{\\sqrt{k+1}+\\sqrt k} < \\frac{2}{2\\sqrt k} = \\frac1{\\sqrt k}$, y del mismo modo $\\frac1{\\sqrt k} < \\frac{2}{\\sqrt k + \\sqrt{k-1}} = 2(\\sqrt k - \\sqrt{k-1})$ para $k \\ge 1$.\n\n**Abajo:** $\\sum_{k=1}^{80}\\frac1{\\sqrt k} > 2\\sum_{k=1}^{80}(\\sqrt{k+1}-\\sqrt k) = 2(\\sqrt{81} - 1) = 16$.\n\n**Arriba:** dejando aparte $k = 1$, $\\sum_{k=1}^{80}\\frac1{\\sqrt k} < 1 + 2\\sum_{k=2}^{80}(\\sqrt k - \\sqrt{k-1}) = 1 + 2(\\sqrt{80} - 1) < 1 + 2(9 - 1) = 17$. $\\blacksquare$"
+}

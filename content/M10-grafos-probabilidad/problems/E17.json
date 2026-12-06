@@ -1,0 +1,12 @@
+{
+  "id": "M10-E17",
+  "kind": "numeric",
+  "title": "Saltos de seis",
+  "source": "Jóvenes Talento El Salvador 2015 (guía 3 de grafos)",
+  "statement": "Para $n \\ge 7$, sea $G_n$ el grafo con vértices $0, 1, \\dots, n-1$ en el que $u$ y $v$ son vecinos si $u - v \\equiv \\pm 6 \\pmod n$. Sea $c(n)$ su número de componentes conexas. Calcula $c(2024) + c(2025) + c(2026) + c(2027) + c(2028)$.",
+  "hints": [
+    "Desde $0$ se llega a los múltiplos de $6$ módulo $n$. ¿Qué subgrupo generan?"
+  ],
+  "answerHash": "5a3f20b8f966b08d75d1364324ef1c7d668256b003b9560c67f6d144b458d056",
+  "solution": "**$14$.** Desde $u$ se llega exactamente a $u + 6t \\bmod n$, que es la clase de $u$ módulo $\\gcd(n, 6)$. Así $c(n) = \\gcd(n, 6)$: $2 + 3 + 2 + 1 + 6 = 14$."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "M02-E17",
+  "kind": "proof",
+  "title": "Distintos sobre cuadrados",
+  "source": "IMO 1978 P5",
+  "statement": "Sea $a_1, a_2, a_3, \\dots$ una sucesión de enteros positivos **distintos**. Prueba que para todo $n \\ge 1$, $$\\sum_{k=1}^{n} \\frac{a_k}{k^2} \\ge \\sum_{k=1}^{n} \\frac1k.$$",
+  "hints": [
+    "Ordena $a_1, \\dots, a_n$ de menor a mayor: $b_1 < b_2 < \\dots < b_n$. ¿Qué cota tiene $b_k$?",
+    "Desigualdad del reordenamiento: los coeficientes $\\frac1{k^2}$ decrecen."
+  ],
+  "rubric": [
+    {
+      "criterion": "Ordena los $a_k$ y prueba $b_k \\ge k$ porque son enteros positivos distintos.",
+      "points": 2
+    },
+    {
+      "criterion": "Usa el reordenamiento para $\\sum \\frac{a_k}{k^2} \\ge \\sum \\frac{b_k}{k^2}$, con justificación.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye $\\sum \\frac{b_k}{k^2} \\ge \\sum \\frac{k}{k^2}$.",
+      "points": 2
+    }
+  ],
+  "solution": "Sean $b_1 < b_2 < \\dots < b_n$ los números $a_1, \\dots, a_n$ ordenados. Como son enteros positivos distintos, $b_k \\ge k$ (hay $k$ de ellos menores o iguales a $b_k$, todos distintos y $\\ge 1$).\n\nLos coeficientes $\\frac1{1^2} > \\frac1{2^2} > \\dots > \\frac1{n^2}$ decrecen. Por la desigualdad del reordenamiento, la suma $\\sum c_k \\frac1{k^2}$ sobre las permutaciones $c$ de los $b$ es mínima cuando el más grande va con el coeficiente más chico, o sea con $c_k = b_k$. Entonces $$\\sum_{k=1}^n\\frac{a_k}{k^2} \\ge \\sum_{k=1}^n \\frac{b_k}{k^2} \\ge \\sum_{k=1}^n\\frac{k}{k^2} = \\sum_{k=1}^n \\frac1k. \\;\\blacksquare$$"
+}

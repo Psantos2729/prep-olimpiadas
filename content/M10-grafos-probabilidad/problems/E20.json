@@ -1,0 +1,31 @@
+{
+  "id": "M10-E20",
+  "kind": "proof",
+  "title": "Embajadores en una mesa redonda",
+  "source": "Jóvenes Talento El Salvador 2015 (guía 1 de grafos)",
+  "statement": "A una cena van $2n$ embajadores ($n \\ge 2$) y cada uno tiene a lo más $n - 1$ enemigos en el grupo (la enemistad es mutua). Prueba que se pueden sentar en una mesa redonda sin que haya dos enemigos juntos.",
+  "hints": [
+    "En el grafo de \"no enemigos\", cada vértice tiene grado al menos $n$. Busca un ciclo que pase por todos (teorema de Dirac).",
+    "Toma un camino de longitud máxima $v_1 v_2 \\dots v_k$. Todos los vecinos de $v_1$ y de $v_k$ están en el camino.",
+    "Si $v_1 \\sim v_{i+1}$ y $v_k \\sim v_i$ para algún $i$, se forma un ciclo con los mismos vértices."
+  ],
+  "rubric": [
+    {
+      "criterion": "Traduce a un grafo de $2n$ vértices con grado mínimo $\\ge n$ y a la búsqueda de un ciclo hamiltoniano.",
+      "points": 1
+    },
+    {
+      "criterion": "Toma un camino máximo y nota que los vecinos de sus extremos están en él.",
+      "points": 1
+    },
+    {
+      "criterion": "Con palomar encuentra $i$ con $v_1 \\sim v_{i+1}$, $v_k \\sim v_i$ y forma un ciclo de $k$ vértices.",
+      "points": 3
+    },
+    {
+      "criterion": "Usa la conexidad (o grado $\\ge n$) para probar que el ciclo pasa por todos.",
+      "points": 2
+    }
+  ],
+  "solution": "Sea $H$ el grafo de \"no son enemigos\": $2n$ vértices, cada uno de grado $\\ge 2n - 1 - (n-1) = n$. Basta un ciclo que pase por todos los vértices (Dirac).\n\nTomemos un camino $v_1 v_2 \\dots v_k$ de longitud máxima. Por maximalidad, todos los vecinos de $v_1$ y de $v_k$ están en el camino. Sea $A = \\{i : v_1 \\sim v_{i+1}\\}$ y $B = \\{i : v_k \\sim v_i\\}$, subconjuntos de $\\{1, \\dots, k-1\\}$ con al menos $n$ elementos cada uno. Como $k - 1 \\le 2n - 1 < 2n$, se cortan: hay $i$ con $v_1 \\sim v_{i+1}$ y $v_k \\sim v_i$, y $v_1 \\dots v_i v_k v_{k-1} \\dots v_{i+1} v_1$ es un ciclo con los $k$ vértices.\n\nSi $k < 2n$, algún vértice $w$ fuera del ciclo tiene un vecino en él (dos vértices no vecinos tienen un vecino común, pues sus vecindades de tamaño $\\ge n$ están en $2n - 2$ vértices), y abriendo el ciclo en ese vecino sale un camino de $k + 1$ vértices: contradicción. Así $k = 2n$ y los embajadores se sientan siguiendo el ciclo. $\\blacksquare$"
+}

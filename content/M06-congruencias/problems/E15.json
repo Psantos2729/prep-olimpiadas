@@ -1,0 +1,13 @@
+{
+  "id": "M06-E15",
+  "kind": "numeric",
+  "title": "Sumar todas las cifras",
+  "source": "Jóvenes Talento El Salvador 2015 (teoría de números)",
+  "statement": "Sea $S(n)$ la suma de las cifras de $n$. Calcula $S(1) + S(2) + \\dots + S(2012)$.",
+  "hints": [
+    "Cuenta de $0$ a $1999$ escribiendo cada número con $4$ cifras: cada cifra aparece igual de veces en cada posición de las tres últimas.",
+    "Suma aparte de $2000$ a $2012$."
+  ],
+  "answerHash": "d655337e6cd84757861b3230d6c73813a34a6e92ff4e13f3d8804e202702608f",
+  "solution": "**$28077$.** De $0000$ a $1999$: en cada una de las tres últimas posiciones cada cifra aparece $200$ veces, que suma $3 \\cdot 200 \\cdot 45 = 27000$; la primera cifra es $1$ en $1000$ números: $1000$. Subtotal $28000$. De $2000$ a $2012$: los millares aportan $2 \\cdot 13 = 26$, las decenas $3$ (en $2010$, $2011$, $2012$) y las unidades $45 + 3 = 48$: en total $77$. Total $28077$."
+}

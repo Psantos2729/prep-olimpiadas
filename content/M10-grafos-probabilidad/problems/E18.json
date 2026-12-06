@@ -1,0 +1,18 @@
+{
+  "id": "M10-E18",
+  "kind": "choice",
+  "title": "Grados todos distintos",
+  "source": "Jóvenes Talento El Salvador 2015 (guía 1 de grafos)",
+  "statement": "En un grafo simple con $n \\ge 2$ vértices, ¿pueden ser todos los grados distintos?",
+  "hints": [
+    "Los grados van de $0$ a $n - 1$. ¿Pueden estar a la vez el $0$ y el $n-1$?"
+  ],
+  "options": [
+    "Sí, siempre se puede",
+    "Solo si $n$ es par",
+    "Solo si $n$ es impar",
+    "Nunca"
+  ],
+  "answer": 3,
+  "solution": "Nunca. Los $n$ grados estarían en $\\{0, \\dots, n-1\\}$, así que serían exactamente esos $n$ valores. Pero un vértice de grado $n - 1$ es vecino de todos, y entonces ninguno tiene grado $0$. Por el principio del palomar, dos grados se repiten."
+}

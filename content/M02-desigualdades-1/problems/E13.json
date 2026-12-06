@@ -1,0 +1,13 @@
+{
+  "id": "M02-E13",
+  "kind": "numeric",
+  "title": "Tres cuadrados escondidos",
+  "source": "Jóvenes Talento El Salvador 2015 (productos notables)",
+  "statement": "Para cualesquiera reales $a$, $b$, $c$, halla el menor valor posible de $$3a^2 + 27b^2 + 5c^2 - 18ab - 30c + 237.$$",
+  "hints": [
+    "Junta los términos con $a$ y $b$ por un lado y los de $c$ por otro.",
+    "$3a^2 - 18ab + 27b^2 = 3(a - 3b)^2$. Completa el cuadrado en $c$."
+  ],
+  "answerHash": "d1e253af3b7f5b37f849c74d67260f79e5c30079b61ce5af06c87a4c382de199",
+  "solution": "**$192$.** Agrupando: $3a^2 - 18ab + 27b^2 = 3(a-3b)^2$ y $5c^2 - 30c = 5(c-3)^2 - 45$. La expresión es $$3(a-3b)^2 + 5(c-3)^2 + 192 \\ge 192,$$ con igualdad en $c = 3$, $a = 3b$ (por ejemplo $a = 3$, $b = 1$, $c = 3$)."
+}

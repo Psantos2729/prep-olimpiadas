@@ -8,6 +8,6 @@
     "$(x - y)(x + y) = 2025$. Cada factorización $2025 = d \\cdot e$ en enteros con $d, e$ de la misma paridad da una solución.",
     "$2025$ es impar, así que todas sirven. Cuenta divisores, con signo."
   ],
-  "solution": "**$30$.** Con $d = x - y$ y $e = x + y$: $de = 2025$, y $(x, y) = (\\frac{d + e}2, \\frac{e - d}2)$ es entero porque $d$ y $e$ son impares. $2025 = 3^4 \\cdot 5^2$ tiene $15$ divisores positivos, y $d$ puede ser positivo o negativo: $30$ parejas.",
+  "solution": "**Respuesta: $30$.**\n\n**Paso 1, factorizar.** $(x - y)(x + y) = 2025$. Llama $d = x - y$, $e = x + y$, con $de = 2025$.\n\n**Paso 2, volver.** $x = \\frac{d + e}{2}$, $y = \\frac{e - d}{2}$. Como $2025$ es impar, $d$ y $e$ son impares, así $d + e$ y $e - d$ son pares: siempre enteros.\n\n**Paso 3, contar.** $2025 = 3^4 \\cdot 5^2$ tiene $5 \\cdot 3 = 15$ divisores positivos. $d$ puede ser cualquiera de ellos o su negativo: $30$. Cada $d$ da un par distinto.",
   "answerHash": "ceba7d447788d74dadd59bdfd7b2d3e8c7d9ae67749e7d3a0d4c5ea896693f08"
 }

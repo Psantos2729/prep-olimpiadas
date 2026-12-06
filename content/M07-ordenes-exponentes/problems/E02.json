@@ -7,6 +7,6 @@
   "hints": [
     "LTE para $p = 2$ con $n$ par."
   ],
-  "solution": "**$5$.** $v_2(3^{2024} - 1) = v_2(3 - 1) + v_2(3 + 1) + v_2(2024) - 1 = 1 + 2 + 3 - 1 = 5$.",
+  "solution": "**Respuesta: $5$.**\n\n**Paso 1, LTE para $p = 2$ con exponente par.** Si $x, y$ son impares y $n$ es par: $v_2(x^n - y^n) = v_2(x - y) + v_2(x + y) + v_2(n) - 1$.\n\n**Paso 2, sustituir.** $x = 3$, $y = 1$, $n = 2024 = 8 \\cdot 253$: $v_2(2) + v_2(4) + v_2(2024) - 1 = 1 + 2 + 3 - 1 = 5$.",
   "answerHash": "e1a27dfeb4c0d01abb53be7135550d85ad4cf34662e0692bb8d836ef33f4a06e"
 }

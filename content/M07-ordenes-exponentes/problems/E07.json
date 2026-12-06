@@ -8,6 +8,6 @@
     "Si $a \\ge 2$, mira módulo $4$: ¿qué paridad tiene $b$?",
     "Con $b = 2c$: $2^a = (3^c - 1)(3^c + 1)$, dos potencias de $2$ que se diferencian en $2$."
   ],
-  "solution": "**$7$.** Si $a = 1$: $3 = 3^b$, $b = 1$. Si $a \\ge 2$: $3^b \\equiv 1 \\pmod 4$, así que $b = 2c$ es par y $2^a = (3^c - 1)(3^c + 1)$. Los dos factores son potencias de $2$ que se diferencian en $2$: son $2$ y $4$, así que $c = 1$, $b = 2$, $a = 3$. Soluciones $(1, 1)$ y $(3, 2)$, y $2 + 5 = 7$.",
+  "solution": "**Respuesta: $7$.**\n\n**Paso 1, $a = 1$.** $3 = 3^b$: $b = 1$. Solución $(1, 1)$.\n\n**Paso 2, $a \\ge 2$: $b$ par.** $2^a + 1 \\equiv 1 \\pmod 4$. Y $3^b \\equiv (-1)^b \\pmod 4$, que es $1$ solo si $b$ es par: $b = 2c$.\n\n**Paso 3, factorizar.** $2^a = 3^{2c} - 1 = (3^c - 1)(3^c + 1)$.\n\n**Paso 4, dos potencias de $2$ que difieren en $2$.** Los únicos son $2$ y $4$ (si las dos son $\\ge 4$, difieren en un múltiplo de $4$). Así $3^c - 1 = 2$, $c = 1$, $b = 2$, $2^a = 8$, $a = 3$.\n\n**Paso 5, sumar.** $(1, 1)$ y $(3, 2)$: $2 + 5 = 7$.",
   "answerHash": "f62fbeacbe86d3c8b2dfae26962e1575ec2b9dd89c52f98292f55e12f56467eb"
 }

@@ -8,6 +8,6 @@
     "Es $\\operatorname{ord}_{97}(10)$, que divide a $96 = 2^5 \\cdot 3$.",
     "Basta revisar $10^{48}$ y $10^{32}$ módulo $97$."
   ],
-  "solution": "**$96$.** El periodo es $\\operatorname{ord}_{97}(10)$, que divide a $96$. Si fuera un divisor propio, dividiría a $48$ o a $32$. Pero $10^{48} \\equiv -1$ y $10^{32} \\equiv 61 \\pmod{97}$. Así el orden es $96$.",
+  "solution": "**Respuesta: $96$.**\n\n**Paso 1, periodo = orden.** El periodo de $\\frac1{97}$ es el menor $k$ con $97 \\mid 10^k - 1$: $\\operatorname{ord}_{97}(10)$.\n\n**Paso 2, candidatos.** Divide a $96 = 2^5 \\cdot 3$. Un divisor propio divide a $96/2 = 48$ o a $96/3 = 32$.\n\n**Paso 3, revisar.** $10^{48} \\equiv -1$ y $10^{32} \\equiv 61 \\pmod{97}$ (se calcula elevando al cuadrado repetidamente). Ninguno es $1$.\n\n**Paso 4, conclusión.** El orden es $96$.",
   "answerHash": "868bc9acc4e03310662a10cb35ce3c119f60a765ef46f91ef2c2e6ef06c0ddc2"
 }

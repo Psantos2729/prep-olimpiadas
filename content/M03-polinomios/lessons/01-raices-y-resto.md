@@ -21,6 +21,8 @@ Los polinomios aparecen en todas las olimpiadas. Esta lección define las palabr
 
 **Por qué vale el hecho 2.** Dividiendo entre $x - r$ (grado $1$), el resto tiene grado $0$: es un número $c$. Así $P(x) = (x - r)Q(x) + c$. Evaluando en $x = r$: $P(r) = 0 \cdot Q(r) + c = c$.
 
+**Un ejemplo muy simple.** ¿Qué resto deja $P(x) = x^2 + 3x + 5$ al dividirlo entre $x - 1$? Sin dividir: $P(1) = 1 + 3 + 5 = 9$. Comprobación con la división: $x^2 + 3x + 5 = (x - 1)(x + 4) + 9$. ✓ Y como $9 \ne 0$, $1$ no es raíz.
+
 ## Para qué sirve y cuál es el objetivo
 
 Casi nunca hay que hacer la división larga. El objetivo es **elegir buenos puntos** donde evaluar para que desaparezca lo que no conoces (el cociente) y quede solo lo que buscas.

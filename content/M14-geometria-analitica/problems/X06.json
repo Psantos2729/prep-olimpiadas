@@ -1,0 +1,23 @@
+{
+  "id": "M14-X06",
+  "kind": "proof",
+  "title": "Cuerdas paralelas",
+  "source": "Clásico",
+  "statement": "Sean $a$, $b$, $c$, $d$ puntos distintos de la circunferencia unitaria. Prueba que $AB \\parallel CD$ si y solo si $ab = cd$.",
+  "hints": [],
+  "rubric": [
+    {
+      "criterion": "Plantea que $AB \\parallel CD$ equivale a que $\\frac{a-b}{c-d}$ sea real.",
+      "points": 2
+    },
+    {
+      "criterion": "Calcula el conjugado usando $\\bar a = \\frac1a$: queda $\\frac{cd}{ab}\\cdot\\frac{a-b}{c-d}$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye la equivalencia.",
+      "points": 2
+    }
+  ],
+  "solution": "$AB \\parallel CD$ si y solo si $q = \\frac{a - b}{c - d}$ es real, o sea $\\bar q = q$. Con $\\bar a = \\frac1a$, etc.: $\\bar q = \\frac{\\frac1a - \\frac1b}{\\frac1c - \\frac1d} = \\frac{(b - a)cd}{(d - c)ab} = \\frac{cd}{ab}\\,q$. Como $q \\ne 0$, $\\bar q = q$ si y solo si $cd = ab$. $\\blacksquare$"
+}

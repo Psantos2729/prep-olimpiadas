@@ -1,0 +1,10 @@
+{
+  "id": "M14-X02",
+  "kind": "numeric",
+  "title": "Binomiales de 9 de tres en tres",
+  "source": "Clásico",
+  "statement": "Calcula $\\binom90 + \\binom93 + \\binom96 + \\binom99$.",
+  "hints": [],
+  "answerHash": "8b1f075f52f51135153554c642ef065c18b7438438b183fdfc0b8b3a77ce3918",
+  "solution": "**$170$.** Con el filtro, $\\frac{2^9 + 2\\cos(3\\pi)}{3} = \\frac{512 - 2}{3} = 170$ (o directo: $1 + 84 + 84 + 1$)."
+}

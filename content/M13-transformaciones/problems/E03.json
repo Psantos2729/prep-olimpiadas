@@ -1,0 +1,27 @@
+{
+  "id": "M13-E03",
+  "kind": "proof",
+  "title": "Del incentro al punto medio",
+  "source": "Clásico",
+  "statement": "El incírculo de $ABC$ (centro $I$) toca $BC$ en $D$, y el excírculo opuesto a $A$ toca $BC$ en $E$. Sea $M$ el punto medio de $BC$. Prueba que $MI \\parallel AE$.",
+  "hints": [
+    "$BD = s - b$ y $CE = s - b$: ¿qué es $M$ para el segmento $DE$?",
+    "Sea $DD'$ el diámetro del incírculo. Por la lección, $A$, $D'$, $E$ están alineados.",
+    "En el triángulo $DD\\'E$, $I$ y $M$ son puntos medios."
+  ],
+  "rubric": [
+    {
+      "criterion": "Prueba que $M$ es el punto medio de $DE$ (con $BD = CE = s - b$).",
+      "points": 2
+    },
+    {
+      "criterion": "Usa que $A$, $D^\\prime$, $E$ están alineados (con la homotecia de centro $A$), justificándolo.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye con la paralela media en el triángulo $DD^\\prime E$.",
+      "points": 2
+    }
+  ],
+  "solution": "Por longitudes de tangentes, $BD = s - b$ y $CE = s - b$, así que $D$ y $E$ son simétricos respecto a $M$: $M$ es el punto medio de $DE$. Sea $D^\\prime$ el punto diametralmente opuesto a $D$ en el incírculo. La homotecia de centro $A$ que manda el incírculo al excírculo manda $D^\\prime$ (donde la tangente es paralela a $BC$, del lado de $A$) al punto del excírculo con tangente $BC$, que es $E$; así $A$, $D^\\prime$, $E$ están alineados. En el triángulo $DD^\\prime E$, $I$ es el punto medio de $DD^\\prime$ y $M$ el de $DE$, así que $IM \\parallel D^\\prime E$, que es la recta $AE$. $\\blacksquare$"
+}

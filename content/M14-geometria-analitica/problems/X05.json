@@ -1,0 +1,16 @@
+{
+  "id": "M14-X05",
+  "kind": "choice",
+  "title": "El conjugado en la circunferencia unitaria",
+  "source": "Clásico",
+  "statement": "Si $|z| = 1$, ¿a qué es igual $\\bar z$?",
+  "hints": [],
+  "options": [
+    "$z$",
+    "$-z$",
+    "$\\frac1z$",
+    "$z^2$"
+  ],
+  "answer": 2,
+  "solution": "$z\\bar z = |z|^2 = 1$, así que $\\bar z = \\frac1z$."
+}

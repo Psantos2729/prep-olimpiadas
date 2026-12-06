@@ -1,0 +1,25 @@
+{
+  "id": "M14-E08",
+  "kind": "proof",
+  "title": "El mismo baricentro",
+  "source": "Clásico",
+  "statement": "Sobre los lados $BC$, $CA$, $AB$ de $ABC$ se toman $D$, $E$, $F$ con $\\frac{BD}{BC} = \\frac{CE}{CA} = \\frac{AF}{AB} = t$. Prueba que $DEF$ y $ABC$ tienen el mismo baricentro.",
+  "hints": [
+    "Escribe $D = (1 - t)B + tC$ y lo mismo con $E$, $F$, y suma."
+  ],
+  "rubric": [
+    {
+      "criterion": "Escribe $D$, $E$, $F$ como combinaciones de $A$, $B$, $C$.",
+      "points": 3
+    },
+    {
+      "criterion": "Suma y obtiene $D + E + F = A + B + C$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye.",
+      "points": 1
+    }
+  ],
+  "solution": "Con vectores, $D = (1-t)B + tC$, $E = (1-t)C + tA$ y $F = (1-t)A + tB$. Sumando, $D + E + F = (1 - t + t)(A + B + C) = A + B + C$, así que $\\frac{D + E + F}{3} = \\frac{A + B + C}{3}$. $\\blacksquare$"
+}

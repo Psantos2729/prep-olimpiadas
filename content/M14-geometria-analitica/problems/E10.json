@@ -1,0 +1,27 @@
+{
+  "id": "M14-E10",
+  "kind": "proof",
+  "title": "Raíces en una recta",
+  "source": "Jóvenes Talento El Salvador 2015 (guía de complejos)",
+  "challenge": true,
+  "statement": "Sean $a$, $b$, $c$, $d$ complejos no nulos con $ad - bc \\ne 0$ y $|a| = |c|$. Prueba que todas las raíces de $(az + b)^n + (cz + d)^n = 0$ están en una misma recta.",
+  "hints": [
+    "Si $z$ es raíz, $\\left|\\frac{az+b}{cz+d}\\right| = 1$.",
+    "Divide entre $|a| = |c|$: queda la igualdad de dos distancias."
+  ],
+  "rubric": [
+    {
+      "criterion": "Deduce $|az + b| = |cz + d|$ (y que $cz + d \\ne 0$ por $ad - bc \\ne 0$).",
+      "points": 3
+    },
+    {
+      "criterion": "Reescribe como $|z + \\tfrac ba| = |z + \\tfrac dc|$ usando $|a| = |c|$.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye que $z$ está en la mediatriz de $-\\frac ba$ y $-\\frac dc$, que son distintos porque $ad \\ne bc$.",
+      "points": 2
+    }
+  ],
+  "solution": "Si $cz + d = 0$, la ecuación da $az + b = 0$ también, y entonces $z = -\\frac dc = -\\frac ba$, o sea $ad = bc$: imposible. Así $cz + d \\ne 0$ y $\\left(\\frac{az+b}{cz+d}\\right)^n = -1$, de donde $|az + b| = |cz + d|$. Dividiendo entre $|a| = |c|$: $\\left|z + \\frac ba\\right| = \\left|z + \\frac dc\\right|$. Como $\\frac ba \\ne \\frac dc$, los $z$ que cumplen esto forman la mediatriz del segmento entre $-\\frac ba$ y $-\\frac dc$, que es una recta. $\\blacksquare$"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "M14-E02",
+  "kind": "numeric",
+  "title": "Binomiales de tres en tres",
+  "source": "Clásico",
+  "statement": "Calcula $\\binom{12}{0} + \\binom{12}{3} + \\binom{12}{6} + \\binom{12}{9} + \\binom{12}{12}$.",
+  "hints": [
+    "Filtra con $\\omega = e^{2\\pi i/3}$: $\\frac{2^{12} + (1+\\omega)^{12} + (1+\\omega^2)^{12}}{3}$.",
+    "$1 + \\omega = e^{i\\pi/3}$."
+  ],
+  "answerHash": "02a27a068b53869bd98da606d49c58e9329ba2edcbead73a49f27b4a064506ea",
+  "solution": "**$1366$.** Como $(1+\\omega)^{12} = e^{4\\pi i} = 1$ y lo mismo con el conjugado, la suma es $\\frac{4096 + 1 + 1}{3} = 1366$."
+}

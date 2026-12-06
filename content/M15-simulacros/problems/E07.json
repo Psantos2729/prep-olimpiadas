@@ -1,0 +1,26 @@
+{
+  "id": "M15-E07",
+  "kind": "proof",
+  "title": "Un producto que nunca es cuadrado",
+  "source": "Jóvenes Talento El Salvador (simulacro), examen 1",
+  "statement": "Prueba que $\\displaystyle\\prod_{k=1}^{n}(k^4 + k^2 + 1)$ no es un cuadrado perfecto para ningún $n \\ge 1$.",
+  "hints": [
+    "$k^4 + k^2 + 1 = (k^2 + k + 1)(k^2 - k + 1)$.",
+    "Con $g(k) = k^2 + k + 1$, se tiene $k^2 - k + 1 = g(k - 1)$: el producto telescopa en cuadrados."
+  ],
+  "rubric": [
+    {
+      "criterion": "Factoriza $k^4 + k^2 + 1 = (k^2+k+1)(k^2-k+1)$.",
+      "points": 2
+    },
+    {
+      "criterion": "Escribe el producto como $g(n)\\prod_{k=1}^{n-1}g(k)^2$ con $g(0) = 1$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye porque $n^2 < n^2 + n + 1 < (n+1)^2$.",
+      "points": 2
+    }
+  ],
+  "solution": "$k^4 + k^2 + 1 = (k^2 + 1)^2 - k^2 = (k^2 + k + 1)(k^2 - k + 1)$. Con $g(k) = k^2 + k + 1$, $k^2 - k + 1 = g(k - 1)$, así que el producto es $\\prod_{k=1}^n g(k)g(k-1) = g(0)\\,g(n)\\prod_{k=1}^{n-1}g(k)^2$, con $g(0) = 1$. Es un cuadrado si y solo si $g(n) = n^2 + n + 1$ lo es, pero $n^2 < n^2 + n + 1 < (n + 1)^2$. $\\blacksquare$"
+}

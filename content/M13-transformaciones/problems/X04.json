@@ -1,0 +1,10 @@
+{
+  "id": "M13-X04",
+  "kind": "numeric",
+  "title": "Distancias invertidas",
+  "source": "Clásico",
+  "statement": "Con $OP = 5$, $OQ = 8$, $PQ = 7$ y una inversión de centro $O$ y radio $10$, calcula $P^\\prime Q^\\prime$.",
+  "hints": [],
+  "answerHash": "9d35118d941604b25b69da979db43ca8fe53272b2d029fa2445d3668cf2a5743",
+  "solution": "**$\\frac{35}{2}$.** $P^\\prime Q^\\prime = \\frac{100 \\cdot 7}{5 \\cdot 8} = \\frac{35}{2}$."
+}

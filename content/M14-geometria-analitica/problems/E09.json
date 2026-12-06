@@ -1,0 +1,12 @@
+{
+  "id": "M14-E09",
+  "kind": "numeric",
+  "title": "El tercer vértice",
+  "source": "Clásico",
+  "statement": "Un triángulo equilátero tiene vértices $0$ y $4$ en el plano complejo, y el tercero en el semiplano superior. Si el tercer vértice es $z$, calcula $(\\operatorname{Im} z)^2$.",
+  "hints": [
+    "$z = 4e^{i\\pi/3}$: girar $4$ en $60^\\circ$ alrededor de $0$."
+  ],
+  "answerHash": "888503344b6cb5faed26e59e40f4422560a3123e3d967879f9776150175a4780",
+  "solution": "**$12$.** $z = 4\\left(\\frac12 + \\frac{\\sqrt3}{2}i\\right) = 2 + 2\\sqrt3\\,i$, y $(2\\sqrt3)^2 = 12$."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "M14-E04",
+  "kind": "numeric",
+  "title": "Producto de todas las diferencias",
+  "source": "Jóvenes Talento El Salvador 2015 (guía de complejos)",
+  "statement": "Sean $\\alpha_1, \\dots, \\alpha_5$ las raíces de $X^5 - 1$. Calcula $\\prod (\\alpha_i - \\alpha_j)$ sobre todos los pares **ordenados** $(i, j)$ con $i \\ne j$.",
+  "hints": [
+    "Para $f(X) = \\prod_j (X - \\alpha_j)$, se tiene $f^\\prime(\\alpha_i) = \\prod_{j \\ne i}(\\alpha_i - \\alpha_j)$.",
+    "$f^\\prime(X) = 5X^4$, y $\\alpha_i^4 = \\frac{1}{\\alpha_i}$."
+  ],
+  "answerHash": "2c7b2a64dd2a7ea9618d6fae019692190f013a55f6a0a75606472ca9533a6382",
+  "solution": "**$3125$.** El producto es $\\prod_i f^\\prime(\\alpha_i) = \\prod_i 5\\alpha_i^4 = 5^5\\left(\\prod_i \\alpha_i\\right)^4$. El producto de las raíces de $X^5 - 1$ es $1$, así que vale $5^5 = 3125$. (En general sale $n^n\\left(\\prod\\alpha_i\\right)^{n-1} = (-1)^{n^2-1}n^n$: vale $n^n$ si $n$ es impar y $-n^n$ si es par.)"
+}

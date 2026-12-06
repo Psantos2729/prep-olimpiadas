@@ -1,0 +1,16 @@
+{
+  "id": "M13-X05",
+  "kind": "choice",
+  "title": "La imagen de una recta",
+  "source": "Clásico",
+  "statement": "Con una inversión de centro $O$, ¿cuál es la imagen de una recta que **no** pasa por $O$?",
+  "hints": [],
+  "options": [
+    "Otra recta que no pasa por $O$",
+    "Una circunferencia que pasa por $O$",
+    "Una circunferencia que no pasa por $O$",
+    "La misma recta"
+  ],
+  "answer": 1,
+  "solution": "Una circunferencia que pasa por $O$ (sin el punto $O$): los puntos lejanos de la recta van cerca de $O$."
+}

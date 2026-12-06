@@ -1,0 +1,13 @@
+{
+  "id": "M15-E04",
+  "kind": "numeric",
+  "title": "Una cuártica con raíz real",
+  "source": "IMO 1973 P3",
+  "statement": "Sean $a$, $b$ reales tales que $x^4 + ax^3 + bx^2 + ax + 1 = 0$ tiene al menos una raíz real. Halla el menor valor posible de $a^2 + b^2$.",
+  "hints": [
+    "Divide entre $x^2$ y usa $t = x + \\frac1x$, con $|t| \\ge 2$.",
+    "Queda $at + b = 2 - t^2$. Aplica Cauchy-Schwarz: $(a^2 + b^2)(t^2 + 1) \\ge (at + b)^2$."
+  ],
+  "answerHash": "a359248d2284aad978990f2d8280e6ff242d7c2b5714bcc4a49a5f77c38ddb19",
+  "solution": "**$\\frac45$.** Con $t = x + \\frac1x$ ($|t| \\ge 2$), la ecuación es $t^2 + at + b - 2 = 0$. Por Cauchy-Schwarz, $a^2 + b^2 \\ge \\frac{(at + b)^2}{t^2 + 1} = \\frac{(t^2 - 2)^2}{t^2 + 1}$. Con $u = t^2 \\ge 4$, $\\frac{(u-2)^2}{u+1} = u - 5 + \\frac{9}{u+1}$ crece para $u \\ge 4$, así que es al menos $\\frac45$. Se alcanza con $t = 2$ ($x = 1$), $a = -\\frac45$, $b = -\\frac25$."
+}

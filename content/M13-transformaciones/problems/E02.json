@@ -1,0 +1,13 @@
+{
+  "id": "M13-E02",
+  "kind": "numeric",
+  "title": "Radio de la imagen",
+  "source": "Clásico",
+  "statement": "Una circunferencia de radio $6$ tiene su centro a distancia $10$ de $O$. Se invierte con centro $O$ y radio $8$. ¿Cuál es el radio de la circunferencia imagen?",
+  "hints": [
+    "La recta por $O$ y el centro corta a la circunferencia en los extremos de un diámetro. ¿A qué distancias de $O$ están?",
+    "Sus imágenes son los extremos de un diámetro de la circunferencia imagen (por simetría respecto a esa recta)."
+  ],
+  "answerHash": "64b9ce281c5f340242788e6267df43e4b421bb99b0eb6fb37e0ac8cb9b71748a",
+  "solution": "**$6$.** Los extremos del diámetro sobre la recta de $O$ al centro están a distancias $4$ y $16$ de $O$. Sus imágenes están a $\\frac{64}{4} = 16$ y $\\frac{64}{16} = 4$, sobre la misma semirrecta; la imagen es simétrica respecto a esa recta, así que esos son los extremos de un diámetro: mide $12$ y el radio es $6$. (Aquí la potencia de $O$ es $100 - 36 = 64 = 8^2$: la circunferencia es ortogonal a la de inversión y queda fija.)"
+}

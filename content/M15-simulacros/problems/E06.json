@@ -1,0 +1,14 @@
+{
+  "id": "M15-E06",
+  "kind": "numeric",
+  "title": "Subconjuntos con suma múltiplo de p",
+  "source": "IMO 1995 P6",
+  "challenge": true,
+  "statement": "¿Cuántos subconjuntos de $5$ elementos de $\\{1, 2, \\dots, 10\\}$ tienen suma múltiplo de $5$?",
+  "hints": [
+    "Separa los subconjuntos que son $\\{1,\\dots,5\\}$ o $\\{6,\\dots,10\\}$ del resto.",
+    "Para los demás, sumar $1$ (módulo $5$) a los elementos de una mitad recorre las $5$ clases de suma."
+  ],
+  "answerHash": "3864cd5b8e7cc5d3639a1b0dfbf561b87a50aea7c36a51239b39a1b26d61f0aa",
+  "solution": "**$52$** (en general $\\frac{1}{p}\\left(\\binom{2p}{p} - 2\\right) + 2$). Sea $A = \\{1, \\dots, 5\\}$, $B = \\{6, \\dots, 10\\}$. Los conjuntos $A$ y $B$ tienen suma múltiplo de $5$. Para un subconjunto $S$ que corta a $A$ en $k$ elementos con $0 < k < 5$, al sumar $1$ módulo $5$ (dentro de $A$) a sus elementos en $A$ la suma total cambia en $k \\not\\equiv 0$, así que los $5$ desplazamientos dan sumas con los $5$ restos distintos. Esos $\\binom{10}{5} - 2 = 250$ subconjuntos se agrupan en grupos de $5$, uno con cada resto: $50$ tienen suma múltiplo de $5$. Total $50 + 2 = 52$."
+}

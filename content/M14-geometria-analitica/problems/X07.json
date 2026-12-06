@@ -1,0 +1,23 @@
+{
+  "id": "M14-X07",
+  "kind": "proof",
+  "title": "El centro de los nueve puntos",
+  "source": "Clásico",
+  "statement": "Con la circunscrita de $ABC$ como circunferencia unitaria, sea $n = \\frac{a + b + c}{2}$. Prueba que $n$ está a distancia $\\frac12$ del punto medio de $BC$, del punto medio de $AH$ y del pie de la altura desde $A$ (y así es el centro de la circunferencia de los nueve puntos, de radio $\\frac R2$).",
+  "hints": [],
+  "rubric": [
+    {
+      "criterion": "Distancia al punto medio de $BC$: $\\left|n - \\frac{b+c}2\\right| = \\frac{|a|}2 = \\frac12$.",
+      "points": 2
+    },
+    {
+      "criterion": "Distancia al punto medio de $AH$, que es $a + \\frac{b+c}{2}$: también $\\frac12$.",
+      "points": 2
+    },
+    {
+      "criterion": "Pie de la altura $d = \\frac12\\left(a + b + c - \\frac{bc}{a}\\right)$ y $|n - d| = \\frac12\\left|\\frac{bc}{a}\\right| = \\frac12$.",
+      "points": 3
+    }
+  ],
+  "solution": "El punto medio de $BC$ es $\\frac{b+c}2$ y $n - \\frac{b+c}2 = \\frac a2$, de módulo $\\frac12$. El punto medio de $AH$ es $\\frac{a + (a+b+c)}{2}$ y $n$ menos eso es $-\\frac a2$: módulo $\\frac12$. El pie de la altura desde $A$ es el pie de la perpendicular desde $a$ a la cuerda $bc$: $d = \\frac12\\left(b + c + a - bc\\,\\bar a\\right) = \\frac12\\left(a + b + c - \\frac{bc}a\\right)$, y $n - d = \\frac{bc}{2a}$, de módulo $\\frac12$. Por simetría vale para los otros lados, así que los nueve puntos están en la circunferencia de centro $n$ y radio $\\frac12 = \\frac R2$. $\\blacksquare$"
+}

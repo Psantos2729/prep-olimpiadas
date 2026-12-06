@@ -1,0 +1,26 @@
+{
+  "id": "M15-E08",
+  "kind": "proof",
+  "title": "Una esfera para cada k",
+  "source": "Jóvenes Talento El Salvador (simulacro), examen 2",
+  "statement": "Sean $A_1, \\dots, A_n$ puntos distintos del espacio. Prueba que para cada $k \\in \\{1, \\dots, n\\}$ hay una esfera que tiene exactamente $k$ de esos puntos en su interior y los otros $n - k$ en su exterior.",
+  "hints": [
+    "Busca un centro $P$ que esté a distancias distintas de todos los puntos.",
+    "Los puntos que están a la misma distancia de $A_i$ y $A_j$ forman un plano. Hay finitos planos."
+  ],
+  "rubric": [
+    {
+      "criterion": "Observa que los puntos equidistantes de $A_i$ y $A_j$ forman un plano (el mediador).",
+      "points": 2
+    },
+    {
+      "criterion": "Elige $P$ fuera de esos finitos planos, así las distancias $PA_i$ son distintas.",
+      "points": 2
+    },
+    {
+      "criterion": "Ordena las distancias y toma un radio estrictamente entre la $k$-ésima y la siguiente.",
+      "points": 3
+    }
+  ],
+  "solution": "Para $i \\ne j$, los puntos equidistantes de $A_i$ y $A_j$ forman el plano mediador del segmento $A_iA_j$. Son finitos planos y no cubren el espacio, así que hay un punto $P$ fuera de todos: las distancias $d_i = PA_i$ son distintas. Ordénalas, $d_{(1)} < d_{(2)} < \\dots < d_{(n)}$, y toma $r$ con $d_{(k)} < r < d_{(k+1)}$ (o $r > d_{(n)}$ si $k = n$). La esfera de centro $P$ y radio $r$ tiene adentro exactamente $k$ puntos y ninguno sobre ella. $\\blacksquare$"
+}

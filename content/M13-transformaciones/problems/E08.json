@@ -1,0 +1,12 @@
+{
+  "id": "M13-E08",
+  "kind": "numeric",
+  "title": "Distancia entre imágenes",
+  "source": "Clásico",
+  "statement": "Los puntos $P$ y $Q$ cumplen $OP = 3$, $OQ = 4$ y $PQ = 5$. Se invierte con centro $O$ y radio $6$. Calcula $P^\\prime Q^\\prime$.",
+  "hints": [
+    "$P^\\prime Q^\\prime = \\frac{r^2 \\cdot PQ}{OP \\cdot OQ}$."
+  ],
+  "answerHash": "1e18b60d03b04bb8e4b32b9b8c9f3d6663f11da456a863f59dca7849883a97b4",
+  "solution": "**$15$.** $P^\\prime Q^\\prime = \\frac{36 \\cdot 5}{3 \\cdot 4} = 15$."
+}

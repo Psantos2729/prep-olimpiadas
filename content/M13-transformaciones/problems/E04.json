@@ -1,0 +1,26 @@
+{
+  "id": "M13-E04",
+  "kind": "proof",
+  "title": "Ptolomeo con igualdad",
+  "source": "Clásico (Ptolomeo)",
+  "statement": "Sea $ABCD$ un cuadrilátero cíclico (en ese orden). Prueba con inversión que $AB \\cdot CD + BC \\cdot DA = AC \\cdot BD$.",
+  "hints": [
+    "Invierte con centro $D$. ¿Qué pasa con la circunferencia que pasa por $A$, $B$, $C$, $D$?",
+    "Los puntos $A'$, $B'$, $C'$ quedan en una recta y $B'$ entre los otros dos."
+  ],
+  "rubric": [
+    {
+      "criterion": "Invierte con centro $D$ y observa que $A^\\prime$, $B^\\prime$, $C^\\prime$ están en una recta con $B^\\prime$ entre $A^\\prime$ y $C^\\prime$.",
+      "points": 3
+    },
+    {
+      "criterion": "Escribe $A^\\prime B^\\prime$, $B^\\prime C^\\prime$, $A^\\prime C^\\prime$ con la fórmula de distancias.",
+      "points": 2
+    },
+    {
+      "criterion": "Multiplica y concluye.",
+      "points": 2
+    }
+  ],
+  "solution": "Invierte con centro $D$ y radio $1$. La circunferencia $ABCD$ pasa por $D$, así que va a una recta, y el arco $ABC$ (que no contiene a $D$) va al segmento $A^\\prime C^\\prime$ con $B^\\prime$ en medio: $A^\\prime B^\\prime + B^\\prime C^\\prime = A^\\prime C^\\prime$. Con $X^\\prime Y^\\prime = \\frac{XY}{DX \\cdot DY}$: $$\\frac{AB}{DA \\cdot DB} + \\frac{BC}{DB \\cdot DC} = \\frac{AC}{DA \\cdot DC}.$$ Multiplicando por $DA \\cdot DB \\cdot DC$: $AB \\cdot DC + BC \\cdot DA = AC \\cdot DB$. $\\blacksquare$"
+}

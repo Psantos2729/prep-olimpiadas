@@ -1,0 +1,23 @@
+{
+  "id": "M13-X06",
+  "kind": "proof",
+  "title": "Punto medio del arco",
+  "source": "Clásico",
+  "statement": "$\\omega$ es tangente por dentro a $\\Omega$ en $T$, y la cuerda $AB$ de $\\Omega$ es tangente a $\\omega$ en $P$. La recta $TP$ corta otra vez a $\\Omega$ en $M$. Prueba que $MA^2 = MP \\cdot MT$.",
+  "hints": [],
+  "rubric": [
+    {
+      "criterion": "Prueba con la homotecia de centro $T$ que $M$ es el punto medio del arco $AB$ que no contiene a $T$.",
+      "points": 3
+    },
+    {
+      "criterion": "Deduce $\\angle MAB = \\angle MTA$.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye $MAP \\sim MTA$ y $MA^2 = MP \\cdot MT$.",
+      "points": 2
+    }
+  ],
+  "solution": "La homotecia de centro $T$ que manda $\\omega$ a $\\Omega$ manda $P$ a $M$ y la tangente $AB$ a la tangente en $M$, paralela a $AB$: $M$ es el punto medio del arco $AB$ sin $T$. Así $MA = MB$ y $\\angle MAB = \\angle MBA = \\angle MTA$ (inscritos sobre arcos iguales $MB$ y $MA$). Los triángulos $MAP$ y $MTA$ comparten el ángulo en $M$ y tienen $\\angle MAP = \\angle MTA$: son semejantes, y $\\frac{MA}{MT} = \\frac{MP}{MA}$. $\\blacksquare$"
+}

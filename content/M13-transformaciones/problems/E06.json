@@ -1,0 +1,26 @@
+{
+  "id": "M13-E06",
+  "kind": "proof",
+  "title": "Un triángulo de forma fija",
+  "source": "Clásico",
+  "statement": "Dos circunferencias $\\omega_1$ y $\\omega_2$ se cortan en $P$ y $Q$. Una recta variable por $P$ corta otra vez a $\\omega_1$ en $A$ y a $\\omega_2$ en $B$. Prueba que la forma del triángulo $QAB$ no depende de la recta (sus ángulos son siempre los mismos).",
+  "hints": [
+    "$\\angle QAB = \\angle QAP$ es un ángulo inscrito en $\\omega_1$ que abarca la cuerda $QP$.",
+    "Igual con $\\angle QBA$ en $\\omega_2$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Observa que $\\angle QAP$ es constante por ser inscrito en $\\omega_1$ sobre la cuerda fija $QP$.",
+      "points": 3
+    },
+    {
+      "criterion": "Lo mismo para $\\angle QBP$ en $\\omega_2$.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye que los tres ángulos son constantes (con cuidado de la configuración o con ángulos dirigidos).",
+      "points": 2
+    }
+  ],
+  "solution": "Con ángulos dirigidos módulo $180^\\circ$: $\\measuredangle QAB = \\measuredangle QAP$, que es el ángulo inscrito en $\\omega_1$ sobre la cuerda fija $QP$, así que no depende de $A$. Del mismo modo $\\measuredangle QBA = \\measuredangle QBP$ es constante en $\\omega_2$. Dos ángulos fijos fijan el tercero: todos los triángulos $QAB$ son semejantes (y con la misma orientación). En otras palabras, $Q$ es el centro de una semejanza espiral que manda $\\omega_1$ a $\\omega_2$ y cada $A$ a su $B$. $\\blacksquare$"
+}

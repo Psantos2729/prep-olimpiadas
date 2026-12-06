@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "¿Cuántas parejas de enteros $(x, y)$ (positivos, negativos o cero) cumplen $x^2 - y^2 = 105$?",
-  "solution": "**$16$.** $(x - y)(x + y) = 105$, impar, así que toda factorización en enteros $d \\cdot e$ da una solución. $105$ tiene $8$ divisores positivos, y con signo, $16$.",
+  "solution": "**Respuesta: $16$.**\n\n**Paso 1, factorizar.** $(x - y)(x + y) = 105$, con $d = x - y$, $e = x + y$.\n\n**Paso 2, siempre enteros.** $105$ impar: $d, e$ impares, $x = \\frac{d + e}2$ e $y = \\frac{e - d}2$ enteros.\n\n**Paso 3, contar.** $105 = 3 \\cdot 5 \\cdot 7$: $8$ divisores positivos, $16$ con signo.",
   "answerHash": "9789b235f93f9e4da6c8b188d68411a2cb995962407b936e491215b0e584465d"
 }

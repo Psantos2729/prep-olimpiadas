@@ -6,5 +6,5 @@
   "statement": "Una circunferencia de radio $5$ tiene su centro a distancia $13$ de $O$. Se invierte con centro $O$ y radio $12$. ¿Cuál es el radio de la imagen?",
   "hints": [],
   "answerHash": "5c6d814ca6b2caba1d29a334d1abc9be1166746b0552472ff40a8d9f9c68f6b2",
-  "solution": "**$5$.** La potencia de $O$ es $13^2 - 5^2 = 144 = 12^2$: la circunferencia es ortogonal a la de inversión y queda fija, con el mismo radio $5$."
+  "solution": "**Respuesta: $5$.**\n\n**Paso 1.** Los puntos de la circunferencia sobre la recta de $O$ al centro están a $13 - 5 = 8$ y $13 + 5 = 18$ de $O$.\n\n**Paso 2.** Sus imágenes: $\\frac{144}{8} = 18$ y $\\frac{144}{18} = 8$. Se intercambian.\n\n**Paso 3.** La imagen tiene diámetro $18 - 8 = 10$: radio $5$. (Es la misma circunferencia: $13^2 - 5^2 = 144 = 12^2$, es ortogonal a la de inversión.)"
 }

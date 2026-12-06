@@ -8,6 +8,6 @@
     "Cota: ¿cuántas fichas de $1 \\times 3$ disjuntas caben?",
     "Construcción: usa $i + j \\bmod 3$."
   ],
-  "solution": "**$12$.** El tablero se parte en $12$ fichas de $1 \\times 3$ disjuntas, y cada una necesita su marca: al menos $12$. Marcando las casillas con $i + j \\equiv 0 \\pmod 3$ (que son $12$) toda ficha recta cubre una, porque cubre un color de cada uno.",
+  "solution": "**Respuesta: $12$.**\n\n**Paso 1, cota.** El tablero de $6 \\times 6$ se parte en $12$ fichas de $1 \\times 3$ disjuntas (dos por fila). Cada una necesita su propia marca: al menos $12$.\n\n**Paso 2, construcción.** Marca las casillas con $i + j \\equiv 0 \\pmod 3$: son $12$. Toda ficha recta cubre una casilla de cada color, en particular una marcada.",
   "answerHash": "fc3c577e439ab58b412d7c936d1668c1c939725199ee7f3daa2dc76631a1b707"
 }

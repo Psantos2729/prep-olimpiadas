@@ -7,6 +7,6 @@
   "hints": [
     "Si hay dos partes de tamaños $a$ y $10 - a$ sin aristas entre ellas, hay a lo más $\\binom a2 + \\binom{10-a}{2}$."
   ],
-  "solution": "**$36$.** Si el grafo se parte en dos grupos de $a$ y $10 - a$ vértices sin aristas entre ellos, tiene a lo más $\\binom a2 + \\binom{10-a}2$, que es máximo con $a = 1$: $\\binom92 = 36$. Un $K_9$ más un vértice aislado lo logra.",
+  "solution": "**Respuesta: $36$.**\n\n**Paso 1, qué significa no conexo.** Que hay dos vértices sin camino entre ellos. Entonces podemos partir los vértices en dos grupos, $A$ (los que se alcanzan desde uno de ellos) y el resto $B$, **sin ninguna arista** entre $A$ y $B$.\n\n**Paso 2, cota de aristas.** Si $|A| = a$ y $|B| = 10 - a$, todas las aristas están dentro de $A$ o dentro de $B$. Dentro de un grupo de $a$ vértices caben a lo más $\\binom a2$ aristas (todos los pares). Así\n$$\\text{aristas} \\le \\binom a2 + \\binom{10 - a}2, \\qquad 1 \\le a \\le 9.$$\n\n**Paso 3, cuál $a$ da más.** Probemos: $a = 1$: $0 + 36 = 36$. $a = 2$: $1 + 28 = 29$. $a = 3$: $3 + 21 = 24$. $a = 4$: $6 + 15 = 21$. $a = 5$: $10 + 10 = 20$. Los demás repiten los mismos valores ($a$ y $10 - a$ dan lo mismo). El máximo es $36$.\n\n**Paso 4, se puede.** Toma $9$ vértices todos unidos entre sí ($\\binom92 = 36$ aristas) y un décimo vértice solo. No es conexo y tiene $36$ aristas.\n\n> **Qué aprender:** \"no conexo\" se traduce en \"hay un corte sin aristas\". Luego se acota cada pedazo por separado.",
   "answerHash": "7f37dea94241e0c2bce14b6b7ecf005fb181452ec7167890298464ac1257a272"
 }

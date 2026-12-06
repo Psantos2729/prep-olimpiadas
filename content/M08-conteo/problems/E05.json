@@ -8,6 +8,6 @@
     "$\\binom{10}{k}^2 = \\binom{10}{k}\\binom{10}{10-k}$: grupos de $10$ con $k$ chicas de $10$ chicas y $10$ chicos.",
     "El factor $k$ elige una \"capitana\" entre las chicas del grupo."
   ],
-  "solution": "**$923780$.** La suma cuenta los grupos de $10$ personas (entre $10$ chicas y $10$ chicos) con una capitana elegida entre las chicas del grupo. Eligiendo primero la capitana ($10$ formas) y luego las otras $9$ personas entre las $19$ restantes: $10\\binom{19}{9} = 10 \\cdot 92378 = 923780$.",
+  "solution": "**Respuesta: $923780$.**\n\n**Paso 1, interpretar.** Hay $10$ chicas y $10$ chicos. $\\binom{10}{k}\\binom{10}{k} = \\binom{10}{k}\\binom{10}{10 - k}$: elegir $k$ chicas y $10 - k$ chicos, un grupo de $10$ con $k$ chicas. El factor $k$: elegir una capitana entre esas $k$ chicas.\n\n**Paso 2, contar de otra forma.** Elige primero la capitana ($10$ formas) y luego las otras $9$ personas entre las $19$ que quedan: $10\\binom{19}{9}$.\n\n**Paso 3, calcular.** $\\binom{19}{9} = 92378$, así $10 \\cdot 92378 = 923780$.\n\n> **Qué aprender:** un factor $k$ delante de un binomial casi siempre es \"elegir un líder entre los $k$\".",
   "answerHash": "9a0f232ab80556bfb772049d8ba9d43f492df1a66e3eacc231dc8192f80822ba"
 }

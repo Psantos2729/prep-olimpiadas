@@ -12,5 +12,5 @@
     "Deltoide (cometa)"
   ],
   "answer": 0,
-  "solution": "En un rectángulo los ángulos opuestos suman $180^\\circ$. Un rombo o un paralelogramo no cuadrado no tiene ángulos opuestos suplementarios, y un deltoide solo es cíclico si los ángulos entre lados distintos son rectos."
+  "solution": "**Respuesta: rectángulo.**\n\n**Paso 1, el criterio.** Un cuadrilátero convexo es cíclico si y solo si sus ángulos opuestos suman $180^\\circ$.\n\n**Paso 2, revisar.**\n- Rectángulo: $90^\\circ + 90^\\circ = 180^\\circ$. Siempre cíclico.\n- Rombo o paralelogramo que no es rectángulo: los ángulos opuestos son iguales, digamos $60^\\circ$ y $60^\\circ$: suman $120^\\circ$. No.\n- Deltoide: solo es cíclico si sus dos ángulos iguales son rectos, no siempre."
 }

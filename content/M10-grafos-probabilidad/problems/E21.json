@@ -22,5 +22,5 @@
       "points": 2
     }
   ],
-  "solution": "Sean $u$, $v$ dos perros que no son amigos. Sus amigos están entre los otros $2n - 1$ perros, y son $n$ de cada uno. Como $n + n = 2n > 2n - 1$, tienen un amigo común $w$. Entonces $v$ es amigo de un amigo de $u$, y en el primer día $u$ se hace amigo de $v$. Así, después del primer día, todos son amigos. $\\blacksquare$"
+  "solution": "**Paso 1, qué basta probar.** Que después del **primer** día todos son amigos. Para eso, basta ver que dos perros $u$, $v$ que no son amigos tienen un amigo en común: entonces $v$ es amigo de un amigo de $u$, y ese día se hacen amigos.\n\n**Paso 2, contar.** Sean $u$, $v$ no amigos. Los amigos de $u$ y los de $v$ están entre los otros $2n - 1$ perros (todos menos $u$ y $v$). Cada uno tiene $n$ amigos.\n\n**Paso 3, palomar.** $n + n = 2n$ amigos (contados con repetición) en solo $2n - 1$ lugares: alguno se repite. Ese perro $w$ es amigo de ambos.\n\n**Paso 4, cierre.** Todo par de no amigos se vuelve amigo el primer día, y los que ya eran amigos lo siguen siendo. Después del primer día, todos son amigos. $\\blacksquare$\n\n**Un ejemplo muy simple.** Con $n = 2$, $5$ perros en un ciclo $1-2-3-4-5-1$: $1$ y $3$ comparten a $2$, y así cada par no vecino. ✓\n\n> **Qué aprender:** dos conjuntos grandes dentro de un espacio pequeño se cortan."
 }

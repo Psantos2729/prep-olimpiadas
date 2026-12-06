@@ -8,6 +8,6 @@
     "¿Qué raíces tiene $P(x) - x$?",
     "$P(x) - x$ es mónico de grado $4$ con cuatro raíces conocidas."
   ],
-  "solution": "**$29$.** $P(x) - x$ es mónico de grado $4$ y se anula en $1, 2, 3, 4$, así que $P(x) - x = (x-1)(x-2)(x-3)(x-4)$. Entonces $P(5) = 5 + 4! = 29$.",
+  "solution": "**Respuesta: $29$.**\n\n**Paso 1, el truco.** $P(k) = k$ para $k = 1, 2, 3, 4$. Así $Q(x) = P(x) - x$ se anula en $1, 2, 3, 4$.\n\n**Paso 2, factorizar.** $Q$ tiene grado $4$ y es mónico (restar $x$ no cambia el $x^4$). Con cuatro raíces conocidas: $Q(x) = (x - 1)(x - 2)(x - 3)(x - 4)$.\n\n**Paso 3, evaluar.** $P(5) = 5 + Q(5) = 5 + 4 \\cdot 3 \\cdot 2 \\cdot 1 = 29$.\n\n> **Qué aprender:** si un polinomio \"parece\" otro en varios puntos, resta y factoriza.",
   "answerHash": "362c175803f59eda41f7e607ce6414c1fb9e10389744e25f1175ebee1f1abf92"
 }

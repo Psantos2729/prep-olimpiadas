@@ -8,6 +8,6 @@
     "El área sale con Herón: $84$.",
     "Con la ley de senos y $\\text{área} = \\frac12 ab\\sin C$: $R = \\frac{abc}{4 \\cdot \\text{área}}$."
   ],
-  "solution": "**$\\frac{65}{8}$.** Por Herón, con $s = 21$, el área es $\\sqrt{21 \\cdot 8 \\cdot 7 \\cdot 6} = 84$. Como $\\text{área} = \\frac12 ab \\sin C$ y $c = 2R\\sin C$, $R = \\frac{abc}{4 \\cdot \\text{área}} = \\frac{2730}{336} = \\frac{65}{8}$.",
+  "solution": "**Respuesta: $\\frac{65}{8}$.**\n\n**Paso 1, una altura.** Pon $BC = 14$ como base, $AB = 13$ y $AC = 15$. Sea $D$ el pie de la altura desde $A$, $BD = x$, $DC = 14 - x$, $AD = h$. Por Pitágoras en los dos triángulos rectángulos:\n$$h^2 = 13^2 - x^2 = 15^2 - (14 - x)^2.$$\n\n**Paso 2, despejar $x$.** $169 - x^2 = 225 - 196 + 28x - x^2$, o sea $169 = 29 + 28x$, y $x = 5$. Entonces $h^2 = 169 - 25 = 144$ y $h = 12$.\n\n**Paso 3, un seno.** En el triángulo rectángulo $ABD$: $\\sin B = \\frac{\\text{opuesto}}{\\text{hipotenusa}} = \\frac{AD}{AB} = \\frac{12}{13}$.\n\n**Paso 4, ley de senos.** $\\frac{b}{\\sin B} = 2R$, donde $b = AC = 15$ es el lado opuesto a $B$:\n$$2R = \\frac{15}{12/13} = \\frac{15 \\cdot 13}{12} = \\frac{65}{4}, \\qquad R = \\frac{65}{8}.$$\n\n**Comprobación.** $R = 8.125$, un poco más que la mitad del lado mayor ($7.5$): razonable para un triángulo acutángulo.\n\n> **Qué aprender:** con tres lados, saca una altura con Pitágoras; con ella, un seno; con el seno, $R$.",
   "answerHash": "6595042ba5c520a383f28280744dcd64de45adc366805668213c4933db7934fc"
 }

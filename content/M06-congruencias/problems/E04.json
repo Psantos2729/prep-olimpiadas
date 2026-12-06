@@ -7,6 +7,6 @@
   "hints": [
     "Resuelve una congruencia a la vez."
   ],
-  "solution": "**$53$.** $x = 4 + 7t$; módulo $5$: $4 + 2t \\equiv 3$, así que $t \\equiv 2$ y $x = 18 + 35s$; módulo $3$: $18 + 35s \\equiv 2s \\equiv 2$, así que $s \\equiv 1$ y $x = 53$.",
+  "solution": "**Respuesta: $53$.**\n\n**Paso 1, empezar por el módulo más grande.** $x \\equiv 4 \\pmod 7$: $x = 4 + 7t$.\n\n**Paso 2, imponer el de $5$.** $4 + 7t \\equiv 4 + 2t \\equiv 3 \\pmod 5$, así $2t \\equiv -1 \\equiv 4$, $t \\equiv 2$. $t = 2 + 5s$, $x = 18 + 35s$.\n\n**Paso 3, imponer el de $3$.** $18 + 35s \\equiv 0 + 2s \\equiv 2 \\pmod 3$, $s \\equiv 1$. $x = 53$.\n\n**Comprobación.** $53 = 3 \\cdot 17 + 2$ ✓, $5 \\cdot 10 + 3$ ✓, $7 \\cdot 7 + 4$ ✓.",
   "answerHash": "68157c36914e1d72f67c9b6a5352798913e9592843e4aa4a79c6ccae4f19622e"
 }

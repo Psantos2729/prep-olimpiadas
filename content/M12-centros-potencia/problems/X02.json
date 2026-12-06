@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "En el triángulo con $BC = 14$, $CA = 15$ y $AB = 13$, la circunferencia inscrita toca $CA$ en $E$. Calcula $CE$.",
-  "solution": "**$8$.** $CE = s - AB = 21 - 13 = 8$.",
+  "solution": "**Respuesta: $8$.**\n\n**Paso 1.** Desde $C$, la tangente mide $s$ menos el lado opuesto a $C$, que es $AB = 13$.\n\n**Paso 2.** $s = 21$, así que $CE = 21 - 13 = 8$.",
   "answerHash": "5920ac64b9d065f2d276db1bc03a0febb02b8702ba6ae15b00eb095755e428e4"
 }

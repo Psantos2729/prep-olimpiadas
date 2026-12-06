@@ -7,6 +7,6 @@
   "hints": [
     "Iguala las potencias de $(x, y)$."
   ],
-  "solution": "**$5$.** $x^2 + y^2 - 25 = (x - 8)^2 + y^2 - 9$ da $16x = 80$. (Las circunferencias son tangentes en $(5, 0)$.)",
+  "solution": "**Respuesta: $5$.**\n\n**Paso 1, potencia en coordenadas.** La potencia de $(x, y)$ respecto a una circunferencia de centro $(p, q)$ y radio $r$ es (distancia al centro)$^2 - r^2 = (x - p)^2 + (y - q)^2 - r^2$.\n\n**Paso 2, igualar.** El eje radical son los puntos con la misma potencia:\n$$x^2 + y^2 - 25 = (x - 8)^2 + y^2 - 9.$$\n\n**Paso 3, simplificar.** $(x - 8)^2 = x^2 - 16x + 64$. Las $x^2$ y las $y^2$ se cancelan: $-25 = -16x + 64 - 9$, o sea $16x = 80$ y $x = 5$.\n\n**Comprobación.** El punto $(5, 0)$ está a $5$ del primer centro y a $3$ del segundo: está en las dos circunferencias (son tangentes allí). ✓",
   "answerHash": "a44fe8b23b81cc957612c514ab27f0e5a4a037f7a03125a265866b97b2597e32"
 }

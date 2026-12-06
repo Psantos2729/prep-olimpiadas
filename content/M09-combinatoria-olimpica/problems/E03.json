@@ -7,6 +7,6 @@
   "hints": [
     "Sigue la prueba de Mantel con el vértice de más conocidos."
   ],
-  "solution": "**$25$.** Por Mantel hay a lo más $\\frac{10^2}{4} = 25$, y dos grupos de $5$ con todos los cruces dan $25$ sin triángulos.",
+  "solution": "**Respuesta: $25$.**\n\n**Paso 1, Mantel.** Un grafo de $n$ vértices sin triángulos tiene a lo más $\\frac{n^2}{4}$ aristas. Con $n = 10$: $25$.\n\n**Paso 2, construcción.** Dos grupos de $5$; cada persona conoce a todas las del otro grupo y a nadie del suyo: $5 \\cdot 5 = 25$ parejas. Tres personas: dos están en el mismo grupo y no se conocen. Sin triángulos.",
   "answerHash": "f9744771ceb57684673b95e062c136e00dcf851cf5b1ee8cc2039d1e186744f9"
 }

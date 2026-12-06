@@ -8,6 +8,6 @@
     "Cada raíz cumple $r^3 = 3r^2 - 1$.",
     "Necesitas $\\sum r^2 = e_1^2 - 2e_2$."
   ],
-  "solution": "**$24$.** Por Vieta, $e_1 = 3$, $e_2 = 0$, $e_3 = -1$, y $\\sum r^2 = 9 - 0 = 9$. Como $r^3 = 3r^2 - 1$, $\\sum r^3 = 3 \\cdot 9 - 3 = 24$.",
+  "solution": "**Respuesta: $24$.**\n\n**Paso 1, Vieta.** Para $x^3 - 3x^2 + 0x + 1$: $r + s + t = 3$, $rs + st + tr = 0$, $rst = -1$.\n\n**Paso 2, cuadrados.** $r^2 + s^2 + t^2 = 9 - 2 \\cdot 0 = 9$.\n\n**Paso 3, usar la ecuación.** Cada raíz cumple $r^3 = 3r^2 - 1$. Sumando las tres: $\\sum r^3 = 3 \\cdot 9 - 3 = 24$.\n\n> **Qué aprender:** la ecuación misma baja el grado: $r^3$ se reemplaza por algo con $r^2$.",
   "answerHash": "b570d81b6058390e4877089ce814d4045d34947d9babeac0d8121b80d46657cc"
 }

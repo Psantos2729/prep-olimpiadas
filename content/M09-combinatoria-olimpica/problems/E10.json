@@ -8,6 +8,6 @@
     "Con $6$ puntos, uno tiene $3$ segmentos del mismo color.",
     "Para $5$ puntos, usa un pentágono: lados rojos y diagonales azules."
   ],
-  "solution": "**$5$.** Con $5$ puntos en pentágono, los lados rojos forman un ciclo de $5$ y las diagonales azules otro ciclo de $5$ (el pentagrama): ninguno tiene triángulos. Con $6$ puntos, un punto $P$ tiene $5$ segmentos y por palomar $3$ del mismo color, digamos rojos hacia $A, B, C$. Si algún lado de $ABC$ es rojo hay triángulo rojo con $P$; si no, $ABC$ es azul.",
+  "solution": "**Respuesta: $5$.**\n\n**Paso 1, $5$ se puede.** Pon $5$ puntos en pentágono. Lados rojos: forman un ciclo de $5$, sin triángulos. Diagonales azules: forman la estrella, otro ciclo de $5$, sin triángulos.\n\n**Paso 2, $6$ no se puede.** Toma un punto $P$: tiene $5$ segmentos. Por palomar, $3$ son del mismo color, digamos rojos, hacia $A, B, C$.\n\n**Paso 3, los lados de $ABC$.** Si alguno es rojo, con $P$ forma un triángulo rojo. Si ninguno, $ABC$ es azul. En los dos casos hay triángulo de un color.",
   "answerHash": "ea7f7ada29d2d3cfe305fd105963e69423f891e29c6adbd5522604f1904050a9"
 }

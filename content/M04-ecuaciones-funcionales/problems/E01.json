@@ -8,6 +8,6 @@
     "Cambia $x$ por $1 - x$ y obtén una segunda ecuación.",
     "Resuelve el sistema en $f(x)$ y $f(1 - x)$."
   ],
-  "solution": "**$-\\frac13$.** Con $x \\to 1 - x$: $f(1-x) + 2f(x) = (1-x)^2$. Multiplicando por $2$ y restando la original: $3f(x) = 2(1-x)^2 - x^2$. Con $x = 3$: $3f(3) = 8 - 9 = -1$.",
+  "solution": "**Respuesta: $-\\frac13$.**\n\n**Paso 1, una segunda ecuación.** La ecuación vale para **todo** $x$. Cambia $x$ por $1 - x$: $f(1 - x) + 2f(x) = (1 - x)^2$.\n\n**Paso 2, dos ecuaciones, dos incógnitas.** Llama $A = f(x)$ y $B = f(1 - x)$:\n$A + 2B = x^2$ y $2A + B = (1 - x)^2$.\n\n**Paso 3, eliminar $B$.** Multiplica la segunda por $2$ y resta la primera: $3A = 2(1 - x)^2 - x^2$.\n\n**Paso 4, evaluar en $x = 3$.** $3f(3) = 2 \\cdot 4 - 9 = -1$, así $f(3) = -\\frac13$.\n\n> **Qué aprender:** si la ecuación mezcla $f(x)$ y $f(\\text{algo})$, sustituye $x$ por ese algo para obtener un sistema.",
   "answerHash": "fe54599d4841656a39a7afa88f6a52f94c8f016e176d3accd915b3b7458ed7b3"
 }

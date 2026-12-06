@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "¿Cuántos caminos de $(0, 0)$ a $(7, 7)$, con pasos a la derecha o arriba, nunca quedan por encima de la diagonal $y = x$?",
-  "solution": "**$429$.** Es $C_7 = \\frac18\\binom{14}{7} = \\frac{3432}{8} = 429$.",
+  "solution": "**Respuesta: $429$.**\n\n**Paso 1, Catalan.** Caminos de $(0, 0)$ a $(n, n)$ que no pasan sobre la diagonal: $C_n = \\frac{1}{n+1}\\binom{2n}{n}$.\n\n**Paso 2, calcular.** $C_7 = \\frac18\\binom{14}{7} = \\frac{3432}{8} = 429$.",
   "answerHash": "034519f40b4002b286950c09331b05e2b18293da98b6e0cfdce6f50cc3fc4570"
 }

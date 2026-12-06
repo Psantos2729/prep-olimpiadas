@@ -24,5 +24,5 @@
       "points": 3
     }
   ],
-  "solution": "Sean $a = \\frac{x}{x-1}$, $b = \\frac{y}{y-1}$, $c = \\frac{z}{z-1}$ (todos distintos de $1$). Entonces $x = \\frac{a}{a-1}$ y lo mismo con $y$, $z$. La condición $xyz = 1$ dice $abc = (a-1)(b-1)(c-1) = abc - (ab+bc+ca) + (a+b+c) - 1$, o sea $ab+bc+ca = s - 1$ con $s = a+b+c$. Entonces $$a^2+b^2+c^2 = s^2 - 2(ab+bc+ca) = s^2 - 2s + 2 = (s-1)^2 + 1 \\ge 1. \\;\\blacksquare$$\n\n(La parte (b) del problema original pide probar que la igualdad se alcanza en infinitos triples racionales.)"
+  "solution": "**Paso 1, nombres.** Sean $a = \\frac{x}{x - 1}$, $b = \\frac{y}{y - 1}$, $c = \\frac{z}{z - 1}$. La desigualdad es $a^2 + b^2 + c^2 \\ge 1$.\n\n**Paso 2, despejar $x$.** De $a(x - 1) = x$ sale $x(a - 1) = a$, $x = \\frac{a}{a - 1}$ (y $a \\ne 1$, porque $a = 1$ daría $x - 1 = x$). Igual $y = \\frac{b}{b - 1}$, $z = \\frac{c}{c - 1}$.\n\n**Paso 3, la condición.** $xyz = 1$ es $abc = (a - 1)(b - 1)(c - 1)$. Expandiendo la derecha: $abc - (ab + bc + ca) + (a + b + c) - 1$. Cancelando $abc$: $ab + bc + ca = s - 1$, con $s = a + b + c$.\n\n**Paso 4, la suma de cuadrados.** $a^2 + b^2 + c^2 = s^2 - 2(ab + bc + ca) = s^2 - 2s + 2 = (s - 1)^2 + 1 \\ge 1$. $\\blacksquare$\n\n> **Qué aprender:** si los términos tienen una forma rara, ponle nombre a cada uno y traduce la condición a las nuevas variables."
 }

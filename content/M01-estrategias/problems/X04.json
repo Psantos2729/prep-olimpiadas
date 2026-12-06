@@ -5,6 +5,6 @@
   "source": "Clásico",
   "statement": "¿Cuál es el menor $n$ tal que entre cualesquiera $n$ números distintos de $\\{1, 2, \\dots, 30\\}$ siempre hay dos que son primos entre sí?",
   "hints": [],
-  "solution": "**Respuesta: $16$.** Los $15$ pares no tienen dos coprimos. Con $16$ números, en las $15$ parejas $\\{1,2\\}, \\{3,4\\}, \\dots, \\{29,30\\}$ dos caen en la misma pareja: son consecutivos y por lo tanto coprimos.",
+  "solution": "**Respuesta: $16$.**\n\n**Paso 1, $15$ no garantiza.** Los $15$ pares $2, 4, \\dots, 30$: dos pares comparten el factor $2$, nunca son primos entre sí.\n\n**Paso 2, casillas.** Forma $15$ parejas de consecutivos: $\\{1, 2\\}, \\{3, 4\\}, \\dots, \\{29, 30\\}$.\n\n**Paso 3, palomar.** Con $16$ números, dos caen en la misma pareja: son consecutivos.\n\n**Paso 4, consecutivos son primos entre sí.** Si $d$ divide a $n$ y a $n + 1$, divide a su diferencia $1$: $d = 1$.",
   "answerHash": "eeeed81953d0e420dffc5ae485f170864ab4a95c0dc30412e05b977c3b2edbe6"
 }

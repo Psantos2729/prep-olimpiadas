@@ -19,5 +19,5 @@
       "points": 1
     }
   ],
-  "solution": "Grafo bipartito: filas de un lado, columnas del otro, una arista por cada marca. Todo vértice tiene grado $k$. Para un conjunto $S$ de filas, salen $k|S|$ aristas hacia $N(S)$, que recibe en total $k|N(S)|$: $|N(S)| \\ge |S|$. Por Hall hay un emparejamiento perfecto, que son $n$ marcas en filas y columnas distintas. $\\blacksquare$"
+  "solution": "**Paso 1, el grafo.** Lado izquierdo: las $n$ filas. Lado derecho: las $n$ columnas. Una arista fila–columna por cada casilla marcada. Cada vértice tiene grado $k$.\n\n**Paso 2, Hall.** Sea $S$ un conjunto de filas. Salen de $S$ exactamente $k|S|$ aristas, todas hacia $N(S)$. A $N(S)$ llegan en total $k|N(S)|$ aristas. Así $k|S| \\le k|N(S)|$ y $|N(S)| \\ge |S|$.\n\n**Paso 3, conclusión.** Por Hall hay un emparejamiento que cubre todas las filas: a cada fila le toca una columna distinta. Esas $n$ casillas están marcadas y no comparten fila ni columna. $\\blacksquare$"
 }

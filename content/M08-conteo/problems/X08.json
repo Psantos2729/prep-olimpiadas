@@ -19,5 +19,5 @@
       "points": 1
     }
   ],
-  "solution": "**No.** Cuenta los pares ordenados (persona, alguien que conoce). Por personas son $9 \\cdot 5 = 45$. Por parejas que se conocen, cada pareja aporta $2$, así que el total es par. $45$ es impar: contradicción. $\\blacksquare$"
+  "solution": "**Respuesta: no.**\n\n**Paso 1, contar pares (persona, conocido).** Por personas: $9 \\cdot 5 = 45$.\n\n**Paso 2, contar por amistades.** Cada amistad entre dos personas aparece dos veces (una por cada una). El total es par.\n\n**Paso 3, contradicción.** $45$ es impar. Imposible. $\\blacksquare$"
 }

@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "Halla $\\operatorname{ord}_{13}(2)$, el menor $k \\ge 1$ con $2^k \\equiv 1 \\pmod{13}$.",
-  "solution": "**$12$.** El orden divide a $12$. $2^4 = 16 \\equiv 3$ y $2^6 = 64 \\equiv 12 \\equiv -1$, así que no divide a $4$ ni a $6$: es $12$.",
+  "solution": "**Respuesta: $12$.**\n\n**Paso 1, candidatos.** El orden divide a $12$; un divisor propio divide a $6$ o a $4$.\n\n**Paso 2, revisar.** $2^4 = 16 \\equiv 3$ y $2^6 = 64 \\equiv 12 \\equiv -1$. Ninguno es $1$: el orden es $12$.",
   "answerHash": "719ba5bff641b8f72f2ef8471052eca39ada01a1f832f738a59498b79bbf5b6b"
 }

@@ -12,5 +12,5 @@
     "$4 \\times 9$"
   ],
   "answer": 3,
-  "solution": "$4 \\times 9$ se cubre con fichas verticales. Para los otros, la coloración por bloques de $2 \\times 2$ (como en la lección) da colores desbalanceados. En general, un rectángulo se cubre con fichas de $1 \\times k$ solo si $k$ divide a uno de sus lados."
+  "solution": "**Paso 1, la que sí.** $4 \\times 9$: fichas verticales de $4$ en cada una de las $9$ columnas.\n\n**Paso 2, regla general.** Un rectángulo se cubre con fichas de $1 \\times k$ solo si $k$ divide a uno de sus lados (se prueba con un coloreo en diagonal con $k$ colores). Las otras opciones no cumplen eso."
 }

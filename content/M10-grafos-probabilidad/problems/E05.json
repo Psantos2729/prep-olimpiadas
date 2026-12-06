@@ -21,5 +21,5 @@
       "points": 2
     }
   ],
-  "solution": "Sea $S \\subseteq A$. De $S$ salen al menos $d|S|$ aristas, y todas llegan a $N(S)$. A $N(S)$ llegan en total a lo más $d|N(S)|$ aristas. Así $d|S| \\le d|N(S)|$, o sea $|N(S)| \\ge |S|$. Por Hall hay un emparejamiento que cubre $A$. $\\blacksquare$"
+  "solution": "**Paso 1, qué hay que probar.** Por el teorema de Hall, basta ver que **todo** conjunto $S \\subseteq A$ cumple $|N(S)| \\ge |S|$ ($N(S)$ son los vecinos de $S$ en $B$).\n\n**Paso 2, contar aristas que salen de $S$.** Cada vértice de $S$ tiene grado al menos $d$. Entonces salen de $S$ al menos $d|S|$ aristas.\n\n**Paso 3, a dónde llegan.** Cada una de esas aristas termina en un vecino de $S$, o sea en $N(S)$. Cada vértice de $N(S)$ tiene grado a lo más $d$, así que recibe a lo más $d$ aristas. En total, $N(S)$ recibe a lo más $d|N(S)|$ aristas.\n\n**Paso 4, comparar.** Las aristas que salen de $S$ son parte de las que llegan a $N(S)$:\n$$d|S| \\le d|N(S)|.$$\nDividiendo entre $d \\ge 1$: $|S| \\le |N(S)|$.\n\n**Paso 5, cierre.** La condición de Hall se cumple para todo $S$, así que hay un emparejamiento que cubre $A$. $\\blacksquare$\n\n> **Qué aprender:** para verificar Hall, cuenta las aristas entre $S$ y $N(S)$ de dos formas (desde $S$ y desde $N(S)$)."
 }

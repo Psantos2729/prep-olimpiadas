@@ -19,5 +19,5 @@
       "points": 2
     }
   ],
-  "solution": "**Respuesta:** $n = 1, 2, 4$.\n\nSi $n$ es impar, $3^n - 1 \\equiv 2 \\pmod 4$, así que $v_2 = 1$ y hace falta $n = 1$ (que sirve). Si $n$ es par, por LTE $v_2(3^n - 1) = v_2(2) + v_2(4) + v_2(n) - 1 = 2 + v_2(n)$. Hace falta $2 + v_2(n) \\ge n$, y como $2^{v_2(n)} \\le n$, sale $v_2(n) \\ge n - 2$ con $2^{n-2} \\le n$, o sea $n \\le 4$. Revisando: $n = 2$ ($4 \\mid 8$) y $n = 4$ ($16 \\mid 80$) sirven. $\\blacksquare$"
+  "solution": "**Respuesta:** $n = 1, 2, 4$.\n\n**Paso 1, $n$ impar.** $3^n \\equiv 3 \\pmod 4$, así $3^n - 1 \\equiv 2 \\pmod 4$: solo un $2$. Hace falta $n \\le 1$: $n = 1$ ($2 \\mid 2$ ✓).\n\n**Paso 2, $n$ par: LTE.** $v_2(3^n - 1) = v_2(3 - 1) + v_2(3 + 1) + v_2(n) - 1 = 2 + v_2(n)$.\n\n**Paso 3, la condición.** $2 + v_2(n) \\ge n$. Es decir $v_2(n) \\ge n - 2$. Como $2^{v_2(n)}$ divide a $n$, $2^{v_2(n)} \\le n$, y entonces $2^{n-2} \\le 2^{v_2(n)} \\le n$. Probando: $n = 2$ ($1 \\le 2$ ✓), $n = 4$ ($4 \\le 4$ ✓), $n = 6$ ($16 > 6$ ✗), y crece.\n\n**Paso 4, revisar.** $n = 2$: $8$, múltiplo de $4$ ✓. $n = 4$: $80 = 16 \\cdot 5$ ✓. $\\blacksquare$"
 }

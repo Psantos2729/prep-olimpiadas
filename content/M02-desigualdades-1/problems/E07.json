@@ -26,5 +26,5 @@
       "points": 1
     }
   ],
-  "solution": "Por la forma de fracciones de Cauchy-Schwarz,\n$$\\sum \\frac{a}{b+c} = \\sum \\frac{a^2}{ab + ac} \\ge \\frac{(a+b+c)^2}{2(ab+bc+ca)}.$$\nY $(a+b+c)^2 \\ge 3(ab+bc+ca)$ equivale a $a^2+b^2+c^2 \\ge ab+bc+ca$, que es $\\frac12\\sum(a-b)^2 \\ge 0$. Así la suma es al menos $\\frac32$, con igualdad si $a = b = c$. $\\blacksquare$"
+  "solution": "**Paso 1, preparar fracciones de cuadrados.** Multiplica arriba y abajo por el numerador: $\\frac{a}{b + c} = \\frac{a^2}{a(b + c)} = \\frac{a^2}{ab + ac}$.\n\n**Paso 2, forma de fracciones.**\n$$\\sum \\frac{a^2}{ab + ac} \\ge \\frac{(a + b + c)^2}{(ab + ac) + (bc + ba) + (ca + cb)} = \\frac{(a + b + c)^2}{2(ab + bc + ca)}.$$\n\n**Paso 3, lo que falta.** Basta que $\\frac{(a+b+c)^2}{2(ab+bc+ca)} \\ge \\frac32$, o sea $(a + b + c)^2 \\ge 3(ab + bc + ca)$.\n\n**Paso 4, probarlo.** Expandiendo, es $a^2 + b^2 + c^2 \\ge ab + bc + ca$. Y $2(a^2 + b^2 + c^2) - 2(ab + bc + ca) = (a - b)^2 + (b - c)^2 + (c - a)^2 \\ge 0$. ✓\n\n**Paso 5, igualdad.** Cuando $a = b = c$: cada fracción vale $\\frac12$. $\\blacksquare$\n\n> **Qué aprender:** multiplicar arriba y abajo por el numerador convierte casi cualquier fracción en la forma de Cauchy-Schwarz."
 }

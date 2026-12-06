@@ -8,6 +8,6 @@
     "Evalúa en una raíz $\\omega$ de $x^2 + x + 1$, que cumple $\\omega^3 = 1$ y $\\omega^2 = -1 - \\omega$.",
     "Reduce los exponentes módulo $3$."
   ],
-  "solution": "**$9$.** Con $\\omega^3 = 1$: $\\omega^{100} = \\omega$, $\\omega^{50} = \\omega^2$, $\\omega^{10} = \\omega$. La suma vale $2\\omega + \\omega^2 = 2\\omega - 1 - \\omega = \\omega - 1$, y lo mismo con la otra raíz. El resto $ax + b$ coincide con $x - 1$ en las dos raíces, así que $R(x) = x - 1$ y $R(10) = 9$.",
+  "solution": "**Respuesta: $9$.**\n\n**Paso 1, una relación útil.** $x^3 - 1 = (x - 1)(x^2 + x + 1)$. Así $x^3$ deja resto $1$ al dividir entre $x^2 + x + 1$: en los restos podemos cambiar $x^3$ por $1$.\n\n**Paso 2, reducir cada potencia.** $x^{100} = (x^3)^{33} \\cdot x$, resto $x$. $x^{50} = (x^3)^{16} \\cdot x^2$, resto $x^2$. $x^{10} = (x^3)^3 \\cdot x$, resto $x$.\n\n**Paso 3, sumar.** El resto de la suma es el de $x^2 + 2x$. Y $x^2 = (x^2 + x + 1) - x - 1$, así que $x^2$ deja resto $-x - 1$. Total: $-x - 1 + 2x = x - 1$.\n\n**Paso 4, evaluar.** $R(x) = x - 1$, $R(10) = 9$.\n\n> **Qué aprender:** si el divisor divide a $x^m - 1$, en los restos puedes cambiar $x^m$ por $1$.",
   "answerHash": "6881258e2ba6ffebf0b3c63084f1548fe21b3a5a5ec87d030d118c82141b8f02"
 }

@@ -23,5 +23,5 @@
       "points": 1
     }
   ],
-  "solution": "**Respuesta:** $f(x) = 1 + x$ y $f(x) = 1 - x$.\n\nCon $x = y = 0$: $f(0)^2 = f(0)$. Si $f(0) = 0$, con $y = 0$ sale $0 = f(x)$ para todo $x$, pero entonces $0 = 0 + xy$ falla. Así $f(0) = 1$. Con $x = -1$, $y = 1$: $f(-1)f(1) = f(0) - 1 = 0$.\n\n- Si $f(1) = 0$: con $y = 1$, $0 = f(x + 1) + x$, así que $f(x) = 1 - x$.\n- Si $f(-1) = 0$: con $y = -1$, $0 = f(x - 1) - x$, así que $f(x) = 1 + x$.\n\nVerificación: $(1 \\pm x)(1 \\pm y) = 1 \\pm (x + y) + xy$. ✓ $\\blacksquare$"
+  "solution": "**Respuesta:** $f(x) = 1 + x$ y $f(x) = 1 - x$.\n\n**Paso 1, $f(0)$.** Con $x = y = 0$: $f(0)^2 = f(0)$, así $f(0) = 0$ o $1$. Si $f(0) = 0$, con $y = 0$: $0 = f(x)$ para todo $x$; pero entonces la ecuación da $0 = xy$, falso. Así $f(0) = 1$.\n\n**Paso 2, un producto cero.** Con $x = -1$, $y = 1$: $f(-1)f(1) = f(0) - 1 = 0$.\n\n**Paso 3, caso $f(1) = 0$.** Con $y = 1$: $0 = f(x + 1) + x$, así $f(x + 1) = -x$, $f(x) = 1 - x$.\n\n**Paso 4, caso $f(-1) = 0$.** Con $y = -1$: $0 = f(x - 1) - x$, así $f(x) = 1 + x$.\n\n**Paso 5, verificar.** $(1 \\pm x)(1 \\pm y) = 1 \\pm (x + y) + xy$. ✓ $\\blacksquare$"
 }

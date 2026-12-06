@@ -19,5 +19,5 @@
       "points": 2
     }
   ],
-  "solution": "$AB \\parallel CD$ si y solo si $q = \\frac{a - b}{c - d}$ es real, o sea $\\bar q = q$. Con $\\bar a = \\frac1a$, etc.: $\\bar q = \\frac{\\frac1a - \\frac1b}{\\frac1c - \\frac1d} = \\frac{(b - a)cd}{(d - c)ab} = \\frac{cd}{ab}\\,q$. Como $q \\ne 0$, $\\bar q = q$ si y solo si $cd = ab$. $\\blacksquare$"
+  "solution": "**Paso 1, el criterio.** $AB \\parallel CD$ si y solo si el cociente de los vectores $q = \\frac{a - b}{c - d}$ es real, es decir, $\\bar q = q$.\n\n**Paso 2, conjugar.** Con $\\bar a = \\frac1a$, etc.:\n$$\\bar q = \\frac{\\frac1a - \\frac1b}{\\frac1c - \\frac1d} = \\frac{\\frac{b - a}{ab}}{\\frac{d - c}{cd}} = \\frac{(b - a)\\,cd}{(d - c)\\,ab} = \\frac{cd}{ab}\\cdot\\frac{a - b}{c - d} = \\frac{cd}{ab}\\,q.$$\n\n**Paso 3, comparar.** $q \\ne 0$ (porque $a \\ne b$). Entonces $\\bar q = q$ si y solo si $\\frac{cd}{ab} = 1$, o sea $ab = cd$. $\\blacksquare$"
 }

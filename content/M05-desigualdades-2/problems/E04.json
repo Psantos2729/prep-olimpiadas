@@ -22,5 +22,5 @@
       "points": 1
     }
   ],
-  "solution": "$(\\sin x)'' = -\\sin x \\le 0$ en $[0, \\pi]$, así que $\\sin$ es cóncava ahí. Por Jensen, $\\frac{\\sin A + \\sin B + \\sin C}{3} \\le \\sin\\frac{A + B + C}{3} = \\sin\\frac\\pi3 = \\frac{\\sqrt 3}{2}$. Igualdad en el triángulo equilátero. $\\blacksquare$"
+  "solution": "**Paso 1, radianes.** Los ángulos del triángulo suman $180^\\circ = \\pi$ radianes, y cada uno está entre $0$ y $\\pi$.\n\n**Paso 2, $\\sin$ es cóncava en $[0, \\pi]$.** La gráfica de $\\sin$ entre $0$ y $\\pi$ es un arco que se curva hacia abajo. En cálculo esto se ve con la segunda derivada: la de $\\sin x$ es $-\\sin x$, que es $\\le 0$ en $[0, \\pi]$.\n\n**Paso 3, Jensen para cóncavas.** El promedio de los valores es a lo más el valor en el promedio:\n$$\\frac{\\sin A + \\sin B + \\sin C}{3} \\le \\sin\\frac{A + B + C}{3} = \\sin\\frac\\pi3 = \\frac{\\sqrt3}{2}.$$\n\n**Paso 4, multiplicar por $3$.** $\\sin A + \\sin B + \\sin C \\le \\frac{3\\sqrt3}{2}$. Igualdad en el triángulo equilátero. $\\blacksquare$"
 }

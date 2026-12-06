@@ -8,6 +8,6 @@
     "$\\angle ACD = \\angle ABD$ y $\\angle CBD = \\angle CAD$.",
     "Calcula $\\angle ABC$ y usa el triángulo $ABC$."
   ],
-  "solution": "**$60$.** $\\angle CBD = \\angle CAD = 40^\\circ$, así que $\\angle ABC = 50^\\circ + 40^\\circ = 90^\\circ$. En el triángulo $ABC$: $\\angle ACB = 180^\\circ - 30^\\circ - 90^\\circ = 60^\\circ$.",
+  "solution": "**Respuesta: $60$.**\n\n**Paso 1, mismo arco, mismo ángulo.** $\\angle CBD$ y $\\angle CAD$ son inscritos que abarcan el arco $CD$, así que $\\angle CBD = \\angle CAD = 40^\\circ$.\n\n**Paso 2, el ángulo completo en $B$.** $\\angle ABC = \\angle ABD + \\angle DBC = 50^\\circ + 40^\\circ = 90^\\circ$.\n\n**Paso 3, triángulo $ABC$.** $\\angle ACB = 180^\\circ - \\angle BAC - \\angle ABC = 180^\\circ - 30^\\circ - 90^\\circ = 60^\\circ$.\n\n> **Qué aprender:** en un cíclico, busca dos ángulos que \"miren\" el mismo arco y pásalos de un vértice a otro.",
   "answerHash": "1473e8208e16f9a2826344e68dfa6514fbf86697ca0bd3b5eaf7ff0515c73885"
 }

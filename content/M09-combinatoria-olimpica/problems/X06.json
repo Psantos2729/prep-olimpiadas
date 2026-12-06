@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "¿Cuál es el menor número de casillas que hay que marcar en un tablero de $6 \\times 6$ para que todo dominó colocado cubra al menos una marcada?",
-  "solution": "**$18$.** Caben $18$ dominós disjuntos (cota), y las $18$ casillas negras del ajedrez lo logran.",
+  "solution": "**Respuesta: $18$.**\n\n**Paso 1, cota.** El $6 \\times 6$ se parte en $18$ dominós disjuntos; cada uno necesita su marca.\n\n**Paso 2, construcción.** Las $18$ casillas negras del ajedrez: todo dominó cubre una negra.",
   "answerHash": "d36cc012d04922de2092ab3248792203eff6d6d33b97679fffc3dd43dc162147"
 }

@@ -19,5 +19,5 @@
       "points": 1
     }
   ],
-  "solution": "Hay finitos emparejamientos rojo-azul; toma uno con la **suma de longitudes mínima**. Si dos segmentos $R_1A_1$ y $R_2A_2$ se cortaran en un punto $O$, cambiarlos por $R_1A_2$ y $R_2A_1$ daría, por la desigualdad triangular (estricta, pues no hay tres alineados),\n$$R_1A_2 + R_2A_1 < (R_1O + OA_2) + (R_2O + OA_1) = R_1A_1 + R_2A_2,$$\nuna suma menor. Contradicción: ningún par de segmentos se cruza. $\\blacksquare$"
+  "solution": "**Paso 1, elegir.** Hay finitos emparejamientos rojo-azul. Toma uno con la **menor suma de longitudes**.\n\n**Paso 2, suponer un cruce.** $R_1A_1$ y $R_2A_2$ se cortan en $O$.\n\n**Paso 3, intercambiar.** Usa $R_1A_2$ y $R_2A_1$. Por la desigualdad triangular (estricta, sin tres alineados): $R_1A_2 < R_1O + OA_2$ y $R_2A_1 < R_2O + OA_1$. Sumando: $R_1A_2 + R_2A_1 < R_1A_1 + R_2A_2$.\n\n**Paso 4, contradicción.** La suma bajaría. Así no hay cruces. $\\blacksquare$"
 }

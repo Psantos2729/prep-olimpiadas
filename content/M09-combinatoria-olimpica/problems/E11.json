@@ -22,5 +22,5 @@
       "points": 2
     }
   ],
-  "solution": "Sea $K$ un equipo con el máximo número de victorias, $w$. Supón que un $B$ no cumple: entonces $B$ le ganó a $K$ y también a cada uno de los $w$ equipos que $K$ venció (si alguno de ellos le hubiera ganado a $B$, $K$ llegaría a $B$ en dos pasos). Así $B$ tiene al menos $w + 1$ victorias, contradiciendo la elección de $K$. $\\blacksquare$"
+  "solution": "**Paso 1, elegir.** Sea $K$ un equipo con el **máximo** número de victorias, $w$.\n\n**Paso 2, suponer que falla con $B$.** $K$ no le ganó a $B$, así que $B$ le ganó a $K$. Y ningún equipo vencido por $K$ le ganó a $B$: $B$ le ganó a los $w$ equipos que $K$ venció.\n\n**Paso 3, contar.** $B$ venció a esos $w$ y además a $K$: al menos $w + 1$ victorias.\n\n**Paso 4, contradicción.** $w$ era el máximo. $\\blacksquare$"
 }

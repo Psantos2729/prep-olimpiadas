@@ -22,7 +22,7 @@
       "points": 2
     }
   ],
-  "solution": "Colorea el tablero como el de ajedrez: $32$ casillas blancas y $32$ negras. Dos esquinas opuestas son del **mismo** color (digamos blancas), así que quedan $30$ blancas y $32$ negras.\n\nCada dominó cubre dos casillas vecinas, que siempre son de colores distintos: una blanca y una negra. Por lo tanto $31$ dominós cubren exactamente $31$ blancas y $31$ negras. Como solo hay $30$ blancas, es imposible. $\\blacksquare$",
+  "solution": "**Paso 1, colorear.** Pinta el tablero como el de ajedrez: $32$ casillas blancas y $32$ negras, alternando.\n\n**Paso 2, qué se quita.** Dos esquinas opuestas (por ejemplo, arriba a la izquierda y abajo a la derecha) son del **mismo** color: para ir de una a la otra das $7$ pasos a la derecha y $7$ hacia abajo, $14$ pasos, y cada paso cambia el color. $14$ es par: mismo color. Digamos blancas. Quedan $30$ blancas y $32$ negras.\n\n**Paso 3, qué cubre un dominó.** Cubre dos casillas vecinas, y dos vecinas siempre son de distinto color: **una blanca y una negra**.\n\n**Paso 4, contar.** $31$ dominós cubrirían exactamente $31$ blancas y $31$ negras. Pero solo hay $30$ blancas. Imposible. $\\blacksquare$\n\n> **Qué aprender:** colorear es una forma de encontrar algo que no cambia: cada ficha cubre lo mismo de cada color.",
   "links": [
     {
       "label": "Apunte de tableros y coloraciones (OMA Foros)",

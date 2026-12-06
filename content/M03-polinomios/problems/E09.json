@@ -22,5 +22,5 @@
       "points": 1
     }
   ],
-  "solution": "Por Vieta, $a = -(r + s + t)$ y $b = rs + st + tr$. Entonces $a^2 - 3b = (r+s+t)^2 - 3(rs+st+tr) = r^2 + s^2 + t^2 - rs - st - tr = \\frac12\\left[(r-s)^2 + (s-t)^2 + (t-r)^2\\right] \\ge 0$. $\\blacksquare$ (De hecho basta que las raíces sean reales.)"
+  "solution": "**Paso 1, Vieta.** Con raíces $r, s, t$: $a = -(r + s + t)$ y $b = rs + st + tr$.\n\n**Paso 2, la diferencia.** $a^2 - 3b = (r + s + t)^2 - 3(rs + st + tr) = r^2 + s^2 + t^2 - rs - st - tr$.\n\n**Paso 3, suma de cuadrados.** Eso es $\\frac12\\left[(r - s)^2 + (s - t)^2 + (t - r)^2\\right] \\ge 0$. $\\blacksquare$\n\n(Solo se usó que las raíces son reales.)"
 }

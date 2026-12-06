@@ -22,6 +22,6 @@
       "points": 1
     }
   ],
-  "solution": "Supongamos que $\\sqrt{2} + \\sqrt{3} = r$ con $r$ racional. Elevando al cuadrado, $5 + 2\\sqrt{6} = r^2$, así que $\\sqrt{6} = \\frac{r^2 - 5}{2}$ sería racional.\n\nPero $\\sqrt{6}$ es irracional: si $\\sqrt{6} = \\frac{a}{b}$ con $\\gcd(a,b) = 1$, entonces $a^2 = 6b^2$ es par, así que $a = 2c$ y $4c^2 = 6b^2$, o sea $2c^2 = 3b^2$. Entonces $3b^2$ es par, luego $b$ es par, y $2$ divide a $a$ y a $b$: contradicción.\n\nPor lo tanto $\\sqrt{2} + \\sqrt{3}$ es irracional. $\\blacksquare$",
+  "solution": "**Paso 1, suponer lo contrario.** $\\sqrt2 + \\sqrt3 = r$ con $r$ racional (una fracción).\n\n**Paso 2, elevar al cuadrado.** $(\\sqrt2 + \\sqrt3)^2 = 2 + 2\\sqrt6 + 3 = 5 + 2\\sqrt6$. Así $5 + 2\\sqrt6 = r^2$ y\n$$\\sqrt6 = \\frac{r^2 - 5}{2}.$$\nLo de la derecha es una fracción (sumas y productos de fracciones dan fracciones). Así $\\sqrt6$ sería racional.\n\n**Paso 3, $\\sqrt6$ es irracional.** Si $\\sqrt6 = \\frac ab$ simplificada, $a^2 = 6b^2$ es par, así que $a$ es par (un impar al cuadrado es impar): $a = 2c$. Entonces $4c^2 = 6b^2$, o sea $2c^2 = 3b^2$. El lado izquierdo es par, así que $3b^2$ es par y $b$ es par. $2$ divide a $a$ y a $b$: contradicción con \"simplificada\".\n\n**Paso 4, conclusión.** El paso 2 dijo que $\\sqrt6$ sería racional, y el paso 3 que no. Así $\\sqrt2 + \\sqrt3$ es irracional. $\\blacksquare$\n\n> **Qué aprender:** elevar al cuadrado reduce dos raíces a una. Después usas lo que ya sabes de una sola raíz.",
   "challenge": true
 }

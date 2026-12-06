@@ -7,6 +7,6 @@
   "hints": [
     "Con $n = 1$: $f(m + 1) = f(m) + m + 1$."
   ],
-  "solution": "**$5050$.** Con $n = 1$: $f(m+1) = f(m) + m + 1$, así que $f(m) = 1 + 2 + \\cdots + m = \\frac{m(m+1)}{2}$ (y esta fórmula sí cumple). $f(100) = 5050$.",
+  "solution": "**Respuesta: $5050$.**\n\n**Paso 1, $n = 1$.** $f(m + 1) = f(m) + f(1) + m = f(m) + m + 1$.\n\n**Paso 2, desenrollar.** $f(1) = 1$, $f(2) = 1 + 2$, $f(3) = 1 + 2 + 3$, … así $f(m) = 1 + 2 + \\dots + m = \\frac{m(m+1)}{2}$.\n\n**Paso 3, verificar.** $\\frac{(m+n)(m+n+1)}{2} = \\frac{m(m+1)}{2} + \\frac{n(n+1)}{2} + mn$ (expande los dos lados). ✓\n\n**Paso 4, evaluar.** $f(100) = \\frac{100 \\cdot 101}{2} = 5050$.",
   "answerHash": "7de4e091c5f1018c6b1a3e967ac5e98d9367eafcd86459ff6ce4d16a47cf4427"
 }

@@ -21,5 +21,5 @@
       "points": 1
     }
   ],
-  "solution": "Con vectores, $D = (1-t)B + tC$, $E = (1-t)C + tA$ y $F = (1-t)A + tB$. Sumando, $D + E + F = (1 - t + t)(A + B + C) = A + B + C$, así que $\\frac{D + E + F}{3} = \\frac{A + B + C}{3}$. $\\blacksquare$"
+  "solution": "**Paso 1, cada punto como mezcla.** $D$ está en $BC$ con $BD = t \\cdot BC$: $D = (1 - t)B + tC$. Igual $E = (1 - t)C + tA$ y $F = (1 - t)A + tB$.\n\n**Paso 2, sumar.** Agrupando por $A$, $B$, $C$:\n$$D + E + F = (t + 1 - t)A + (1 - t + t)B + (t + 1 - t)C = A + B + C.$$\n\n**Paso 3, baricentros.** El baricentro de $DEF$ es $\\frac{D + E + F}{3} = \\frac{A + B + C}{3}$, el de $ABC$. $\\blacksquare$\n\n**Un ejemplo muy simple.** Con $t = \\frac12$, $DEF$ es el triángulo medial; su baricentro coincide con el de $ABC$. ✓"
 }

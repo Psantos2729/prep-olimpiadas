@@ -8,6 +8,6 @@
     "$\\text{área} = rs$.",
     "La altura sobre el lado $6$ mide $4$."
   ],
-  "solution": "**$\\frac32$.** El área es $\\frac{6 \\cdot 4}{2} = 12$ y $s = 8$, así que $r = \\frac{12}{8} = \\frac32$.",
+  "solution": "**Respuesta: $\\frac32$.**\n\n**Paso 1, la fórmula.** $\\text{área} = r \\cdot s$, con $s$ el semiperímetro. Así $r = \\frac{\\text{área}}{s}$.\n\n**Paso 2, el área.** El triángulo $5, 5, 6$ es isósceles. La altura sobre la base $6$ cae en su punto medio y parte la base en $3$ y $3$. Por Pitágoras: $\\sqrt{5^2 - 3^2} = 4$. Área $= \\frac{6 \\cdot 4}{2} = 12$.\n\n**Paso 3, el semiperímetro.** $s = \\frac{5 + 5 + 6}{2} = 8$.\n\n**Paso 4, dividir.** $r = \\frac{12}{8} = \\frac32$.\n\n> **Qué aprender:** $r = \\frac{\\text{área}}{s}$; casi siempre lo difícil es el área.",
   "answerHash": "ecf3407793813fe06b58de7eb399135f10f43e1a8eb17cdc6b35c68ab76ad94f"
 }

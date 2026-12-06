@@ -5,6 +5,6 @@
   "source": "Clásico",
   "statement": "¿Cuál es la menor cantidad de números que hay que elegir de $\\{1, 2, \\dots, 50\\}$ para garantizar que haya dos cuya diferencia sea exactamente $7$?",
   "hints": [],
-  "solution": "**Respuesta: $29$.** Agrupa los números por su residuo entre $7$ en cadenas $r, r+7, r+14, \\dots$: la del residuo $1$ tiene $8$ números ($1, 8, \\dots, 50$) y las otras seis tienen $7$. En una cadena de largo $L$ se pueden elegir a lo más $\\lceil L/2 \\rceil$ números sin dos vecinos (que difieren en $7$): $4$ en cada cadena, $4 \\cdot 7 = 28$ en total, y eligiendo los lugares impares de cada cadena se logran $28$. Con $29$ números, alguna cadena tiene $5$ elegidos y dos son vecinos.",
+  "solution": "**Respuesta: $29$.**\n\n**Paso 1, cadenas.** Agrupa por residuo entre $7$, en orden: $1, 8, 15, \\dots, 50$ (8 números); $2, 9, \\dots, 44$ (7 números); igual con los residuos $3, 4, 5, 6, 0$ (7 cada uno). Dos números difieren en $7$ justo cuando son **vecinos** en una cadena.\n\n**Paso 2, cuántos sin vecinos.** En una cadena de largo $L$ puedes elegir a lo más $\\lceil L/2 \\rceil$ números sin dos vecinos (uno sí, uno no). Con $L = 8$ o $7$: a lo más $4$.\n\n**Paso 3, $28$ no garantiza.** Eligiendo los lugares $1.º, 3.º, 5.º, 7.º$ de cada cadena: $4 \\cdot 7 = 28$ números sin ninguna diferencia $7$.\n\n**Paso 4, $29$ sí.** Con $29$ números en $7$ cadenas, alguna tiene $5$ o más, y entonces dos son vecinos: difieren en $7$.",
   "answerHash": "6fbe224e6c187b9ccc737c3e865ccfd3f8f6b9fb3faa46123dc563c436eff35e"
 }

@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "$f: \\mathbb Z \\to \\mathbb Z$ cumple $f(1) = 1$ y $f(x) + f(y) = f(x + y) - xy - 1$ para todos los enteros $x, y$. Calcula $f(10)$.",
-  "solution": "**$64$.** Con $y = 1$: $f(x + 1) = f(x) + x + 2$. Con $x = y = 0$, $f(0) = -1$. Sumando, $f(n) = -1 + \\sum_{k=0}^{n-1}(k + 2) = \\frac{n^2 + 3n - 2}{2}$, y $f(10) = \\frac{128}{2} = 64$.",
+  "solution": "**Respuesta: $64$.**\n\n**Paso 1, $f(0)$.** Con $x = y = 0$: $2f(0) = f(0) - 1$, $f(0) = -1$.\n\n**Paso 2, $y = 1$.** $f(x) + 1 = f(x + 1) - x - 1$, así $f(x + 1) = f(x) + x + 2$.\n\n**Paso 3, sumar.** $f(n) = f(0) + \\sum_{k=0}^{n-1}(k + 2) = -1 + \\frac{(n-1)n}{2} + 2n = \\frac{n^2 + 3n - 2}{2}$.\n\n**Paso 4, evaluar.** $f(10) = \\frac{100 + 30 - 2}{2} = 64$.",
   "answerHash": "16a53f06ce8daad738aedd86520acfc6df93022689ba1c212ddfeb63b5dcccba"
 }

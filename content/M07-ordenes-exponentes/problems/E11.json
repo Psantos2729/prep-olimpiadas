@@ -22,5 +22,5 @@
       "points": 2
     }
   ],
-  "solution": "Supón $n \\mid 2^n - 1$ con $n > 1$. Como $2^n - 1$ es impar, $n$ es impar. Sea $p$ su menor primo y $d = \\operatorname{ord}_p(2)$. Entonces $d \\mid n$ y $d \\mid p - 1$. Todo primo de $n$ es $\\ge p$, así que $\\gcd(n, p - 1) = 1$ y $d = 1$: $p \\mid 2 - 1 = 1$. Absurdo. $\\blacksquare$"
+  "solution": "**Paso 1, suponer lo contrario.** $n \\mid 2^n - 1$ con $n > 1$.\n\n**Paso 2, $n$ impar.** $2^n - 1$ es impar.\n\n**Paso 3, menor primo.** Sea $p$ el menor primo de $n$ y $d = \\operatorname{ord}_p(2)$. Entonces $d \\mid n$ y $d \\mid p - 1$.\n\n**Paso 4, $d = 1$.** $\\gcd(n, p - 1) = 1$ (primos de $n$ $\\ge p$, de $p - 1$ $< p$). Así $d = 1$: $2 \\equiv 1 \\pmod p$, $p \\mid 1$. Absurdo. $\\blacksquare$"
 }

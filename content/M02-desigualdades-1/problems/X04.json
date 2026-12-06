@@ -5,6 +5,6 @@
   "source": "Clásico",
   "statement": "Sean $x, y > 0$ con $2x + 3y = 12$. Halla el máximo de $xy$.",
   "hints": [],
-  "solution": "**$6$.** $6xy = (2x)(3y) \\le \\left(\\frac{2x+3y}{2}\\right)^2 = 36$, así que $xy \\le 6$, con igualdad si $2x = 3y = 6$: $x = 3$, $y = 2$.",
+  "solution": "**Respuesta: $6$.**\n\n**Paso 1, usar los pedazos de la condición.** $6xy = (2x)(3y)$.\n\n**Paso 2, AM-GM con dos.** $(2x)(3y) \\le \\left(\\frac{2x + 3y}{2}\\right)^2 = 36$. Así $xy \\le 6$.\n\n**Paso 3, igualdad.** $2x = 3y = 6$: $x = 3$, $y = 2$, $xy = 6$. ✓",
   "answerHash": "526b9cfa092f2dc8d91d5b17483f9751b1f141a1f2524930798a9d5cd81ece2d"
 }

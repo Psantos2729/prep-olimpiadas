@@ -12,5 +12,5 @@
     "La misma recta"
   ],
   "answer": 1,
-  "solution": "Una circunferencia que pasa por $O$ (sin el punto $O$): los puntos lejanos de la recta van cerca de $O$."
+  "solution": "**Respuesta: una circunferencia que pasa por $O$.**\n\n**Paso 1.** La inversión es su propia inversa: si una circunferencia por $O$ va a una recta que no pasa por $O$ (ejemplo 2), esa recta vuelve a la circunferencia.\n\n**Paso 2, intuición.** Los puntos de la recta muy lejanos van muy cerca de $O$: la imagen \"se cierra\" en $O$."
 }

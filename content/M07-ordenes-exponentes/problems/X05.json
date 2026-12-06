@@ -12,5 +12,5 @@
     "$p = 2$"
   ],
   "answer": 1,
-  "solution": "El orden divide a $12$ y a $8$, así que divide a $\\gcd(12, 8) = 4$. No tiene por qué ser $1$: por ejemplo $a = -1$ con cualquier primo impar."
+  "solution": "**Paso 1, el orden.** Divide a $12$ y a $8$, así divide a $\\gcd(12, 8) = 4$.\n\n**Paso 2, no necesariamente $1$.** $a = -1$: $(-1)^{12} = (-1)^8 = 1$ y su orden es $2$. Lo seguro es: el orden divide a $4$, o sea $a^4 \\equiv 1$."
 }

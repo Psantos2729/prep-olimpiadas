@@ -24,5 +24,5 @@
       "points": 2
     }
   ],
-  "solution": "Sean $x = \\frac1a$, $y = \\frac1b$, $z = \\frac1c$, con $xyz = 1$. Entonces\n$$\\frac{1}{a^3(b+c)} = \\frac{x^3}{\\frac1y + \\frac1z} = \\frac{x^3 yz}{y+z} = \\frac{x^2}{y+z},$$\nporque $x yz = 1$. Por la forma de fracciones,\n$$\\sum \\frac{x^2}{y+z} \\ge \\frac{(x+y+z)^2}{2(x+y+z)} = \\frac{x+y+z}{2} \\ge \\frac{3\\sqrt[3]{xyz}}{2} = \\frac32. \\;\\blacksquare$$"
+  "solution": "**Paso 1, cambio de variable.** Las fracciones con $a^3$ abajo son incómodas. Sea $x = \\frac1a$, $y = \\frac1b$, $z = \\frac1c$. Entonces $xyz = \\frac1{abc} = 1$.\n\n**Paso 2, transformar un término.** $\\frac{1}{a^3(b + c)} = \\frac{x^3}{\\frac1y + \\frac1z} = \\frac{x^3}{\\frac{y + z}{yz}} = \\frac{x^3 yz}{y + z}$. Como $xyz = 1$, $x^3yz = x^2 \\cdot xyz = x^2$. Queda $\\frac{x^2}{y + z}$.\n\n**Paso 3, forma de fracciones.** $\\frac{x^2}{y + z} + \\frac{y^2}{z + x} + \\frac{z^2}{x + y} \\ge \\frac{(x + y + z)^2}{2(x + y + z)} = \\frac{x + y + z}{2}$.\n\n**Paso 4, AM-GM.** $x + y + z \\ge 3\\sqrt[3]{xyz} = 3$. Así la suma es $\\ge \\frac32$. $\\blacksquare$\n\n> **Qué aprender:** con $abc = 1$, cambiar a los inversos suele limpiar las fracciones."
 }

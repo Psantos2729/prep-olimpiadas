@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "En un grupo de $8$ personas no hay tres que se conozcan mutuamente. ¿Cuál es el mayor número posible de parejas de conocidos?",
-  "solution": "**$16$.** Mantel da $\\frac{64}{4} = 16$, y dos grupos de $4$ con todos los cruces lo alcanzan.",
+  "solution": "**Respuesta: $16$.**\n\n**Paso 1, Mantel.** $\\frac{8^2}{4} = 16$.\n\n**Paso 2, construcción.** Dos grupos de $4$ con todos los cruces: $16$, sin triángulos.",
   "answerHash": "0b43896ae36254ba578f7208e835feb11f752ab7c35e1725712c3b3565b4da75"
 }

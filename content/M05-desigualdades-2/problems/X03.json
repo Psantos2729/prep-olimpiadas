@@ -12,5 +12,5 @@
     "$a^3 + b^3 + c^3 \\ge T$"
   ],
   "answer": 3,
-  "solution": "Con $a = b = c = 1$, la última dice $3 \\ge 6$. Las otras son Schur, AM-GM y $\\frac12\\sum(a - b)^2 \\ge 0$."
+  "solution": "**Paso 1, probar con $a = b = c = 1$.** $T = 2 + 2 + 2 = 6$, $abc = 1$.\n\n**Paso 2, la falsa.** La desigualdad que en ese caso dice $3 \\ge 6$ es falsa.\n\n**Paso 3, las otras.** Las demás son Schur, AM-GM y $\\frac12\\sum(a - b)^2 \\ge 0$, todas verdaderas."
 }

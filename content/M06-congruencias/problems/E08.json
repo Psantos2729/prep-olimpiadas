@@ -27,5 +27,5 @@
       "points": 1
     }
   ],
-  "solution": "**Respuesta: solo el $1$.** Basta probar que cada primo $p$ divide a algún $a_n$ (así ningún entero mayor que $1$ es primo con todos). $a_1 = 10$ es par y $a_2 = 48$ es múltiplo de $3$. Si $p \\ge 5$, por Fermat:\n$$6\\,a_{p-2} = 3 \\cdot 2^{p-1} + 2 \\cdot 3^{p-1} + 6^{p-1} - 6 \\equiv 3 + 2 + 1 - 6 = 0 \\pmod p.$$\nComo $\\gcd(6, p) = 1$, $p \\mid a_{p-2}$. $\\blacksquare$"
+  "solution": "**Respuesta: solo el $1$.**\n\n**Paso 1, la estrategia.** Si probamos que **todo primo** divide a algún $a_n$, entonces cualquier entero mayor que $1$ (que tiene algún factor primo) comparte ese factor con ese $a_n$. Solo queda el $1$.\n\n**Paso 2, $p = 2$ y $p = 3$.** $a_1 = 2 + 3 + 6 - 1 = 10$, par. $a_2 = 4 + 9 + 36 - 1 = 48$, múltiplo de $3$.\n\n**Paso 3, $p \\ge 5$: la idea.** Fermat dice $2^{p-1} \\equiv 3^{p-1} \\equiv 6^{p-1} \\equiv 1$. Queremos exponentes $p - 1$; por eso miramos $6a_{p-2}$.\n\n**Paso 4, la cuenta.** $6a_{p-2} = 6 \\cdot 2^{p-2} + 6 \\cdot 3^{p-2} + 6 \\cdot 6^{p-2} - 6 = 3 \\cdot 2^{p-1} + 2 \\cdot 3^{p-1} + 6^{p-1} - 6 \\equiv 3 + 2 + 1 - 6 = 0 \\pmod p$.\n\n**Paso 5, quitar el $6$.** $p \\mid 6a_{p-2}$ y $p$ no divide a $6$, así $p \\mid a_{p-2}$. $\\blacksquare$\n\n> **Qué aprender:** para usar Fermat, multiplica por lo necesario para que todos los exponentes sean $p - 1$."
 }

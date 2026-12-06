@@ -7,6 +7,6 @@
   "hints": [
     "Calcula $7^2$ y $7^4$ módulo $100$."
   ],
-  "solution": "**$7$** (las cifras son $07$). $7^2 = 49$, $7^4 = 2401 \\equiv 1 \\pmod{100}$. Como $2025 = 4 \\cdot 506 + 1$, $7^{2025} \\equiv 7$.",
+  "solution": "**Respuesta: $7$** (las cifras son $07$).\n\n**Paso 1, qué piden.** Las dos últimas cifras son el resto entre $100$.\n\n**Paso 2, buscar un $1$.** $7^2 = 49$, $7^4 = 49^2 = 2401 \\equiv 1 \\pmod{100}$.\n\n**Paso 3, dividir el exponente.** $2025 = 4 \\cdot 506 + 1$, así $7^{2025} = (7^4)^{506} \\cdot 7 \\equiv 1 \\cdot 7 = 7$.",
   "answerHash": "27f2bfb4983f57c0dc1b1d87a8eff23c470c93da730028676e95c5496eee147b"
 }

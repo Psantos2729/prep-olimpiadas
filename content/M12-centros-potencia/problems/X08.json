@@ -19,5 +19,5 @@
       "points": 3
     }
   ],
-  "solution": "$\\angle MBI = \\angle MBC + \\angle CBI = \\angle MAC + \\frac B2 = \\frac A2 + \\frac B2$, y $\\angle MIB$ es exterior al triángulo $ABI$, así que también vale $\\frac A2 + \\frac B2$. Entonces $MB = MI$. Del mismo modo $MC = MI$. Así $M$ equidista de $B$, $I$, $C$. $\\blacksquare$"
+  "solution": "**Paso 1, el ángulo en $B$.** $\\angle MBI = \\angle MBC + \\angle CBI$. El primero abarca el arco $MC$, igual que $\\angle MAC = \\frac A2$. El segundo es $\\frac B2$ ($BI$ es bisectriz). Así $\\angle MBI = \\frac A2 + \\frac B2$.\n\n**Paso 2, el ángulo en $I$.** $\\angle MIB$ es exterior al triángulo $ABI$ en $I$ (pues $A$, $I$, $M$ están alineados). Vale la suma de los interiores no vecinos: $\\angle IAB + \\angle IBA = \\frac A2 + \\frac B2$.\n\n**Paso 3, isósceles.** En el triángulo $MBI$ los ángulos en $B$ y en $I$ son iguales, así que $MB = MI$.\n\n**Paso 4, el otro lado.** Igual con $C$: $MC = MI$.\n\n**Paso 5, cierre.** $M$ está a la misma distancia de $B$, $I$ y $C$: es el circuncentro de $BIC$. $\\blacksquare$"
 }

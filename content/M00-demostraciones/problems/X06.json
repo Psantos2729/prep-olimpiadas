@@ -5,6 +5,6 @@
   "source": "Clásico",
   "statement": "En el pizarrón están $1, 2, \\dots, 50$. En cada paso se borran $a$ y $b$ y se escribe $a + b + ab$. Al final queda un número $N$. ¿Cuál es el residuo de $N$ al dividirlo entre $1000$?",
   "hints": [],
-  "solution": "**$999$.** $a + b + ab + 1 = (a + 1)(b + 1)$, así que el producto de todos los $(x + 1)$ no cambia. Al inicio vale $2 \\cdot 3 \\cdots 51 = 51!$, y al final $N + 1$. Así $N = 51! - 1$. Como $1000 \\mid 51!$, $N \\equiv -1 \\equiv 999 \\pmod{1000}$.",
+  "solution": "**Respuesta: $999$.**\n\n**Paso 1, buscar lo que no cambia.** $a + b + ab$ se parece a un producto: $a + b + ab + 1 = (a + 1)(b + 1)$.\n\n**Paso 2, el invariante.** Mira el producto de todos los $(x + 1)$ del pizarrón. Al borrar $a, b$ y escribir $c = a + b + ab$, los factores $(a + 1)(b + 1)$ se cambian por $c + 1 = (a + 1)(b + 1)$: el producto no cambia.\n\n**Paso 3, al inicio y al final.** Al inicio: $2 \\cdot 3 \\cdots 51 = 51!$ (el factorial, producto de $1$ a $51$). Al final hay un solo número $N$: el producto es $N + 1$. Así $N = 51! - 1$.\n\n**Paso 4, el residuo.** $51!$ tiene los factores $2$, $5$, $10$, $20$, $25$, … así que contiene $1000 = 2^3 \\cdot 5^3$: es múltiplo de $1000$. Entonces $N$ es un múltiplo de $1000$ menos $1$: residuo $999$.",
   "answerHash": "6a698c8a64e049335642b6fa5c4a10ac94db6a32d7ecf7a37a3ae1b773a9df50"
 }

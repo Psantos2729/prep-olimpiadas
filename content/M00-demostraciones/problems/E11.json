@@ -22,5 +22,5 @@
       "points": 3
     }
   ],
-  "solution": "Sean los números $n, n+1, n+2, n+3$. Agrupando, $n(n+3) = n^2 + 3n$ y $(n+1)(n+2) = n^2 + 3n + 2$. Con $m = n^2 + 3n$,\n$$n(n+1)(n+2)(n+3) + 1 = m(m+2) + 1 = m^2 + 2m + 1 = (m+1)^2 = (n^2 + 3n + 1)^2,$$\nque es un cuadrado perfecto. $\\blacksquare$"
+  "solution": "**Paso 1, probar un caso.** $1 \\cdot 2 \\cdot 3 \\cdot 4 + 1 = 25 = 5^2$. ✓ $2 \\cdot 3 \\cdot 4 \\cdot 5 + 1 = 121 = 11^2$. ✓\n\n**Paso 2, nombres.** Los números son $n, n + 1, n + 2, n + 3$.\n\n**Paso 3, agrupar bien.** Junta el primero con el último y los dos del medio:\n$n(n + 3) = n^2 + 3n$ y $(n + 1)(n + 2) = n^2 + 3n + 2$. Los dos tienen $n^2 + 3n$.\n\n**Paso 4, un nombre corto.** Sea $m = n^2 + 3n$. El producto más $1$ es $m(m + 2) + 1 = m^2 + 2m + 1$.\n\n**Paso 5, binomio al cuadrado.** $m^2 + 2m + 1 = (m + 1)^2 = (n^2 + 3n + 1)^2$, un cuadrado perfecto. $\\blacksquare$\n\n**Comprobación.** $n = 1$: $n^2 + 3n + 1 = 5$. ✓\n\n> **Qué aprender:** al multiplicar varios factores, agrúpalos para que se repita una misma expresión, y ponle nombre."
 }

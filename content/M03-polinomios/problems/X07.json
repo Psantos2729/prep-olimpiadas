@@ -19,5 +19,5 @@
       "points": 2
     }
   ],
-  "solution": "$P(x) - 1$ se anula en $1, 2, 3$, así que $P(x) - 1 = (x-1)(x-2)(x-3)Q(x)$ con $Q$ de coeficientes enteros. Entonces $P(4) = 1 + 6Q(4)$ deja residuo $1$ entre $6$ y no puede ser $0$. $\\blacksquare$"
+  "solution": "**Paso 1, factorizar.** $P(x) - 1$ se anula en $1, 2, 3$, así que $P(x) - 1 = (x - 1)(x - 2)(x - 3)Q(x)$, y $Q$ tiene coeficientes enteros (dividir entre polinomios mónicos con enteros no crea fracciones).\n\n**Paso 2, evaluar en $4$.** $P(4) = 1 + 3 \\cdot 2 \\cdot 1 \\cdot Q(4) = 1 + 6Q(4)$, con $Q(4)$ entero.\n\n**Paso 3, conclusión.** $P(4)$ deja residuo $1$ entre $6$: no puede ser $0$. $\\blacksquare$"
 }

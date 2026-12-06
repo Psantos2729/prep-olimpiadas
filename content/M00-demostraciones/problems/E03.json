@@ -10,11 +10,28 @@
     "Entre tres consecutivos siempre hay un par y uno múltiplo de 3. ¿Por qué basta eso para el 6?"
   ],
   "rubric": [
-    { "criterion": "Factoriza $n^3 - n = (n-1)n(n+1)$ como producto de tres enteros consecutivos.", "points": 2 },
-    { "criterion": "Justifica que uno de los tres es par (no solo lo afirma).", "points": 2 },
-    { "criterion": "Justifica que uno de los tres es múltiplo de 3, por ejemplo con los residuos módulo 3.", "points": 2 },
-    { "criterion": "Concluye la divisibilidad entre 6 usando que 2 y 3 son primos entre sí.", "points": 1 }
+    {
+      "criterion": "Factoriza $n^3 - n = (n-1)n(n+1)$ como producto de tres enteros consecutivos.",
+      "points": 2
+    },
+    {
+      "criterion": "Justifica que uno de los tres es par (no solo lo afirma).",
+      "points": 2
+    },
+    {
+      "criterion": "Justifica que uno de los tres es múltiplo de 3, por ejemplo con los residuos módulo 3.",
+      "points": 2
+    },
+    {
+      "criterion": "Concluye la divisibilidad entre 6 usando que 2 y 3 son primos entre sí.",
+      "points": 1
+    }
   ],
-  "solution": "Factorizamos: $n^3 - n = n(n^2-1) = (n-1)\\,n\\,(n+1)$, producto de tres enteros consecutivos.\n\n**Divisible entre 2.** De dos enteros consecutivos, uno es par, así que el producto es par.\n\n**Divisible entre 3.** Los residuos de $n-1, n, n+1$ al dividir entre 3 son tres residuos consecutivos, así que uno de ellos es $0$: ese factor es múltiplo de 3.\n\nComo $2 \\mid n^3-n$, $3 \\mid n^3-n$ y $\\gcd(2,3) = 1$, se sigue que $6 \\mid n^3 - n$. $\\blacksquare$",
-  "links": [{ "label": "Apunte de congruencias (OMA Foros)", "url": "https://omaforos.com.ar/viewtopic.php?t=811" }]
+  "solution": "**Paso 1, factorizar.** Saca factor común $n$: $n^3 - n = n(n^2 - 1)$. Y $n^2 - 1$ es diferencia de cuadrados: $(n - 1)(n + 1)$. Así\n$$n^3 - n = (n - 1)\\,n\\,(n + 1),$$\nel producto de **tres enteros consecutivos**.\n\n**Paso 2, partir el $6$.** $6 = 2 \\cdot 3$. Basta ver que el producto es múltiplo de $2$ y de $3$.\n\n**Paso 3, múltiplo de $2$.** Entre dos enteros consecutivos, uno es par. Un factor par hace par todo el producto.\n\n**Paso 4, múltiplo de $3$.** Entre tres enteros consecutivos, uno es múltiplo de $3$ (al contar de uno en uno, cada tercer número lo es). Ese factor hace al producto múltiplo de $3$.\n\n**Paso 5, juntar.** Si un número es múltiplo de $2$ y de $3$, y $2$ y $3$ no tienen factores en común, entonces es múltiplo de $2 \\cdot 3 = 6$. $\\blacksquare$\n\n**Comprobación.** $n = 4$: $64 - 4 = 60 = 6 \\cdot 10$. ✓\n\n> **Qué aprender:** factoriza primero. Los productos de enteros consecutivos esconden muchos divisores.",
+  "links": [
+    {
+      "label": "Apunte de congruencias (OMA Foros)",
+      "url": "https://omaforos.com.ar/viewtopic.php?t=811"
+    }
+  ]
 }

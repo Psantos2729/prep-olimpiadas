@@ -22,5 +22,5 @@
       "points": 1
     }
   ],
-  "solution": "Por la lección, $T_1T_2$ es la polar de $P$. Sea $L$ el polo de $\\ell$ (el punto cuya polar es $\\ell$: si $F$ es el pie de la perpendicular desde el centro $O$ a $\\ell$, $L$ es el inverso de $F$). Como $P$ está en $\\ell$, la polar de $L$, por La Hire $L$ está en la polar de $P$, es decir, en $T_1T_2$. Esto vale para todo $P$ de $\\ell$. $\\blacksquare$"
+  "solution": "Sea $O$ el centro y $r$ el radio de $\\omega$.\n\n**Paso 1, $T_1T_2$ es la polar de $P$.** Por el hecho \"desde afuera\": la recta que une los puntos de tangencia desde $P$ es la polar de $P$.\n\n**Paso 2, un punto cuya polar es $\\ell$.** Sea $F$ el pie de la perpendicular desde $O$ a $\\ell$, y $L$ el inverso de $F$ ($L$ está en la semirrecta $OF$ con $OL \\cdot OF = r^2$). La polar de $L$ es la recta perpendicular a $OL$ que pasa por el inverso de $L$, que es $F$. Esa recta es justo $\\ell$. Llamamos a $L$ el **polo** de $\\ell$.\n\n**Paso 3, La Hire.** $P$ está en $\\ell$, la polar de $L$. Por La Hire, $L$ está en la polar de $P$, que es $T_1T_2$.\n\n**Paso 4, cierre.** El punto $L$ no depende de $P$. Así todas las rectas $T_1T_2$ pasan por $L$. $\\blacksquare$\n\n> **Qué aprender:** \"todas las polares de los puntos de una recta pasan por un punto fijo\": el polo de la recta."
 }

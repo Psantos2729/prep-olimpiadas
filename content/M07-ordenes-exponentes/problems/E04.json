@@ -7,6 +7,6 @@
   "hints": [
     "Fórmula de Legendre con $p = 5$."
   ],
-  "solution": "**$505$.** $v_5(2025!) = 405 + 81 + 16 + 3 = 505$, y hay más factores $2$ que $5$.",
+  "solution": "**Respuesta: $505$.**\n\n**Paso 1, qué cuenta.** Cada cero final es un factor $10 = 2 \\cdot 5$. Hay muchos más doses que cincos, así que basta contar los cincos: $v_5(2025!)$.\n\n**Paso 2, Legendre.** Múltiplos de $5$: $\\lfloor 2025/5 \\rfloor = 405$. De $25$: $81$. De $125$: $16$. De $625$: $3$. Total $405 + 81 + 16 + 3 = 505$.",
   "answerHash": "9f1ab73a4331a90aeafb819166d37c0875f82edaa4c301e630b053ced95f442e"
 }

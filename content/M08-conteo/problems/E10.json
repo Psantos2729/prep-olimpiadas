@@ -8,6 +8,6 @@
     "$f$ es una biyección que solo tiene puntos fijos y parejas intercambiadas.",
     "Cuenta según el número de parejas: $0$, $1$ o $2$."
   ],
-  "solution": "**$26$.** $f$ es biyectiva y está formada por puntos fijos y parejas $x \\leftrightarrow y$. Con $0$ parejas: $1$. Con $1$: $\\binom52 = 10$. Con $2$: $\\frac{\\binom52\\binom32}{2} = 15$. Total $26$.",
+  "solution": "**Respuesta: $26$.**\n\n**Paso 1, estructura.** $f(f(x)) = x$: si $f(x) = y \\ne x$, entonces $f(y) = x$. $f$ está hecha de puntos fijos y parejas que se intercambian.\n\n**Paso 2, contar por número de parejas.** $0$ parejas: $1$. $1$ pareja: $\\binom52 = 10$. $2$ parejas: elegir la primera y la segunda, y dividir entre $2$ porque el orden no importa: $\\frac{10 \\cdot 3}{2} = 15$.\n\n**Paso 3, sumar.** $1 + 10 + 15 = 26$.",
   "answerHash": "89a44d2030366a4587f14f00a709d73ce636c95fef9ab4c5adb2cc905d1d3e2f"
 }

@@ -19,5 +19,5 @@
       "points": 1
     }
   ],
-  "solution": "Por $x^2 + y^2 + z^2 \\ge xy + yz + zx$ (que es $\\frac12\\sum(x - y)^2 \\ge 0$):\n- con $(a^2, b^2, c^2)$: $a^4 + b^4 + c^4 \\ge a^2b^2 + b^2c^2 + c^2a^2$;\n- con $(ab, bc, ca)$: $a^2b^2 + b^2c^2 + c^2a^2 \\ge ab^2c + bc^2a + ca^2b = abc(a + b + c)$.\n\nEncadenando sale lo pedido. $\\blacksquare$"
+  "solution": "**Paso 1, la herramienta.** $x^2 + y^2 + z^2 \\ge xy + yz + zx$, porque la diferencia es $\\frac12\\left[(x - y)^2 + (y - z)^2 + (z - x)^2\\right]$.\n\n**Paso 2, primera vez.** Con $(a^2, b^2, c^2)$: $a^4 + b^4 + c^4 \\ge a^2b^2 + b^2c^2 + c^2a^2$.\n\n**Paso 3, segunda vez.** Con $(ab, bc, ca)$: $a^2b^2 + b^2c^2 + c^2a^2 \\ge ab \\cdot bc + bc \\cdot ca + ca \\cdot ab = abc(a + b + c)$.\n\n**Paso 4, encadenar.** $a^4 + b^4 + c^4 \\ge abc(a + b + c)$. $\\blacksquare$"
 }

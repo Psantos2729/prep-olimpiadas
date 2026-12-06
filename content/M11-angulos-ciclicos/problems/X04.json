@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "$ABCD$ es cíclico con $AB = 2$, $BC = 3$, $CD = 4$ y $DA = 5$. Calcula $AC \\cdot BD$.",
-  "solution": "**$23$.** $2 \\cdot 4 + 3 \\cdot 5 = 23$.",
+  "solution": "**Respuesta: $23$.**\n\n**Paso 1.** Ptolomeo: $AC \\cdot BD = AB \\cdot CD + BC \\cdot DA$.\n\n**Paso 2.** $2 \\cdot 4 + 3 \\cdot 5 = 8 + 15 = 23$.",
   "answerHash": "1d02205b8212d4fc6d6adc159bcf54edf29b3e596e3e73c6e6afb4a07c17c0be"
 }

@@ -9,5 +9,5 @@
     "La paridad de $x + y$ cambia en cada salto."
   ],
   "answerHash": "b7314264caad76feef424c1fef77784d97729bd797a24d9282503ae1c92615dd",
-  "solution": "**$3$.** Cada salto cambia $x + y$ en un número impar ($\\pm5$, $\\pm7$ o $\\pm1$), así que para pasar de $x + y = 0$ a $x + y = 1$ hacen falta un número impar de saltos. Con uno no se puede (la distancia es $1 \\ne 5$). Con tres sí: $(3, 4) + (3, -4) + (-5, 0) = (1, 0)$."
+  "solution": "**Respuesta: $3$.**\n\n**Paso 1, qué saltos hay.** Un salto $(p, q)$ con enteros y $p^2 + q^2 = 25$. Las opciones son $(\\pm5, 0)$, $(0, \\pm5)$, $(\\pm3, \\pm4)$ y $(\\pm4, \\pm3)$.\n\n**Paso 2, un invariante de paridad.** Mira $x + y$. Cada salto le suma $p + q$, que vale $\\pm5$, $\\pm7$ o $\\pm1$: **siempre impar**. Así, después de cada salto, la paridad de $x + y$ cambia.\n\n**Paso 3, cuántos saltos hacen falta.** Empezamos con $x + y = 0$ (par) y queremos $x + y = 1$ (impar). Hace falta un número **impar** de saltos.\n\n**Paso 4, uno no alcanza.** La distancia de $(0, 0)$ a $(1, 0)$ es $1$, no $5$.\n\n**Paso 5, tres sí.** $(3, 4) + (3, -4) + (-5, 0) = (1, 0)$. Cada salto mide $5$.\n\n> **Qué aprender:** busca primero un invariante (aquí la paridad) para saber cuántos pasos son posibles; luego construye."
 }

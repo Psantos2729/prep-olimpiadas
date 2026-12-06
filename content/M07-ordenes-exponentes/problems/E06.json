@@ -21,5 +21,5 @@
       "points": 2
     }
   ],
-  "solution": "$n^4 \\equiv -1 \\pmod p$, así que $n^8 \\equiv 1$ y $d = \\operatorname{ord}_p(n)$ divide a $8$. Si $d$ fuera $1$, $2$ o $4$, entonces $d \\mid 4$ y $n^4 \\equiv 1$; pero $n^4 \\equiv -1$ y $-1 \\not\\equiv 1$ porque $p > 2$. Así $d = 8$, y como $d \\mid p - 1$, $p \\equiv 1 \\pmod 8$. $\\blacksquare$"
+  "solution": "**Paso 1, elevar.** $n^4 \\equiv -1 \\pmod p$ da $n^8 \\equiv 1$. Así $d = \\operatorname{ord}_p(n)$ divide a $8$: $d \\in \\{1, 2, 4, 8\\}$.\n\n**Paso 2, descartar $1, 2, 4$.** Todos dividen a $4$, y darían $n^4 \\equiv 1$. Pero $n^4 \\equiv -1$, y $-1 \\not\\equiv 1$ porque $p > 2$.\n\n**Paso 3, $d = 8$.** Por Fermat, $d \\mid p - 1$: $8 \\mid p - 1$. $\\blacksquare$"
 }

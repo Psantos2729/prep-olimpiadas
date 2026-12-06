@@ -19,5 +19,5 @@
       "points": 2
     }
   ],
-  "solution": "Trabajamos módulo $8$: $2023 = 8 \\cdot 252 + 7 \\equiv 7$. Un cuadrado es $\\equiv 0, 1$ o $4 \\pmod 8$: si $x$ es impar, $x^2 \\equiv 1$; si $x = 2m$, $x^2 = 4m^2 \\equiv 0$ o $4$ según la paridad de $m$.\n\nLas sumas de tres valores de $\\{0, 1, 4\\}$ son $0, 1, 2, 3, 4, 5, 6, 8, 9, 12$, que módulo $8$ dan $0, 1, 2, 3, 4, 5, 6, 0, 1, 4$. Nunca $7$, así que no hay solución. $\\blacksquare$"
+  "solution": "**Paso 1, la idea.** Buscamos un número $m$ tal que los cuadrados dejen pocos residuos entre $m$, y ver que ninguna suma de tres da el residuo de $2023$. Probamos con $m = 8$.\n\n**Paso 2, residuo de $2023$.** $2023 = 8 \\cdot 252 + 7$: residuo $7$.\n\n**Paso 3, residuos de un cuadrado entre $8$.** Si $x$ es impar, $x = 2k + 1$ y $x^2 = 4k(k + 1) + 1$; $k(k + 1)$ es par, así que $4k(k+1)$ es múltiplo de $8$: residuo $1$. Si $x = 2m$ es par, $x^2 = 4m^2$: residuo $0$ si $m$ es par y $4$ si $m$ es impar. Los residuos posibles son $0$, $1$, $4$.\n\n**Paso 4, sumas de tres.** Las sumas de tres valores de $\\{0, 1, 4\\}$ son $0, 1, 2, 3, 4, 5, 6, 8, 9, 12$. Sus residuos entre $8$: $0, 1, 2, 3, 4, 5, 6, 0, 1, 4$. Nunca $7$.\n\n**Paso 5, conclusión.** El lado izquierdo nunca deja residuo $7$ y $2023$ sí. No hay solución. $\\blacksquare$"
 }

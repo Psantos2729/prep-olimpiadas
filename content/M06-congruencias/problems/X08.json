@@ -19,5 +19,5 @@
       "points": 2
     }
   ],
-  "solution": "**Identidad.** $F_0 F_1 \\cdots F_{n-1} = F_n - 2$. Por inducción: para $n = 1$, $F_0 = 3 = F_1 - 2$. Si vale para $n$, $F_0 \\cdots F_n = (F_n - 2)F_n = (2^{2^n} - 1)(2^{2^n} + 1) = 2^{2^{n+1}} - 1 = F_{n+1} - 2$.\n\nSi $m < n$ y $d$ divide a $F_m$ y a $F_n$, entonces $d$ divide al producto $F_0 \\cdots F_{n-1}$ (que contiene a $F_m$) y a $F_n$, así que divide a $2$. Como $F_n$ es impar, $d = 1$. $\\blacksquare$"
+  "solution": "**Paso 1, una identidad.** $F_0F_1\\cdots F_{n-1} = F_n - 2$.\n\n**Paso 2, probarla por inducción.** $n = 1$: $F_0 = 3 = 5 - 2 = F_1 - 2$. ✓ Si vale para $n$: $F_0\\cdots F_n = (F_n - 2)F_n = (2^{2^n} - 1)(2^{2^n} + 1) = 2^{2^{n+1}} - 1 = F_{n+1} - 2$. ✓\n\n**Paso 3, usarla.** Con $m < n$, un divisor común $d$ de $F_m$ y $F_n$ divide al producto $F_0 \\cdots F_{n-1}$ (contiene a $F_m$) y a $F_n$. Así divide a $F_n - (F_n - 2) = 2$.\n\n**Paso 4, impares.** $F_n$ es impar, así $d = 1$. $\\blacksquare$"
 }

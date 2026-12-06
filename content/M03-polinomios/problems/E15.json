@@ -9,5 +9,5 @@
     "Si $r$ es raíz, ¿lo es $\\frac12 - r$?"
   ],
   "answerHash": "a8308a875aff097b25ed7f348122d241a043cb734332c7e79cad8edb728fba08",
-  "solution": "**$504$.** El polinomio tiene grado $2016$ (se cancela $x^{2017}$; el coeficiente de $x^{2016}$ es $\\frac{2017}{2} \\ne 0$). Si $r$ es raíz, $\\frac12 - r$ también, y $r = \\frac12 - r$ daría $r = \\frac14$, que no es raíz ($2 \\cdot 4^{-2017} \\ne 0$). Así las $2016$ raíces se agrupan en $1008$ parejas que suman $\\frac12$ cada una: total $504$. (Con Vieta: $-\\frac{-2017\\cdot 2016/8}{2017/2} = 504$.)"
+  "solution": "**Respuesta: $504$.**\n\n**Paso 1, el grado.** Al expandir $\\left(\\frac12 - x\\right)^{2017}$, su término de mayor grado es $-x^{2017}$, que cancela el $x^{2017}$. El siguiente es $\\binom{2017}{1}\\frac12(-x)^{2016} = \\frac{2017}{2}x^{2016}$. Así el polinomio tiene grado $2016$ y tiene $2016$ raíces (contando las complejas).\n\n**Paso 2, simetría.** Si $r$ es raíz, cambiar $x$ por $\\frac12 - x$ intercambia los dos sumandos: $\\frac12 - r$ también es raíz.\n\n**Paso 3, parejas.** Una raíz con $r = \\frac12 - r$ sería $r = \\frac14$, pero $2\\left(\\frac14\\right)^{2017} \\ne 0$. Así las raíces se agrupan en $1008$ parejas $\\{r, \\frac12 - r\\}$, cada una con suma $\\frac12$.\n\n**Paso 4, sumar.** $1008 \\cdot \\frac12 = 504$."
 }

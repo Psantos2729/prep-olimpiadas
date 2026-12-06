@@ -12,5 +12,5 @@
   ],
   "answer": 2,
   "hints": [],
-  "solution": "Debe cumplirse $7 - 2 \\mid P(7) - 5$. Con $13$ queda $5 \\mid 8$, falso. Los otros sí son posibles (por ejemplo $P(x) = 5 + m(x - 2)$ con $m = -1, 1, 3$)."
+  "solution": "**Paso 1, el lema.** Con coeficientes enteros, $7 - 2$ divide a $P(7) - P(2)$: $5 \\mid P(7) - 5$. Así $P(7)$ debe dejar residuo $0$ entre $5$.\n\n**Paso 2, revisar.** Con $13$: $13 - 5 = 8$, que no es múltiplo de $5$. Imposible.\n\n**Paso 3, los otros sí.** $P(x) = 5 + m(x - 2)$ da $P(7) = 5 + 5m$; con $m = -1, 1, 3$ salen $0$, $10$, $20$."
 }

@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "Un grafo con $8$ vértices no es conexo. ¿Cuál es el mayor número posible de aristas?",
-  "solution": "**$21$.** Como en la práctica: $\\binom72 = 21$, con un $K_7$ y un vértice aislado.",
+  "solution": "**Respuesta: $21$.**\n\n**Paso 1, corte.** No conexo: los vértices se parten en grupos de $a$ y $8 - a$ sin aristas entre ellos, con a lo más $\\binom a2 + \\binom{8-a}2$ aristas.\n\n**Paso 2, máximo.** $a = 1$: $0 + 21 = 21$; $a = 2$: $1 + 15 = 16$; $a = 3$: $3 + 10 = 13$; $a = 4$: $6 + 6 = 12$. Máximo $21$.\n\n**Paso 3, se logra.** $7$ vértices todos unidos y uno aislado.",
   "answerHash": "438dc878ab53b31cd4546b900dbce1474f4c86a8a08eca2247227398f53a1514"
 }

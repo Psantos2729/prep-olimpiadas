@@ -19,5 +19,5 @@
       "points": 2
     }
   ],
-  "solution": "$p$ es impar. $2^{2^n} \\equiv -1$, así que $2^{2^{n+1}} \\equiv 1$ y $d = \\operatorname{ord}_p(2)$ divide a $2^{n+1}$. Si $d$ fuera un divisor menor, dividiría a $2^n$ y entonces $2^{2^n} \\equiv 1$, pero vale $-1 \\not\\equiv 1$. Así $d = 2^{n+1}$, y como $d \\mid p - 1$, $p \\equiv 1 \\pmod{2^{n+1}}$. $\\blacksquare$"
+  "solution": "**Paso 1, $p$ impar.** $2^{2^n} + 1$ es impar.\n\n**Paso 2, elevar.** $2^{2^n} \\equiv -1$ da $2^{2^{n+1}} \\equiv 1$. Así $d = \\operatorname{ord}_p(2)$ divide a $2^{n+1}$: es una potencia de $2$.\n\n**Paso 3, es exactamente $2^{n+1}$.** Si fuera menor, dividiría a $2^n$ y $2^{2^n} \\equiv 1$; pero es $-1 \\not\\equiv 1$.\n\n**Paso 4, Fermat.** $d \\mid p - 1$: $2^{n+1} \\mid p - 1$. $\\blacksquare$"
 }

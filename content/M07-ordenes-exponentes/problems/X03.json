@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "¿En cuántos ceros termina $100!$?",
-  "solution": "**$24$.** $v_5(100!) = 20 + 4 = 24$.",
+  "solution": "**Respuesta: $24$.**\n\n**Paso 1, contar cincos.** $\\lfloor 100/5 \\rfloor = 20$, $\\lfloor 100/25 \\rfloor = 4$, $\\lfloor 100/125 \\rfloor = 0$. Total $24$ (hay más doses).",
   "answerHash": "323922e6deee2f8635163e645b456f05dc92d53ed9ea2d35a20c6e9002ad2268"
 }

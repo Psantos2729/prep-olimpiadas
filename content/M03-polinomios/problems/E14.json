@@ -9,5 +9,5 @@
     "Con $p_k = a^k + b^k$ vale $p_k = (a+b)p_{k-1} - ab\\,p_{k-2}$."
   ],
   "answerHash": "af2e0264d9afd86f2e698ea470a5ed7d1ffed8ff07ff20806c3eba3654e08f72",
-  "solution": "**$\\frac{71}{8}$.** $ab = \\frac{1 - 2}{2} = -\\frac12$, y $p_k = p_{k-1} + \\frac12 p_{k-2}$ con $p_0 = 2$, $p_1 = 1$: $p_2 = 2$, $p_3 = \\frac52$, $p_4 = \\frac72$, $p_5 = \\frac{19}4$, $p_6 = \\frac{13}2$, $p_7 = \\frac{13}{2} + \\frac{19}{8} = \\frac{71}{8}$."
+  "solution": "**Respuesta: $\\frac{71}{8}$.**\n\n**Paso 1, el producto.** $(a + b)^2 = a^2 + b^2 + 2ab$: $1 = 2 + 2ab$, así $ab = -\\frac12$.\n\n**Paso 2, una recurrencia.** Sea $p_k = a^k + b^k$. Multiplicando $(a + b)(a^{k-1} + b^{k-1}) = a^k + b^k + ab(a^{k-2} + b^{k-2})$:\n$$p_k = (a + b)p_{k-1} - ab\\,p_{k-2} = p_{k-1} + \\tfrac12 p_{k-2}.$$\n\n**Paso 3, calcular.** $p_0 = 2$, $p_1 = 1$, $p_2 = 1 + 1 = 2$, $p_3 = 2 + \\frac12 = \\frac52$, $p_4 = \\frac52 + 1 = \\frac72$, $p_5 = \\frac72 + \\frac54 = \\frac{19}4$, $p_6 = \\frac{19}4 + \\frac74 = \\frac{13}2$, $p_7 = \\frac{13}2 + \\frac{19}8 = \\frac{71}8$.\n\n> **Qué aprender:** las sumas de potencias de dos números se calculan paso a paso con $p_k = (a+b)p_{k-1} - ab\\,p_{k-2}$."
 }

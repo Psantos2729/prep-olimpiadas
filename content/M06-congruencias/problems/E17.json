@@ -9,5 +9,5 @@
     "De $10$ a $99$ hay $30$ números con cada resto."
   ],
   "answerHash": "2c741298afbd062503d54568e2d56a53b123b2b364cb385509ca51a4683c9b5f",
-  "solution": "**$9 \\cdot 30^7$.** Restando dos condiciones seguidas, $r_{i+3} \\equiv r_i$: los restos son periódicos de periodo $3$, con $r_3 \\equiv -r_1 - r_2$. Se eligen $r_1, r_2$ libremente ($9$ formas) y todo lo demás queda fijo. Para cada posición hay $30$ números de dos cifras con el resto pedido, así que el total es $9 \\cdot 30^7$."
+  "solution": "**Respuesta: $9 \\cdot 30^7$.**\n\n**Paso 1, restos.** Sea $r_i$ el resto de $n_i$ entre $3$. La condición es $r_i + r_{i+1} + r_{i+2} \\equiv 0$ para cada $i$.\n\n**Paso 2, restar condiciones vecinas.** $(r_{i+1} + r_{i+2} + r_{i+3}) - (r_i + r_{i+1} + r_{i+2}) = r_{i+3} - r_i \\equiv 0$. Los restos se repiten cada $3$.\n\n**Paso 3, elegir.** $r_1$ y $r_2$ libres ($3 \\cdot 3 = 9$ formas); $r_3 \\equiv -r_1 - r_2$ queda fijo, y $r_4, \\dots, r_7$ copian a $r_1, r_2, r_3$.\n\n**Paso 4, números con cada resto.** De $10$ a $99$ hay $90$ números, $30$ con cada resto.\n\n**Paso 5, total.** $9 \\cdot 30^7$."
 }

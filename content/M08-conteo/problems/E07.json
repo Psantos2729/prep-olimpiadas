@@ -8,6 +8,6 @@
     "Fija el lado $V_1V_8$: está en un único triángulo $V_1V_kV_8$, que parte el resto en dos polígonos.",
     "La recurrencia es la de Catalan: un polígono de $n + 2$ lados tiene $C_n$ triangulaciones."
   ],
-  "solution": "**$132$.** Sea $T_m$ el número para un polígono de $m$ lados ($T_2 = 1$ para un segmento, $T_3 = 1$). El lado $V_1V_m$ está en un triángulo $V_1V_kV_m$, que deja un polígono a cada lado: $T_m = \\sum_k T_k T_{m-k+1}$. Es la recurrencia de Catalan con $T_{n+2} = C_n$. Así $T_8 = C_6 = \\frac17\\binom{12}{6} = 132$.",
+  "solution": "**Respuesta: $132$.**\n\n**Paso 1, nombres.** $T_m$ = triangulaciones de un polígono convexo de $m$ lados. Por convención $T_2 = 1$ (un segmento) y $T_3 = 1$.\n\n**Paso 2, el lado $V_1V_m$.** Está en exactamente un triángulo $V_1V_kV_m$. Ese triángulo deja un polígono $V_1 \\dots V_k$ ($k$ lados) y otro $V_k \\dots V_m$ ($m - k + 1$ lados), que se triangulan por separado.\n\n**Paso 3, la recurrencia.** $T_m = \\sum_{k=2}^{m-1} T_kT_{m-k+1}$. Es la de Catalan: $T_{n+2} = C_n$.\n\n**Paso 4, calcular.** $T_8 = C_6 = \\frac17\\binom{12}{6} = \\frac{924}{7} = 132$.",
   "answerHash": "42cb4d450828f77de36308dfa7f6e33fa696e0d69a2a3c3ee630ec1a543aaeab"
 }

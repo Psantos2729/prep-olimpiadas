@@ -14,5 +14,5 @@
     "Nunca"
   ],
   "answer": 3,
-  "solution": "Nunca. Los $n$ grados estarían en $\\{0, \\dots, n-1\\}$, así que serían exactamente esos $n$ valores. Pero un vértice de grado $n - 1$ es vecino de todos, y entonces ninguno tiene grado $0$. Por el principio del palomar, dos grados se repiten."
+  "solution": "**Respuesta: nunca.**\n\n**Paso 1, qué grados son posibles.** Un vértice tiene entre $0$ y $n - 1$ vecinos. Son $n$ valores posibles.\n\n**Paso 2, si todos fueran distintos.** Los $n$ grados serían $n$ valores distintos entre $n$ posibles: serían **exactamente** $0, 1, \\dots, n - 1$.\n\n**Paso 3, la contradicción.** Habría un vértice de grado $n - 1$, vecino de **todos**, y uno de grado $0$, vecino de **nadie**. Pero el primero es vecino del segundo. Imposible.\n\n**Paso 4, cierre.** Entonces dos vértices tienen el mismo grado, sea $n$ par o impar.\n\n**Un ejemplo muy simple.** Con $n = 3$, los grados serían $0, 1, 2$; el de grado $2$ toca a los otros dos, así que ninguno tiene grado $0$.\n\n> **Qué aprender:** palomar + \"los dos extremos no pueden convivir\"."
 }

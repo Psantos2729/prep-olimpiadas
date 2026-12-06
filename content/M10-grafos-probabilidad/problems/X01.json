@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "Un grafo tiene $30$ aristas; $12$ de sus vértices tienen grado $3$ y el resto tiene grado $4$. ¿Cuántos vértices tienen grado $4$?",
-  "solution": "**$6$.** La suma de grados es $60 = 12 \\cdot 3 + 4k$, así que $k = 6$.",
+  "solution": "**Respuesta: $6$.**\n\n**Paso 1, apretones de manos.** Suma de grados $= 2 \\cdot 30 = 60$.\n\n**Paso 2, ecuación.** Si $k$ vértices tienen grado $4$: $12 \\cdot 3 + 4k = 60$, o sea $4k = 24$ y $k = 6$.",
   "answerHash": "ca8f68ff987fd8360f5197258859a1a9004e9fff22b5e924e003670caf570cbf"
 }

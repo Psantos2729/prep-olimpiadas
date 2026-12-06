@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "$f$ está definida en los reales distintos de $0$ y cumple $f(x) + 3f\\!\\left(\\frac1x\\right) = x^2$. Calcula $f(2)$.",
-  "solution": "**$-\\frac{13}{32}$.** Con $x \\to \\frac1x$: $f(\\frac1x) + 3f(x) = \\frac1{x^2}$. Así $8f(x) = \\frac3{x^2} - x^2$, y $f(2) = \\frac{3/4 - 4}{8} = -\\frac{13}{32}$.",
+  "solution": "**Respuesta: $-\\frac{13}{32}$.**\n\n**Paso 1, segunda ecuación.** Con $x \\to \\frac1x$: $f\\left(\\frac1x\\right) + 3f(x) = \\frac1{x^2}$.\n\n**Paso 2, eliminar.** Multiplica la segunda por $3$ y resta la original: $8f(x) = \\frac3{x^2} - x^2$.\n\n**Paso 3, evaluar.** $8f(2) = \\frac34 - 4 = -\\frac{13}4$, $f(2) = -\\frac{13}{32}$.",
   "answerHash": "fb8167e7d78f9f080815c276a03aefbfb6533cdd17c4459d7a24a1f44eb17c3d"
 }

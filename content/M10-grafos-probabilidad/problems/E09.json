@@ -7,6 +7,6 @@
   "hints": [
     "Con lados de $a$ y $11 - a$ vértices, hay a lo más $a(11 - a)$ aristas."
   ],
-  "solution": "**$30$.** Con lados $a$ y $11 - a$, a lo más $a(11 - a)$ aristas, máximo en $a = 5$ o $6$: $30$.",
+  "solution": "**Respuesta: $30$.**\n\n**Paso 1, la forma.** Bipartito: los vértices se pintan de dos colores, con $a$ de un color y $11 - a$ del otro, y toda arista une colores distintos.\n\n**Paso 2, cota.** Cada arista es un par (uno de cada color). Hay $a(11 - a)$ pares así, de modo que a lo más $a(11 - a)$ aristas.\n\n**Paso 3, maximizar.** Valores: $a = 1$: $10$; $a = 2$: $18$; $a = 3$: $24$; $a = 4$: $28$; $a = 5$: $30$; $a = 6$: $30$; luego baja. Máximo $30$.\n\n**Paso 4, se logra.** $5$ vértices de un color y $6$ del otro, con todas las aristas entre colores: $30$ aristas.\n\n> **Qué aprender:** un producto $a(n - a)$ es máximo cuando las dos partes son lo más parecidas posible.",
   "answerHash": "70f3f184459f3b11525f921f4082437c6f7ed3a1e5b3578543d87c6cf305d3c8"
 }

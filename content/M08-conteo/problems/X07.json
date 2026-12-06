@@ -23,5 +23,5 @@
       "points": 1
     }
   ],
-  "solution": "Cuenta las formas de elegir, entre $n$ personas, un comité de $k$ y dentro de él una subcomisión de $j$. Eligiendo primero el comité y luego la subcomisión: $\\binom nk\\binom kj$. Eligiendo primero la subcomisión ($\\binom nj$) y luego los $k - j$ miembros restantes del comité entre las $n - j$ personas que quedan: $\\binom nj\\binom{n-j}{k-j}$. $\\blacksquare$"
+  "solution": "**Paso 1, qué contamos.** Entre $n$ personas, un comité de $k$ y dentro de él una subcomisión de $j$.\n\n**Paso 2, comité primero.** $\\binom nk$ comités, $\\binom kj$ subcomisiones: $\\binom nk\\binom kj$.\n\n**Paso 3, subcomisión primero.** $\\binom nj$ subcomisiones; los otros $k - j$ del comité salen de las $n - j$ personas restantes: $\\binom nj\\binom{n - j}{k - j}$.\n\n**Paso 4, conclusión.** Es lo mismo contado dos veces. $\\blacksquare$"
 }

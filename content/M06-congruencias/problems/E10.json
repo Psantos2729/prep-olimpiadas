@@ -26,5 +26,5 @@
       "points": 1
     }
   ],
-  "solution": "Supón $p \\nmid a$. Si $p \\mid b$, entonces $p \\mid a^2$ y $p \\mid a$: absurdo; así $p \\nmid b$ y $b$ tiene inverso módulo $p$. Con $c = a b^{-1}$, $c^2 \\equiv -1$. Como $p \\equiv 3 \\pmod 4$, $\\frac{p-1}{2}$ es impar, así que $c^{p-1} = (c^2)^{\\frac{p-1}{2}} \\equiv -1$. Pero por Fermat $c^{p-1} \\equiv 1$, y $p > 2$. Contradicción: $p \\mid a$, y entonces $p \\mid b^2$, $p \\mid b$. $\\blacksquare$"
+  "solution": "**Paso 1, suponer lo contrario.** $p \\nmid a$.\n\n**Paso 2, $p \\nmid b$.** Si $p \\mid b$, entonces $p \\mid a^2 = (a^2 + b^2) - b^2$, y como $p$ es primo, $p \\mid a$: absurdo. Así $b$ tiene inverso $b^{-1}$ módulo $p$.\n\n**Paso 3, un número con cuadrado $-1$.** De $a^2 \\equiv -b^2$, multiplicando por $(b^{-1})^2$: $c = ab^{-1}$ cumple $c^2 \\equiv -1$.\n\n**Paso 4, elevar.** $p = 4m + 3$, así $\\frac{p-1}{2} = 2m + 1$, impar. $c^{p-1} = (c^2)^{2m+1} \\equiv (-1)^{2m+1} = -1$.\n\n**Paso 5, Fermat.** $p \\nmid c$, así $c^{p-1} \\equiv 1$. Entonces $1 \\equiv -1$, es decir $p \\mid 2$; pero $p \\ge 3$. Contradicción.\n\n**Paso 6, conclusión.** $p \\mid a$; entonces $p \\mid b^2$ y $p \\mid b$. $\\blacksquare$"
 }

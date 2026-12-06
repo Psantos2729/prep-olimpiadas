@@ -19,5 +19,5 @@
       "points": 1
     }
   ],
-  "solution": "$\\angle BEC = \\angle BFC = 90^\\circ$, así que $B, C, E, F$ están en la circunferencia de diámetro $BC$. En el cíclico $BCEF$, el ángulo exterior en $E$, que es $\\angle AEF$, es igual al ángulo interior opuesto $\\angle FBC = \\angle ABC$. $\\blacksquare$"
+  "solution": "**Paso 1, cíclico.** $\\angle BEC = \\angle BFC = 90^\\circ$. Por Tales, $E$ y $F$ están en la circunferencia de diámetro $BC$: $BCEF$ es cíclico.\n\n**Paso 2, ángulo exterior.** En un cuadrilátero cíclico, el ángulo exterior en un vértice es igual al interior del vértice opuesto. El exterior en $E$ (prolongando $CE$ hacia $A$) es $\\angle AEF$, y el interior opuesto es el de $B$: $\\angle FBC = \\angle ABC$.\n\n**Paso 3.** $\\angle AEF = \\angle ABC$. $\\blacksquare$"
 }

@@ -23,5 +23,5 @@
       "points": 2
     }
   ],
-  "solution": "Se tiene $$a^4+b^4+c^4+d^4-4abcd = (a^2-b^2)^2 + (c^2-d^2)^2 + 2(ab-cd)^2,$$ porque al expandir la derecha queda $a^4+b^4-2a^2b^2+c^4+d^4-2c^2d^2+2a^2b^2-4abcd+2c^2d^2$. Si vale $0$, los tres cuadrados son $0$: $a^2 = b^2$, $c^2 = d^2$, $ab = cd$. Como todos son positivos, $a = b$ y $c = d$, y entonces $a^2 = c^2$, o sea $a = c$. $\\blacksquare$"
+  "solution": "**Paso 1, la idea.** Escribir $a^4 + b^4 + c^4 + d^4 - 4abcd$ como **suma de cuadrados**. Si vale $0$, cada cuadrado vale $0$.\n\n**Paso 2, la identidad.**\n$$a^4 + b^4 + c^4 + d^4 - 4abcd = (a^2 - b^2)^2 + (c^2 - d^2)^2 + 2(ab - cd)^2.$$\nComprobación expandiendo la derecha: $a^4 - 2a^2b^2 + b^4 + c^4 - 2c^2d^2 + d^4 + 2a^2b^2 - 4abcd + 2c^2d^2$. Los $\\pm 2a^2b^2$ y $\\pm 2c^2d^2$ se cancelan. ✓\n\n**Paso 3, cada cuadrado es $0$.** Por la hipótesis el lado izquierdo es $0$, así que $a^2 = b^2$, $c^2 = d^2$ y $ab = cd$.\n\n**Paso 4, usar que son positivos.** $a = b$ y $c = d$. Entonces $ab = cd$ es $a^2 = c^2$, así que $a = c$. Todos iguales. $\\blacksquare$\n\n> **Qué aprender:** \"igualdad en una desigualdad\" se prueba escribiendo la diferencia como suma de cuadrados."
 }

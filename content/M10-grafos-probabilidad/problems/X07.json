@@ -19,5 +19,5 @@
       "points": 1
     }
   ],
-  "solution": "Toma un camino $v_0 \\cdots v_m$ de longitud máxima ($m \\ge 1$ porque hay una arista, al ser conexo con $n \\ge 2$). Si $v_0$ tuviera otro vecino $w \\ne v_1$: si $w$ está en el camino, habría un ciclo; si no, el camino se alargaría. Así $v_0$ es hoja, y lo mismo $v_m$. $\\blacksquare$"
+  "solution": "**Paso 1, el camino más largo.** Como el árbol es conexo y $n \\ge 2$, tiene al menos una arista. Sea $v_0 v_1 \\cdots v_m$ un camino de longitud máxima; $m \\ge 1$.\n\n**Paso 2, $v_0$ es hoja.** Supón que $v_0$ tiene otro vecino $w \\ne v_1$.\n- Si $w$ está en el camino, $w = v_j$ con $j \\ge 2$, y $v_0 v_1 \\cdots v_j v_0$ es un ciclo. Un árbol no tiene ciclos.\n- Si $w$ no está, $w v_0 v_1 \\cdots v_m$ es un camino más largo. Contradicción.\n\nAsí $v_0$ tiene un solo vecino: es hoja.\n\n**Paso 3, el otro extremo.** El mismo argumento con $v_m$. Como $m \\ge 1$, $v_0 \\ne v_m$: hay dos hojas distintas. $\\blacksquare$"
 }

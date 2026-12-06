@@ -7,6 +7,6 @@
   "hints": [
     "$r_b = \\frac{\\text{área}}{s - b}$ con $b = CA$."
   ],
-  "solution": "**$14$.** $r_b = \\frac{84}{21 - 15} = 14$.",
+  "solution": "**Respuesta: $14$.**\n\n**Paso 1, la fórmula.** Igual que $\\text{área} = r_a(s - a)$, para la exinscrita opuesta a $B$: $\\text{área} = r_b(s - b)$.\n\n**Paso 2, los datos.** $s = 21$. El área es $84$: con base $14$ la altura mide $12$ (M11-E10), y $\\frac{14 \\cdot 12}{2} = 84$. $b = CA = 15$.\n\n**Paso 3, dividir.** $r_b = \\frac{84}{21 - 15} = \\frac{84}{6} = 14$.\n\n> **Qué aprender:** cambia $s$ por $s - (\\text{lado opuesto})$ para pasar del incírculo al excírculo.",
   "answerHash": "40bde2d1d3d8f75311f3705986ea69a3a9b8956ef2069657f3748c7aebaa2ba0"
 }

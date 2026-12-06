@@ -23,5 +23,5 @@
       "points": 2
     }
   ],
-  "solution": "Por Wilson, $-1 \\equiv (p-1)! = \\prod_{k=1}^{(p-1)/2} k \\cdot \\prod_{k=1}^{(p-1)/2} (p - k) \\equiv \\prod k \\cdot \\prod (-k) = (-1)^{\\frac{p-1}{2}} x^2 \\pmod p$. Como $p \\equiv 1 \\pmod 4$, $\\frac{p-1}{2}$ es par, así que $x^2 \\equiv -1$. $\\blacksquare$"
+  "solution": "**Paso 1, Wilson.** $(p - 1)! \\equiv -1 \\pmod p$.\n\n**Paso 2, partir el factorial.** $(p - 1)! = \\left(1 \\cdot 2 \\cdots \\frac{p-1}{2}\\right)\\left(\\frac{p+1}{2} \\cdots (p - 1)\\right)$. Los de la segunda mitad son $p - 1, p - 2, \\dots, p - \\frac{p-1}{2}$, es decir $p - k$ para $k = 1, \\dots, \\frac{p-1}2$.\n\n**Paso 3, $p - k \\equiv -k$.** La segunda mitad es $\\equiv (-1)(-2)\\cdots\\left(-\\frac{p-1}{2}\\right) = (-1)^{\\frac{p-1}{2}}x$.\n\n**Paso 4, juntar.** $-1 \\equiv x \\cdot (-1)^{\\frac{p-1}2}x = (-1)^{\\frac{p-1}{2}}x^2$.\n\n**Paso 5, el signo.** $p = 4m + 1$, así $\\frac{p-1}{2} = 2m$ es par: $(-1)^{2m} = 1$. Queda $x^2 \\equiv -1$. $\\blacksquare$\n\n**Ejemplo.** $p = 5$: $x = 2! = 2$, $x^2 = 4 \\equiv -1 \\pmod 5$. ✓"
 }

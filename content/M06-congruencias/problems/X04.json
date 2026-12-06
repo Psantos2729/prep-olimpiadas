@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "Halla el resto de $2^{100}$ al dividir entre $13$.",
-  "solution": "**$3$.** Por Fermat, $2^{12} \\equiv 1$. $100 = 12 \\cdot 8 + 4$, así que $2^{100} \\equiv 2^4 = 16 \\equiv 3$.",
+  "solution": "**Respuesta: $3$.**\n\n**Paso 1, Fermat.** $13$ es primo: $2^{12} \\equiv 1$.\n\n**Paso 2, dividir.** $100 = 12 \\cdot 8 + 4$: $2^{100} \\equiv 2^4 = 16 \\equiv 3$.",
   "answerHash": "0d94912461cbcdd394b487d4024193b7bea082bd5394c44339826b76946481ef"
 }

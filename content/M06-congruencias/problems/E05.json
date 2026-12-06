@@ -21,5 +21,5 @@
       "points": 1
     }
   ],
-  "solution": "Si $d$ divide a $21n + 4$ y a $14n + 3$, divide a $3(14n + 3) - 2(21n + 4) = 1$. Así el mcd es $1$ y la fracción es irreducible. $\\blacksquare$"
+  "solution": "**Paso 1, qué hay que probar.** Irreducible significa $\\gcd(21n + 4, 14n + 3) = 1$.\n\n**Paso 2, combinar para eliminar $n$.** $3(14n + 3) = 42n + 9$ y $2(21n + 4) = 42n + 8$. Restando: $1$.\n\n**Paso 3, conclusión.** Un divisor común divide a esa combinación, que es $1$. El mcd es $1$. $\\blacksquare$"
 }

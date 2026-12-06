@@ -23,5 +23,5 @@
       "points": 1
     }
   ],
-  "solution": "Por Fermat, $n^5 \\equiv n \\pmod 5$. Módulo $3$: $n^3 \\equiv n$, así que $n^5 = n^3 \\cdot n^2 \\equiv n^3 \\equiv n$. Módulo $2$: $n^5$ y $n$ tienen la misma paridad. Como $2, 3, 5$ son primos distintos, $30 \\mid n^5 - n$. $\\blacksquare$"
+  "solution": "**Paso 1, partir $30$.** $30 = 2 \\cdot 3 \\cdot 5$, primos distintos.\n\n**Paso 2, módulo $5$.** Fermat: $n^5 \\equiv n$.\n\n**Paso 3, módulo $3$.** Fermat: $n^3 \\equiv n$, así $n^5 = n^3 n^2 \\equiv n \\cdot n^2 = n^3 \\equiv n$.\n\n**Paso 4, módulo $2$.** $n^5$ y $n$ tienen la misma paridad.\n\n**Paso 5, juntar.** Múltiplo de $2$, $3$ y $5$: múltiplo de $30$. $\\blacksquare$"
 }

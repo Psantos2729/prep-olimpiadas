@@ -9,5 +9,5 @@
     "Suma aparte de $2000$ a $2012$."
   ],
   "answerHash": "d655337e6cd84757861b3230d6c73813a34a6e92ff4e13f3d8804e202702608f",
-  "solution": "**$28077$.** De $0000$ a $1999$: en cada una de las tres últimas posiciones cada cifra aparece $200$ veces, que suma $3 \\cdot 200 \\cdot 45 = 27000$; la primera cifra es $1$ en $1000$ números: $1000$. Subtotal $28000$. De $2000$ a $2012$: los millares aportan $2 \\cdot 13 = 26$, las decenas $3$ (en $2010$, $2011$, $2012$) y las unidades $45 + 3 = 48$: en total $77$. Total $28077$."
+  "solution": "**Respuesta: $28077$.**\n\n**Paso 1, de $0$ a $1999$ con cuatro cifras.** Escribe cada número con cuatro cifras ($0000$ a $1999$). En cada una de las tres últimas posiciones, cada cifra $0$–$9$ aparece $2000 / 10 = 200$ veces. Suma: $3 \\cdot 200 \\cdot (0 + 1 + \\dots + 9) = 3 \\cdot 200 \\cdot 45 = 27000$.\n\n**Paso 2, la primera cifra.** Es $1$ en $1000$ números ($1000$ a $1999$): suma $1000$. Subtotal $28000$.\n\n**Paso 3, de $2000$ a $2012$.** $13$ números. Millares: $2 \\cdot 13 = 26$. Centenas: $0$. Decenas: $1$ en $2010, 2011, 2012$: $3$. Unidades: $0 + 1 + \\dots + 9$ (de $2000$ a $2009$) $+ 0 + 1 + 2 = 48$. Total $77$.\n\n**Paso 4, sumar.** $28000 + 77 = 28077$."
 }

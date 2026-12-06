@@ -12,5 +12,5 @@
     "$50$"
   ],
   "answer": 2,
-  "solution": "$101$ es primo, así que por Wilson $100! \\equiv -1 \\equiv 100 \\pmod{101}$."
+  "solution": "**Paso 1, Wilson.** $101$ es primo: $100! \\equiv -1 \\pmod{101}$.\n\n**Paso 2, como resto.** $-1 \\equiv 100$."
 }

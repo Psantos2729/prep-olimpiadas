@@ -8,6 +8,6 @@
     "$d_n$ divide a la diferencia, $2n + 1$.",
     "Si $d \\mid 2n + 1$ y $d \\mid n^2 + 1$, entonces $d \\mid 4n^2 + 4$ y $d \\mid (2n+1)(2n-1) = 4n^2 - 1$."
   ],
-  "solution": "**$5$.** $d$ divide a $(n+1)^2 + 1 - (n^2 + 1) = 2n + 1$. Entonces divide a $4(n^2 + 1) - (2n + 1)(2n - 1) = 5$. Con $n = 2$: $\\gcd(5, 10) = 5$.",
+  "solution": "**Respuesta: $5$.**\n\n**Paso 1, la propiedad del mcd.** Si $d$ divide a dos números, divide a cualquier combinación de ellos (sumas, restas, múltiplos).\n\n**Paso 2, primera combinación.** $d$ divide a $(n + 1)^2 + 1 - (n^2 + 1) = 2n + 1$.\n\n**Paso 3, segunda combinación.** Queremos eliminar la $n$. $(2n + 1)(2n - 1) = 4n^2 - 1$, y $4(n^2 + 1) = 4n^2 + 4$. Restando: $4(n^2 + 1) - (2n + 1)(2n - 1) = 5$. Como $d$ divide a $n^2 + 1$ y a $2n + 1$, divide a $5$.\n\n**Paso 4, se alcanza.** $n = 2$: $\\gcd(5, 10) = 5$.\n\n> **Qué aprender:** combina los dos números hasta que la variable desaparezca; lo que queda acota el mcd.",
   "answerHash": "00844cf1162422526025b16e388f0654a6e5aaff575657e59365da8b46f9afe9"
 }

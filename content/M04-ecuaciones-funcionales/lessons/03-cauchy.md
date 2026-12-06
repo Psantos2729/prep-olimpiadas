@@ -1,34 +1,82 @@
 # La ecuación de Cauchy y la regularidad
 
-La ecuación de **Cauchy** es $f(x + y) = f(x) + f(y)$. Aparece escondida en muchísimos problemas, así que conviene saber exactamente qué se puede concluir de ella.
+La ecuación de **Cauchy** es $f(x + y) = f(x) + f(y)$. Aparece escondida en muchísimos problemas, así que conviene saber exactamente qué se puede concluir de ella y qué no.
 
-- **En los racionales**, siempre: $f(q) = q\,f(1)$ para todo $q \in \mathbb Q$.
-- **En los reales**, solo con una hipótesis extra: si $f$ es **monótona**, **continua** o **acotada** en algún intervalo, entonces $f(x) = cx$.
-- Sin hipótesis extra existen soluciones "monstruosas" que no son lineales. Por eso, en un problema sobre los reales, **no puedes** concluir $f(x) = cx$ solo de Cauchy: tienes que sacar la regularidad de la propia ecuación.
+## Las palabras que vamos a usar
+
+- **Ecuación de Cauchy:** $f(x + y) = f(x) + f(y)$ para todo $x, y$. En palabras: "la $f$ de una suma es la suma de las $f$".
+- **Lineal:** $f(x) = cx$ para una constante $c$. Toda función lineal cumple Cauchy: $c(x + y) = cx + cy$.
+- **Racional** ($\mathbb Q$): fracción de enteros, $\frac mn$. **Real** ($\mathbb R$): cualquier número de la recta, incluidos $\sqrt2$ y $\pi$.
+- **Monótona:** siempre creciente o siempre decreciente.
+- **Continua:** su gráfica se dibuja sin levantar el lápiz (sin saltos).
+- **Acotada en un intervalo:** en ese tramo, sus valores no pasan de cierto número.
+- **Regularidad:** cualquier propiedad de este tipo (monótona, continua, acotada).
+- **Impar:** $f(-x) = -f(x)$.
+
+## Qué se puede concluir
+
+- **En los racionales, siempre:** $f(q) = q \cdot f(1)$ para todo racional $q$.
+- **En los reales, solo con regularidad:** si además $f$ es monótona, continua o acotada en algún intervalo, entonces $f(x) = cx$.
+- **Sin regularidad** existen soluciones "monstruosas" que no son lineales. Por eso, en los reales, **no puedes** concluir $f(x) = cx$ solo con Cauchy: tienes que sacar la regularidad del propio problema.
+
+**Un ejemplo muy simple.** Si $f$ cumple Cauchy y $f(1) = 5$, ¿cuánto vale $f(3)$? $f(2) = f(1 + 1) = 5 + 5 = 10$, y $f(3) = f(2 + 1) = 10 + 5 = 15$. En general $f(n) = 5n$ para enteros positivos: así empieza la prueba del ejemplo 1.
+
+## Para qué sirve y cuál es el objetivo
+
+Muchas ecuaciones, después de restar algo (como $x^2$ o $f(0)$), se convierten en Cauchy. El objetivo es: (1) llegar a Cauchy, (2) encontrar en el problema alguna regularidad, y (3) concluir que es lineal.
+
+## La receta
+
+1. Si la ecuación tiene un término "molesto" ($xy$, una constante), réstalo para obtener Cauchy.
+2. Saca $f(0) = 0$ y $f(-x) = -f(x)$.
+3. Busca regularidad: ¿el problema dice "continua", "creciente", "$f(x) \ge 0$"?
+4. Concluye $f(x) = cx$ y vuelve a la función original. Verifica.
+
+## Cómo saber si lo hiciste bien
+
+- En los **reales**, ¿usaste alguna regularidad? Si no, la conclusión $f(x) = cx$ es un error.
+- En los **racionales** no hace falta regularidad.
+- ¿Verificaste la respuesta en la ecuación original?
 
 ## Ejemplo 1: Cauchy en los racionales
 
 **Problema.** Si $f: \mathbb Q \to \mathbb R$ cumple $f(x + y) = f(x) + f(y)$, prueba que $f(q) = q\,f(1)$.
 
-**Solución.** $x = y = 0$ da $f(0) = 0$, y $y = -x$ da $f(-x) = -f(x)$. Por inducción $f(nx) = n\,f(x)$ para $n \ge 1$, y por la imparidad para todo entero $n$. Con $q = \frac mn$ ($n \ge 1$): $n\,f(q) = f(nq) = f(m) = m\,f(1)$, así que $f(q) = \frac mn f(1)$. $\blacksquare$
+**Paso 1, el cero.** $x = y = 0$: $f(0) = 2f(0)$, así que $f(0) = 0$.
 
-> **Qué aprender:** el orden es $\mathbb N \to \mathbb Z \to \mathbb Q$. Cada paso usa solo la ecuación.
+**Paso 2, impar.** $y = -x$: $f(0) = f(x) + f(-x)$, así que $f(-x) = -f(x)$.
+
+**Paso 3, múltiplos enteros.** Por inducción, $f(nx) = n\,f(x)$ para $n \ge 1$: vale para $n = 1$, y $f((n+1)x) = f(nx) + f(x) = (n + 1)f(x)$. Por el paso 2, también para $n$ negativo.
+
+**Paso 4, fracciones.** Sea $q = \frac mn$ con $n \ge 1$. Por el paso 3 con $x = q$: $n\,f(q) = f(nq) = f(m) = m\,f(1)$. Dividiendo entre $n$: $f(q) = \frac mn f(1) = q\,f(1)$. $\blacksquare$
+
+> **Qué aprender:** el orden es naturales $\to$ enteros $\to$ racionales. Cada paso usa solo la ecuación.
 
 ## Ejemplo 2: monótona implica lineal
 
 **Problema.** $f: \mathbb R \to \mathbb R$ es creciente y cumple Cauchy. Prueba que $f(x) = cx$ con $c = f(1)$.
 
-**Solución.** Por el ejemplo 1, $f(q) = cq$ en los racionales, y $c = f(1) \ge f(0) = 0$. Sea $x$ real y $p < x < q$ racionales. Por ser creciente, $cp = f(p) \le f(x) \le f(q) = cq$. Tomando $p$ y $q$ tan cerca de $x$ como se quiera, $f(x) = cx$. $\blacksquare$
+**Paso 1, en los racionales ya sabemos.** Por el ejemplo 1, $f(q) = cq$ para todo racional $q$. Además $c = f(1) \ge f(0) = 0$ (creciente).
 
-> **Qué aprender:** los racionales están **en todas partes**: cualquier hipótesis que permita "apretar" $f(x)$ entre valores racionales cierra el problema.
+**Paso 2, apretar.** Sea $x$ real cualquiera y $p < x < q$ dos racionales. Por ser creciente: $f(p) \le f(x) \le f(q)$, o sea $cp \le f(x) \le cq$.
+
+**Paso 3, acercar.** Hay racionales tan cerca de $x$ como quieras (por ejemplo, las aproximaciones decimales de $x$). Si $p$ y $q$ se acercan a $x$, $cp$ y $cq$ se acercan a $cx$, y $f(x)$ queda atrapado en medio. Así $f(x) = cx$. $\blacksquare$
+
+> **Qué aprender:** los racionales están **en todas partes**: cualquier propiedad que permita "apretar" $f(x)$ entre valores racionales cierra el problema.
 
 ## Ejemplo 3: la ecuación de Jensen
 
 **Problema.** Halla todas las $f: \mathbb R \to \mathbb R$ **continuas** con $f\!\left(\frac{x + y}{2}\right) = \frac{f(x) + f(y)}{2}$.
 
-**Solución.** Sea $g(x) = f(x) - f(0)$, que también cumple la ecuación y $g(0) = 0$. Con $y = 0$: $g\!\left(\frac x2\right) = \frac{g(x)}{2}$. Entonces
-$$g(x + y) = 2\,g\!\left(\frac{x + y}{2}\right) = g(x) + g(y).$$
-Así $g$ cumple Cauchy y es continua, de modo que $g(x) = cx$ (la continuidad permite apretar como en el ejemplo 2). Respuesta: $f(x) = cx + d$, que cumple. $\blacksquare$
+**Paso 1, quitar la constante.** Sea $g(x) = f(x) - f(0)$. Restando $f(0)$ en ambos lados, $g$ cumple la misma ecuación, y $g(0) = 0$.
+
+**Paso 2, $y = 0$.** $g\!\left(\frac x2\right) = \frac{g(x) + 0}{2}$, es decir $g\!\left(\frac x2\right) = \frac{g(x)}{2}$.
+
+**Paso 3, aparece Cauchy.** $g(x + y) = 2\,g\!\left(\frac{x + y}{2}\right)$ (paso 2 con $x + y$) $= 2 \cdot \frac{g(x) + g(y)}{2} = g(x) + g(y)$.
+
+**Paso 4, regularidad.** $g$ es continua (porque $f$ lo es), así que $g(x) = cx$.
+
+**Paso 5, respuesta.** $f(x) = cx + d$. Verificación: $c\frac{x + y}{2} + d = \frac{(cx + d) + (cy + d)}{2}$. ✓ $\blacksquare$
 
 > **Qué aprender:** quitar $f(0)$ es el truco estándar para convertir ecuaciones "afines" en Cauchy.
 
@@ -36,17 +84,29 @@ Así $g$ cumple Cauchy y es continua, de modo que $g(x) = cx$ (la continuidad pe
 
 **Problema.** Halla todas las $f: \mathbb Q \to \mathbb Q$ con $f(x + y) = f(x) + f(y) + xy$.
 
-**Solución.** Como $\frac{(x+y)^2}{2} = \frac{x^2}{2} + \frac{y^2}{2} + xy$, la función $g(x) = f(x) - \frac{x^2}{2}$ cumple Cauchy en $\mathbb Q$. Por el ejemplo 1, $g(x) = cx$, y $f(x) = \frac{x^2}{2} + cx$ con $c \in \mathbb Q$. Todas cumplen. $\blacksquare$
+**Paso 1, el estorbo.** $xy$ viene de un cuadrado: $\frac{(x+y)^2}{2} = \frac{x^2}{2} + \frac{y^2}{2} + xy$.
 
-> **Qué aprender:** el término cruzado $xy$ "viene de" un cuadrado. Lo mismo con $x^2 y + xy^2$, que viene de un cubo.
+**Paso 2, restar.** $g(x) = f(x) - \frac{x^2}{2}$. Entonces $g(x + y) = f(x) + f(y) + xy - \frac{x^2}{2} - \frac{y^2}{2} - xy = g(x) + g(y)$.
+
+**Paso 3, racionales.** Por el ejemplo 1 (no hace falta regularidad en $\mathbb Q$): $g(x) = cx$.
+
+**Paso 4, respuesta.** $f(x) = \frac{x^2}{2} + cx$ con $c$ racional. Todas cumplen (rehaz el paso 2 al revés). $\blacksquare$
+
+> **Qué aprender:** el término cruzado $xy$ "viene de" un cuadrado.
 
 ## Ejemplo 5: sacar la regularidad de la ecuación
 
 **Problema.** Halla todas las $f: \mathbb R \to \mathbb R$ con $f(x + y) = f(x) + f(y)$ y $f(x) \ge 0$ para todo $x \ge 0$.
 
-**Solución.** Si $x \le y$, entonces $f(y) = f(x) + f(y - x) \ge f(x)$: $f$ es **creciente**. Por el ejemplo 2, $f(x) = cx$ con $c \ge 0$, y todas sirven. $\blacksquare$
+**Paso 1, buscar monotonía.** Sean $x \le y$. Escribe $y = x + (y - x)$ con $y - x \ge 0$.
 
-> **Qué aprender:** positividad en $[0, \infty)$ más Cauchy da monotonía. Busca en el problema algo que diga "$f \ge 0$" (por ejemplo, un cuadrado).
+**Paso 2, usar Cauchy.** $f(y) = f(x) + f(y - x)$.
+
+**Paso 3, usar la condición.** $f(y - x) \ge 0$, así que $f(y) \ge f(x)$: $f$ es **creciente**.
+
+**Paso 4, concluir.** Por el ejemplo 2, $f(x) = cx$, con $c = f(1) \ge 0$. Todas estas cumplen. $\blacksquare$
+
+> **Qué aprender:** "$f \ge 0$ en los positivos" más Cauchy da monotonía.
 
 ## Inténtalo tú
 

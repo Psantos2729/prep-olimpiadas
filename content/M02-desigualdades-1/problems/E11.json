@@ -23,5 +23,5 @@
       "points": 2
     }
   ],
-  "solution": "Como $a + b + c = 3$, $2(ab + bc + ca) = 9 - (a^2 + b^2 + c^2)$, y la desigualdad equivale a\n$$a^2 + b^2 + c^2 + 2(\\sqrt a + \\sqrt b + \\sqrt c) \\ge 9.$$\nPor AM-GM, $a^2 + \\sqrt a + \\sqrt a \\ge 3\\sqrt[3]{a^2 \\cdot a} = 3a$, y lo mismo con $b$ y $c$. Sumando, el lado izquierdo es al menos $3(a + b + c) = 9$. $\\blacksquare$"
+  "solution": "**Paso 1, quitar $ab + bc + ca$.** $(a + b + c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)$, y $a + b + c = 3$. Así $2(ab + bc + ca) = 9 - (a^2 + b^2 + c^2)$.\n\n**Paso 2, reescribir la meta.** Multiplicando por $2$, la desigualdad es $2(\\sqrt a + \\sqrt b + \\sqrt c) \\ge 9 - (a^2 + b^2 + c^2)$, es decir\n$$a^2 + b^2 + c^2 + 2\\sqrt a + 2\\sqrt b + 2\\sqrt c \\ge 9.$$\n\n**Paso 3, AM-GM para una variable.** $a^2 + \\sqrt a + \\sqrt a \\ge 3\\sqrt[3]{a^2 \\cdot \\sqrt a \\cdot \\sqrt a} = 3\\sqrt[3]{a^3} = 3a$.\n\n**Paso 4, sumar.** Igual con $b$ y $c$. Sumando: lado izquierdo $\\ge 3(a + b + c) = 9$. $\\blacksquare$\n\n> **Qué aprender:** usa la condición para cambiar la desigualdad por otra donde cada variable aparece sola; después AM-GM variable por variable."
 }

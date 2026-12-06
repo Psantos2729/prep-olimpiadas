@@ -8,6 +8,6 @@
     "Parte $\\frac{16}{x}$ en dos sumandos iguales para que el producto sea constante.",
     "$x^2 + \\frac8x + \\frac8x \\ge 3\\sqrt[3]{64}$."
   ],
-  "solution": "**Respuesta: $12$.** $x^2 + \\frac8x + \\frac8x \\ge 3\\sqrt[3]{x^2 \\cdot \\frac{64}{x^2}} = 12$, con igualdad si $x^2 = \\frac8x$, es decir $x = 2$, donde vale $4 + 8 = 12$.",
+  "solution": "**Respuesta: $12$.**\n\n**Paso 1, la idea.** AM-GM da un número fijo cuando el **producto** de los términos no depende de $x$. $x^2 \\cdot \\frac{16}{x} = 16x$ todavía depende de $x$. Partimos $\\frac{16}x$ en dos: $x^2 \\cdot \\frac8x \\cdot \\frac8x = 64$. ✓\n\n**Paso 2, AM-GM con tres términos.** $x^2 + \\frac8x + \\frac8x \\ge 3\\sqrt[3]{x^2 \\cdot \\frac{64}{x^2}} = 3\\sqrt[3]{64} = 12$.\n\n**Paso 3, igualdad.** Cuando los tres términos son iguales: $x^2 = \\frac8x$, $x^3 = 8$, $x = 2$. Ahí vale $4 + 8 = 12$. ✓\n\n> **Qué aprender:** parte un término en pedazos iguales para que el producto se cancele.",
   "answerHash": "213dde0c3232b9e70809a110fd1c8b811da677f0f362306a6e844e0bfeea2b06"
 }

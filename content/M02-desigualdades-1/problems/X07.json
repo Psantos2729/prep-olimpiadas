@@ -15,5 +15,5 @@
       "points": 3
     }
   ],
-  "solution": "$a^3 + b^3 - a^2b - ab^2 = a^2(a - b) - b^2(a - b) = (a - b)^2(a + b) \\ge 0$, porque $(a-b)^2 \\ge 0$ y $a + b > 0$. Igualdad si $a = b$. $\\blacksquare$"
+  "solution": "**Paso 1, restar.** $a^3 + b^3 - ab(a + b) = a^3 - a^2b + b^3 - ab^2$.\n\n**Paso 2, agrupar.** $a^2(a - b) - b^2(a - b) = (a - b)(a^2 - b^2) = (a - b)^2(a + b)$.\n\n**Paso 3, signo.** $(a - b)^2 \\ge 0$ y $a + b > 0$: el producto es $\\ge 0$. Igualdad si $a = b$. $\\blacksquare$"
 }

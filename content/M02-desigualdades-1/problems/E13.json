@@ -9,5 +9,5 @@
     "$3a^2 - 18ab + 27b^2 = 3(a - 3b)^2$. Completa el cuadrado en $c$."
   ],
   "answerHash": "d1e253af3b7f5b37f849c74d67260f79e5c30079b61ce5af06c87a4c382de199",
-  "solution": "**$192$.** Agrupando: $3a^2 - 18ab + 27b^2 = 3(a-3b)^2$ y $5c^2 - 30c = 5(c-3)^2 - 45$. La expresión es $$3(a-3b)^2 + 5(c-3)^2 + 192 \\ge 192,$$ con igualdad en $c = 3$, $a = 3b$ (por ejemplo $a = 3$, $b = 1$, $c = 3$)."
+  "solution": "**Respuesta: $192$.**\n\n**Paso 1, agrupar $a$ y $b$.** $3a^2 - 18ab + 27b^2 = 3(a^2 - 6ab + 9b^2) = 3(a - 3b)^2$.\n\n**Paso 2, completar el cuadrado en $c$.** $5c^2 - 30c = 5(c^2 - 6c) = 5\\left((c - 3)^2 - 9\\right) = 5(c - 3)^2 - 45$.\n\n**Paso 3, juntar.** La expresión es $3(a - 3b)^2 + 5(c - 3)^2 - 45 + 237 = 3(a - 3b)^2 + 5(c - 3)^2 + 192$.\n\n**Paso 4, mínimo.** Los cuadrados son $\\ge 0$: todo es $\\ge 192$. Se alcanza con $c = 3$ y $a = 3b$ (por ejemplo $a = 3$, $b = 1$)."
 }

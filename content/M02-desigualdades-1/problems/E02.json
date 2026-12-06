@@ -22,7 +22,7 @@
       "points": 2
     }
   ],
-  "solution": "Sea $P(x) = c_0 + c_1 x + \\cdots + c_d x^d$ con todos los $c_j \\ge 0$. Entonces\n$$\\sum_{i=1}^k P(x_i) = \\sum_{j=0}^{d} c_j \\left(x_1^j + x_2^j + \\cdots + x_k^j\\right).$$\nPor AM-GM, para cada $j$,\n$$x_1^j + \\cdots + x_k^j \\ge k \\sqrt[k]{(x_1 x_2 \\cdots x_k)^j} = k.$$\nComo $c_j \\ge 0$, multiplicar por $c_j$ conserva la desigualdad, y sumando: $\\sum_i P(x_i) \\ge \\sum_j c_j k = k P(1)$. $\\blacksquare$",
+  "solution": "**Paso 1, escribir el polinomio.** $P(x) = c_0 + c_1x + \\dots + c_dx^d$, con todos los $c_j \\ge 0$. Entonces $P(1) = c_0 + c_1 + \\dots + c_d$.\n\n**Paso 2, reordenar la suma.** Sumando $P(x_1) + \\dots + P(x_k)$ y agrupando por potencias:\n$$\\sum_{i=1}^k P(x_i) = c_0 \\cdot k + c_1(x_1 + \\dots + x_k) + c_2(x_1^2 + \\dots + x_k^2) + \\dots$$\n\n**Paso 3, AM-GM en cada grupo.** Para cada $j$: $x_1^j + \\dots + x_k^j \\ge k\\sqrt[k]{x_1^j \\cdots x_k^j} = k\\sqrt[k]{(x_1 \\cdots x_k)^j} = k\\sqrt[k]{1} = k$.\n\n**Paso 4, multiplicar por $c_j \\ge 0$.** Multiplicar por un número no negativo conserva la desigualdad: $c_j(x_1^j + \\dots + x_k^j) \\ge c_j k$.\n\n**Paso 5, sumar.** $\\sum P(x_i) \\ge k(c_0 + c_1 + \\dots + c_d) = kP(1)$. $\\blacksquare$\n\n> **Qué aprender:** con un polinomio de coeficientes no negativos, trabaja potencia por potencia.",
   "links": [
     {
       "label": "Discusión en OMA Foros",

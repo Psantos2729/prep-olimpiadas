@@ -5,6 +5,6 @@
   "source": "Clásico",
   "statement": "Sean $x, y, z > 0$ con $x + y + z = 1$. Halla el mínimo de $\\dfrac{x^2}{x+y} + \\dfrac{y^2}{y+z} + \\dfrac{z^2}{z+x}$.",
   "hints": [],
-  "solution": "**$\\frac12$.** Por la forma de fracciones, la suma es al menos $\\frac{(x+y+z)^2}{2(x+y+z)} = \\frac12$, con igualdad en $x = y = z = \\frac13$.",
+  "solution": "**Respuesta: $\\frac12$.**\n\n**Paso 1, forma de fracciones.** $\\frac{x^2}{x + y} + \\frac{y^2}{y + z} + \\frac{z^2}{z + x} \\ge \\frac{(x + y + z)^2}{(x + y) + (y + z) + (z + x)} = \\frac{1}{2}$.\n\n**Paso 2, igualdad.** $x = y = z = \\frac13$: cada término es $\\frac{1/9}{2/3} = \\frac16$, suma $\\frac12$. ✓",
   "answerHash": "231e0d218e78457050e2492679ee38520480a74217b55d98d6e076eab96aeea9"
 }

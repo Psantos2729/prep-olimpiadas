@@ -5,6 +5,6 @@
   "source": "Clásico",
   "statement": "Sean $a, b, c > 0$ con $abc = 8$. Halla el mínimo de $(1+a)(1+b)(1+c)$.",
   "hints": [],
-  "solution": "**$27$.** Desarrollando, $1 + (a+b+c) + (ab+bc+ca) + abc$. Por AM-GM, $a + b + c \\ge 3\\sqrt[3]{8} = 6$ y $ab + bc + ca \\ge 3\\sqrt[3]{64} = 12$, así que el producto es al menos $1 + 6 + 12 + 8 = 27$, con igualdad en $a = b = c = 2$.",
+  "solution": "**Respuesta: $27$.**\n\n**Paso 1, desarrollar.** $(1 + a)(1 + b)(1 + c) = 1 + (a + b + c) + (ab + bc + ca) + abc$.\n\n**Paso 2, AM-GM en cada grupo.** $a + b + c \\ge 3\\sqrt[3]{abc} = 3\\sqrt[3]8 = 6$. $ab + bc + ca \\ge 3\\sqrt[3]{(abc)^2} = 3\\sqrt[3]{64} = 12$.\n\n**Paso 3, sumar.** $\\ge 1 + 6 + 12 + 8 = 27$, con igualdad en $a = b = c = 2$: $3^3 = 27$. ✓",
   "answerHash": "478270f16814e56260e1ca1614728556b7bab025be7bae76f063d422f9a645c0"
 }

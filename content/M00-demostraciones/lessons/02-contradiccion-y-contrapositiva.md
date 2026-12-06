@@ -1,67 +1,127 @@
 # Contradicción y contrapositiva
 
-Hay enunciados que no se dejan probar de frente. Dos herramientas los rodean.
+Hay afirmaciones que no se dejan probar "de frente": empiezas por la hipótesis y no sabes qué hacer. Esta lección enseña dos maneras de **rodearlas**. Primero, las palabras.
 
-## Contrapositiva
+## Las palabras que vamos a usar
 
-"Si $P$, entonces $Q$" es **equivalente** a "si no $Q$, entonces no $P$". Probar una es probar la otra.
+- **Implicación** "si $P$, entonces $Q$" (se escribe $P \Rightarrow Q$): cada vez que $P$ es cierta, $Q$ también. $P$ es la hipótesis, $Q$ la conclusión.
+- **Negación** de una afirmación ("no $P$"): la afirmación que es cierta justo cuando $P$ es falsa. La negación de "$n$ es par" es "$n$ es impar"; la de "$x > 3$" es "$x \le 3$".
+- **Negar "o" e "y":** la negación de "$A$ **o** $B$" es "no $A$ **y** no $B$"; la de "$A$ **y** $B$" es "no $A$ **o** no $B$".
+- **Negar "para todo" y "existe":** "no todos cumplen" = "existe uno que no cumple", y "no existe ninguno" = "todos fallan".
+- **Contrapositiva** de "si $P$, entonces $Q$": "si no $Q$, entonces no $P$". **Dicen lo mismo**: probar una es probar la otra.
+- **Recíproca** de "si $P$, entonces $Q$": "si $Q$, entonces $P$". **No** dice lo mismo. "Si llueve, el suelo se moja" es cierta; "si el suelo está mojado, llovió" puede ser falsa (alguien regó).
+- **Contradicción (absurdo):** llegar a algo imposible, como $1 = 0$ o "un número par es igual a uno impar".
+- **Reducción al absurdo:** suponer que la conclusión es **falsa** y deducir una contradicción. Como lo que supusimos lleva a algo imposible, lo supuesto era falso, y la conclusión es verdadera.
+- **$\gcd(a, b)$**: el máximo común divisor de $a$ y $b$. "$\gcd(a,b) = 1$" significa que la fracción $\frac ab$ ya está simplificada.
 
-Cuidado: "si $Q$, entonces $P$" (la **recíproca**) **no** es equivalente. "Si llueve, el suelo se moja" es cierto; "si el suelo está mojado, llovió" no tiene por qué serlo.
+## Para qué sirve y cuál es el objetivo
 
-## Reducción al absurdo
+Ambas técnicas te dan **algo con qué trabajar** cuando la hipótesis sola no alcanza.
 
-Supones que la conclusión es **falsa** y deduces algo imposible. Entonces la conclusión era verdadera. Al redactar, dilo desde la primera línea: "Supongamos, por contradicción, que…".
+- Con la **contrapositiva**, tu nuevo punto de partida es "no $Q$" y tu meta es "no $P$". Úsala cuando "no $Q$" sea concreto (por ejemplo, "$n$ no es primo" te da $n = ab$).
+- Con el **absurdo**, tienes **las dos cosas** a la vez: la hipótesis $P$ y la suposición "no $Q$". Tu meta es **cualquier** contradicción. Úsalo cuando la conclusión diga que algo **no existe** o **no puede pasar**.
+
+**Un ejemplo muy simple de contrapositiva.** "Si $n^2$ es par, entonces $n$ es par." De frente es incómodo (¿cómo saco $n$ de $n^2$?). La contrapositiva es "si $n$ es impar, entonces $n^2$ es impar", y esa ya la sabes: $n = 2k+1$ da $n^2 = 2(2k^2+2k)+1$. Probaste una; quedó probada la otra.
+
+**Un ejemplo muy simple de absurdo.** "No existe un entero mayor que todos los demás." Supongamos que sí, y llamémoslo $M$. Pero $M + 1$ también es entero y es mayor que $M$. Eso contradice que $M$ era el mayor. Así que no existe.
+
+## La receta
+
+1. Escribe $P$ y $Q$ por separado.
+2. Escribe la **negación** de $Q$ con cuidado (revisa los "o", "y", "para todo", "existe").
+3. **Contrapositiva:** parte de "no $Q$" y llega a "no $P$". **Absurdo:** escribe "Supongamos, por contradicción, que no $Q$" y busca algo imposible.
+4. Termina diciendo qué contradice qué, y la conclusión original.
+
+## Cómo saber si lo hiciste bien
+
+- ¿Negaste bien? Prueba con un caso: la afirmación y su negación nunca pueden ser ciertas a la vez.
+- ¿No confundiste contrapositiva con recíproca?
+- En el absurdo, ¿la contradicción final es **realmente** imposible, y señalaste contra qué choca?
+- ¿Usaste la suposición en algún paso? Si no, quizá era una prueba directa.
 
 ## Ejemplo 1: negar un "o"
 
 **Problema.** Sean $a, b$ enteros con $a + b \ge 15$. Prueba que $a \ge 8$ o $b \ge 8$.
 
-**Solución (contrapositiva).** La negación de "$a \ge 8$ o $b \ge 8$" es "$a \le 7$ **y** $b \le 7$". En ese caso $a + b \le 14$, que es la negación de la hipótesis. $\blacksquare$
+**Paso 1, separar.** $P$: "$a + b \ge 15$". $Q$: "$a \ge 8$ o $b \ge 8$". Probar $Q$ directo es incómodo: ¿cuál de los dos?
 
-> **Qué aprender:** al negar, "o" se vuelve "y" (y al revés). La contrapositiva convirtió un "alguno de los dos" incómodo en dos datos concretos.
+**Paso 2, negar $Q$.** "No ($a \ge 8$ o $b \ge 8$)" = "$a < 8$ **y** $b < 8$". Como son enteros, eso es $a \le 7$ y $b \le 7$.
 
-## Ejemplo 2: la recíproca del contraejemplo
+**Paso 3, contrapositiva.** Partimos de $a \le 7$ y $b \le 7$. Sumando: $a + b \le 14$. Eso es "no $P$" (porque $P$ decía $\ge 15$).
+
+**Paso 4, cerrar.** Probamos "si no $Q$, entonces no $P$", que equivale a lo pedido. $\blacksquare$
+
+> **Qué aprender:** la negación cambió un "alguno de los dos" incómodo por dos datos concretos.
+
+## Ejemplo 2: una recíproca que sí es cierta
 
 **Problema.** Prueba que si $2^n - 1$ es primo, entonces $n$ es primo.
 
-**Solución (contrapositiva).** Supón que $n$ no es primo: $n = ab$ con $1 < a, b < n$. Con $x = 2^a$,
-$$2^n - 1 = x^b - 1 = (x - 1)(x^{b-1} + x^{b-2} + \cdots + x + 1).$$
-El primer factor es $2^a - 1$, que cumple $1 < 2^a - 1 < 2^n - 1$. Así $2^n - 1$ tiene un divisor propio y no es primo. $\blacksquare$
+**Paso 1, elegir método.** "$n$ es primo" es difícil de usar. Pero "$n$ **no** es primo" da $n = ab$ con $1 < a, b < n$: algo concreto. Usamos contrapositiva: si $n$ no es primo, entonces $2^n - 1$ no es primo.
 
-> **Qué aprender:** en la lección 1 viste que "si $p$ es primo, $2^p-1$ es primo" es **falso**. Su recíproca, en cambio, es **cierta**. Nunca confundas una con otra.
+**Paso 2, sustituir.** Con $n = ab$ y llamando $x = 2^a$: $\;2^n - 1 = 2^{ab} - 1 = (2^a)^b - 1 = x^b - 1$.
+
+**Paso 3, factorizar.** Para cualquier $x$ y $b \ge 2$: $\;x^b - 1 = (x - 1)(x^{b-1} + x^{b-2} + \cdots + x + 1)$. (Compruébalo con $b = 2$: $x^2 - 1 = (x-1)(x+1)$.)
+
+**Paso 4, el factor sirve.** El primer factor es $2^a - 1$. Como $a > 1$, vale al menos $3$; como $a < n$, es menor que $2^n - 1$. Así que $2^n - 1$ tiene un divisor que no es $1$ ni él mismo: no es primo. $\blacksquare$
+
+> **Qué aprender:** en la lección 1 viste que "si $p$ es primo, $2^p - 1$ es primo" es **falsa**. Su recíproca es **cierta**. Nunca las confundas.
 
 ## Ejemplo 3: $\sqrt{2}$ es irracional
 
-**Solución.** Supón que no: $\sqrt{2} = \frac{a}{b}$ con $a, b$ enteros positivos y $\gcd(a,b)=1$. Entonces $a^2 = 2b^2$, así que $a^2$ es par y $a$ es par (si $a$ fuera impar, $a^2$ sería impar): $a = 2c$. Sustituyendo, $4c^2 = 2b^2$, o sea $b^2 = 2c^2$, y $b$ también es par. Pero entonces $2$ divide a $a$ y a $b$, contra $\gcd(a,b)=1$. $\blacksquare$
+**Paso 1, qué significa.** "Irracional" = **no** se puede escribir como fracción. Es un "no existe", ideal para el absurdo.
 
-> **Qué aprender:** la contradicción viene de exigir la fracción **simplificada** al inicio. Elegir bien qué suponer es parte del truco.
+**Paso 2, suponer lo contrario.** Supongamos que $\sqrt2 = \frac ab$ con $a, b$ enteros positivos. Toda fracción se puede simplificar, así que pedimos además $\gcd(a, b) = 1$.
+
+**Paso 3, quitar la raíz.** Elevando al cuadrado: $2 = \frac{a^2}{b^2}$, o sea $a^2 = 2b^2$. Entonces $a^2$ es par.
+
+**Paso 4, $a$ es par.** Si $a$ fuera impar, $a^2$ sería impar (lección 1). Por eso $a$ es par: $a = 2c$.
+
+**Paso 5, $b$ es par.** Sustituyendo, $4c^2 = 2b^2$, es decir $b^2 = 2c^2$. Con el mismo argumento, $b$ es par.
+
+**Paso 6, contradicción.** $a$ y $b$ son pares, así que $2$ divide a los dos, pero habíamos pedido $\gcd(a,b) = 1$. Imposible. Entonces $\sqrt2$ es irracional. $\blacksquare$
+
+> **Qué aprender:** la contradicción salió de pedir la fracción **simplificada** al inicio. Elegir bien qué suponer es parte del truco.
 
 ## Ejemplo 4: hay infinitos primos (Euclides)
 
-**Solución.** Supón que solo hay finitos: $p_1, p_2, \dots, p_k$. Sea $N = p_1 p_2 \cdots p_k + 1$. Al dividir $N$ entre cualquier $p_i$ sobra $1$, así que ningún $p_i$ divide a $N$. Pero $N > 1$ tiene algún factor primo, que no está en la lista. Contradicción. $\blacksquare$
+**Paso 1, suponer lo contrario.** Supongamos que hay **finitos** primos y que la lista completa es $p_1, p_2, \dots, p_k$.
 
-> **Qué aprender:** el absurdo sirve para "hay infinitos" o "no existe". La lista finita te deja **construir** un número nuevo que la rompe. Esta idea, con otro $N$, resuelve uno de los retos del módulo.
+**Paso 2, construir un número.** Sea $N = p_1 p_2 \cdots p_k + 1$ (el producto de todos, más uno).
+
+**Paso 3, ningún $p_i$ divide a $N$.** $p_1 p_2 \cdots p_k$ es múltiplo de cada $p_i$; al sumar $1$, dividir $N$ entre $p_i$ deja residuo $1$, no $0$.
+
+**Paso 4, contradicción.** $N > 1$, así que tiene algún factor primo. Ese primo no puede ser ningún $p_i$ (paso 3), pero la lista tenía **todos** los primos. Imposible. $\blacksquare$
+
+> **Qué aprender:** con una lista finita puedes **construir** un número nuevo que la rompe.
 
 ## Ejemplo 5: una ecuación sin soluciones
 
 **Problema.** Prueba que no existen enteros $a, b$ con $a^2 - 4b = 2$.
 
-**Solución.** Supón que sí. Entonces $a^2 = 4b + 2$ es par, luego $a$ es par: $a = 2c$. Sustituyendo, $4c^2 = 4b + 2$, es decir $2c^2 - 2b = 1$: un número par igual a $1$. Absurdo. $\blacksquare$
+**Paso 1, suponer lo contrario.** Supongamos que sí existen enteros $a, b$ con $a^2 - 4b = 2$.
 
-> **Qué aprender:** para "no hay soluciones", supón una y exprímela hasta que un lado sea par y el otro impar (o algo así de imposible).
+**Paso 2, paridad de $a$.** Despejando, $a^2 = 4b + 2 = 2(2b + 1)$, que es par. Como en el ejemplo 3, $a$ es par: $a = 2c$.
+
+**Paso 3, sustituir.** $4c^2 = 4b + 2$. Dividiendo entre $2$: $2c^2 = 2b + 1$.
+
+**Paso 4, contradicción.** El lado izquierdo es par y el derecho impar. Un número no puede ser las dos cosas. $\blacksquare$
+
+> **Qué aprender:** para "no hay soluciones", supón una y exprímela hasta que choquen par e impar (o algo igual de imposible).
 
 ## Ejemplo 6: un logaritmo irracional
 
 **Problema.** Prueba que $\log_2 3$ es irracional.
 
-**Solución.** Como $2 < 3 < 4$, $\log_2 3$ está entre $1$ y $2$, así que es positivo. Supón que $\log_2 3 = \frac{p}{q}$ con $p, q$ enteros positivos. Entonces $2^{p/q} = 3$ y elevando a la $q$, $2^p = 3^q$. El lado izquierdo es par y el derecho impar. Absurdo. $\blacksquare$
+**Paso 1, qué es $\log_2 3$.** Es el número $y$ tal que $2^y = 3$. Como $2^1 = 2 < 3 < 4 = 2^2$, está entre $1$ y $2$; en particular es positivo.
 
-> **Qué aprender:** traducir la suposición a una igualdad **entre enteros** suele destrabar todo. Aquí bastó la paridad.
+**Paso 2, suponer lo contrario.** $\log_2 3 = \frac pq$ con $p, q$ enteros positivos. Entonces $2^{p/q} = 3$.
 
-## Cuándo usar cada una
+**Paso 3, pasar a enteros.** Elevando ambos lados a la $q$: $2^p = 3^q$.
 
-- La **contrapositiva** sirve cuando "no $Q$" te da algo concreto con qué trabajar (como $n = ab$ o $a \le 7$).
-- El **absurdo** sirve cuando la conclusión dice que algo **no existe** o **no pasa** ("es irracional", "no hay solución", "no se puede").
+**Paso 4, contradicción.** $2^p$ (con $p \ge 1$) es par y $3^q$ es impar. No pueden ser iguales. $\blacksquare$
+
+> **Qué aprender:** traducir la suposición a una igualdad **entre enteros** destraba todo.
 
 ## Inténtalo tú
 

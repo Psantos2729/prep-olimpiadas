@@ -7,6 +7,6 @@
   "hints": [
     "$\\frac{BD}{DC} = \\frac{AB}{AC}$."
   ],
-  "solution": "**$\\frac72$.** $BD = 6 \\cdot \\frac{7}{12} = \\frac72$.",
+  "solution": "**Respuesta: $\\frac72$.**\n\n**Paso 1, la herramienta.** Teorema de la bisectriz: la bisectriz desde $A$ parte $BC$ en la misma razón que los lados vecinos:\n$$\\frac{BD}{DC} = \\frac{AB}{AC} = \\frac75.$$\n\n**Paso 2, repartir $BC = 6$.** $BD$ es $7$ partes y $DC$ es $5$ partes, $12$ partes en total. Cada parte mide $\\frac6{12} = \\frac12$. Así $BD = 7 \\cdot \\frac12 = \\frac72$.\n\n**Comprobación.** $DC = \\frac52$, $BD + DC = 6$ ✓ y $\\frac{7/2}{5/2} = \\frac75$ ✓.\n\n> **Qué aprender:** \"partir en razón $p : q$\" = dividir el total en $p + q$ partes iguales.",
   "answerHash": "df26b4641c272a71a8f66b5f2e8029b35c08ff889324e3094f9543cce2c688e3"
 }

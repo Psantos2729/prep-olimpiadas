@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "En el triángulo $ABC$, $\\angle A = 40^\\circ$. Sea $I$ el incentro. ¿Cuántos grados mide $\\angle BIC$?",
-  "solution": "**$110$.** $\\angle BIC = 90^\\circ + \\frac{\\angle A}{2}$.",
+  "solution": "**Respuesta: $110$.**\n\n**Paso 1.** $I$ está en las bisectrices de $B$ y $C$, así que en el triángulo $BIC$: $\\angle BIC = 180^\\circ - \\frac{\\angle B + \\angle C}{2}$.\n\n**Paso 2.** $\\angle B + \\angle C = 180^\\circ - 40^\\circ = 140^\\circ$, así que $\\angle BIC = 180^\\circ - 70^\\circ = 110^\\circ$ $\\left(= 90^\\circ + \\frac{40^\\circ}{2}\\right)$.",
   "answerHash": "fe2b4a6e320a4833474e332ecdb3f277e1b0d27606523e2483ca5cc9341fa484"
 }

@@ -7,6 +7,6 @@
   "hints": [
     "Calcula el área de dos formas."
   ],
-  "solution": "**$\\frac{24}{5}$.** La hipotenusa mide $10$ y el área $24$, así que $\\frac{10h}{2} = 24$ y $h = \\frac{24}{5}$.",
+  "solution": "**Respuesta: $\\frac{24}{5}$.**\n\n**Paso 1, la hipotenusa.** Por Pitágoras, $\\sqrt{6^2 + 8^2} = \\sqrt{100} = 10$.\n\n**Paso 2, el área de dos formas.** Con los catetos como base y altura: $\\frac{6 \\cdot 8}{2} = 24$. Con la hipotenusa como base y la altura $h$ buscada: $\\frac{10 \\cdot h}{2} = 5h$.\n\n**Paso 3, igualar.** $5h = 24$, así que $h = \\frac{24}{5}$.\n\n> **Qué aprender:** el área se puede calcular con cualquier lado como base; igualar dos cálculos da la altura.",
   "answerHash": "cfe44543e613983dde74d697147ed45321cfc8e7843d18e6fa05f985de9bc6c9"
 }

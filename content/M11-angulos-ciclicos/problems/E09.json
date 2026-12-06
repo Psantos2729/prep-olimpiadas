@@ -22,5 +22,5 @@
       "points": 1
     }
   ],
-  "solution": "Sea $D$ el pie de la altura desde $A$. En el triángulo rectángulo $ABD$, $\\angle BAH = \\angle BAD = 90^\\circ - \\angle B$. Por otro lado, $\\angle AOC = 2\\angle B$ (ángulo central) y $OA = OC$, así que $\\angle OAC = \\frac{180^\\circ - 2\\angle B}{2} = 90^\\circ - \\angle B$. $\\blacksquare$"
+  "solution": "**Paso 1, el lado de la altura.** Sea $D$ el pie de la altura desde $A$. $H$ está en $AD$, así que $\\angle BAH = \\angle BAD$. En el triángulo $ABD$, rectángulo en $D$:\n$$\\angle BAH = 90^\\circ - \\angle B.$$\n\n**Paso 2, el lado del circuncentro.** $\\angle AOC$ es central y abarca el arco $AC$, el mismo que el inscrito $\\angle B$: $\\angle AOC = 2\\angle B$. (Como el triángulo es acutángulo, $O$ está dentro y esto no da problemas de dibujo.)\n\n**Paso 3, isósceles.** $OA = OC$ (radios), así que los ángulos en $A$ y $C$ del triángulo $OAC$ son iguales:\n$$\\angle OAC = \\frac{180^\\circ - 2\\angle B}{2} = 90^\\circ - \\angle B.$$\n\n**Paso 4, comparar.** Los dos valen $90^\\circ - \\angle B$. $\\blacksquare$\n\n**Un ejemplo muy simple.** Equilátero: $\\angle B = 60^\\circ$ y los dos ángulos valen $30^\\circ$; de hecho $H = O$ y $AH$ es la bisectriz.\n\n> **Qué aprender:** $AH$ y $AO$ son \"simétricas\" respecto de la bisectriz de $A$. Aparece muchísimo."
 }

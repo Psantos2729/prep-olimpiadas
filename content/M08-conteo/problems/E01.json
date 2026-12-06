@@ -8,6 +8,6 @@
     "Con $y_i = x_i - 1$: $y_1 + \\cdots + y_5 = 15$ con $0 \\le y_i \\le 5$.",
     "Estrellas y barras sin tope, y resta con inclusión-exclusión los que tienen algún $y_i \\ge 6$."
   ],
-  "solution": "**$651$.** Con $y_i = x_i - 1 \\in [0, 5]$ y suma $15$. Sin tope: $\\binom{19}{4} = 3876$. Si $y_i \\ge 6$ para un $i$ fijo, restando $6$ quedan $\\binom{13}{4} = 715$; para dos índices, $\\binom74 = 35$; tres es imposible. Por inclusión-exclusión: $3876 - 5 \\cdot 715 + 10 \\cdot 35 = 651$.",
+  "solution": "**Respuesta: $651$.**\n\n**Paso 1, empezar en $0$.** Con $y_i = x_i - 1$: cada $y_i$ está entre $0$ y $5$, y $y_1 + \\dots + y_5 = 20 - 5 = 15$.\n\n**Paso 2, sin tope.** Soluciones en enteros $\\ge 0$ de una suma de $5$ variables igual a $15$: estrellas y barras, $\\binom{15 + 4}{4} = \\binom{19}{4} = 3876$.\n\n**Paso 3, quitar las que se pasan.** Sea $A_i$ el conjunto donde $y_i \\ge 6$. Si fijas un $i$ y restas $6$ a $y_i$, queda suma $9$: $\\binom{13}{4} = 715$. Para dos índices: suma $3$, $\\binom74 = 35$. Tres índices: suma $-3$, imposible.\n\n**Paso 4, inclusión-exclusión.** $3876 - \\binom51 \\cdot 715 + \\binom52 \\cdot 35 = 3876 - 3575 + 350 = 651$.\n\n> **Qué aprender:** topes superiores se manejan contando sin tope y restando con inclusión-exclusión.",
   "answerHash": "3836a7fd29c2be4efb7eb462187715f11c76733f96eb27c9d507826e4e6d9ee5"
 }

@@ -25,5 +25,5 @@
       "points": 1
     }
   ],
-  "solution": "Cuenta los pares $(B, A)$ con $A \\subseteq B \\subseteq \\{1, \\dots, n\\}$ y $|A| = m$. Si primero se elige $B$ con $|B| = k$ y luego $A$ dentro de $B$: $\\sum_k \\binom nk \\binom km$. Si primero se elige $A$ ($\\binom nm$ formas) y luego se decide, para cada uno de los otros $n - m$ elementos, si está en $B$: $\\binom nm 2^{n-m}$. $\\blacksquare$"
+  "solution": "**Paso 1, qué contamos.** Pares $(B, A)$ con $A \\subseteq B \\subseteq \\{1, \\dots, n\\}$ y $|A| = m$.\n\n**Paso 2, primero $B$.** Si $|B| = k$: $\\binom nk$ formas de $B$ y $\\binom km$ de $A$ dentro de $B$. Sumando sobre $k$: el lado izquierdo.\n\n**Paso 3, primero $A$.** $\\binom nm$ formas. Los otros $n - m$ elementos: cada uno está o no en $B$, $2^{n-m}$ formas. Total $\\binom nm 2^{n-m}$.\n\n**Paso 4, conclusión.** Contamos lo mismo dos veces. $\\blacksquare$"
 }

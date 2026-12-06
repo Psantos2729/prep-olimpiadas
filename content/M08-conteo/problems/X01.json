@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "¿Cuántas soluciones tiene $x + y + z + w = 12$ en enteros **positivos**?",
-  "solution": "**$165$.** Con $x' = x - 1$, etc., la suma es $8$ en enteros $\\ge 0$: $\\binom{11}{3} = 165$.",
+  "solution": "**Respuesta: $165$.**\n\n**Paso 1, pasar a $\\ge 0$.** Resta $1$ a cada variable: suma $8$ con $4$ variables $\\ge 0$.\n\n**Paso 2, estrellas y barras.** $\\binom{8 + 3}{3} = \\binom{11}{3} = 165$.",
   "answerHash": "13b8919d3cdf1746c2e44997fa6c1b7cf4b51f01f8540d55a14bd50153923987"
 }

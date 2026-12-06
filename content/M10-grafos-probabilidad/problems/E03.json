@@ -7,6 +7,6 @@
   "hints": [
     "Indicador por cada par de posiciones."
   ],
-  "solution": "**$\\frac{45}{2}$.** Cada uno de los $\\binom{10}{2} = 45$ pares de posiciones es una inversión con probabilidad $\\frac12$. Por linealidad, $\\frac{45}{2}$.",
+  "solution": "**Respuesta: $\\frac{45}{2}$.**\n\n**Paso 1, partir en piezas.** Para cada par de posiciones $i < j$ definimos una variable que vale $1$ si ese par es inversión y $0$ si no. El número de inversiones es la **suma** de esas variables.\n\n**Paso 2, cuántos pares.** $\\binom{10}{2} = \\frac{10 \\cdot 9}{2} = 45$ pares de posiciones.\n\n**Paso 3, la probabilidad de cada pieza.** Miremos solo los dos números en las posiciones $i$ y $j$. Si intercambiamos esos dos números obtenemos otra permutación, igual de probable. Esa operación cambia \"inversión\" por \"no inversión\" y viceversa. Así hay tantas permutaciones con inversión en $(i, j)$ como sin ella: probabilidad $\\frac12$.\n\n**Paso 4, linealidad.** La esperanza de una suma es la suma de esperanzas, aunque las piezas dependan entre sí:\n$$E[\\text{inversiones}] = 45 \\cdot \\frac12 = \\frac{45}{2}.$$\n\n> **Qué aprender:** escribe lo que cuentas como suma de \"indicadores\" ($0$ o $1$) y usa linealidad.",
   "answerHash": "b0df05021632ddcdf072e52323d4184a479604ed9398d5bd2e2706cbd88f933f"
 }

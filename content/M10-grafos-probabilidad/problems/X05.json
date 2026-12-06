@@ -12,5 +12,5 @@
     "Un camino de $5$ vértices"
   ],
   "answer": 1,
-  "solution": "En $K_5$ todos los grados son $4$, pares, y es conexo. $K_4$ y el cubo tienen grados $3$, y el camino tiene dos vértices de grado $1$."
+  "solution": "**Respuesta: $K_5$.**\n\n**Paso 1, el criterio (Euler).** Un grafo conexo tiene ese circuito si y solo si todos sus grados son pares.\n\n**Paso 2, revisar cada opción.**\n- $K_4$: cada vértice tiene $3$ vecinos, impar. No.\n- $K_5$: cada vértice tiene $4$ vecinos, par, y es conexo. Sí.\n- Cubo: cada vértice tiene $3$ vecinos. No.\n- Camino de $5$ vértices: los extremos tienen grado $1$. No."
 }

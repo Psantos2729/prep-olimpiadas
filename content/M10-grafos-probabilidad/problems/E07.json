@@ -7,6 +7,6 @@
   "hints": [
     "Las rachas son $1$ más el número de cambios entre lanzamientos consecutivos."
   ],
-  "solution": "**$\\frac{11}{2}$.** El número de rachas es $1 + $ (número de $i$ con el lanzamiento $i$ distinto del $i + 1$). Cada una de las $9$ posiciones cambia con probabilidad $\\frac12$, así que la esperanza es $1 + \\frac92 = \\frac{11}{2}$.",
+  "solution": "**Respuesta: $\\frac{11}{2}$.**\n\n**Paso 1, contar rachas de otra forma.** Recorre los lanzamientos de izquierda a derecha. Empieza una racha en el lanzamiento $1$, y empieza una nueva cada vez que el resultado **cambia**. En CCSCCC hay cambios entre $2$ y $3$ y entre $3$ y $4$: $1 + 2 = 3$ rachas.\n\nAsí: rachas $= 1 + $ (número de $i$ entre $1$ y $9$ con lanzamiento $i \\ne$ lanzamiento $i + 1$).\n\n**Paso 2, probabilidad de cada cambio.** Sea cual sea el lanzamiento $i$, el siguiente es distinto con probabilidad $\\frac12$.\n\n**Paso 3, linealidad.** Hay $9$ posiciones posibles de cambio, cada una con esperanza $\\frac12$:\n$$E[\\text{rachas}] = 1 + 9 \\cdot \\tfrac12 = \\tfrac{11}{2}.$$\n\n**Comprobación.** Con $2$ lanzamientos: CC, SS tienen $1$ racha; CS, SC tienen $2$. Promedio $\\frac32 = 1 + 1 \\cdot \\frac12$. ✓\n\n> **Qué aprender:** si una cantidad es difícil de contar directamente, escríbela como $1 +$ número de \"cambios\" y usa linealidad.",
   "answerHash": "20b7e1b8a2babccb5cc406697451c3925d3c27ab3e95b261cdde62c7b9e06846"
 }

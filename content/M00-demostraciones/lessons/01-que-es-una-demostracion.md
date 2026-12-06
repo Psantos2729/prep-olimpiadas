@@ -1,81 +1,134 @@
 # Qué es una demostración
 
-En olimpiada casi nunca basta con dar la respuesta: hay que **demostrar** que es correcta. Una demostración es una cadena de pasos en la que cada uno se sigue de los anteriores, de las hipótesis o de hechos ya conocidos, hasta llegar a la conclusión.
+En la escuela casi siempre basta con dar la respuesta. En olimpiada no: hay que **convencer** a quien califica de que la respuesta es correcta **siempre**, sin dejar huecos. Ese texto que convence se llama **demostración** (o **prueba**). Esta lección explica qué es, con qué palabras se escribe y cómo revisar la tuya.
 
-## Hipótesis y conclusión
+## Las palabras que vamos a usar
 
-Casi todo enunciado tiene la forma "si $P$, entonces $Q$". $P$ es lo que te dan (la **hipótesis**) y $Q$ es lo que debes probar (la **conclusión**). Antes de empezar, escribe las dos por separado: muchas veces la mitad del trabajo es traducir la hipótesis a algo con qué calcular ("$n$ es impar" se vuelve "$n = 2k+1$").
+- **Afirmación (o enunciado):** una frase que es verdadera o falsa, sin término medio. "$7$ es primo" es una afirmación; "calcula $7^2$" no lo es.
+- **Demostración:** una cadena de pasos en la que **cada paso** se justifica con algo que ya sabemos: lo que dice el problema, un paso anterior o un hecho conocido (por ejemplo, "un número par más uno es impar"). Termina cuando llegas exactamente a lo que te pidieron.
+- **Hipótesis:** lo que el problema te **da** como cierto. Es tu material de trabajo.
+- **Conclusión:** lo que debes **probar**. Es tu meta.
+- **Entero:** un número sin decimales: $\dots, -2, -1, 0, 1, 2, \dots$
+- **Par / impar:** $n$ es **par** si $n = 2k$ para algún entero $k$; es **impar** si $n = 2k + 1$. Escribirlo así convierte una palabra en algo con qué hacer cuentas.
+- **Para todo** (se escribe a veces $\forall$): la afirmación debe cumplirse **sin importar** qué valor elijas. Se prueba trabajando con un valor **cualquiera**, sin escoger uno concreto.
+- **Existe** ($\exists$): basta con que haya **al menos un** valor que funcione. Se prueba mostrando uno y comprobándolo.
+- **Contraejemplo:** un caso concreto donde un "para todo" falla. Uno solo basta para mostrar que es falso.
+- **$a \mid b$** se lee "$a$ divide a $b$": $b$ es múltiplo de $a$. Por ejemplo $3 \mid 12$.
+- **$\blacksquare$** se pone al final de una demostración: "listo, queda probado".
 
-## "Para todo" y "existe"
+## Para qué sirve y cuál es el objetivo
 
-- "Para todo $n$, pasa $Q(n)$" se prueba con un $n$ **cualquiera**, sin escogerlo. Comprobar $n=1,2,3$ no es una prueba.
-- "Existe un $n$ con $Q(n)$" se prueba mostrando **uno** y verificando que cumple (o, a veces, probando que tiene que haber uno sin decir cuál).
-- Para refutar "para todo", basta un **contraejemplo**.
+Probar casos sueltos ($n = 1, 2, 3$) te da **ideas**, pero no certeza: el caso $n = 1000$ podría fallar. Una demostración trabaja con un $n$ cualquiera, así que vale para **todos** a la vez.
+
+**El objetivo** siempre es el mismo: llegar desde la hipótesis hasta la conclusión con pasos que nadie pueda discutir.
+
+## La receta
+
+1. **Separa** hipótesis y conclusión, y escríbelas aparte.
+2. **Traduce** palabras a ecuaciones: "impar" → $2k+1$, "múltiplo de $5$" → $5m$.
+3. **Explora** con números pequeños para entender qué pasa (esto va en tu borrador, no en la prueba).
+4. **Conecta:** haz cuentas desde la hipótesis buscando que aparezca la conclusión.
+5. **Escribe** limpio: cada renglón con su porqué, y termina diciendo la conclusión con las mismas palabras del problema.
+
+## Cómo saber si lo hiciste bien
+
+- ¿Cada paso se puede justificar si alguien pregunta "¿por qué?"?
+- ¿Nombraste todo lo que usaste? (Por ejemplo "sea $k$ un entero tal que…".)
+- ¿Trabajaste con un valor **cualquiera** y no con ejemplos?
+- ¿El último renglón dice **exactamente** la conclusión?
+- Si pedían "hallar todos", ¿probaste **las dos** cosas: que tus valores funcionan y que ningún otro funciona?
 
 ## Ejemplo 1: el cuadrado de un impar
 
 **Problema.** Prueba que si $n$ es impar, entonces $n^2$ es impar.
 
-**Solución.** Como $n$ es impar, $n = 2k+1$ para algún entero $k$. Entonces
-$$n^2 = 4k^2 + 4k + 1 = 2(2k^2+2k) + 1,$$
-que deja residuo $1$ al dividir entre $2$, o sea, es impar. $\blacksquare$
+**Paso 1, separar.** Hipótesis: $n$ es impar. Conclusión: $n^2$ es impar.
 
-> **Qué aprender:** se **nombra** lo que se usa ($k$ entero), cada igualdad se puede comprobar y la última línea dice exactamente la conclusión.
+**Paso 2, traducir.** "Impar" significa $n = 2k + 1$ para algún entero $k$. Para la meta, necesitamos escribir $n^2$ como $2 \cdot (\text{entero}) + 1$.
+
+**Paso 3, conectar.** Elevamos al cuadrado: $n^2 = (2k+1)^2 = 4k^2 + 4k + 1$. Sacamos $2$ de factor común en los dos primeros términos:
+$$n^2 = 2(2k^2 + 2k) + 1.$$
+
+**Paso 4, comprobar la forma.** $2k^2 + 2k$ es un entero (se arma con enteros sumando y multiplicando). Así $n^2 = 2 \cdot (\text{entero}) + 1$, que es la definición de impar. $\blacksquare$
+
+> **Qué aprender:** la palabra "impar" no sirve para calcular; $2k+1$ sí. Traducir es la mitad del trabajo.
 
 ## Ejemplo 2: sumas de dos cuadrados
 
 **Problema.** Prueba que si $m$ y $n$ son sumas de dos cuadrados de enteros, entonces $mn$ también lo es.
 
-**Idea.** Prueba con números: $5 = 1^2+2^2$, $13 = 2^2+3^2$ y $65 = 1^2 + 8^2 = 4^2 + 7^2$. ¿De dónde salen $8 = 2\cdot 3 + 1\cdot 2$ y $1 = 2\cdot 2 - 1 \cdot 3$?
+**Paso 1, entender.** "Suma de dos cuadrados" significa algo como $5 = 1^2 + 2^2$. Hipótesis: $m = a^2 + b^2$ y $n = c^2 + d^2$ con $a, b, c, d$ enteros. Meta: encontrar enteros $x, y$ con $mn = x^2 + y^2$.
 
-**Solución.** Sean $m = a^2+b^2$ y $n = c^2+d^2$. Desarrollando ambos lados se comprueba la identidad
-$$(a^2+b^2)(c^2+d^2) = (ac-bd)^2 + (ad+bc)^2,$$
-y $ac-bd$, $ad+bc$ son enteros. $\blacksquare$
+**Paso 2, explorar.** $5 = 1^2 + 2^2$ y $13 = 2^2 + 3^2$. Su producto es $65$, y $65 = 4^2 + 7^2$. ¿Se pueden armar $4$ y $7$ con $a=1, b=2, c=2, d=3$? Probando combinaciones: $ad + bc = 3 + 4 = 7$ y $ac - bd = 2 - 6 = -4$. ¡Salen los dos! (El signo no importa al elevar al cuadrado.)
 
-> **Qué aprender:** una prueba directa puede ser **una sola identidad**. Los casos pequeños sirvieron para encontrarla, pero no aparecen en la solución.
+**Paso 3, conjetura.** $(a^2+b^2)(c^2+d^2) = (ac - bd)^2 + (ad + bc)^2$.
+
+**Paso 4, comprobar la identidad.** Lado izquierdo: $a^2c^2 + a^2d^2 + b^2c^2 + b^2d^2$. Lado derecho: $(a^2c^2 - 2abcd + b^2d^2) + (a^2d^2 + 2abcd + b^2c^2)$. Los $2abcd$ se cancelan y quedan los mismos cuatro términos. ✓
+
+**Paso 5, cerrar.** $x = ac - bd$ e $y = ad + bc$ son enteros, y $mn = x^2 + y^2$. $\blacksquare$
+
+> **Qué aprender:** los casos pequeños sirven para **encontrar** la idea; la prueba es la identidad general.
 
 ## Ejemplo 3: existe, aunque no sepamos cuál
 
 **Problema.** Prueba que existen números irracionales $a$ y $b$ tales que $a^b$ es racional.
 
-**Solución.** Mira $x = \sqrt2^{\sqrt2}$. Hay dos casos y uno de los dos es cierto:
+**Paso 1, palabras.** **Racional** = se puede escribir como fracción de enteros ($\frac{3}{4}$, $2$). **Irracional** = no se puede ($\sqrt2$, $\pi$). Es un "existe": basta un par $a, b$.
 
-- Si $x$ es racional, sirven $a = b = \sqrt2$.
-- Si $x$ es irracional, toma $a = x$ y $b = \sqrt2$: $\;a^b = \sqrt2^{\sqrt2 \cdot \sqrt2} = \sqrt2^{\,2} = 2$, racional. $\blacksquare$
+**Paso 2, el candidato.** Considera $x = \sqrt2^{\sqrt2}$. No sabemos si $x$ es racional o no, pero **una** de las dos cosas es cierta. Revisamos ambas.
 
-> **Qué aprender:** para "existe" a veces basta probar que **alguno de dos candidatos** funciona, sin saber cuál. Es válido y aparece en olimpiada.
+**Paso 3, caso A: $x$ racional.** Entonces $a = \sqrt2$, $b = \sqrt2$ funcionan: ambos irracionales y $a^b = x$ racional.
+
+**Paso 4, caso B: $x$ irracional.** Toma $a = x$, $b = \sqrt2$. Usando $(u^v)^w = u^{vw}$: $\;a^b = \sqrt2^{\sqrt2 \cdot \sqrt2} = \sqrt2^{\,2} = 2$, racional.
+
+**Paso 5, cerrar.** En cualquiera de los dos casos existe el par buscado. $\blacksquare$
+
+> **Qué aprender:** para un "existe" a veces basta probar que **alguno de dos candidatos** funciona, sin saber cuál.
 
 ## Ejemplo 4: un contraejemplo
 
 **Afirmación (falsa).** Si $p$ es primo, entonces $2^p - 1$ es primo.
 
-**Explorar.** $p = 2, 3, 5, 7$ dan $3, 7, 31, 127$: todos primos. Parece cierto…
+**Paso 1, explorar.** $p = 2, 3, 5, 7$ dan $3, 7, 31, 127$: todos primos. Parece cierta…
 
-**Refutación.** Con $p = 11$: $2^{11} - 1 = 2047 = 23 \cdot 89$. Un solo caso basta para tumbar un "para todo". $\blacksquare$
+**Paso 2, seguir buscando.** $p = 11$: $2^{11} - 1 = 2047$. Probamos dividir entre primos: $2047 = 23 \cdot 89$. No es primo.
 
-> **Qué aprender:** que varios casos funcionen **no** prueba nada. Otro clásico: $n^2+n+41$ es primo para $n=0,1,\dots,39$, pero con $n=40$ da $41^2$.
+**Paso 3, conclusión.** Un solo caso que falla basta para mostrar que el "para todo" es falso. $\blacksquare$
+
+> **Qué aprender:** que muchos casos funcionen **no** prueba nada. Otro clásico: $n^2 + n + 41$ es primo para $n = 0, \dots, 39$, pero con $n = 40$ da $41^2$.
 
 ## Ejemplo 5: explorar, adivinar y probar las dos direcciones
 
 **Problema.** Halla todos los enteros positivos $n$ tales que $n^4 + 4$ es primo.
 
-**Explorar.** $n = 1, 2, 3, 4, 5$ dan $5, 20, 85, 260, 629$. Solo el primero es primo, y $629 = 17 \cdot 37$. Sospecha: solo $n = 1$. Si $n^4+4$ casi nunca es primo, debe factorizarse.
+**Paso 1, explorar.** $n = 1, 2, 3, 4, 5$ dan $5, 20, 85, 260, 629 = 17 \cdot 37$. Solo $n = 1$ da primo. Conjetura: la respuesta es $n = 1$.
 
-**Solución.** Sumando y restando $4n^2$,
-$$n^4 + 4 = (n^2+2)^2 - (2n)^2 = (n^2 - 2n + 2)(n^2 + 2n + 2).$$
-Para $n \ge 2$, el factor chico vale $(n-1)^2 + 1 \ge 2$ y el grande es mayor que él, así que $n^4+4$ es producto de dos enteros mayores que $1$: no es primo. Para $n = 1$ da $5$, que sí es primo. La respuesta es $n = 1$. $\blacksquare$
+**Paso 2, idea.** Si casi nunca es primo, quizá se **factoriza**. Truco: sumar y restar $4n^2$ para formar un cuadrado perfecto:
+$$n^4 + 4 = n^4 + 4n^2 + 4 - 4n^2 = (n^2 + 2)^2 - (2n)^2.$$
 
-> **Qué aprender:** "hallar todos" pide dos cosas: que $n=1$ **funciona** y que **ningún otro** funciona. Los casos pequeños dieron la conjetura; la factorización, la prueba.
+**Paso 3, diferencia de cuadrados.** $u^2 - v^2 = (u - v)(u + v)$, así que $n^4 + 4 = (n^2 - 2n + 2)(n^2 + 2n + 2)$. Revisa con $n = 3$: $5 \cdot 17 = 85$. ✓
+
+**Paso 4, ningún otro funciona.** Para $n \ge 2$, el factor chico es $n^2 - 2n + 2 = (n-1)^2 + 1 \ge 2$, y el grande es aún mayor. Un número que es producto de dos enteros mayores que $1$ no es primo.
+
+**Paso 5, $n = 1$ sí funciona.** $1 + 4 = 5$, primo. Respuesta: $n = 1$. $\blacksquare$
+
+> **Qué aprender:** "hallar todos" son **dos** pruebas: que tus valores funcionan y que ningún otro funciona.
 
 ## Ejemplo 6: un "para todo" con un $n$ cualquiera
 
 **Problema.** Prueba que para todo entero $n$, el número $n^2 + 3n + 5$ no es múltiplo de $121$.
 
-**Idea.** Multiplica por $4$ para completar el cuadrado: $4(n^2+3n+5) = (2n+3)^2 + 11$.
+**Paso 1, observar.** $121 = 11^2$. Queremos un cuadrado perfecto para aprovechar eso. Multiplicamos por $4$ para completar el cuadrado: $4n^2 + 12n + 20 = (2n + 3)^2 + 11$ (comprueba: $(2n+3)^2 = 4n^2 + 12n + 9$).
 
-**Solución.** Supón que $121 \mid n^2+3n+5$. Entonces $121 \mid (2n+3)^2 + 11$, en particular $11 \mid (2n+3)^2$, y como $11$ es primo, $11 \mid 2n+3$. Así $121 \mid (2n+3)^2$, y restando, $121 \mid 11$, lo cual es falso. $\blacksquare$
+**Paso 2, suponer lo contrario.** Supón que $121 \mid n^2 + 3n + 5$. Entonces también divide a $4$ veces eso: $121 \mid (2n+3)^2 + 11$.
 
-> **Qué aprender:** trabajaste con un $n$ **arbitrario**, sin probar casos. Y ya usaste una reducción al absurdo, que es el tema de la lección siguiente.
+**Paso 3, bajar a $11$.** Si $121$ divide a un número, $11$ también. Así $11 \mid (2n+3)^2 + 11$, y restando el $11$, $11 \mid (2n+3)^2$. Como $11$ es primo, si divide a un cuadrado divide a la base: $11 \mid 2n + 3$.
+
+**Paso 4, subir a $121$.** Si $2n+3 = 11t$, entonces $(2n+3)^2 = 121t^2$, múltiplo de $121$. Restando de $(2n+3)^2 + 11$, obtenemos $121 \mid 11$. Eso es falso.
+
+**Paso 5, cerrar.** Suponer lo contrario llevó a algo falso, así que $121$ nunca divide a $n^2 + 3n + 5$. $\blacksquare$
+
+> **Qué aprender:** trabajaste con un $n$ **arbitrario**. Y usaste "suponer lo contrario", el tema de la lección siguiente.
 
 ## Inténtalo tú
 

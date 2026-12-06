@@ -19,5 +19,5 @@
       "points": 2
     }
   ],
-  "solution": "Sea $H^\\prime$ el reflejo. Por simetría $\\angle BH^\\prime C = \\angle BHC$. Sean $E$, $F$ los pies de las alturas desde $B$ y $C$: en el cuadrilátero $AEHF$ los ángulos en $E$ y $F$ son rectos, así que $\\angle EHF = 180^\\circ - \\angle A$, y $\\angle BHC = \\angle EHF$ (opuestos por el vértice). Así $\\angle BH^\\prime C + \\angle BAC = 180^\\circ$, y como $H^\\prime$ y $A$ están en lados opuestos de $BC$, $ABH^\\prime C$ es cíclico. $\\blacksquare$"
+  "solution": "**Paso 1, el ángulo $BHC$.** Sean $E$, $F$ los pies de las alturas desde $B$ y $C$. En $AEHF$ los ángulos en $E$ y $F$ son rectos, así que $\\angle EHF = 360^\\circ - 90^\\circ - 90^\\circ - \\angle A = 180^\\circ - \\angle A$. Y $\\angle BHC = \\angle EHF$ (opuestos por el vértice).\n\n**Paso 2, el reflejo.** Sea $H'$ el reflejo de $H$ sobre $BC$. Reflejar no cambia ángulos y deja fijos $B$ y $C$: $\\angle BH'C = \\angle BHC = 180^\\circ - \\angle A$.\n\n**Paso 3, cíclico.** $H'$ está del lado de $BC$ opuesto a $A$, y $\\angle BH'C + \\angle BAC = 180^\\circ$: el cuadrilátero $ABH'C$ tiene ángulos opuestos suplementarios, así que es cíclico. $H'$ está en la circunferencia circunscrita. $\\blacksquare$"
 }

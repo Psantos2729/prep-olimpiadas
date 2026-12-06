@@ -22,5 +22,5 @@
       "points": 2
     }
   ],
-  "solution": "$k^4 + k^2 + 1 = (k^2 + 1)^2 - k^2 = (k^2 + k + 1)(k^2 - k + 1)$. Con $g(k) = k^2 + k + 1$, $k^2 - k + 1 = g(k - 1)$, así que el producto es $\\prod_{k=1}^n g(k)g(k-1) = g(0)\\,g(n)\\prod_{k=1}^{n-1}g(k)^2$, con $g(0) = 1$. Es un cuadrado si y solo si $g(n) = n^2 + n + 1$ lo es, pero $n^2 < n^2 + n + 1 < (n + 1)^2$. $\\blacksquare$"
+  "solution": "**Paso 1, factorizar cada término.** $k^4 + k^2 + 1 = (k^2 + 1)^2 - k^2 = (k^2 + k + 1)(k^2 - k + 1)$ (diferencia de cuadrados).\n\n**Paso 2, ver el patrón.** Sea $g(k) = k^2 + k + 1$. Entonces $g(k - 1) = (k - 1)^2 + (k - 1) + 1 = k^2 - k + 1$. Así cada término es $g(k)\\,g(k - 1)$.\n\n**Paso 3, el producto telescópico.**\n$$\\prod_{k=1}^{n} g(k)g(k-1) = \\big(g(1)g(0)\\big)\\big(g(2)g(1)\\big)\\cdots\\big(g(n)g(n-1)\\big) = g(0)\\,g(n)\\prod_{k=1}^{n-1} g(k)^2.$$\nCon $g(0) = 1$.\n\n**Paso 4, cuándo es cuadrado.** $\\prod_{k=1}^{n-1}g(k)^2$ ya es un cuadrado (no nulo). El producto es cuadrado si y solo si $g(n) = n^2 + n + 1$ lo es.\n\n**Paso 5, $g(n)$ no es cuadrado.** $n^2 < n^2 + n + 1 < n^2 + 2n + 1 = (n + 1)^2$. Está estrictamente entre dos cuadrados consecutivos. $\\blacksquare$\n\n**Un ejemplo muy simple.** $n = 2$: $3 \\cdot 21 = 63 = 9 \\cdot 7$, y $g(2) = 7$ no es cuadrado. ✓"
 }

@@ -19,5 +19,5 @@
       "points": 3
     }
   ],
-  "solution": "Si $n$ es par, $n^4 + 4^n$ es par y mayor que $2$. Si $n = 2k + 1$ con $k \\ge 1$, sea $y = 2^k$: $4^n = 4y^4$ y $$n^4 + 4y^4 = (n^2 + 2y^2 + 2ny)(n^2 + 2y^2 - 2ny).$$ El factor menor es $(n - y)^2 + y^2 \\ge y^2 = 4^k \\ge 4 > 1$. $\\blacksquare$"
+  "solution": "**Paso 1, $n$ par.** $n^4 + 4^n$ es par y mayor que $2$: compuesto.\n\n**Paso 2, $n$ impar.** $n = 2k + 1$ con $k \\ge 1$. Sea $y = 2^k$; entonces $4^n = 4 \\cdot 4^{2k} = 4y^4$.\n\n**Paso 3, completar el cuadrado.**\n$$n^4 + 4y^4 = (n^2 + 2y^2)^2 - 4n^2y^2 = (n^2 + 2y^2 - 2ny)(n^2 + 2y^2 + 2ny).$$\n\n**Paso 4, el factor chico no es $1$.** $n^2 + 2y^2 - 2ny = (n - y)^2 + y^2 \\ge y^2 = 4^k \\ge 4$. El otro factor es aún mayor. Así hay dos factores mayores que $1$. $\\blacksquare$"
 }

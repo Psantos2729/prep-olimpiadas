@@ -21,5 +21,5 @@
       "points": 2
     }
   ],
-  "solution": "Con la circunscrita como circunferencia unitaria, $h = a + b + c$ y $m = \\frac{b+c}{2}$. El reflejo de $H$ en $M$ es $2m - h = b + c - a - b - c = -a$, que está en la circunferencia y es el opuesto de $a$ respecto al centro $0$. $\\blacksquare$"
+  "solution": "**Paso 1, la configuración.** Toma la circunscrita como circunferencia unitaria (centro $0$). Del kit: $h = a + b + c$.\n\n**Paso 2, el punto medio.** $m = \\frac{b + c}{2}$.\n\n**Paso 3, reflejar sobre un punto.** El reflejo de $H$ respecto a $M$ es el punto $X$ con $M$ punto medio de $HX$: $x = 2m - h$.\n\n**Paso 4, calcular.** $x = (b + c) - (a + b + c) = -a$.\n\n**Paso 5, interpretar.** $-a$ está en la circunferencia unitaria ($|-a| = 1$) y el centro $0$ es el punto medio entre $a$ y $-a$. Así $-a$ es el punto diametralmente opuesto a $A$. $\\blacksquare$"
 }

@@ -12,5 +12,5 @@
     "$z^2$"
   ],
   "answer": 2,
-  "solution": "$z\\bar z = |z|^2 = 1$, así que $\\bar z = \\frac1z$."
+  "solution": "**Respuesta: $\\frac1z$.**\n\n**Paso 1.** Siempre $z\\bar z = |z|^2$.\n\n**Paso 2.** Si $|z| = 1$, $z\\bar z = 1$, así que $\\bar z = \\frac1z$."
 }

@@ -8,6 +8,6 @@
     "Busca un invariante. Prueba sumando $1$ a todo.",
     "$a + b + ab = (1+a)(1+b) - 1$."
   ],
-  "solution": "Como $a + b + ab = (1+a)(1+b) - 1$, el producto de los números $1 + x$ (uno por cada número $x$ del pizarrón) no cambia. Al inicio vale\n$$\\left(1+\\tfrac11\\right)\\left(1+\\tfrac12\\right)\\cdots\\left(1+\\tfrac1{100}\\right) = \\frac21 \\cdot \\frac32 \\cdots \\frac{101}{100} = 101.$$\nAl final queda un solo número $F$ con $1 + F = 101$: **$F = 100$**, sin importar el orden de las operaciones.",
+  "solution": "**Respuesta: $100$.**\n\n**Paso 1, reconocer un producto.** $a + b + ab + 1 = (1 + a)(1 + b)$. Así $a + b + ab = (1 + a)(1 + b) - 1$.\n\n**Paso 2, el invariante.** Mira el producto de todos los $(1 + x)$, uno por cada número $x$ del pizarrón. Al cambiar $a, b$ por $c = a + b + ab$, el factor $(1 + a)(1 + b)$ se cambia por $1 + c$, que vale lo mismo. El producto no cambia.\n\n**Paso 3, al inicio.** $\\left(1 + \\frac11\\right)\\left(1 + \\frac12\\right)\\cdots\\left(1 + \\frac1{100}\\right) = \\frac21 \\cdot \\frac32 \\cdot \\frac43 \\cdots \\frac{101}{100}$. Cada numerador se cancela con el denominador siguiente: queda $\\frac{101}{1} = 101$.\n\n**Paso 4, al final.** Queda un número $F$, y el producto es $1 + F = 101$. Así $F = 100$, sin importar el orden.\n\n> **Qué aprender:** si la operación se parece a un producto, suma una constante y busca la factorización.",
   "answerHash": "f772325e298bea0fc8062495a21dd78abc928dc55f5855b021a71a760661aa25"
 }

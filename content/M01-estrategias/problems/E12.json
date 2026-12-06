@@ -8,6 +8,6 @@
     "El punto medio de $(x_1,y_1,z_1)$ y $(x_2,y_2,z_2)$ es entero si y solo si $x_1, x_2$ tienen la misma paridad, y lo mismo con $y$ y $z$.",
     "¿Cuántos \"patrones de paridad\" $(x \\bmod 2, y \\bmod 2, z \\bmod 2)$ hay?"
   ],
-  "solution": "**Respuesta: $9$.**\n\nEl punto medio es entero si y solo si los dos puntos tienen las coordenadas de la misma paridad, una por una. Hay $2^3 = 8$ patrones de paridad, así que con $9$ puntos dos comparten patrón (palomar). Con $8$ no basta: los $8$ puntos con coordenadas en $\\{0, 1\\}$ tienen patrones distintos.",
+  "solution": "**Respuesta: $9$.**\n\n**Paso 1, cuándo el punto medio es entero.** El punto medio de $(x_1, y_1, z_1)$ y $(x_2, y_2, z_2)$ es $\\left(\\frac{x_1 + x_2}{2}, \\dots\\right)$. $\\frac{x_1 + x_2}{2}$ es entero si $x_1 + x_2$ es par, es decir, si $x_1$ y $x_2$ tienen la misma paridad. Hace falta en las tres coordenadas.\n\n**Paso 2, las casillas.** El **patrón de paridad** de un punto dice si cada coordenada es par o impar: $2 \\cdot 2 \\cdot 2 = 8$ patrones.\n\n**Paso 3, $9$ basta.** Con $9$ puntos y $8$ patrones, dos comparten patrón (palomar) y su punto medio es entero.\n\n**Paso 4, $8$ no basta.** Los $8$ puntos con coordenadas en $\\{0, 1\\}$ tienen los $8$ patrones distintos: ningún par sirve.\n\n> **Qué aprender:** \"punto medio entero\" = \"misma paridad en cada coordenada\". El palomar se aplica sobre los patrones.",
   "answerHash": "7b8771dfd0793c329ddf4a45b11f7f606f53a46299d5d95790ca0b61bd561ab5"
 }

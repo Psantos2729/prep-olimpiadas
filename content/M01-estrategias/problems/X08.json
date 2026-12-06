@@ -19,5 +19,5 @@
       "points": 2
     }
   ],
-  "solution": "Colorea como tablero de ajedrez: hay $50$ casillas negras. Una T ocupa una casilla central y sus tres vecinas; las vecinas son del color opuesto al centro, así que cubre $3$ de un color y $1$ del otro, es decir, $1$ o $3$ negras: una cantidad **impar**. Con $25$ fichas el total de negras cubiertas sería suma de $25$ impares, que es impar, y no puede ser $50$. $\\blacksquare$"
+  "solution": "**Paso 1, colorear.** Como tablero de ajedrez: $50$ casillas negras y $50$ blancas.\n\n**Paso 2, qué cubre una T.** Una T es una casilla central con tres vecinas. Las vecinas son del color opuesto al centro. Así cubre $3$ de un color y $1$ del otro: $1$ o $3$ negras, siempre una cantidad **impar**.\n\n**Paso 3, sumar.** $25$ fichas cubrirían una suma de $25$ números impares de negras. Una suma de una cantidad impar de impares es impar.\n\n**Paso 4, contradicción.** Pero hay $50$ negras, número par. Imposible. $\\blacksquare$"
 }

@@ -19,5 +19,5 @@
       "points": 2
     }
   ],
-  "solution": "Mira los residuos entre $10$ y forma $6$ casillas: $\\{0\\}, \\{5\\}, \\{1,9\\}, \\{2,8\\}, \\{3,7\\}, \\{4,6\\}$. Con $7$ enteros, dos caen en la misma casilla. Si tienen el mismo residuo, su diferencia es múltiplo de $10$; si tienen residuos $r$ y $10 - r$, su suma lo es. $\\blacksquare$"
+  "solution": "**Paso 1, qué buscamos.** Dos números cuya **diferencia** es múltiplo de $10$ tienen el mismo residuo entre $10$. Dos cuya **suma** es múltiplo de $10$ tienen residuos que suman $10$ (o los dos $0$, o los dos $5$).\n\n**Paso 2, casillas.** Forma $6$ casillas de residuos: $\\{0\\}, \\{5\\}, \\{1, 9\\}, \\{2, 8\\}, \\{3, 7\\}, \\{4, 6\\}$.\n\n**Paso 3, palomar.** Con $7$ enteros y $6$ casillas, dos caen en la misma.\n\n**Paso 4, conclusión.** Si tienen el mismo residuo, su diferencia es múltiplo de $10$. Si tienen $r$ y $10 - r$, su suma lo es. $\\blacksquare$"
 }

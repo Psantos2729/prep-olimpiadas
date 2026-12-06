@@ -1,0 +1,23 @@
+{
+  "id": "M15-X05",
+  "kind": "proof",
+  "title": "Simulacro: una subsucesión monótona",
+  "source": "Clásico (Erdős-Szekeres)",
+  "statement": "Prueba que toda sucesión de $n^2 + 1$ números reales distintos tiene una subsucesión creciente de largo $n + 1$ o una decreciente de largo $n + 1$.",
+  "hints": [],
+  "rubric": [
+    {
+      "criterion": "A cada término le asigna el largo $\\ell_i$ de la subsucesión creciente más larga que empieza en él.",
+      "points": 2
+    },
+    {
+      "criterion": "Si todos los $\\ell_i \\le n$, por palomar hay $n + 1$ términos con el mismo $\\ell$.",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba que esos términos forman una subsucesión decreciente.",
+      "points": 3
+    }
+  ],
+  "solution": "Sea $\\ell_i$ el largo de la subsucesión creciente más larga que empieza en $a_i$. Si algún $\\ell_i \\ge n + 1$, listo. Si no, los $n^2 + 1$ valores $\\ell_i$ están en $\\{1, \\dots, n\\}$ y por palomar hay $n + 1$ índices $i_1 < \\dots < i_{n+1}$ con el mismo $\\ell$. Si $a_{i_j} < a_{i_{j+1}}$, poniendo $a_{i_j}$ delante de la subsucesión creciente más larga que empieza en $a_{i_{j+1}}$ se tendría $\\ell_{i_j} \\ge \\ell + 1$. Así $a_{i_1} > a_{i_2} > \\dots > a_{i_{n+1}}$: una decreciente de largo $n + 1$. $\\blacksquare$"
+}

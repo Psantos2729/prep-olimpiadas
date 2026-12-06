@@ -1,0 +1,32 @@
+{
+  "id": "M13-E09",
+  "kind": "proof",
+  "title": "OM perpendicular a BM",
+  "source": "IMO 1985 P5",
+  "challenge": true,
+  "statement": "Una circunferencia de centro $O$ pasa por los vértices $A$ y $C$ del triángulo $ABC$ y corta otra vez a los segmentos $AB$ y $BC$ en $K$ y $N$ (distintos). Las circunferencias circunscritas de $ABC$ y $KBN$ se cortan en $B$ y en otro punto $M$. Prueba que $\\angle OMB = 90^\\circ$.",
+  "hints": [
+    "Los ejes radicales de las tres circunferencias ($ABC$, $KBN$ y la de centro $O$) concurren en un punto $P$: ¿qué rectas son?",
+    "Prueba que $A$, $K$, $M$, $P$ están en una circunferencia, para obtener $BM \\cdot BP = BK \\cdot BA$.",
+    "Expresa $PM \\cdot PB$ y $BM \\cdot BP$ como potencias respecto a la circunferencia de centro $O$ y resta."
+  ],
+  "rubric": [
+    {
+      "criterion": "Muestra que $BM$, $AC$ y $KN$ concurren en un punto $P$ (ejes radicales).",
+      "points": 2
+    },
+    {
+      "criterion": "Prueba $BM \\cdot BP = BK \\cdot BA$ (concíclicos $A$, $K$, $M$, $P$).",
+      "points": 2
+    },
+    {
+      "criterion": "Escribe $PO^2 - \\rho^2 = PM \\cdot PB$ y $BO^2 - \\rho^2 = BM \\cdot BP$.",
+      "points": 2
+    },
+    {
+      "criterion": "Resta y concluye $PO^2 - PM^2 = BO^2 - BM^2$, o sea $OM \\perp PB$.",
+      "points": 1
+    }
+  ],
+  "solution": "Sea $\\rho$ el radio de la circunferencia $\\Gamma$ de centro $O$. Los ejes radicales de las circunferencias $ABC$ y $KBN$ (la recta $BM$), de $ABC$ y $\\Gamma$ (la recta $AC$), y de $KBN$ y $\\Gamma$ (la recta $KN$) concurren en un punto $P$, sobre la prolongación de $BM$ más allá de $M$.\n\n**$A$, $K$, $M$, $P$ concíclicos.** Como $AKNC$ es cíclico, $\\angle BKN = \\angle BCA$. En la circunferencia $KBNM$, $\\angle KMB = \\angle KNB$, $\\angle KMP = 180^\\circ - \\angle KMB = 180^\\circ - \\angle KNB = \\angle KNC = 180^\\circ - \\angle KAC$, así que $\\angle KMP + \\angle KAP = 180^\\circ$ y $AKMP$ es cíclico. Entonces la potencia de $B$ respecto a esa circunferencia da $BM \\cdot BP = BK \\cdot BA$.\n\n**Potencias respecto a $\\Gamma$.** $BK \\cdot BA = BO^2 - \\rho^2$, así que $BM \\cdot BP = BO^2 - \\rho^2$. Y $P$ está en el eje radical de $KBN$ y $\\Gamma$: $PO^2 - \\rho^2 = PK \\cdot PN = PM \\cdot PB$.\n\nRestando, $PO^2 - BO^2 = PB(PM - BM)$, y como $PB = PM + MB$, queda $PO^2 - BO^2 = PM^2 - BM^2$, es decir $PO^2 - PM^2 = BO^2 - BM^2$. Esto dice que $M$ es el pie de la perpendicular desde $O$ a la recta $PB$: $\\angle OMB = 90^\\circ$. $\\blacksquare$"
+}

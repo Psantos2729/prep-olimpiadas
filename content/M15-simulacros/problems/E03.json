@@ -1,0 +1,19 @@
+{
+  "id": "M15-E03",
+  "kind": "choice",
+  "title": "Seis funciones trigonométricas",
+  "source": "Putnam 2003 A3",
+  "statement": "¿Cuál es el valor mínimo de $\\left|\\sin x + \\cos x + \\tan x + \\cot x + \\sec x + \\csc x\\right|$ sobre los reales $x$ donde está definido?",
+  "hints": [
+    "Escribe todo con $s = \\sin x$, $c = \\cos x$ y llama $t = s + c$. Entonces $sc = \\frac{t^2 - 1}{2}$.",
+    "La expresión queda $t + \\frac{2}{t - 1}$, con $t \\in [-\\sqrt2, \\sqrt2]$ y $t \\ne \\pm1$."
+  ],
+  "options": [
+    "$0$",
+    "$2\\sqrt2 - 1$",
+    "$2\\sqrt2 + 1$",
+    "$1$"
+  ],
+  "answer": 1,
+  "solution": "Con $t = s + c$, $sc = \\frac{t^2-1}2$ y $\\tan x + \\cot x = \\frac{1}{sc}$, $\\sec x + \\csc x = \\frac{t}{sc}$. La suma es $t + \\frac{1 + t}{sc} = t + \\frac{2}{t - 1}$. Con $u = t - 1 \\in [-\\sqrt2 - 1, \\sqrt2 - 1]$, es $u + 1 + \\frac 2u$. Para $u > 0$ vale al menos $1 + 2\\sqrt2$; para $u < 0$, $u + \\frac2u \\le -2\\sqrt2$, así que la expresión es $\\le 1 - 2\\sqrt2$, con igualdad en $u = -\\sqrt2$ (permitido, pues $t = 1 - \\sqrt2$ está en el rango). El mínimo del valor absoluto es $2\\sqrt2 - 1$."
+}

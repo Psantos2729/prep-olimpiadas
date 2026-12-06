@@ -1,0 +1,13 @@
+{
+  "id": "M13-E05",
+  "kind": "numeric",
+  "title": "Nueve puntos en 13-14-15",
+  "source": "Clásico",
+  "statement": "En el triángulo de lados $13$, $14$, $15$, ¿cuál es el radio de la circunferencia de los nueve puntos?",
+  "hints": [
+    "La homotecia de centro $H$ y razón $\\frac12$ manda la circunferencia circunscrita a la de los nueve puntos.",
+    "$R = \\frac{abc}{4\\cdot\\text{área}}$ y el área es $84$."
+  ],
+  "answerHash": "6363d36b265166b2e20d4e51f9a8b943f53128af56df25706105658b2407f17b",
+  "solution": "**$\\frac{65}{16}$.** $R = \\frac{13 \\cdot 14 \\cdot 15}{4 \\cdot 84} = \\frac{2730}{336} = \\frac{65}{8}$, y el radio de los nueve puntos es $\\frac R2 = \\frac{65}{16}$."
+}

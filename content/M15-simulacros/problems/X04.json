@@ -1,0 +1,23 @@
+{
+  "id": "M15-X04",
+  "kind": "proof",
+  "title": "Simulacro: reflejos del ortocentro",
+  "source": "Clásico",
+  "statement": "Sea $H$ el ortocentro del triángulo acutángulo $ABC$. Prueba que el reflejo de $H$ respecto a la recta $BC$ está en la circunferencia circunscrita.",
+  "hints": [],
+  "rubric": [
+    {
+      "criterion": "Llama $H^\\prime$ al reflejo y nota $\\angle BH^\\prime C = \\angle BHC$.",
+      "points": 2
+    },
+    {
+      "criterion": "Calcula $\\angle BHC = 180^\\circ - \\angle A$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye que $ABH^\\prime C$ es cíclico.",
+      "points": 2
+    }
+  ],
+  "solution": "Sea $H^\\prime$ el reflejo. Por simetría $\\angle BH^\\prime C = \\angle BHC$. Sean $E$, $F$ los pies de las alturas desde $B$ y $C$: en el cuadrilátero $AEHF$ los ángulos en $E$ y $F$ son rectos, así que $\\angle EHF = 180^\\circ - \\angle A$, y $\\angle BHC = \\angle EHF$ (opuestos por el vértice). Así $\\angle BH^\\prime C + \\angle BAC = 180^\\circ$, y como $H^\\prime$ y $A$ están en lados opuestos de $BC$, $ABH^\\prime C$ es cíclico. $\\blacksquare$"
+}

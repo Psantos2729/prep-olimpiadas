@@ -1,0 +1,23 @@
+{
+  "id": "M15-X01",
+  "kind": "proof",
+  "title": "Simulacro: una desigualdad con Schur",
+  "source": "Clásico",
+  "statement": "Sean $a, b, c \\ge 0$ con $a + b + c = 3$. Prueba que $a^2 + b^2 + c^2 + abc \\ge 4$.",
+  "hints": [],
+  "rubric": [
+    {
+      "criterion": "Escribe todo en términos de $q = ab + bc + ca$ y $r = abc$: hay que probar $r \\ge 2q - 5$.",
+      "points": 2
+    },
+    {
+      "criterion": "Usa Schur de grado $3$: $p^3 - 4pq + 9r \\ge 0$, o sea $r \\ge \\frac{4q}{3} - 3$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye con $q \\le 3$.",
+      "points": 2
+    }
+  ],
+  "solution": "Con $p = 3$, $q = ab + bc + ca$, $r = abc$: $a^2 + b^2 + c^2 = 9 - 2q$, y hay que probar $r \\ge 2q - 5$. La desigualdad de Schur, $\\sum a(a-b)(a-c) \\ge 0$, se escribe $p^3 - 4pq + 9r \\ge 0$, o sea $r \\ge \\frac{4q}{3} - 3$. Basta $\\frac{4q}{3} - 3 \\ge 2q - 5$, que es $q \\le 3$, y eso vale porque $q \\le \\frac{p^2}{3} = 3$. $\\blacksquare$"
+}

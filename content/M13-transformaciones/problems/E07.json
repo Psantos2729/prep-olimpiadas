@@ -1,0 +1,26 @@
+{
+  "id": "M13-E07",
+  "kind": "proof",
+  "title": "Cuerdas que pasan por un punto fijo",
+  "source": "Clásico",
+  "statement": "Sea $\\omega$ una circunferencia y $\\ell$ una recta que no la corta. Desde cada punto $P$ de $\\ell$ se trazan las dos tangentes a $\\omega$, que la tocan en $T_1$ y $T_2$. Prueba que todas las rectas $T_1T_2$ pasan por un mismo punto.",
+  "hints": [
+    "$T_1T_2$ es la polar de $P$.",
+    "Usa La Hire con el polo de $\\ell$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Identifica $T_1T_2$ como la polar de $P$ (con justificación).",
+      "points": 3
+    },
+    {
+      "criterion": "Sea $L$ el polo de $\\ell$. Usa La Hire: $P$ en la polar de $L$ implica $L$ en la polar de $P$.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye que todas pasan por $L$.",
+      "points": 1
+    }
+  ],
+  "solution": "Por la lección, $T_1T_2$ es la polar de $P$. Sea $L$ el polo de $\\ell$ (el punto cuya polar es $\\ell$: si $F$ es el pie de la perpendicular desde el centro $O$ a $\\ell$, $L$ es el inverso de $F$). Como $P$ está en $\\ell$, la polar de $L$, por La Hire $L$ está en la polar de $P$, es decir, en $T_1T_2$. Esto vale para todo $P$ de $\\ell$. $\\blacksquare$"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "M14-E07",
+  "kind": "numeric",
+  "title": "Un triángulo de cuatro treceavos",
+  "source": "Clásico (Routh)",
+  "statement": "En $ABC$, sean $D$, $E$, $F$ en $BC$, $CA$, $AB$ con $BD = \\frac14 BC$, $CE = \\frac14 CA$, $AF = \\frac14 AB$. ¿Qué fracción del área de $ABC$ ocupa el triángulo que forman $AD$, $BE$ y $CF$?",
+  "hints": [
+    "$D = (0 : 3 : 1)$, $E = (1 : 0 : 3)$, $F = (3 : 1 : 0)$.",
+    "El corte de $AD$ y $BE$ cumple $y : z = 3 : 1$ y $x : z = 1 : 3$."
+  ],
+  "answerHash": "c00cf81c38a8de6286f6e8f523b58f3ebf87aa7a333dbf37c5ea7e4b5df326ed",
+  "solution": "**$\\frac{4}{13}$.** El corte de $AD$ y $BE$ es $(1 : 9 : 3)$, y por simetría cíclica los otros son $(3 : 1 : 9)$ y $(9 : 3 : 1)$. Normalizando entre $13$, el área es $\\frac{1}{13^3}\\det\\begin{pmatrix}1&9&3\\\\3&1&9\\\\9&3&1\\end{pmatrix} = \\frac{676}{2197} = \\frac{4}{13}$."
+}

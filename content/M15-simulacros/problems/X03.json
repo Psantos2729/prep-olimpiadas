@@ -1,0 +1,10 @@
+{
+  "id": "M15-X03",
+  "kind": "numeric",
+  "title": "Simulacro: sin vecinos",
+  "source": "Clásico",
+  "statement": "¿Cuántos subconjuntos de $\\{1, 2, \\dots, 10\\}$ (contando el vacío) no tienen dos números consecutivos?",
+  "hints": [],
+  "answerHash": "ac59753a0992f35058f295e066921652a8e40945fe8834882b4286bac6e16964",
+  "solution": "**$144$.** Si $a_n$ cuenta los de $\\{1, \\dots, n\\}$, separando si $n$ está o no: $a_n = a_{n-1} + a_{n-2}$, con $a_1 = 2$, $a_2 = 3$. Sale $2, 3, 5, 8, 13, 21, 34, 55, 89, 144$."
+}

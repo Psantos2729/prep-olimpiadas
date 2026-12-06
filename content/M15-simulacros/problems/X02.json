@@ -1,0 +1,23 @@
+{
+  "id": "M15-X02",
+  "kind": "proof",
+  "title": "Simulacro: siempre compuesto",
+  "source": "Clásico",
+  "statement": "Prueba que $n^4 + 4^n$ es compuesto para todo entero $n > 1$.",
+  "hints": [],
+  "rubric": [
+    {
+      "criterion": "Caso $n$ par: es par y mayor que $2$.",
+      "points": 1
+    },
+    {
+      "criterion": "Caso $n = 2k + 1$: escribe $4^n = 4\\,(2^k)^4$ y usa Sophie Germain.",
+      "points": 3
+    },
+    {
+      "criterion": "Prueba que el factor menor es mayor que $1$.",
+      "points": 3
+    }
+  ],
+  "solution": "Si $n$ es par, $n^4 + 4^n$ es par y mayor que $2$. Si $n = 2k + 1$ con $k \\ge 1$, sea $y = 2^k$: $4^n = 4y^4$ y $$n^4 + 4y^4 = (n^2 + 2y^2 + 2ny)(n^2 + 2y^2 - 2ny).$$ El factor menor es $(n - y)^2 + y^2 \\ge y^2 = 4^k \\ge 4 > 1$. $\\blacksquare$"
+}

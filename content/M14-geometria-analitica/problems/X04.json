@@ -1,0 +1,10 @@
+{
+  "id": "M14-X04",
+  "kind": "numeric",
+  "title": "Incentro normalizado",
+  "source": "Clásico",
+  "statement": "En el triángulo de lados $a = 4$, $b = 5$, $c = 6$, ¿cuál es la primera coordenada baricéntrica **normalizada** del incentro?",
+  "hints": [],
+  "answerHash": "040b50507053c0e0df345c5c21fbaf54c48637ab17c4ce0a072a9ff643631451",
+  "solution": "**$\\frac{4}{15}$.** El incentro es $(a : b : c)$; normalizado, $\\frac{4}{4 + 5 + 6}$."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "M15-E05",
+  "kind": "numeric",
+  "title": "Una función de dos variables",
+  "source": "AIME 1988 P8",
+  "statement": "Una función $f$ de pares de enteros positivos cumple $f(x, x) = x$, $f(x, y) = f(y, x)$ y $(x + y)\\,f(x, y) = y\\,f(x, x + y)$. Calcula $f(14, 52)$.",
+  "hints": [
+    "Escribe la tercera condición como $f(x, x+y) = \\frac{x + y}{y}f(x, y)$ y baja con el algoritmo de Euclides.",
+    "Sospecha: $f$ es el mínimo común múltiplo."
+  ],
+  "answerHash": "ab424a7abf5fd23bf8360a5da420fe65780c9d3a1e5d442e22f70e4e8de461fe",
+  "solution": "**$364$.** La relación da $\\frac{f(x, x+y)}{x + y} = \\frac{f(x, y)}{y}$, que es la misma regla que cumple $\\operatorname{mcm}(x, y)$ (pues $\\gcd(x, x + y) = \\gcd(x, y)$). Bajando con Euclides se llega a $f(d, d) = d$, así que $f = \\operatorname{mcm}$, y $\\operatorname{mcm}(14, 52) = 364$."
+}

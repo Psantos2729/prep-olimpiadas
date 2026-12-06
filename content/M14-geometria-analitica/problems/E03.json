@@ -1,0 +1,12 @@
+{
+  "id": "M14-E03",
+  "kind": "numeric",
+  "title": "Dos cosenos",
+  "source": "Clásico",
+  "statement": "Calcula $\\cos\\frac{2\\pi}{5} + \\cos\\frac{4\\pi}{5}$.",
+  "hints": [
+    "Parte real de $1 + \\omega + \\omega^2 + \\omega^3 + \\omega^4 = 0$."
+  ],
+  "answerHash": "5dc37a85e12fe10eb9504184145caa222f829d7a62bd6f2a25399eee9118a605",
+  "solution": "**$-\\frac12$.** La parte real de $1 + \\omega + \\omega^2 + \\omega^3 + \\omega^4 = 0$ es $1 + 2\\cos\\frac{2\\pi}5 + 2\\cos\\frac{4\\pi}5 = 0$."
+}

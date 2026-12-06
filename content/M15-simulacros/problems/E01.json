@@ -1,0 +1,13 @@
+{
+  "id": "M15-E01",
+  "kind": "numeric",
+  "title": "La rana de saltos de 5",
+  "source": "Jóvenes Talento El Salvador (simulacro), día 1",
+  "statement": "Una rana empieza en $(0, 0)$ y salta siempre a puntos de coordenadas enteras, con saltos de longitud exactamente $5$. ¿Cuál es el menor número de saltos para llegar a $(1, 0)$?",
+  "hints": [
+    "Lista los saltos posibles: $(\\pm5,0)$, $(0,\\pm5)$, $(\\pm3,\\pm4)$, $(\\pm4,\\pm3)$.",
+    "La paridad de $x + y$ cambia en cada salto."
+  ],
+  "answerHash": "b7314264caad76feef424c1fef77784d97729bd797a24d9282503ae1c92615dd",
+  "solution": "**$3$.** Cada salto cambia $x + y$ en un número impar ($\\pm5$, $\\pm7$ o $\\pm1$), así que para pasar de $x + y = 0$ a $x + y = 1$ hacen falta un número impar de saltos. Con uno no se puede (la distancia es $1 \\ne 5$). Con tres sí: $(3, 4) + (3, -4) + (-5, 0) = (1, 0)$."
+}

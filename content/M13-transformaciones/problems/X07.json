@@ -1,0 +1,23 @@
+{
+  "id": "M13-X07",
+  "kind": "proof",
+  "title": "La desigualdad de Ptolomeo",
+  "source": "Clásico (Ptolomeo)",
+  "statement": "Prueba que para cuatro puntos cualesquiera $A$, $B$, $C$, $D$ del plano, $AB \\cdot CD + BC \\cdot DA \\ge AC \\cdot BD$.",
+  "hints": [],
+  "rubric": [
+    {
+      "criterion": "Elige una inversión de centro $D$ (o argumento equivalente).",
+      "points": 2
+    },
+    {
+      "criterion": "Escribe las tres distancias entre imágenes con la fórmula.",
+      "points": 2
+    },
+    {
+      "criterion": "Aplica la desigualdad triangular y multiplica para concluir.",
+      "points": 3
+    }
+  ],
+  "solution": "Invierte con centro $D$ y radio $1$: $A^\\prime B^\\prime = \\frac{AB}{DA \\cdot DB}$, $B^\\prime C^\\prime = \\frac{BC}{DB \\cdot DC}$, $A^\\prime C^\\prime = \\frac{AC}{DA \\cdot DC}$. Por la desigualdad triangular $A^\\prime B^\\prime + B^\\prime C^\\prime \\ge A^\\prime C^\\prime$; multiplicando por $DA \\cdot DB \\cdot DC$ sale $AB \\cdot CD + BC \\cdot DA \\ge AC \\cdot BD$. $\\blacksquare$"
+}

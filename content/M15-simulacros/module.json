@@ -3,7 +3,7 @@
   "position": 15,
   "zone": 6,
   "title": "Simulacros con tiempo",
-  "summary": "Exámenes completos: OMA, Rioplatense, Centroamericana, Cono Sur, Ibero, USAMO e IMO.",
+  "summary": "Exámenes con reloj: problemas de entrenamiento olímpico y un simulacro final de 4,5 horas.",
   "prerequisites": [
     "M14"
   ],
@@ -18,5 +18,5 @@
     "ext-aops"
   ],
   "passScore": 85,
-  "examMinutes": 60
+  "examMinutes": 270
 }

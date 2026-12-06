@@ -1,0 +1,10 @@
+{
+  "id": "M13-X02",
+  "kind": "numeric",
+  "title": "Un punto invertido",
+  "source": "Clásico",
+  "statement": "Con una inversión de centro $O$ y radio $10$, ¿a qué distancia de $O$ queda la imagen de un punto a distancia $4$?",
+  "hints": [],
+  "answerHash": "23d4818ab46bb91b7061bac7b4c2224d0691b694b1158c2565dce8f7e7a7bc5b",
+  "solution": "**$25$.** $OP^\\prime = \\frac{100}{4} = 25$."
+}

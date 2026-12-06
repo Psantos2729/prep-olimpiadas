@@ -1,0 +1,13 @@
+{
+  "id": "M15-E09",
+  "kind": "numeric",
+  "title": "Tres mejores en cada examen",
+  "source": "Jóvenes Talento El Salvador (simulacro), examen 2",
+  "statement": "Unos estudiantes presentan $n$ exámenes. En cada examen exactamente $3$ estudiantes sacan la mejor nota, y para cualesquiera dos exámenes hay exactamente un estudiante que sacó la mejor nota en ambos. ¿Cuál es el menor $n$ que garantiza que algún estudiante sacó la mejor nota en **todos** los exámenes?",
+  "hints": [
+    "Con $7$ exámenes hay un contraejemplo: el plano de Fano (7 puntos, 7 rectas de 3 puntos, cada dos rectas se cortan en uno).",
+    "Con $8$: los $7$ exámenes restantes comparten uno de los $3$ mejores del primero. Alguno de los $3$ está en al menos $3$ de ellos."
+  ],
+  "answerHash": "3960fc5ec5a573c95de1797f7c42965d48eb1840e389b9e4c9d4007a0caf9c14",
+  "solution": "**$8$.** Con $7$ exámenes no alcanza: estudiantes $=$ puntos del plano de Fano, exámenes $=$ rectas; cada recta tiene $3$ puntos, dos rectas comparten exactamente uno y ningún punto está en todas.\n\nCon $n \\ge 8$: sean $x$, $y$, $z$ los mejores del examen $1$. Cada uno de los otros $n - 1 \\ge 7$ exámenes contiene exactamente uno de ellos, así que alguno, digamos $x$, está en al menos $3$ de ellos: $x$ está en al menos $4$ exámenes. Si un examen $E$ no tuviera a $x$, cortaría a cada uno de esos $4$ en un estudiante distinto (dos de ellos solo comparten a $x$), y $E$ tendría al menos $4$ mejores. Contradicción: $x$ está en todos."
+}

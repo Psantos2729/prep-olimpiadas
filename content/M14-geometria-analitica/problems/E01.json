@@ -1,0 +1,13 @@
+{
+  "id": "M14-E01",
+  "kind": "numeric",
+  "title": "Producto de senos",
+  "source": "Clásico",
+  "statement": "Calcula $\\displaystyle\\prod_{k=1}^{6}\\sin\\frac{k\\pi}{7}$.",
+  "hints": [
+    "$|1 - e^{i\\theta}| = 2\\left|\\sin\\frac\\theta2\\right|$.",
+    "Usa $\\prod_{k=1}^{n-1}(1 - \\omega^k) = n$ con $\\omega = e^{2\\pi i/7}$."
+  ],
+  "answerHash": "7812cd3eee1736ae157945d79ec3ab5b81b43a9bd69e9703f1c235ac7a48c104",
+  "solution": "**$\\frac{7}{64}$.** Con $\\omega = e^{2\\pi i/7}$: $|1 - \\omega^k| = 2\\sin\\frac{k\\pi}{7}$ (es positivo para $1 \\le k \\le 6$). Tomando módulos en $\\prod_{k=1}^{6}(1 - \\omega^k) = 7$: $2^6\\prod\\sin\\frac{k\\pi}7 = 7$, así que el producto es $\\frac{7}{64}$."
+}

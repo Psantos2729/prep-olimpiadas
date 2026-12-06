@@ -1,0 +1,10 @@
+{
+  "id": "M13-X03",
+  "kind": "numeric",
+  "title": "Una circunferencia que no se mueve",
+  "source": "Clásico",
+  "statement": "Una circunferencia de radio $5$ tiene su centro a distancia $13$ de $O$. Se invierte con centro $O$ y radio $12$. ¿Cuál es el radio de la imagen?",
+  "hints": [],
+  "answerHash": "5c6d814ca6b2caba1d29a334d1abc9be1166746b0552472ff40a8d9f9c68f6b2",
+  "solution": "**$5$.** La potencia de $O$ es $13^2 - 5^2 = 144 = 12^2$: la circunferencia es ortogonal a la de inversión y queda fija, con el mismo radio $5$."
+}

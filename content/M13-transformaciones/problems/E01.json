@@ -1,0 +1,12 @@
+{
+  "id": "M13-E01",
+  "kind": "numeric",
+  "title": "Centro exterior",
+  "source": "Clásico",
+  "statement": "Dos circunferencias de radios $4$ y $9$ tienen sus centros a distancia $26$. ¿A qué distancia del centro de la circunferencia **pequeña** está su centro de homotecia exterior?",
+  "hints": [
+    "El centro exterior $X$ está en la recta de los centros, del lado de la pequeña, y $\\frac{XO_1}{XO_2} = \\frac{4}{9}$."
+  ],
+  "answerHash": "5b71efd8b1a730bc70387f15e2a762b32aada9ecca8754f65d3d149b3f15bf80",
+  "solution": "**$\\frac{104}{5}$.** Con $x = XO_1$: $\\frac{x}{x + 26} = \\frac49$, así que $9x = 4x + 104$ y $x = \\frac{104}{5}$."
+}

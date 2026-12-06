@@ -19,6 +19,13 @@ Cuando un problema es difícil "en general", muchas veces se vuelve fácil si lo
 - par $\pm$ par $=$ par; impar $\pm$ impar $=$ par; par $\pm$ impar $=$ impar.
 - Un producto es impar **solo si todos** sus factores son impares. Basta un factor par para que el producto sea par.
 
+## Ejemplos muy simples de cada idea
+
+- **Casos:** "$n(n+1)$ es par". Caso $n$ par: el factor $n$ es par. Caso $n$ impar: $n + 1$ es par. Todo entero es par o impar, así que no falta nada.
+- **Residuos:** "un cuadrado nunca termina en $7$". Basta mirar el último dígito de $n$ (residuo entre $10$): $0, 1, \dots, 9$ al cuadrado terminan en $0, 1, 4, 9, 6, 5, 6, 9, 4, 1$. Ninguno es $7$.
+- **Sin pérdida de generalidad:** "de dos números distintos $a$, $b$, uno es mayor". Como intercambiar $a$ y $b$ no cambia nada, puedes decir "spdg $a > b$" y trabajar con ese orden.
+- **Invariante:** en una fila de $10$ monedas volteas siempre **dos** a la vez. La cantidad de caras cambia en $-2$, $0$ o $+2$: su paridad nunca cambia.
+
 ## Para qué sirve y cuál es el objetivo
 
 Dentro de cada caso tienes **más información** (por ejemplo, $n = 2k$), y eso permite calcular. El objetivo es probar la afirmación en **cada** caso y que los casos no dejen huecos.

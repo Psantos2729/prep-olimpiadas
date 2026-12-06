@@ -20,6 +20,8 @@ En la escuela casi siempre basta con dar la respuesta. En olimpiada no: hay que 
 
 Probar casos sueltos ($n = 1, 2, 3$) te da **ideas**, pero no certeza: el caso $n = 1000$ podría fallar. Una demostración trabaja con un $n$ cualquiera, así que vale para **todos** a la vez.
 
+**Un ejemplo muy simple.** "La suma de dos pares es par". Probar $2 + 4 = 6$ no basta: es un solo caso. Una demostración dice: "sean $2a$ y $2b$ dos pares cualesquiera; su suma es $2a + 2b = 2(a + b)$, que es $2$ por un entero, o sea par". Como $a$ y $b$ eran **cualesquiera**, vale para todos los pares a la vez.
+
 **El objetivo** siempre es el mismo: llegar desde la hipótesis hasta la conclusión con pasos que nadie pueda discutir.
 
 ## La receta

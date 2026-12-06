@@ -17,6 +17,8 @@ Cuando no sabes por dónde entrar, **achica el problema**: cambia $2026$ por $1,
 
 Los casos pequeños te dan la respuesta "gratis"; tu objetivo después es **demostrar** que el patrón sigue para siempre. En juegos, el objetivo es encontrar las posiciones P: si puedes dejarle al rival **siempre** una posición P, ganas.
 
+**Un ejemplo muy simple de P y N.** Hay $3$ piedras y cada uno quita $1$ o $2$; gana quien quita la última. Con $0$ piedras, quien mueve ya perdió: **P**. Con $1$ o $2$ te llevas todo: **N**. Con $3$: quites $1$ o $2$, dejas $2$ o $1$, que son N para el rival: **P**. Así que con $3$ piedras gana el **segundo**.
+
 ## La receta
 
 1. Resuelve los casos $1, 2, \dots, 8$ (o más) a mano, en una tabla.

@@ -17,6 +17,10 @@ Muchos problemas describen un **proceso**: borrar y escribir números, mover fic
 - **Invariante → imposibilidad.** Si al inicio vale $X$ y en el estado que te piden valdría otra cosa, **nunca** llegas, sin importar las movidas.
 - **Monovariante → el proceso termina.** Si un entero no negativo baja en cada movida, solo puede haber un número finito de movidas.
 
+**Un ejemplo muy simple de invariante.** En el pizarrón hay $1, 2, 3$. Cada paso borras dos números y escribes su suma. ¿Puede quedar $7$? La suma total nunca cambia (borras $a + b$ y escribes $a + b$). Empieza en $6$, así que el último número es $6$, no $7$.
+
+**Un ejemplo muy simple de monovariante.** Tienes una pila de $20$ piedras y en cada paso quitas al menos una. ¿El proceso termina? Sí: el número de piedras es un entero no negativo que baja en cada paso, así que a lo más hay $20$ pasos.
+
 El **objetivo** es encontrar la cantidad correcta. Casi todo el trabajo es probar candidatas.
 
 ## La receta

@@ -21,6 +21,10 @@ Ambas técnicas te dan **algo con qué trabajar** cuando la hipótesis sola no a
 - Con la **contrapositiva**, tu nuevo punto de partida es "no $Q$" y tu meta es "no $P$". Úsala cuando "no $Q$" sea concreto (por ejemplo, "$n$ no es primo" te da $n = ab$).
 - Con el **absurdo**, tienes **las dos cosas** a la vez: la hipótesis $P$ y la suposición "no $Q$". Tu meta es **cualquier** contradicción. Úsalo cuando la conclusión diga que algo **no existe** o **no puede pasar**.
 
+**Un ejemplo muy simple de contrapositiva.** "Si $n^2$ es par, entonces $n$ es par." De frente es incómodo (¿cómo saco $n$ de $n^2$?). La contrapositiva es "si $n$ es impar, entonces $n^2$ es impar", y esa ya la sabes: $n = 2k+1$ da $n^2 = 2(2k^2+2k)+1$. Probaste una; quedó probada la otra.
+
+**Un ejemplo muy simple de absurdo.** "No existe un entero mayor que todos los demás." Supongamos que sí, y llamémoslo $M$. Pero $M + 1$ también es entero y es mayor que $M$. Eso contradice que $M$ era el mayor. Así que no existe.
+
 ## La receta
 
 1. Escribe $P$ y $Q$ por separado.

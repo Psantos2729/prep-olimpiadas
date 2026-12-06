@@ -42,9 +42,20 @@ Con esas dos cosas, cae la ficha $n_0$, que tumba a la $n_0 + 1$, que tumba a la
 
 ## Inducción fuerte
 
-A veces para llegar a $P(n+1)$ no basta con $P(n)$: hace falta un caso más atrás, como $P(n-3)$. En la **inducción fuerte** la hipótesis es más generosa: supones que $P$ vale para **todos** los valores desde $n_0$ hasta $n$, y con eso pruebas $P(n+1)$. El dominó sigue funcionando: cuando le toca a la ficha $n+1$, todas las anteriores ya cayeron.
+**El problema que resuelve.** En la inducción normal, para probar $P(n+1)$ solo puedes usar $P(n)$: la ficha de **justo antes**. Pero a veces el caso $n+1$ se arma con un caso que está **más atrás**, como $P(n-1)$ o $P(n-3)$. La inducción normal no te deja usarlo.
 
-Ojo: si el paso usa un caso que está $k$ lugares atrás, necesitas **$k$ casos base seguidos**; si no, quedan fichas que nadie empuja. Lo verás en el Ejemplo 3.
+**La solución.** En la **inducción fuerte** la hipótesis es más generosa: supones que $P$ vale para **todos** los valores desde $n_0$ hasta $n$ (no solo para $n$), y con eso pruebas $P(n+1)$.
+
+**Por qué es válido.** Piensa otra vez en el dominó. Cuando le toca caer a la ficha $n+1$, **todas** las anteriores ya cayeron, no solo la de al lado. Así que puedes apoyarte en cualquiera de ellas.
+
+**Un ejemplo muy simple.** Con monedas de $2$ y de $3$ quetzales, ¿se puede pagar exacto cualquier monto $n \ge 2$?
+
+- *Qué dice $P(n)$:* "el monto $n$ se puede pagar con monedas de $2$ y $3$". $n_0 = 2$.
+- *La idea del paso:* para pagar $n + 1$, paga $n - 1$ y agrega una moneda de $2$. Fíjate: usamos $P(n-1)$, que está **dos** lugares atrás, no $P(n)$. Por eso hace falta inducción fuerte.
+- *Bases:* $2 = 2$ y $3 = 3$. Necesitamos **dos** bases porque el paso salta de $2$ en $2$: la base $2$ empuja a $4, 6, 8, \dots$ y la base $3$ empuja a $5, 7, 9, \dots$
+- *Paso:* sea $n + 1 \ge 4$ y supón que todos los montos de $2$ a $n$ se pueden pagar. Como $2 \le n - 1 \le n$, el monto $n - 1$ se puede pagar; con una moneda de $2$ más, pagas $n + 1$. ✓
+
+**La regla que sale de aquí.** Si el paso usa un caso que está $k$ lugares atrás, necesitas **$k$ casos base seguidos**; si no, quedan fichas que nadie empuja. En el ejemplo de las monedas $k = 2$; en el Ejemplo 3 verás uno con $k = 4$.
 
 ## Ejemplo 1: la suma de los primeros impares
 

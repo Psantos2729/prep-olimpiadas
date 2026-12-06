@@ -15,6 +15,8 @@ Cuando hay muchos objetos y no sabes por cuál empezar, empieza por el **más ex
 
 El objeto extremo te da una desigualdad gratis: "**nadie** es mayor que él". El objetivo es elegir **qué medir** para que esa desigualdad choque con lo que quieres descartar.
 
+**Un ejemplo muy simple.** En una fila de personas de distintas estaturas, prueba que alguien es más alto que sus dos vecinos (o que su único vecino, si está en una punta). Toma a la persona **más alta** de toda la fila: nadie la supera, así que en particular es más alta que sus vecinos. Listo: no hubo que revisar a nadie más.
+
 ## La receta
 
 1. Elige qué medir: tamaño, cantidad de victorias, longitud de un camino, suma de distancias…

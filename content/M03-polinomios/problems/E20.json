@@ -1,0 +1,32 @@
+{
+  "id": "M03-E20",
+  "kind": "proof",
+  "title": "Cuándo se factoriza xⁿ + 64",
+  "source": "Bulgaria 1998",
+  "challenge": true,
+  "statement": "Halla todos los enteros $n \\ge 1$ para los que $x^n + 64$ es producto de dos polinomios no constantes con coeficientes enteros.",
+  "hints": [
+    "$64 = 4^3$: ¿qué pasa si $3 \\mid n$?",
+    "$64 = 4 \\cdot 2^4$ y la identidad de Sophie Germain: $X^4 + 4Y^4 = (X^2 + 2Y^2 + 2XY)(X^2 + 2Y^2 - 2XY)$.",
+    "Para la otra dirección, mira el módulo de las raíces: todas miden $2^{6/n}$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Factoriza cuando $3 \\mid n$ (suma de cubos).",
+      "points": 1
+    },
+    {
+      "criterion": "Factoriza cuando $4 \\mid n$ (Sophie Germain con $Y = 2$).",
+      "points": 2
+    },
+    {
+      "criterion": "Usa el módulo de las raíces: un factor de grado $d$ tiene término independiente $\\pm 2^{6d/n}$, así que $n \\mid 6d$; descarta $n$ impar no múltiplo de $3$.",
+      "points": 2
+    },
+    {
+      "criterion": "Descarta el caso $n \\equiv 2 \\pmod 4$ con $3 \\nmid n$ (o cita correctamente el teorema de Capelli).",
+      "points": 2
+    }
+  ],
+  "solution": "**Respuesta: los $n$ múltiplos de $3$ o de $4$.**\n\nSi $n = 3m$: $x^{3m} + 4^3 = (x^m + 4)(x^{2m} - 4x^m + 16)$. Si $n = 4m$: con $X = x^m$, $Y = 2$, $X^4 + 64 = X^4 + 4Y^4 = (x^{2m} + 4x^m + 8)(x^{2m} - 4x^m + 8)$.\n\nAl revés, todas las raíces de $x^n + 64$ tienen módulo $2^{6/n}$. Si $g$ es un factor mónico de grado $d$ con $0 < d < n$, $|g(0)| = 2^{6d/n}$ es entero, así que $n \\mid 6d$, o sea $\\frac{n}{\\gcd(n,6)} \\mid d < n$: hace falta $\\gcd(n, 6) > 1$. Queda el caso $n = 2m$ con $m$ impar y $3 \\nmid m$, donde $d = m$ y $|g(0)| = 8$. Ahí el argumento del módulo ya no alcanza. Este último caso se cierra con el **teorema de Capelli**: $x^n - a$ es irreducible sobre $\\mathbb{Q}$ si y solo si $a$ no es potencia $p$-ésima para ningún primo $p \\mid n$ y, si $4 \\mid n$, $a \\notin -4\\mathbb{Q}^4$. Con $a = -64$: es un cubo ($(-4)^3$), no es un cuadrado ni potencia $p$-ésima para $p \\ge 5$, y $-64 = -4 \\cdot 2^4$. Así $x^n + 64$ se factoriza exactamente cuando $3 \\mid n$ o $4 \\mid n$. $\\blacksquare$"
+}

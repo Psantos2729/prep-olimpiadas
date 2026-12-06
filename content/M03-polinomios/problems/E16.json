@@ -1,0 +1,14 @@
+{
+  "id": "M03-E16",
+  "kind": "numeric",
+  "title": "Una cuadrática con un primo",
+  "source": "Jóvenes Talento El Salvador 2015 (examen de polinomios)",
+  "statement": "Un polinomio cuadrático $p(x)$ con coeficientes enteros tiene sus dos raíces enteras positivas, la suma de sus coeficientes es un número primo y $p(k) = -55$ para algún entero $k$. Se sabe que una raíz es $2$. ¿Cuál es la otra?",
+  "hints": [
+    "Escribe $p(x) = a(x-r)(x-s)$. La suma de coeficientes es $p(1) = a(r-1)(s-1)$.",
+    "Con $r = 2$: $p(1) = a(s-1)$ es primo. Prueba los casos $a = 1$ y $s = 2$.",
+    "Con $a = 1$: $(k-2)(k-s) = -55$ y la diferencia de los factores es $s - 2$."
+  ],
+  "answerHash": "692a6b85324d95aa5d8cca12fe13eaca8d31abfdc4741de6a348129c73983439",
+  "solution": "**$18$.** Sea $p(x) = a(x-2)(x-s)$, $s \\ge 1$ entero. $p(1) = a(s-1)$ es primo, así que $a > 0$ y ($a = 1$, $s - 1 = q$ primo) o ($s = 2$, $a = q$). En el segundo caso $p(k) = q(k-2)^2 \\ge 0$, imposible. En el primero, $(k-2)(k-s) = -55$ con $(k-2) - (k-s) = s - 2 > 0$: los pares de factores de $-55$ con diferencia positiva dan $s - 2 \\in \\{56, 16\\}$, o sea $s \\in \\{58, 18\\}$, y $s - 1 \\in \\{57, 17\\}$. Como $57 = 3 \\cdot 19$, queda $s = 18$ (por ejemplo $k = 7$: $5 \\cdot (-11) = -55$)."
+}

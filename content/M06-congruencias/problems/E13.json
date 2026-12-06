@@ -1,0 +1,13 @@
+{
+  "id": "M06-E13",
+  "kind": "numeric",
+  "title": "Solo cuatros",
+  "source": "Jóvenes Talento El Salvador 2015 (teoría de números)",
+  "statement": "El número $44\\ldots4$ (todas sus cifras son $4$) es múltiplo de $169$. ¿Cuántas cifras tiene, como mínimo?",
+  "hints": [
+    "Con $k$ cifras el número es $4 \\cdot \\frac{10^k - 1}{9}$. ¿Qué tiene que cumplir $10^k$ módulo $169$?",
+    "El orden de $10$ módulo $13$ es $6$. El orden módulo $169 = 13^2$ es $6$ o $6 \\cdot 13$."
+  ],
+  "answerHash": "96774380e5d4e45de6d7881bd2b36c0379812ebe3586e8d1095c5aabb11e680a",
+  "solution": "**$78$.** $4 \\cdot \\frac{10^k-1}{9}$ es múltiplo de $169$ si y solo si $169 \\mid 10^k - 1$ (porque $\\gcd(169, 36) = 1$), o sea $k$ es múltiplo del orden de $10$ módulo $169$. Módulo $13$ el orden es $6$ ($10^3 \\equiv -1$). Módulo $169$ el orden es $6$ o $78$; como $10^6 - 1 = 999999 = 13 \\cdot 76923$ y $76923 = 13 \\cdot 5917 + 2$, $169 \\nmid 10^6 - 1$. Así el orden es $78$."
+}

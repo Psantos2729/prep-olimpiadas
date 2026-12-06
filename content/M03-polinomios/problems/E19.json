@@ -1,0 +1,18 @@
+{
+  "id": "M03-E19",
+  "kind": "choice",
+  "title": "Cubos con un 3ab",
+  "source": "Jóvenes Talento El Salvador 2015 (productos notables)",
+  "statement": "Los reales $a$, $b$ cumplen $a^3 + b^3 + 3ab = 1$. ¿Qué puede valer $a + b$?",
+  "hints": [
+    "Escribe $1 = -(-1)^3$ y usa $x^3+y^3+z^3-3xyz$ con $z = -1$."
+  ],
+  "options": [
+    "Solo $1$",
+    "Solo $-2$",
+    "$1$ o $-2$",
+    "Cualquier real"
+  ],
+  "answer": 2,
+  "solution": "Con $z = -1$: $a^3 + b^3 + z^3 - 3abz = a^3 + b^3 - 1 + 3ab = 0$, así que $(a+b-1)\\cdot\\frac12\\left[(a-b)^2 + (a+1)^2 + (b+1)^2\\right] = 0$. O $a + b = 1$, o los tres cuadrados son $0$: $a = b = -1$ y $a + b = -2$. Los dos casos ocurren ($a = 0, b = 1$ y $a = b = -1$)."
+}

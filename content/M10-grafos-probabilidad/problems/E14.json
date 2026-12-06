@@ -1,0 +1,14 @@
+{
+  "id": "M10-E14",
+  "kind": "numeric",
+  "title": "La fiesta de Halmos",
+  "source": "Jóvenes Talento El Salvador 2015 (guía 1 de grafos)",
+  "statement": "Halmos y su esposa van a una fiesta con otras $23$ parejas. Nadie saluda de mano a su pareja ni a sí mismo, y nadie saluda dos veces a la misma persona. Halmos pregunta a las otras $47$ personas (incluida su esposa) cuántas manos dieron, y todas las respuestas son distintas. ¿A cuántas personas saludó la esposa de Halmos?",
+  "hints": [
+    "Las respuestas van de $0$ a $46$: son exactamente esos $47$ valores.",
+    "La persona que saludó a $46$ saludó a todos salvo a su pareja. ¿Quién es su pareja?",
+    "Quita esa pareja y repite."
+  ],
+  "answerHash": "d194823d221b0d6329c6dc4ebdf4a555487192871ba2e468ba5ddf055e2c26b0",
+  "solution": "**$23$.** Nadie puede saludar a más de $46$ personas, así que las $47$ respuestas son $0, 1, \\dots, 46$. Quien dio $46$ saludó a todos menos a su pareja, así que su pareja es quien dio $0$ (cualquier otro lo saludó). Si quitamos esa pareja, a todos los demás se les resta exactamente un saludo y el problema se repite con $22$ parejas y respuestas $0, \\dots, 44$ (antes $1, \\dots, 45$). Repitiendo, se emparejan $46$ con $0$, $45$ con $1$, ..., $24$ con $22$, y la única que queda sin pareja entre los preguntados es la de $23$: es la esposa de Halmos, cuya pareja (Halmos) no respondió."
+}

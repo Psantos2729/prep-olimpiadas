@@ -1,0 +1,26 @@
+{
+  "id": "M10-E21",
+  "kind": "proof",
+  "title": "Perros que se hacen amigos",
+  "source": "Jóvenes Talento El Salvador 2015 (guía 3 de grafos)",
+  "statement": "Hay $2n + 1$ perros y al principio cada uno tiene exactamente $n$ amigos entre los demás. Cada día, cada perro se hace amigo de los amigos de sus amigos. Prueba que llega un día en que todos son amigos entre sí.",
+  "hints": [
+    "Dos perros que no son amigos, ¿tienen un amigo en común?",
+    "Sus conjuntos de amigos tienen $n$ elementos cada uno y viven entre los otros $2n - 1$ perros."
+  ],
+  "rubric": [
+    {
+      "criterion": "Modela con un grafo de $2n+1$ vértices, todos de grado $n$.",
+      "points": 1
+    },
+    {
+      "criterion": "Prueba que dos vértices no vecinos tienen un vecino común (palomar: $n + n > 2n - 1$).",
+      "points": 4
+    },
+    {
+      "criterion": "Concluye que después del primer día todos son amigos.",
+      "points": 2
+    }
+  ],
+  "solution": "Sean $u$, $v$ dos perros que no son amigos. Sus amigos están entre los otros $2n - 1$ perros, y son $n$ de cada uno. Como $n + n = 2n > 2n - 1$, tienen un amigo común $w$. Entonces $v$ es amigo de un amigo de $u$, y en el primer día $u$ se hace amigo de $v$. Así, después del primer día, todos son amigos. $\\blacksquare$"
+}

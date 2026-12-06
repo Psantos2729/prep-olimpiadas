@@ -1,0 +1,13 @@
+{
+  "id": "M03-E18",
+  "kind": "numeric",
+  "title": "Una suma con las raíces de x³ − x − 1",
+  "source": "Canadá 1996 P4",
+  "statement": "Sean $a$, $b$, $c$ las raíces de $x^3 - x - 1 = 0$. Calcula $$\\frac{1+a}{1-a} + \\frac{1+b}{1-b} + \\frac{1+c}{1-c}.$$",
+  "hints": [
+    "Haz $y = \\frac{1+x}{1-x}$ y despeja $x$.",
+    "Sustituye en $x^3 - x - 1 = 0$ para obtener la ecuación que cumplen los tres valores de $y$."
+  ],
+  "answerHash": "fc76950197481c2ea8f16a144c71f460aa3fa0230b2a33ea86f10ad88d92c198",
+  "solution": "**$-7$.** Si $y = \\frac{1+x}{1-x}$ entonces $x = \\frac{y-1}{y+1}$. Sustituyendo y multiplicando por $(y+1)^3$: $(y-1)^3 - (y-1)(y+1)^2 - (y+1)^3 = 0$, que se simplifica a $-y^3 - 7y^2 + y - 1 = 0$, o $y^3 + 7y^2 - y + 1 = 0$. Sus raíces son los tres sumandos, y por Vieta suman $-7$."
+}

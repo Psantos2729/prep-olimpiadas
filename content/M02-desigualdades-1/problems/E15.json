@@ -1,0 +1,27 @@
+{
+  "id": "M02-E15",
+  "kind": "proof",
+  "title": "AM-GM dos veces",
+  "source": "Jóvenes Talento El Salvador 2015 (examen 1, día 1)",
+  "statement": "Sean $a, b, c > 0$. Prueba que $$\\frac{(a+b)^2}{c} + \\frac{c^2}{a} \\ge 4b.$$",
+  "hints": [
+    "Multiplica por $ac$: hay que probar $a(a+b)^2 + c^3 \\ge 4abc$.",
+    "Mira el lado izquierdo como función de $c$: AM-GM con $c^3$ y dos copias de $\\frac{a(a+b)^2}{2}$.",
+    "Al final necesitas $27(a+b)^4 \\ge 256ab^3$: parte $a + b = a + \\frac b3 + \\frac b3 + \\frac b3$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Reduce a $a(a+b)^2 + c^3 \\ge 4abc$.",
+      "points": 1
+    },
+    {
+      "criterion": "AM-GM con $c^3 + \\frac{a(a+b)^2}{2} + \\frac{a(a+b)^2}{2}$ para obtener una cota de la forma $Kc$.",
+      "points": 3
+    },
+    {
+      "criterion": "Prueba la desigualdad que queda, $27(a+b)^4 \\ge 256ab^3$, con otro AM-GM.",
+      "points": 3
+    }
+  ],
+  "solution": "Multiplicando por $ac > 0$, basta probar $a(a+b)^2 + c^3 \\ge 4abc$. Por AM-GM con tres términos, $$c^3 + \\frac{a(a+b)^2}{2} + \\frac{a(a+b)^2}{2} \\ge 3c\\left(\\frac{a(a+b)^2}{2}\\right)^{2/3}.$$ Basta entonces $3\\left(\\frac{a(a+b)^2}{2}\\right)^{2/3} \\ge 4ab$; elevando al cubo, $\\frac{27a^2(a+b)^4}{4} \\ge 64a^3b^3$, es decir $27(a+b)^4 \\ge 256ab^3$. Y esto es AM-GM con cuatro términos: $$a + b = a + \\tfrac b3 + \\tfrac b3 + \\tfrac b3 \\ge 4\\sqrt[4]{\\frac{ab^3}{27}} \\implies (a+b)^4 \\ge \\frac{256ab^3}{27}. \\;\\blacksquare$$"
+}

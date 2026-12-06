@@ -1,0 +1,27 @@
+{
+  "id": "M02-E14",
+  "kind": "proof",
+  "title": "Cuatro cuartas potencias",
+  "source": "Jóvenes Talento El Salvador 2015 (productos notables)",
+  "statement": "Sean $a, b, c, d > 0$ con $a^4 + b^4 + c^4 + d^4 = 4abcd$. Prueba que $a = b = c = d$.",
+  "hints": [
+    "AM-GM con cuatro términos da $a^4+b^4+c^4+d^4 \\ge 4abcd$: estás en el caso de igualdad.",
+    "Para no depender del caso de igualdad, escribe la diferencia como suma de cuadrados.",
+    "$a^4 + b^4 - 2a^2b^2 = (a^2 - b^2)^2$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Escribe $a^4+b^4+c^4+d^4-4abcd$ como suma de cuadrados (o usa AM-GM en dos pasos).",
+      "points": 3
+    },
+    {
+      "criterion": "Deduce $a^2 = b^2$, $c^2 = d^2$ y $ab = cd$.",
+      "points": 2
+    },
+    {
+      "criterion": "Usa la positividad para concluir $a = b = c = d$.",
+      "points": 2
+    }
+  ],
+  "solution": "Se tiene $$a^4+b^4+c^4+d^4-4abcd = (a^2-b^2)^2 + (c^2-d^2)^2 + 2(ab-cd)^2,$$ porque al expandir la derecha queda $a^4+b^4-2a^2b^2+c^4+d^4-2c^2d^2+2a^2b^2-4abcd+2c^2d^2$. Si vale $0$, los tres cuadrados son $0$: $a^2 = b^2$, $c^2 = d^2$, $ab = cd$. Como todos son positivos, $a = b$ y $c = d$, y entonces $a^2 = c^2$, o sea $a = c$. $\\blacksquare$"
+}

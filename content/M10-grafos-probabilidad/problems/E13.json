@@ -1,0 +1,12 @@
+{
+  "id": "M10-E13",
+  "kind": "numeric",
+  "title": "El grafo de los coprimos",
+  "source": "Jóvenes Talento El Salvador 2015 (guía 1 de grafos)",
+  "statement": "$G$ tiene vértices $1, 2, \\dots, 12$, y $u \\ne v$ son vecinos si $\\gcd(u, v) = 1$. ¿Cuántas aristas tiene $G$?",
+  "hints": [
+    "Cuenta, para cada $v$, cuántos $u < v$ son coprimos con $v$: eso es $\\varphi(v)$ para $v \\ge 2$."
+  ],
+  "answerHash": "047ee67793382d0e58a30016d0ee7d0e0befaa9ab3ac5ba12f3ce0dbb24992cf",
+  "solution": "**$45$.** Cada arista $\\{u, v\\}$ con $u < v$ se cuenta una vez desde $v$. El número de $u < v$ coprimos con $v$ es $\\varphi(v)$ para $v \\ge 2$ (y $0$ para $v = 1$). Suma: $\\varphi(2) + \\dots + \\varphi(12) = 1+2+2+4+2+6+4+6+4+10+4 = 45$."
+}

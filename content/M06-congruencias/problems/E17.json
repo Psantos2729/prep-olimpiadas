@@ -1,0 +1,13 @@
+{
+  "id": "M06-E17",
+  "kind": "numeric",
+  "title": "Siete números de dos cifras",
+  "source": "Entrenamiento para la Centroamericana 2019 (hoja 1)",
+  "statement": "¿Cuántas listas $(n_1, n_2, \\dots, n_7)$ de números de dos cifras (de $10$ a $99$, se pueden repetir) cumplen que cada tres términos consecutivos suman un múltiplo de $3$? (Da la respuesta como expresión, por ejemplo `5*7^3`.)",
+  "hints": [
+    "Trabaja con los restos módulo $3$. Si $r_1 + r_2 + r_3 \\equiv 0$ y $r_2 + r_3 + r_4 \\equiv 0$, ¿qué relación hay entre $r_1$ y $r_4$?",
+    "De $10$ a $99$ hay $30$ números con cada resto."
+  ],
+  "answerHash": "2c741298afbd062503d54568e2d56a53b123b2b364cb385509ca51a4683c9b5f",
+  "solution": "**$9 \\cdot 30^7$.** Restando dos condiciones seguidas, $r_{i+3} \\equiv r_i$: los restos son periódicos de periodo $3$, con $r_3 \\equiv -r_1 - r_2$. Se eligen $r_1, r_2$ libremente ($9$ formas) y todo lo demás queda fijo. Para cada posición hay $30$ números de dos cifras con el resto pedido, así que el total es $9 \\cdot 30^7$."
+}

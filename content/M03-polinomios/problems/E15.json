@@ -1,0 +1,13 @@
+{
+  "id": "M03-E15",
+  "kind": "numeric",
+  "title": "Raíces en espejo",
+  "source": "Jóvenes Talento El Salvador 2015 (examen de polinomios)",
+  "statement": "Halla la suma de todas las raíces (complejas, con multiplicidad) de $$x^{2017} + \\left(\\tfrac12 - x\\right)^{2017} = 0.$$",
+  "hints": [
+    "¿Cuál es el grado de verdad? El término $x^{2017}$ se cancela.",
+    "Si $r$ es raíz, ¿lo es $\\frac12 - r$?"
+  ],
+  "answerHash": "a8308a875aff097b25ed7f348122d241a043cb734332c7e79cad8edb728fba08",
+  "solution": "**$504$.** El polinomio tiene grado $2016$ (se cancela $x^{2017}$; el coeficiente de $x^{2016}$ es $\\frac{2017}{2} \\ne 0$). Si $r$ es raíz, $\\frac12 - r$ también, y $r = \\frac12 - r$ daría $r = \\frac14$, que no es raíz ($2 \\cdot 4^{-2017} \\ne 0$). Así las $2016$ raíces se agrupan en $1008$ parejas que suman $\\frac12$ cada una: total $504$. (Con Vieta: $-\\frac{-2017\\cdot 2016/8}{2017/2} = 504$.)"
+}

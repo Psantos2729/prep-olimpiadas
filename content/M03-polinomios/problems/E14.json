@@ -1,0 +1,13 @@
+{
+  "id": "M03-E14",
+  "kind": "numeric",
+  "title": "Séptimas potencias",
+  "source": "Jóvenes Talento El Salvador 2015 (productos notables)",
+  "statement": "Si $a + b = 1$ y $a^2 + b^2 = 2$, halla $a^7 + b^7$.",
+  "hints": [
+    "$ab = \\frac{(a+b)^2 - (a^2+b^2)}{2}$.",
+    "Con $p_k = a^k + b^k$ vale $p_k = (a+b)p_{k-1} - ab\\,p_{k-2}$."
+  ],
+  "answerHash": "af2e0264d9afd86f2e698ea470a5ed7d1ffed8ff07ff20806c3eba3654e08f72",
+  "solution": "**$\\frac{71}{8}$.** $ab = \\frac{1 - 2}{2} = -\\frac12$, y $p_k = p_{k-1} + \\frac12 p_{k-2}$ con $p_0 = 2$, $p_1 = 1$: $p_2 = 2$, $p_3 = \\frac52$, $p_4 = \\frac72$, $p_5 = \\frac{19}4$, $p_6 = \\frac{13}2$, $p_7 = \\frac{13}{2} + \\frac{19}{8} = \\frac{71}{8}$."
+}

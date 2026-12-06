@@ -9,5 +9,5 @@
     "$R = \\frac{abc}{4\\cdot\\text{área}}$ y el área es $84$."
   ],
   "answerHash": "6363d36b265166b2e20d4e51f9a8b943f53128af56df25706105658b2407f17b",
-  "solution": "**$\\frac{65}{16}$.** $R = \\frac{13 \\cdot 14 \\cdot 15}{4 \\cdot 84} = \\frac{2730}{336} = \\frac{65}{8}$, y el radio de los nueve puntos es $\\frac R2 = \\frac{65}{16}$."
+  "solution": "**Respuesta: $\\frac{65}{16}$.**\n\n**Paso 1, el hecho.** La circunferencia de los nueve puntos es la imagen de la circunscrita por una homotecia de razón $\\frac12$ (ejemplo 3). Su radio es $\\frac R2$.\n\n**Paso 2, $R$.** Del triángulo $13, 14, 15$ ya sabemos (M11-E10) que $R = \\frac{65}{8}$.\n\n**Paso 3, dividir.** $\\frac R2 = \\frac{65}{16}$."
 }

@@ -19,5 +19,5 @@
       "points": 3
     }
   ],
-  "solution": "Invierte con centro $D$ y radio $1$: $A^\\prime B^\\prime = \\frac{AB}{DA \\cdot DB}$, $B^\\prime C^\\prime = \\frac{BC}{DB \\cdot DC}$, $A^\\prime C^\\prime = \\frac{AC}{DA \\cdot DC}$. Por la desigualdad triangular $A^\\prime B^\\prime + B^\\prime C^\\prime \\ge A^\\prime C^\\prime$; multiplicando por $DA \\cdot DB \\cdot DC$ sale $AB \\cdot CD + BC \\cdot DA \\ge AC \\cdot BD$. $\\blacksquare$"
+  "solution": "**Paso 1, invertir en $D$ con radio $1$.**\n$$A'B' = \\frac{AB}{DA \\cdot DB}, \\quad B'C' = \\frac{BC}{DB \\cdot DC}, \\quad A'C' = \\frac{AC}{DA \\cdot DC}.$$\n\n**Paso 2, desigualdad triangular.** Para tres puntos cualesquiera, $A'B' + B'C' \\ge A'C'$:\n$$\\frac{AB}{DA \\cdot DB} + \\frac{BC}{DB \\cdot DC} \\ge \\frac{AC}{DA \\cdot DC}.$$\n\n**Paso 3, multiplicar** por $DA \\cdot DB \\cdot DC > 0$:\n$$AB \\cdot CD + BC \\cdot DA \\ge AC \\cdot BD. \\quad \\blacksquare$$\n\n(La igualdad vale cuando $B'$ está en el segmento $A'C'$, es decir, cuando $ABCD$ es cíclico: es el E04.)"
 }

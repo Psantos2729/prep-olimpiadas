@@ -17,5 +17,5 @@
       "points": 3
     }
   ],
-  "solution": "Por Hölder con $(1, a^3)$, $(1, b^3)$, $(1, c^3)$:\n$$(1 + a^3)(1 + b^3)(1 + c^3) \\ge \\left(\\sqrt[3]{1 \\cdot 1 \\cdot 1} + \\sqrt[3]{a^3b^3c^3}\\right)^3 = (1 + abc)^3. \\;\\blacksquare$$\n(También sale desarrollando y usando AM-GM en $a^3 + b^3 + c^3 \\ge 3abc$ y $a^3b^3 + b^3c^3 + c^3a^3 \\ge 3a^2b^2c^2$.)"
+  "solution": "**Paso 1, Hölder con tres factores.** $(x_1 + y_1)(x_2 + y_2)(x_3 + y_3) \\ge \\left(\\sqrt[3]{x_1x_2x_3} + \\sqrt[3]{y_1y_2y_3}\\right)^3$ para positivos.\n\n**Paso 2, aplicarlo.** Con $x_i = 1$ y $y_1 = a^3$, $y_2 = b^3$, $y_3 = c^3$:\n$$(1 + a^3)(1 + b^3)(1 + c^3) \\ge \\left(1 + \\sqrt[3]{a^3b^3c^3}\\right)^3 = (1 + abc)^3. \\;\\blacksquare$$\n\n**Otra forma.** Expandiendo los dos lados, basta $a^3 + b^3 + c^3 \\ge 3abc$ y $a^3b^3 + b^3c^3 + c^3a^3 \\ge 3a^2b^2c^2$, las dos por AM-GM."
 }

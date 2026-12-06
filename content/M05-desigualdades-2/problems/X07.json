@@ -19,5 +19,5 @@
       "points": 2
     }
   ],
-  "solution": "Por Cauchy-Schwarz, $(a^2 + b + c)(1 + b + c) \\ge (a + b + c)^2 = 9$, así que $\\frac{1}{a^2 + b + c} \\le \\frac{1 + b + c}{9}$. Sumando las tres: $\\le \\frac{3 + 2(a + b + c)}{9} = \\frac{9}{9} = 1$. $\\blacksquare$"
+  "solution": "**Paso 1, Cauchy-Schwarz.** $(a^2 + b + c)(1 + b + c) \\ge (a \\cdot 1 + \\sqrt b \\cdot \\sqrt b + \\sqrt c \\cdot \\sqrt c)^2 = (a + b + c)^2 = 9$.\n\n**Paso 2, invertir.** $\\frac1{a^2 + b + c} \\le \\frac{1 + b + c}{9}$.\n\n**Paso 3, sumar.** $\\le \\frac{3 + 2(a + b + c)}{9} = \\frac{3 + 6}{9} = 1$. $\\blacksquare$"
 }

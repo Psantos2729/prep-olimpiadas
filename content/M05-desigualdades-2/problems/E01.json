@@ -9,6 +9,6 @@
     "Schur con $p = 1$ da $q \\le \\frac{1 + 9r}{4}$.",
     "Con eso $q - 2r \\le \\frac{1 + r}{4}$, y AM-GM acota $r$."
   ],
-  "solution": "**$\\frac{7}{27}$.** Por Schur con $p = 1$: $1 - 4q + 9r \\ge 0$, así que $q \\le \\frac{1 + 9r}{4}$. Entonces\n$$q - 2r \\le \\frac{1 + 9r}{4} - 2r = \\frac{1 + r}{4} \\le \\frac{1 + \\frac1{27}}{4} = \\frac{7}{27},$$\nporque $r = abc \\le \\left(\\frac{a+b+c}{3}\\right)^3 = \\frac1{27}$ por AM-GM. Con $a = b = c = \\frac13$ vale $\\frac13 - \\frac2{27} = \\frac7{27}$.",
+  "solution": "**Respuesta: $\\frac{7}{27}$.**\n\n**Paso 1, nombres.** Usa $p = a + b + c = 1$, $q = ab + bc + ca$, $r = abc$. Queremos el máximo de $q - 2r$.\n\n**Paso 2, Schur en esta notación.** Schur ($t = 1$) se escribe $p^3 - 4pq + 9r \\ge 0$. Con $p = 1$: $1 - 4q + 9r \\ge 0$, así $q \\le \\frac{1 + 9r}{4}$.\n\n**Paso 3, sustituir.** $q - 2r \\le \\frac{1 + 9r}{4} - 2r = \\frac{1 + 9r - 8r}{4} = \\frac{1 + r}{4}$.\n\n**Paso 4, acotar $r$.** Por AM-GM, $abc \\le \\left(\\frac{a + b + c}{3}\\right)^3 = \\frac1{27}$.\n\n**Paso 5, juntar.** $q - 2r \\le \\frac{1 + \\frac1{27}}{4} = \\frac{28}{108} = \\frac7{27}$.\n\n**Paso 6, se alcanza.** $a = b = c = \\frac13$: $q = \\frac13$, $r = \\frac1{27}$, $q - 2r = \\frac{9 - 2}{27} = \\frac7{27}$. ✓\n\n> **Qué aprender:** escribir todo en $p, q, r$ permite combinar Schur (que acota $q$) con AM-GM (que acota $r$).",
   "answerHash": "1bb30615f57b23a72252fa24bbf79e5969b2054e03caa42b8122103d413e6918"
 }

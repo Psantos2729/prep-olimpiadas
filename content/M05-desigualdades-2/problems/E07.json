@@ -23,5 +23,5 @@
       "points": 3
     }
   ],
-  "solution": "De los tres números $a - 1, b - 1, c - 1$, dos tienen el mismo signo (o son $0$); por simetría, $(a - 1)(b - 1) \\ge 0$. Multiplicando por $2c \\ge 0$: $2abc \\ge 2ac + 2bc - 2c$. Entonces\n$$a^2 + b^2 + c^2 + 2abc + 1 - 2(ab + bc + ca) \\ge a^2 + b^2 + c^2 - 2c + 1 - 2ab = (a - b)^2 + (c - 1)^2 \\ge 0. \\;\\blacksquare$$"
+  "solution": "**Paso 1, una idea con signos.** Los tres números $a - 1$, $b - 1$, $c - 1$ son cada uno $\\ge 0$ o $\\le 0$. Con tres números y dos \"signos\", dos tienen el mismo (palomar). Renombrando, $(a - 1)(b - 1) \\ge 0$.\n\n**Paso 2, multiplicar por $2c \\ge 0$.** $2c(ab - a - b + 1) \\ge 0$, es decir $2abc \\ge 2ac + 2bc - 2c$.\n\n**Paso 3, usarlo.** La diferencia lado izquierdo menos lado derecho es\n$$a^2 + b^2 + c^2 + 2abc + 1 - 2ab - 2bc - 2ca \\ge a^2 + b^2 + c^2 - 2c + 1 - 2ab.$$\n(Cambiamos $2abc$ por algo menor o igual; los $-2bc - 2ca$ se cancelan con $+2ac + 2bc$.)\n\n**Paso 4, cuadrados.** $a^2 - 2ab + b^2 + c^2 - 2c + 1 = (a - b)^2 + (c - 1)^2 \\ge 0$. $\\blacksquare$\n\n> **Qué aprender:** \"de tres números, dos están del mismo lado de $1$\" es un truco corto que da un término $abc$ útil."
 }

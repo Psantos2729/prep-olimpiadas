@@ -12,5 +12,5 @@
     "$f(x) = -x^2$"
   ],
   "answer": 2,
-  "solution": "$\\frac1x$ tiene segunda derivada $\\frac2{x^3} > 0$ en $(0, \\infty)$: es convexa. Las otras tres son cóncavas y dan la desigualdad al revés."
+  "solution": "**Paso 1, qué pide Jensen.** \"$\\ge$\" en esa dirección pide una función **convexa** (segunda derivada $\\ge 0$).\n\n**Paso 2, revisar.** $\\frac1x = x^{-1}$: $f'' = 2x^{-3} > 0$ en $(0, \\infty)$, convexa. Las otras tres opciones son cóncavas y dan la desigualdad al revés."
 }

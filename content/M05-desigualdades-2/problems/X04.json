@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "Sean $x, y, z > 0$ con $x + y + z = 1$. Halla el mínimo de $\\left(x + \\frac1x\\right)^2 + \\left(y + \\frac1y\\right)^2 + \\left(z + \\frac1z\\right)^2$.",
-  "solution": "**$\\frac{100}{3}$.** $f(t) = (t + \\frac1t)^2$ es convexa en $(0, \\infty)$. Por Jensen, la suma es $\\ge 3f(\\frac13) = 3\\left(\\frac13 + 3\\right)^2 = \\frac{100}{3}$.",
+  "solution": "**Respuesta: $\\frac{100}{3}$.**\n\n**Paso 1, convexa.** $f(t) = t^2 + 2 + t^{-2}$, $f''(t) = 2 + 6t^{-4} > 0$.\n\n**Paso 2, Jensen.** Suma $\\ge 3f\\left(\\frac13\\right) = 3\\left(\\frac13 + 3\\right)^2 = 3 \\cdot \\frac{100}{9} = \\frac{100}{3}$.",
   "answerHash": "441e221740f86fceeb276100f41068df51ac43e63f0b16139bd3545c99e1e9a5"
 }

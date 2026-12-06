@@ -1,48 +1,108 @@
 # Doble conteo
 
-**La idea:** cuenta el mismo conjunto de dos maneras distintas e iguala. Casi siempre el conjunto es de **parejas** (o incidencias): (persona, club al que pertenece), (punto, recta que lo contiene), (divisor, múltiplo).
+Si cuentas a los alumnos de un salón por filas y luego por columnas, tienes que obtener el mismo número. Esa obviedad, bien usada, prueba identidades y desigualdades difíciles.
 
-Una tabla ayuda: filas para un tipo de objeto, columnas para el otro, y un $1$ donde están relacionados. Sumar por filas y sumar por columnas da lo mismo.
+## Las palabras que vamos a usar
+
+- **Doble conteo:** contar **el mismo** conjunto de dos maneras distintas e igualar los resultados.
+- **Pareja (o incidencia):** un par de objetos relacionados, como (persona, club al que pertenece). Casi siempre lo que se cuenta dos veces son parejas.
+- **Tabla de incidencia:** filas para un tipo de objeto, columnas para el otro, y un $1$ donde están relacionados. Sumar por filas y por columnas da lo mismo.
+- **Grado** de una persona: con cuántos está relacionada (por ejemplo, a cuántos saludó).
+- **$d(k)$:** el número de divisores positivos de $k$. $d(6) = 4$.
+- **$\sum$:** suma. $\sum_{k=1}^{3} k^2 = 1 + 4 + 9$.
+
+**Un ejemplo muy simple.** $3$ alumnos y $2$ clubes: Ana está en los dos, Beto en el primero, Caro en el segundo. Contando por alumno: $2 + 1 + 1 = 4$ parejas. Contando por club: el primero tiene $2$ miembros, el segundo $2$: $2 + 2 = 4$. ✓ Mismo número.
+
+## Para qué sirve y cuál es el objetivo
+
+- Probar **identidades**: si cada lado cuenta lo mismo, son iguales.
+- Obtener **promedios**: el total de parejas dividido entre el número de objetos; luego, por palomar, alguien está por encima.
+
+El objetivo es elegir **qué parejas contar**.
+
+## La receta
+
+1. Identifica dos tipos de objetos y una relación entre ellos.
+2. Cuenta las parejas relacionadas **sumando por el primer tipo**.
+3. Cuéntalas **sumando por el segundo tipo**.
+4. Iguala y despeja lo que te piden.
+
+## Cómo saber si lo hiciste bien
+
+- ¿Las dos cuentas cuentan **exactamente** las mismas parejas?
+- Prueba con un caso chico, armando la tabla.
 
 ## Ejemplo 1: el lema de los apretones de manos
 
 **Problema.** En una fiesta, algunas parejas se dan la mano. Prueba que el número de personas que dieron la mano una cantidad **impar** de veces es par.
 
-**Solución.** Cuenta los pares (persona, apretón en el que participó). Cada apretón aporta $2$, así que la suma de los grados es $2A$, par. Si la cantidad de personas con grado impar fuera impar, la suma de los grados sería impar. $\blacksquare$
+**Paso 1, qué parejas.** (persona, apretón en el que participó).
 
-> **Qué aprender:** la suma de los grados es **el doble del número de aristas**. Es el doble conteo más usado de todos.
+**Paso 2, contar por apretón.** Cada apretón tiene $2$ personas. Si hay $A$ apretones: $2A$ parejas.
+
+**Paso 3, contar por persona.** Cada persona aporta su grado. Total: suma de los grados.
+
+**Paso 4, igualar.** Suma de grados $= 2A$, un número par.
+
+**Paso 5, concluir.** Los grados pares suman algo par; para que el total sea par, los impares también deben sumar par, y eso exige una cantidad **par** de ellos. $\blacksquare$
+
+> **Qué aprender:** la suma de los grados es **el doble del número de apretones**.
 
 ## Ejemplo 2: sumar los divisores
 
-**Problema.** Sea $d(k)$ el número de divisores de $k$. Calcula $d(1) + d(2) + \cdots + d(10)$.
+**Problema.** Calcula $d(1) + d(2) + \cdots + d(10)$.
 
-**Solución.** La suma cuenta los pares $(d, k)$ con $d \mid k \le 10$. Contando por $d$: cada $d$ divide a $\lfloor \frac{10}{d} \rfloor$ números. La suma es $10 + 5 + 3 + 2 + 2 + 1 + 1 + 1 + 1 + 1 = 27$. $\blacksquare$
+**Paso 1, qué parejas.** $(d, k)$ con $d \mid k$ y $1 \le k \le 10$.
 
-> **Qué aprender:** **intercambiar el orden de la suma** es doble conteo. $\sum_k \sum_{d \mid k} = \sum_d \sum_{k:\, d \mid k}$.
+**Paso 2, contar por $k$.** Para cada $k$ hay $d(k)$ divisores: es la suma pedida.
+
+**Paso 3, contar por $d$.** Para cada $d$, ¿cuántos $k \le 10$ son múltiplos de $d$? $\lfloor 10/d \rfloor$: $d = 1$: $10$; $2$: $5$; $3$: $3$; $4$: $2$; $5$: $2$; $6$ a $10$: $1$ cada uno.
+
+**Paso 4, sumar.** $10 + 5 + 3 + 2 + 2 + 1 + 1 + 1 + 1 + 1 = 27$. $\blacksquare$
+
+> **Qué aprender:** **intercambiar el orden de la suma** es doble conteo.
 
 ## Ejemplo 3: comités que se cruzan bien
 
 **Problema.** Hay $7$ personas y varios comités de $3$ personas, de modo que cada pareja de personas está junta en **exactamente un** comité. Prueba que cada persona está en exactamente $3$ comités y que hay $7$ comités.
 
-**Solución.** Fija una persona $x$. Cuenta los pares (persona $y \ne x$, comité que contiene a $x$ y a $y$). Por cada $y$ hay exactamente un comité: $6$ pares. Por cada comité de $x$ hay $2$ personas $y$. Así $x$ está en $\frac62 = 3$ comités. Ahora cuenta los pares (persona, comité suyo): $7 \cdot 3 = 21 = 3 \cdot (\text{número de comités})$, así que hay $7$. $\blacksquare$
+**Paso 1, fijar a alguien.** Sea $x$ una persona. Cuenta las parejas ($y$, comité que contiene a $x$ y a $y$), con $y \ne x$.
 
-> **Qué aprender:** **fijar un elemento** y contar lo que pasa a su alrededor da información local, que luego se suma.
+**Paso 2, por $y$.** Hay $6$ personas $y$, y cada una está con $x$ en exactamente un comité: $6$ parejas.
+
+**Paso 3, por comité.** Cada comité de $x$ tiene otras $2$ personas: aporta $2$ parejas. Si $x$ está en $r$ comités: $2r$.
+
+**Paso 4, igualar.** $2r = 6$, $r = 3$. ✓
+
+**Paso 5, número de comités.** Parejas (persona, comité suyo): por persona, $7 \cdot 3 = 21$; por comité, $3$ cada uno. Así hay $21 / 3 = 7$ comités. $\blacksquare$
+
+> **Qué aprender:** **fijar un elemento** da información local, que luego se suma.
 
 ## Ejemplo 4: la suma de los cuadrados
 
 **Problema.** Prueba que $\displaystyle\sum_{k=0}^{n}\binom nk^2 = \binom{2n}{n}$.
 
-**Solución.** $\binom{2n}{n}$ cuenta los grupos de $n$ personas elegidas entre $n$ chicas y $n$ chicos. Si el grupo tiene $k$ chicas, tiene $n - k$ chicos, y hay $\binom nk\binom n{n-k} = \binom nk^2$ formas. Sumando sobre $k$ sale la identidad. $\blacksquare$
+**Paso 1, historia para la derecha.** Hay $n$ chicas y $n$ chicos. $\binom{2n}{n}$ cuenta los grupos de $n$ personas.
 
-> **Qué aprender:** para probar una identidad, inventa una **historia** que cuente el lado derecho, y luego clasifica según un parámetro que dé el lado izquierdo.
+**Paso 2, clasificar.** Según cuántas chicas $k$ tiene el grupo ($k$ de $0$ a $n$).
+
+**Paso 3, contar cada caso.** $k$ chicas: $\binom nk$. Los $n - k$ chicos: $\binom n{n-k} = \binom nk$. Producto: $\binom nk^2$.
+
+**Paso 4, sumar.** $\sum_k \binom nk^2$ también cuenta todos los grupos. $\blacksquare$
+
+> **Qué aprender:** inventa una **historia** que cuente un lado y clasifica según un parámetro que dé el otro.
 
 ## Ejemplo 5: un promedio que obliga
 
 **Problema.** En un club de $20$ personas hay $10$ comisiones, cada una de $6$ personas. Prueba que alguna persona está en al menos $3$ comisiones.
 
-**Solución.** Hay $10 \cdot 6 = 60$ pares (persona, comisión suya). Si cada persona estuviera en a lo más $2$, habría a lo más $40$. $\blacksquare$
+**Paso 1, por comisión.** $10 \cdot 6 = 60$ parejas (persona, comisión suya).
 
-> **Qué aprender:** el doble conteo da un **promedio**, y por palomar alguien está por encima del promedio.
+**Paso 2, suponer lo contrario.** Si cada persona estuviera en a lo más $2$ comisiones, habría a lo más $20 \cdot 2 = 40$ parejas.
+
+**Paso 3, contradicción.** $60 > 40$. $\blacksquare$
+
+> **Qué aprender:** el doble conteo da un **promedio** ($60/20 = 3$), y alguien está al menos en el promedio.
 
 ## Inténtalo tú
 

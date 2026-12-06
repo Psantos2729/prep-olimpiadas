@@ -1,62 +1,114 @@
 # Reordenamiento, homogeneizar y sumas de cuadrados
 
-## La desigualdad del reordenamiento
+Esta lección junta tres tácticas que cierran la mayoría de las desigualdades: emparejar bien (reordenamiento), igualar grados (homogeneizar) y escribir la diferencia como suma de cuadrados.
 
-Si $a_1 \le a_2 \le \cdots \le a_n$ y $b_1 \le b_2 \le \cdots \le b_n$, entonces para cualquier reordenamiento $c_1, \dots, c_n$ de los $b$,
+## Las palabras que vamos a usar
+
+- **Ordenadas igual:** dos listas $(a_1, \dots, a_n)$ y $(b_1, \dots, b_n)$ están ordenadas igual si el mayor de una va con el mayor de la otra, el segundo con el segundo, etc. Por ejemplo $(1, 5, 9)$ y $(2, 3, 7)$.
+- **Reordenamiento** de una lista: los mismos números en otro orden. $(3, 7, 2)$ es un reordenamiento de $(2, 3, 7)$.
+- **Grado** de un término: la suma de los exponentes de sus variables. $a^2 b$ tiene grado $3$; $ab$ grado $2$; un número solo, grado $0$.
+- **Homogénea:** una desigualdad donde **todos** los términos tienen el mismo grado. $a^2 + b^2 \ge 2ab$ lo es (todo grado $2$); $a^2 + b^2 \ge \frac13$ no.
+- **Suma de cuadrados (SOS):** escribir "lado izquierdo $-$ lado derecho" como $(\dots)^2 + (\dots)^2 + \cdots$, que es $\ge 0$.
+
+## El enunciado del reordenamiento
+
+Si $a_1 \le a_2 \le \cdots \le a_n$ y $b_1 \le b_2 \le \cdots \le b_n$, para cualquier reordenamiento $c_1, \dots, c_n$ de los $b$:
 $$a_1 b_1 + \cdots + a_n b_n \;\ge\; a_1 c_1 + \cdots + a_n c_n \;\ge\; a_1 b_n + a_2 b_{n-1} + \cdots + a_n b_1.$$
-En palabras: la suma de productos es **máxima** cuando grandes van con grandes y **mínima** cuando grandes van con chicos. No hace falta que los números sean positivos.
+En palabras: la suma de productos es **máxima** si grandes van con grandes y **mínima** si grandes van con chicos. No hace falta que sean positivos.
 
-## Homogeneizar
+**Por qué con dos.** Si $a_1 \le a_2$ y $b_1 \le b_2$: $(a_1 b_1 + a_2 b_2) - (a_1 b_2 + a_2 b_1) = (a_2 - a_1)(b_2 - b_1) \ge 0$, producto de dos no negativos.
 
-Una desigualdad es **homogénea** si todos sus términos tienen el mismo grado. Si hay una condición como $a + b + c = 1$, úsala para volver homogénea la desigualdad: un $1$ se puede cambiar por $a + b + c$, un $3$ por $3(a+b+c)$, etc. Las desigualdades homogéneas son más fáciles de atacar con AM-GM, Cauchy-Schwarz o sumas de cuadrados.
+**Un ejemplo muy simple.** Tienes billetes de $1$, $5$ y $10$, y puedes llevarte $2$, $3$ y $7$ de ellos (un número para cada tipo). Para ganar lo máximo, empareja grande con grande: $7$ de $10$, $3$ de $5$, $2$ de $1$: $70 + 15 + 2 = 87$. Al revés (grande con chico) sacas $20 + 15 + 7 = 42$, el mínimo.
+
+**Un ejemplo muy simple de homogeneizar.** Si $a + b = 2$, probar $a^2 + b^2 \ge 2$ es lo mismo que probar $a^2 + b^2 \ge \frac{(a + b)^2}{2}$ (porque $\frac{2^2}{2} = 2$). Ahora todo es grado $2$, y multiplicando por $2$ queda $(a - b)^2 \ge 0$.
+
+## Para qué sirve y cuál es el objetivo
+
+- **Reordenamiento:** comparar una suma "bien emparejada" con una "mezclada".
+- **Homogeneizar:** usar la condición (como $a + b + c = 1$) para que todos los términos tengan el mismo grado. Después la condición ya no hace falta y las herramientas funcionan mejor.
+- **SOS:** el cierre final cuando queda algo polinomial.
+
+## La receta
+
+1. ¿Hay una condición? Úsala para igualar grados: un $1$ se vuelve $a + b + c$, un $\frac13$ se vuelve $\frac{(a+b+c)^2}{3}$.
+2. Pasa todo a un lado: quieres probar que algo es $\ge 0$.
+3. Intenta escribir cada término como producto de dos factores de listas ordenadas igual (reordenamiento), o la diferencia como suma de cuadrados.
+4. Revisa la igualdad.
+
+## Cómo saber si lo hiciste bien
+
+- Al homogeneizar, ¿lo que pusiste **vale lo mismo** que lo que quitaste, gracias a la condición?
+- En reordenamiento, ¿las dos listas están **de verdad** ordenadas igual?
+- En SOS, ¿desarrollaste los cuadrados para comprobar que dan exactamente la diferencia?
 
 ## Ejemplo 1: la desigualdad más usada
 
 **Problema.** Prueba que $a^2 + b^2 + c^2 \ge ab + bc + ca$ para reales cualesquiera.
 
-**Solución 1 (suma de cuadrados).** La diferencia es $\frac12\left[(a-b)^2 + (b-c)^2 + (c-a)^2\right] \ge 0$.
+**Paso 1, todo a un lado.** Queremos $a^2 + b^2 + c^2 - ab - bc - ca \ge 0$.
 
-**Solución 2 (reordenamiento).** Las listas $(a, b, c)$ y $(a, b, c)$ están ordenadas igual, así que $a\cdot a + b \cdot b + c \cdot c \ge a \cdot b + b \cdot c + c \cdot a$ (el lado derecho es un reordenamiento de la segunda lista). $\blacksquare$
+**Paso 2, buscar cuadrados.** $(a - b)^2 = a^2 - 2ab + b^2$. Sumando las tres de este tipo:
+$$(a-b)^2 + (b-c)^2 + (c-a)^2 = 2a^2 + 2b^2 + 2c^2 - 2ab - 2bc - 2ca.$$
 
-> **Qué aprender:** memoriza esta desigualdad y su forma $(a+b+c)^2 \ge 3(ab+bc+ca)$. Aparece al final de muchísimas soluciones.
+**Paso 3, concluir.** La diferencia es la mitad de eso: $\frac12\left[(a-b)^2 + (b-c)^2 + (c-a)^2\right] \ge 0$. Igualdad si $a = b = c$. $\blacksquare$
+
+> **Qué aprender:** memoriza esta desigualdad y su forma $(a+b+c)^2 \ge 3(ab + bc + ca)$. Cierra muchísimas soluciones.
 
 ## Ejemplo 2: cubos contra productos mezclados
 
 **Problema.** Sean $a, b, c > 0$. Prueba que $a^3 + b^3 + c^3 \ge a^2 b + b^2 c + c^2 a$.
 
-**Solución.** Las listas $(a^2, b^2, c^2)$ y $(a, b, c)$ están ordenadas igual (en positivos, el mayor tiene el mayor cuadrado). Por reordenamiento,
-$$a^2 \cdot a + b^2 \cdot b + c^2 \cdot c \;\ge\; a^2 \cdot b + b^2 \cdot c + c^2 \cdot a,$$
-porque $(b, c, a)$ es un reordenamiento de $(a, b, c)$. $\blacksquare$
+**Paso 1, partir en productos.** $a^3 = a^2 \cdot a$, $\;b^3 = b^2 \cdot b$, $\;c^3 = c^2 \cdot c$. Y $a^2 b = a^2 \cdot b$, etc.
 
-> **Qué aprender:** escribe cada término como **producto de dos factores** que vengan de listas ordenadas igual. El lado "mezclado" es siempre el menor.
+**Paso 2, listas.** $(a^2, b^2, c^2)$ y $(a, b, c)$. Como son positivos, el mayor número tiene el mayor cuadrado: están **ordenadas igual**.
+
+**Paso 3, reordenamiento.** El lado izquierdo empareja $a^2$ con $a$, $b^2$ con $b$, $c^2$ con $c$: emparejamiento ordenado, el máximo. El derecho empareja $a^2$ con $b$, $b^2$ con $c$, $c^2$ con $a$: $(b, c, a)$ es un reordenamiento de $(a, b, c)$. Por reordenamiento, izquierdo $\ge$ derecho. $\blacksquare$
+
+> **Qué aprender:** escribe cada término como **producto de dos factores** de listas ordenadas igual. El lado "mezclado" es el menor.
 
 ## Ejemplo 3: homogeneizar con la condición
 
 **Problema.** Sean $a, b, c$ reales con $a + b + c = 1$. Prueba que $a^2 + b^2 + c^2 \ge \frac13$.
 
-**Solución.** Cambia $\frac13$ por $\frac{(a+b+c)^2}{3}$, que vale lo mismo. La desigualdad se vuelve $3(a^2+b^2+c^2) \ge (a+b+c)^2$, es decir $2(a^2+b^2+c^2) \ge 2(ab+bc+ca)$: el ejemplo 1. $\blacksquare$
+**Paso 1, grados.** El lado izquierdo es de grado $2$; el derecho, de grado $0$. No es homogénea.
 
-> **Qué aprender:** con la condición, cada número se "disfraza" del grado que necesitas. Después de homogeneizar, la condición ya no hace falta.
+**Paso 2, disfrazar el $\frac13$.** Como $a + b + c = 1$, $\;\frac{(a+b+c)^2}{3} = \frac13$. Lo cambiamos: $a^2 + b^2 + c^2 \ge \frac{(a+b+c)^2}{3}$. Ahora todo es grado $2$.
+
+**Paso 3, desarrollar.** Multiplicando por $3$: $3a^2 + 3b^2 + 3c^2 \ge a^2 + b^2 + c^2 + 2ab + 2bc + 2ca$, o sea $2(a^2 + b^2 + c^2) \ge 2(ab + bc + ca)$.
+
+**Paso 4, ya lo sabemos.** Es el ejemplo 1. $\blacksquare$
+
+> **Qué aprender:** con la condición, cada número se "disfraza" del grado que necesitas.
 
 ## Ejemplo 4: Chebyshev, hijo del reordenamiento
 
 **Problema.** Sean $a \ge b \ge c$ y $x \ge y \ge z$. Prueba que $3(ax + by + cz) \ge (a+b+c)(x+y+z)$.
 
-**Solución.** Por reordenamiento, $ax + by + cz$ es mayor o igual que cada una de las tres sumas
-$$ax + by + cz, \qquad ay + bz + cx, \qquad az + bx + cy.$$
-Sumando las tres desigualdades, $3(ax + by + cz) \ge (a + b + c)(x + y + z)$, porque el lado derecho, desarrollado, es justo la suma de esas tres sumas. $\blacksquare$
+**Paso 1, tres emparejamientos.** Hay tres formas "en rueda" de emparejar $(a, b, c)$ con $(x, y, z)$: $\;ax + by + cz$, $\;ay + bz + cx$, $\;az + bx + cy$.
 
-> **Qué aprender:** sumar varias aplicaciones del reordenamiento (una por cada "rotación") da la desigualdad de **Chebyshev**.
+**Paso 2, reordenamiento.** La primera es la ordenada (grande con grande), así que es $\ge$ cada una de las tres (incluida ella misma).
 
-## Ejemplo 5: nunca olvides el caso de igualdad
+**Paso 3, sumar.** Sumando las tres desigualdades: $3(ax + by + cz) \ge$ (suma de las tres sumas).
+
+**Paso 4, reconocer.** $(a + b + c)(x + y + z)$ desarrollado tiene $9$ productos, que son exactamente los $9$ términos de las tres sumas. $\blacksquare$
+
+> **Qué aprender:** sumar varias aplicaciones del reordenamiento da la desigualdad de **Chebyshev**.
+
+## Ejemplo 5: una ecuación que es una desigualdad
 
 **Problema.** Halla todos los reales $x, y$ con $x^2 + y^2 + 1 = xy + x + y$.
 
-**Solución.** Multiplicando por $2$ y reordenando,
-$$(x - y)^2 + (x - 1)^2 + (y - 1)^2 = 2x^2 + 2y^2 + 2 - 2xy - 2x - 2y = 0.$$
-Una suma de cuadrados es $0$ solo si cada uno es $0$: $x = y = 1$. Esa es la única solución. $\blacksquare$
+**Paso 1, sospecha.** Se parece al ejemplo 1 con $c = 1$: $x^2 + y^2 + 1^2 \ge xy + y \cdot 1 + 1 \cdot x$. Siempre "$\ge$"; la ecuación pide "$=$".
 
-> **Qué aprender:** una ecuación puede ser una **desigualdad en su caso de igualdad**. Si ves "$\ge$" escondido, la ecuación obliga a la igualdad.
+**Paso 2, todo a un lado y por $2$.** $2x^2 + 2y^2 + 2 - 2xy - 2x - 2y = 0$.
+
+**Paso 3, cuadrados.** Como en el ejemplo 1: $(x - y)^2 + (x - 1)^2 + (y - 1)^2 = 0$.
+
+**Paso 4, cada uno es cero.** Una suma de cuadrados vale $0$ solo si **cada** cuadrado es $0$: $x = y$, $x = 1$, $y = 1$.
+
+**Paso 5, comprobar.** $1 + 1 + 1 = 1 + 1 + 1$. ✓ Única solución: $x = y = 1$. $\blacksquare$
+
+> **Qué aprender:** una ecuación puede ser una desigualdad en su caso de igualdad.
 
 ## Inténtalo tú
 

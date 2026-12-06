@@ -7,6 +7,6 @@
   "hints": [
     "Bloques de $2 \\times 2$."
   ],
-  "solution": "**$25$.** En cada uno de los $25$ bloques de $2 \\times 2$ cabe a lo más un rey, y poniendo un rey en cada casilla de fila y columna impares se logran $25$.",
+  "solution": "**Respuesta: $25$.**\n\n**Paso 1, cota.** Parte el tablero en $25$ bloques de $2 \\times 2$. Dos reyes en el mismo bloque se tocan (se atacan). Así hay a lo más un rey por bloque: $25$.\n\n**Paso 2, construcción.** Pon un rey en cada casilla con fila y columna impares: $5 \\cdot 5 = 25$, separados por al menos una casilla.",
   "answerHash": "8654fbb2df9cbf8ead5e781900d4a2f22ded7b5b004a28069fbd5b4f79131fa2"
 }

@@ -8,6 +8,6 @@
     "Mira las parejas que **no** juegan: no pueden formar un triángulo.",
     "Por Mantel, a lo más $16$ parejas no juegan."
   ],
-  "solution": "**$12$.** El grafo de parejas que no juegan no tiene triángulos (si no, esos tres equipos no tendrían ninguna partida). Por Mantel tiene a lo más $\\frac{64}{4} = 16$ aristas, así que se juegan al menos $28 - 16 = 12$. Con dos grupos de $4$ donde se juega solo dentro de cada grupo ($6 + 6 = 12$) se cumple la condición: entre tres equipos, dos están en el mismo grupo.",
+  "solution": "**Respuesta: $12$.**\n\n**Paso 1, el complemento.** Mira el grafo de las parejas que **no** juegan. Si tuviera un triángulo, esos tres equipos no tendrían ninguna partida entre ellos. Así no tiene triángulos.\n\n**Paso 2, Mantel.** Tiene a lo más $\\frac{8^2}{4} = 16$ aristas. Hay $\\binom82 = 28$ parejas: se juegan al menos $28 - 16 = 12$.\n\n**Paso 3, construcción.** Dos grupos de $4$; se juega solo dentro de cada grupo: $6 + 6 = 12$ partidas. Entre tres equipos, dos están en el mismo grupo y jugaron.",
   "answerHash": "93f5fb0ec8fd19a1fcfef29472f5d72a4df1ce6feb02b7e0067d3a0b7b292fa1"
 }

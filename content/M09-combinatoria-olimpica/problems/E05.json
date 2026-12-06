@@ -22,5 +22,5 @@
       "points": 1
     }
   ],
-  "solution": "Hay finitas divisiones; toma una que maximice el número $C$ de parejas de amigos en grupos distintos. Si alguien tuviera más amigos en su grupo ($a$) que en el otro ($b$), al cambiarlo de grupo $C$ cambia en $a - b > 0$, contradiciendo la maximalidad. Así cada persona tiene $b \\ge a$, es decir, al menos la mitad de sus amigos en el otro grupo. $\\blacksquare$"
+  "solution": "**Paso 1, elegir la mejor división.** Hay finitas divisiones. Toma la que **maximiza** $C$, el número de parejas de amigos que quedan en grupos distintos.\n\n**Paso 2, suponer que alguien falla.** Una persona con $a$ amigos en su grupo y $b$ en el otro, con $a > b$.\n\n**Paso 3, moverla.** Al cambiarla de grupo, sus $a$ amistades pasan a ser cruzadas y sus $b$ dejan de serlo: $C$ cambia en $a - b > 0$.\n\n**Paso 4, contradicción.** $C$ era máximo. Así todos cumplen $b \\ge a$: al menos la mitad de sus amigos están en el otro grupo. $\\blacksquare$\n\n> **Qué aprender:** elige la configuración extrema (máxima o mínima) y muestra que un cambio local la mejoraría."
 }

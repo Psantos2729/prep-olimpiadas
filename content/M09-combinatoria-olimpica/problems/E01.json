@@ -8,6 +8,6 @@
     "Agrupa cada número según su parte impar.",
     "Cuenta los impares hasta $2025$, y busca una construcción con números \"grandes\"."
   ],
-  "solution": "**$1013$.** Cada número es $2^k m$ con $m$ impar; hay $1013$ impares $m \\le 2025$, y dentro de cada grupo uno divide al otro, así que se eligen a lo más $1013$. Los números $1013, 1014, \\dots, 2025$ son $1013$ y ninguno divide a otro, porque el doble de cualquiera pasa de $2025$.",
+  "solution": "**Respuesta: $1013$.**\n\n**Paso 1, cadenas.** Todo número es $2^k m$ con $m$ impar. Agrupa por la parte impar $m$: el grupo de $m$ es $m, 2m, 4m, \\dots$ Dentro de un grupo, el menor divide al mayor.\n\n**Paso 2, cota.** De cada grupo se elige a lo más uno. Hay tantos grupos como impares $m \\le 2025$: $1013$.\n\n**Paso 3, construcción.** $1013, 1014, \\dots, 2025$ son $1013$ números. Si $a$ divide a $b$ con $a < b$, entonces $b \\ge 2a \\ge 2026$: imposible.\n\n> **Qué aprender:** para \"máximo sin que uno divida a otro\", parte en cadenas por la parte impar.",
   "answerHash": "5a6953e522f1e364a6e1e075ed078306b9d1b75284312da00fd46b45b5e256f9"
 }

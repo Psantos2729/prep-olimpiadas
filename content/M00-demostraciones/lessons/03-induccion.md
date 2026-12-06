@@ -175,17 +175,17 @@ $$S_{n+1} \le 2 - \frac1n + \frac1n - \frac{1}{n+1} = 2 - \frac{1}{n+1}.$$
 ## Errores típicos
 
 - **Olvidar la base**, o probarla para un valor que no es $n_0$.
-- **Un paso que no sirve para todos los $n$.** En el "problema" de que todos los caballos son del mismo color, el paso falla justo de $1$ a $2$.
+- **Un paso que no sirve para todos los $n$.** Antes de cerrar, prueba tu paso con el primer valor, $n = n_0$. A veces un argumento que funciona para $n$ grandes falla justo al pasar de $n_0$ a $n_0 + 1$, y entonces la cadena de dominó nunca arranca.
 - **Suponer lo que quieres probar.** En el paso solo puedes usar el caso $n$ (o los anteriores), nunca el $n+1$.
 - **Desigualdades con base mal elegida.** $2^n > n^2$ es falsa para $n = 2, 3, 4$; la base correcta es $n_0 = 5$.
 
 ## Inténtalo tú
 
-Prueba que $2^{2^n} - 1$ tiene al menos $n$ factores primos distintos, para todo $n \ge 1$.
+Prueba que $1 + 2 + 3 + \cdots + n = \dfrac{n(n+1)}{2}$ para todo $n \ge 1$.
 
 <details><summary>Pista</summary>
 
-Escribe $P(n)$ y la meta $P(n+1)$. Usa $2^{2^{n+1}} - 1 = (2^{2^n} - 1)(2^{2^n} + 1)$. Los dos factores son impares y se diferencian en $2$: ¿qué primo podrían compartir?
+Sigue la receta como en el Ejemplo 1. En el paso, la suma hasta $n+1$ es (suma hasta $n$) $+ (n+1)$. Usa la hipótesis y saca $(n+1)$ de factor común: $\frac{n(n+1)}{2} + (n+1) = (n+1)\left(\frac n2 + 1\right)$.
 
 </details>
 

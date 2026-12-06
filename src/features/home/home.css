@@ -10,7 +10,8 @@
 .stage::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background: radial-gradient(ellipse at 50% 60%, transparent 40%, rgba(8, 7, 11, 0.75)),
     linear-gradient(180deg, rgba(8, 7, 11, 0.6), transparent 30%, transparent 55%, rgba(8, 7, 11, 0.95)); }
-.stage--locked .stage__img, .stage--locked .stage__blur { filter: grayscale(0.5) brightness(0.55); }
+/* Cerrada: más oscura con opacidad, sin filter (Safari en teléfono pinta en negro un filter sobre esta imagen tan alta) */
+.stage--locked .stage__img, .stage--locked .stage__blur { opacity: 0.5; }
 .stage__veil { position: absolute; inset: 0; z-index: -1; background: #08070b; opacity: 0; pointer-events: none; animation: veil 0.9s ease-out; }
 @keyframes veil { from { opacity: 1; } }
 

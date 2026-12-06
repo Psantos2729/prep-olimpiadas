@@ -1,20 +1,52 @@
 # Geometría con complejos
 
-El plan B para un problema de geometría: poner los puntos como números complejos y calcular. Funciona mejor cuando hay **una circunferencia principal**: se toma como la circunferencia unitaria, y entonces cada punto $a$ sobre ella cumple $\bar a = \frac1a$.
+El plan B para un problema de geometría: poner los puntos como números complejos y **calcular**. Funciona mejor cuando hay **una circunferencia principal**: se toma como la circunferencia de radio $1$ centrada en $0$ (la **circunferencia unitaria**).
+
+## Las palabras que vamos a usar
+
+- **Punto = complejo.** Escribimos cada punto con minúscula: el punto $A$ es el complejo $a$. El vector de $B$ a $A$ es $a - b$.
+- **El truco de la circunferencia unitaria:** si $|a| = 1$, entonces $a\bar a = |a|^2 = 1$, así que $\bar a = \frac1a$. Conjugar un punto de la circunferencia es **invertirlo**.
+- **Conjugar respeta las operaciones:** $\overline{z + w} = \bar z + \bar w$, $\overline{zw} = \bar z\,\bar w$, $\overline{z / w} = \bar z / \bar w$.
+- **Real:** $z$ es real si $\bar z = z$. **Imaginario puro:** $\bar z = -z$.
+
+**Un ejemplo muy simple.** $a = i$ está en la circunferencia unitaria: $\bar a = -i$ y $\frac1i = \frac{i}{i^2} = -i$. ✓
 
 ## El kit básico (con $|a| = |b| = |c| = 1$)
 
-- **Centros:** circuncentro $0$, baricentro $\frac{a+b+c}{3}$, ortocentro $h = a + b + c$.
-- **Alineados:** $z$, $w$, $u$ alineados si y solo si $\frac{z - u}{w - u}$ es real, es decir, igual a su conjugado.
-- **Perpendiculares:** $zw \perp uv$ si y solo si $\frac{z - w}{u - v}$ es imaginario puro.
-- **Cuerda:** $z$ está en la recta $ab$ si y solo si $z + ab\,\bar z = a + b$.
-- **Pie de la perpendicular** desde $p$ a la cuerda $ab$: $\frac12\left(a + b + p - ab\,\bar p\right)$.
+- **Centros:** circuncentro $0$, baricentro $\frac{a+b+c}{3}$, ortocentro $h = a + b + c$ (ejemplo 1).
+- **Alineados:** $z$, $w$, $u$ están alineados si y solo si $\frac{z - u}{w - u}$ es **real**. Por qué: el cociente de dos vectores tiene como argumento el ángulo entre ellos, y es real cuando ese ángulo es $0^\circ$ o $180^\circ$.
+- **Perpendiculares:** $zw \perp uv$ si y solo si $\frac{z - w}{u - v}$ es **imaginario puro** (ángulo de $\pm 90^\circ$).
+- **Restar en la circunferencia:** $\overline{a - b} = \frac1a - \frac1b = \frac{b - a}{ab}$.
+- **Pie de la perpendicular** desde $p$ a la cuerda $ab$: $\frac12\left(a + b + p - ab\,\bar p\right)$. (Se obtiene resolviendo las dos condiciones "está en la recta $ab$" y "$p$ menos el pie es perpendicular a $ab$".)
+
+**Un ejemplo muy simple.** ¿Están alineados $0$, $1 + i$ y $3 + 3i$? $\frac{3 + 3i}{1 + i} = 3$, real: sí. ¿Es $1 + i$ perpendicular a $1 - i$ (como vectores desde $0$)? $\frac{1 + i}{1 - i} = \frac{(1+i)^2}{2} = i$, imaginario puro: sí.
+
+## Para qué sirve y cuál es el objetivo
+
+Cambiar ingenio por cuentas cuando no ves una solución sintética. El objetivo es convertir lo pedido (alineación, perpendicularidad, distancia) en "esta expresión es real" o "es imaginaria pura" y comprobarlo.
+
+## La receta
+
+1. Pon la circunferencia principal como la unitaria: sus puntos cumplen $\bar a = \frac1a$.
+2. Escribe cada punto pedido con fórmulas del kit.
+3. Forma el cociente que corresponde, conjúgalo con $\bar a = \frac1a$ y compara.
+
+## Cómo saber si lo hiciste bien
+
+- Prueba con un triángulo concreto, como $1$, $i$, $-1$.
+- Cada expresión debe ser **simétrica** cuando el problema lo es (intercambiar $b$ y $c$ no debería romperla).
 
 ## Ejemplo 1: la recta de Euler, en una línea
 
-**Problema.** Con la circunscrita como circunferencia unitaria, prueba que $h = a + b + c$ es el ortocentro y que $O$, $G$, $H$ están alineados.
+**Problema.** Con la circunscrita como unitaria, prueba que $h = a + b + c$ es el ortocentro y que $O$, $G$, $H$ están alineados.
 
-**Solución.** $h - a = b + c$ y $b - c$: su cociente $\frac{b+c}{b-c}$ tiene conjugado $\frac{1/b + 1/c}{1/b - 1/c} = \frac{c + b}{c - b} = -\frac{b+c}{b-c}$, así que es imaginario puro: $AH \perp BC$. Igual con los otros lados. Y $g = \frac{h}{3}$, así que $0$, $g$, $h$ están alineados. $\blacksquare$
+**Paso 1, la altura desde $A$.** $h - a = b + c$, y el lado es $b - c$. Hay que ver que $\frac{b + c}{b - c}$ es imaginario puro.
+
+**Paso 2, conjugar.** $\overline{\left(\frac{b + c}{b - c}\right)} = \frac{\frac1b + \frac1c}{\frac1b - \frac1c}$. Multiplica arriba y abajo por $bc$: $\frac{c + b}{c - b} = -\frac{b + c}{b - c}$. Imaginario puro: $AH \perp BC$.
+
+**Paso 3, las otras.** Igual con los otros lados: $h$ está en las tres alturas.
+
+**Paso 4, alineados.** $g = \frac h3$ y $o = 0$: los tres están en la recta por $0$ y $h$. $\blacksquare$
 
 > **Qué aprender:** el truco $\bar a = \frac1a$ convierte cada comprobación en álgebra con fracciones.
 
@@ -22,15 +54,25 @@ El plan B para un problema de geometría: poner los puntos como números complej
 
 **Problema.** Prueba que el reflejo de $H$ respecto a la recta $BC$ está en la circunferencia circunscrita.
 
-**Solución.** El reflejo de $p$ sobre la cuerda $bc$ es el doble del pie menos $p$: $b + c - bc\,\bar p$. Con $p = h$ y $\bar h = \frac1a + \frac1b + \frac1c$: $$b + c - bc\left(\tfrac1a + \tfrac1b + \tfrac1c\right) = b + c - \tfrac{bc}{a} - c - b = -\tfrac{bc}{a},$$ que tiene módulo $1$. $\blacksquare$
+**Paso 1, reflejar.** El reflejo de $p$ es "ir al pie y avanzar lo mismo": $2 \cdot \text{pie} - p = b + c - bc\,\bar p$.
 
-> **Qué aprender:** el reflejo es el punto $-\frac{bc}{a}$. Aprende a reconocer estas expresiones: $-\frac{bc}{a}$ es el segundo corte de la altura desde $A$ con la circunscrita.
+**Paso 2, $\bar h$.** $\bar h = \bar a + \bar b + \bar c = \frac1a + \frac1b + \frac1c$.
+
+**Paso 3, sustituir.** $b + c - bc\left(\frac1a + \frac1b + \frac1c\right) = b + c - \frac{bc}{a} - c - b = -\frac{bc}{a}$.
+
+**Paso 4, módulo.** $\left|-\frac{bc}{a}\right| = \frac{1 \cdot 1}{1} = 1$: está en la circunferencia. $\blacksquare$
+
+> **Qué aprender:** $-\frac{bc}{a}$ es el segundo corte de la altura desde $A$ con la circunscrita. Aprende a reconocer estas expresiones.
 
 ## Ejemplo 3: cuerdas perpendiculares
 
 **Problema.** Si $a$, $b$, $c$, $d$ están en la circunferencia unitaria, prueba que $AB \perp CD$ si y solo si $ab + cd = 0$.
 
-**Solución.** $\overline{\left(\tfrac{a - b}{c - d}\right)} = \frac{1/a - 1/b}{1/c - 1/d} = \frac{(b - a)cd}{(d - c)ab} = \frac{cd}{ab}\cdot\frac{a - b}{c - d}$. El cociente es imaginario puro si y solo si su conjugado es su opuesto, es decir, si $\frac{cd}{ab} = -1$. $\blacksquare$
+**Paso 1, el cociente.** $AB \perp CD$ si y solo si $q = \frac{a - b}{c - d}$ es imaginario puro.
+
+**Paso 2, conjugar.** Con la regla de restar: $\bar q = \frac{(b - a)/(ab)}{(d - c)/(cd)} = \frac{cd}{ab} \cdot \frac{a - b}{c - d} = \frac{cd}{ab}\,q$.
+
+**Paso 3, comparar.** $q$ es imaginario puro si y solo si $\bar q = -q$, o sea $\frac{cd}{ab} = -1$: $ab + cd = 0$. $\blacksquare$
 
 > **Qué aprender:** del mismo modo, $AB \parallel CD$ si y solo si $ab = cd$.
 
@@ -38,7 +80,15 @@ El plan B para un problema de geometría: poner los puntos como números complej
 
 **Problema.** Sea $P$ un punto de la circunscrita de $ABC$. Prueba que los pies de las perpendiculares desde $P$ a $BC$, $CA$ y $AB$ están alineados.
 
-**Solución.** Con $\bar p = \frac1p$, el pie sobre $BC$ es $x = \frac12\left(b + c + p - \frac{bc}{p}\right)$, y el pie sobre $CA$ es $y = \frac12\left(c + a + p - \frac{ca}{p}\right)$. Entonces $2(x - y) = (b - a) - \frac{c(b - a)}{p} = \frac{(b - a)(p - c)}{p}$. Igual, con el pie $z$ sobre $AB$: $2(x - z) = \frac{(c - a)(p - b)}{p}$. El cociente $\frac{x - y}{x - z} = \frac{(b-a)(p-c)}{(c-a)(p-b)}$ es real: al conjugar (cada factor $u - v$ pasa a $\frac{v - u}{uv}$) queda $\frac{(a - b)(c - p)\,ca\,pb}{ab\,pc\,(a - c)(b - p)}$, que es el mismo número. $\blacksquare$
+**Paso 1, los pies.** Con $\bar p = \frac1p$: el pie sobre $BC$ es $x = \frac12\left(b + c + p - \frac{bc}{p}\right)$; sobre $CA$, $y = \frac12\left(c + a + p - \frac{ca}{p}\right)$; sobre $AB$, $z = \frac12\left(a + b + p - \frac{ab}{p}\right)$.
+
+**Paso 2, diferencias.** $2(x - y) = b - a - \frac{c(b - a)}{p} = \frac{(b - a)(p - c)}{p}$. Igual, $2(x - z) = \frac{(c - a)(p - b)}{p}$.
+
+**Paso 3, el cociente.** $\frac{x - y}{x - z} = \frac{(b - a)(p - c)}{(c - a)(p - b)}$. Hay que ver que es real.
+
+**Paso 4, conjugar.** Cada factor $u - v$ pasa a $\frac{v - u}{uv}$:
+$$\frac{\frac{a - b}{ab}\cdot\frac{c - p}{cp}}{\frac{a - c}{ac}\cdot\frac{b - p}{bp}} = \frac{(a - b)(c - p)}{(a - c)(b - p)} \cdot \frac{ac \cdot bp}{ab \cdot cp} = \frac{(b - a)(p - c)}{(c - a)(p - b)}.$$
+Es el mismo número: es real, y los tres pies están alineados. $\blacksquare$
 
 > **Qué aprender:** la regla "$\overline{u - v} = \frac{v - u}{uv}$" para puntos de la circunferencia unitaria hace que estas cuentas cierren solas.
 
@@ -46,7 +96,16 @@ El plan B para un problema de geometría: poner los puntos como números complej
 
 **Problema** (guía de complejos de Jóvenes Talento). Sean $a$, $b$, $c$, $d$ complejos no nulos con $ad - bc \ne 0$ y $|a| \ne |c|$. Prueba que todas las raíces de $(az + b)^n + (cz + d)^n = 0$ están en una circunferencia y halla su radio.
 
-**Solución.** Si $z$ es raíz, $\left(\frac{az + b}{cz + d}\right)^n = -1$, así que $|az + b| = |cz + d|$, o sea $|a|\,|z - p| = |c|\,|z - q|$ con $p = -\frac ba$ y $q = -\frac dc$. Con $k = \frac{|c|}{|a|} \ne 1$, el conjunto $|z - p| = k|z - q|$ es una circunferencia de Apolonio. Sus puntos sobre la recta $pq$ dividen a $pq$ en razón $k$ por dentro y por fuera, y su radio resulta $\frac{k\,|p - q|}{|1 - k^2|}$. Como $|p - q| = \frac{|ad - bc|}{|a|\,|c|}$, el radio es $$\frac{|ad - bc|}{\big|\,|a|^2 - |c|^2\,\big|}. \;\blacksquare$$
+**Paso 1, módulos.** Si $z$ es raíz, $\left(\frac{az + b}{cz + d}\right)^n = -1$, que tiene módulo $1$. Así $|az + b| = |cz + d|$.
+
+**Paso 2, distancias.** Con $p = -\frac ba$ y $q = -\frac dc$: $|a|\,|z - p| = |c|\,|z - q|$, o sea $|z - p| = k\,|z - q|$ con $k = \frac{|c|}{|a|} \ne 1$.
+
+**Paso 3, Apolonio.** Los puntos cuya distancia a $p$ es $k$ veces la distancia a $q$ forman una circunferencia. Su diámetro está en la recta $pq$, entre los dos puntos de esa recta que cumplen la razón: $z_1 = \frac{p + kq}{1 + k}$ y $z_2 = \frac{p - kq}{1 - k}$. *Ejemplo:* $p = 0$, $q = 3$, $k = 2$ da $z_1 = 2$, $z_2 = 6$: centro $4$, radio $2$.
+
+**Paso 4, el radio.** $z_1 - z_2 = \frac{(p + kq)(1 - k) - (p - kq)(1 + k)}{1 - k^2} = \frac{2k(q - p)}{1 - k^2}$. La mitad: $\frac{k\,|p - q|}{|1 - k^2|}$.
+
+**Paso 5, sustituir.** $|p - q| = \frac{|ad - bc|}{|a|\,|c|}$ y $k = \frac{|c|}{|a|}$:
+$$\frac{|ad - bc|}{\big|\,|a|^2 - |c|^2\,\big|}. \;\blacksquare$$
 
 > **Qué aprender:** "módulos iguales" es mediatriz; "módulos en razón fija" es circunferencia de Apolonio. Si $|a| = |c|$, las raíces están en una recta.
 
@@ -56,7 +115,7 @@ Los vértices de un triángulo son $1$, $i$ y $-1$. ¿Cuál es su ortocentro?
 
 <details><summary>Pista</summary>
 
-Están en la circunferencia unitaria: $h = 1 + i - 1 = i$. Tiene sentido: el ángulo en $i$ es recto.
+Los tres están en la circunferencia unitaria, así que $h = a + b + c$. Comprueba que tiene sentido mirando el ángulo en $i$.
 
 </details>
 

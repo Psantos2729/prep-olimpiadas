@@ -8,6 +8,6 @@
     "Son las raíces de $t^3 - 6t^2 + 11t - 6$.",
     "Factoriza ese polinomio, o usa $\\sum x^4 = (\\sum x^2)^2 - 2\\sum x^2y^2$."
   ],
-  "solution": "**$98$.** Son las raíces de $t^3 - 6t^2 + 11t - 6 = (t-1)(t-2)(t-3)$, así que $\\{x, y, z\\} = \\{1, 2, 3\\}$ y $1 + 16 + 81 = 98$.",
+  "solution": "**Respuesta: $98$.**\n\n**Paso 1, Vieta al revés.** $x, y, z$ son las raíces de $t^3 - (x+y+z)t^2 + (xy+yz+zx)t - xyz = t^3 - 6t^2 + 11t - 6$.\n\n**Paso 2, factorizar.** $t = 1$ es raíz ($1 - 6 + 11 - 6 = 0$). Dividiendo, $t^3 - 6t^2 + 11t - 6 = (t - 1)(t^2 - 5t + 6) = (t - 1)(t - 2)(t - 3)$.\n\n**Paso 3, calcular.** $\\{x, y, z\\} = \\{1, 2, 3\\}$ y $1 + 16 + 81 = 98$.",
   "answerHash": "82ae3e5ed0408692c8b9f1a21a64a6315f97615f63cbfcc29271446c7cdd2f3b"
 }

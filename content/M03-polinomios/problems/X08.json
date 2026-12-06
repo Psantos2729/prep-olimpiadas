@@ -19,5 +19,5 @@
       "points": 2
     }
   ],
-  "solution": "Por Vieta, $r + s + t = 0$ y $rs + st + tr = p$. Entonces $r^2 + s^2 + t^2 = 0^2 - 2p = -2p$, y como las raíces son reales, $-2p \\ge 0$: $p \\le 0$. $\\blacksquare$"
+  "solution": "**Paso 1, Vieta.** Para $x^3 + 0x^2 + px + q$: $r + s + t = 0$ y $rs + st + tr = p$.\n\n**Paso 2, cuadrados.** $r^2 + s^2 + t^2 = (r + s + t)^2 - 2p = -2p$.\n\n**Paso 3, signo.** Las raíces son reales, así que sus cuadrados son $\\ge 0$: $-2p \\ge 0$, $p \\le 0$. $\\blacksquare$"
 }

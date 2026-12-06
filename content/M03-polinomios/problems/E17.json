@@ -8,5 +8,5 @@
     "$x^5 - 1 = (x - 1)q(x)$. ¿Qué es $x^5$ módulo $q(x)$?"
   ],
   "answerHash": "74b6aba88a9f5f73c12161a976b1fe3114c024c5b900c5645d9d039ed016b83e",
-  "solution": "**$2000$.** Como $x^5 - 1 = (x-1)q(x)$, $q(x)$ divide a $x^{5j} - 1$ para todo $j$. Entonces $p(x^5) = \\sum_{j=0}^{1999} x^{5j} \\equiv \\sum_{j=0}^{1999} 1 = 2000 \\pmod{q(x)}$, y $2000$ tiene grado menor que $4$, así que es el resto."
+  "solution": "**Respuesta: $2000$.**\n\n**Paso 1, relación útil.** $x^5 - 1 = (x - 1)(1 + x + x^2 + x^3 + x^4) = (x - 1)q(x)$. Así $q(x)$ divide a $x^5 - 1$, y también a $x^{5j} - 1 = (x^5)^j - 1$ (porque $y - 1$ divide a $y^j - 1$).\n\n**Paso 2, cada término.** $p(x^5) = 1 + x^5 + x^{10} + \\dots + x^{5 \\cdot 1999}$. Cada $x^{5j}$ deja resto $1$ al dividir entre $q(x)$.\n\n**Paso 3, sumar.** $2000$ términos, cada uno con resto $1$: el resto es $2000$, que tiene grado $0 < 4$, así que es el resto final."
 }

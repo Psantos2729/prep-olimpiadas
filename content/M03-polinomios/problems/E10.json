@@ -8,6 +8,6 @@
     "¿Qué raíces tiene $P(x) - 10x$?",
     "$P(x) - 10x = (x-1)(x-2)(x-3)(x - r)$ para algún $r$ desconocido. ¿Se cancela $r$ en la suma pedida?"
   ],
-  "solution": "**$1984$.** $P(x) - 10x$ es mónico de grado $4$ con raíces $1, 2, 3$: $P(x) = 10x + (x-1)(x-2)(x-3)(x-r)$. Entonces\n$$P(12) = 120 + 990(12 - r), \\qquad P(-8) = -80 + 990(8 + r),$$\ny la suma es $40 + 990 \\cdot 20 = 19\\,840$, sin importar $r$. Dividido entre $10$: $1984$.",
+  "solution": "**Respuesta: $1984$.**\n\n**Paso 1, el truco.** $P(k) = 10k$ en $k = 1, 2, 3$. Así $P(x) - 10x$ se anula en $1, 2, 3$.\n\n**Paso 2, factorizar.** $P(x) - 10x$ es mónico de grado $4$, con raíces $1, 2, 3$ y una cuarta raíz $r$ desconocida: $P(x) = 10x + (x - 1)(x - 2)(x - 3)(x - r)$.\n\n**Paso 3, evaluar.** $P(12) = 120 + 11 \\cdot 10 \\cdot 9 \\cdot (12 - r) = 120 + 990(12 - r)$. $P(-8) = -80 + (-9)(-10)(-11)(-8 - r) = -80 + 990(8 + r)$.\n\n**Paso 4, sumar.** $40 + 990(12 - r + 8 + r) = 40 + 990 \\cdot 20 = 19840$. La $r$ se cancela. Dividido entre $10$: $1984$.\n\n> **Qué aprender:** si te falta un dato, ponle nombre: a veces se cancela solo.",
   "answerHash": "1b07a4ab0acd11f2a127fa560ecbea3dee9b0197b535b0540cb8c6931193c179"
 }

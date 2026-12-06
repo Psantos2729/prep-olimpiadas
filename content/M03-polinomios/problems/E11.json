@@ -7,6 +7,6 @@
   "hints": [
     "Escribe $P(x) = ax^2 + bx + c$ y resuelve el sistema."
   ],
-  "solution": "**$102$.** $c = 2$, $a + b = 1$, $4a + 2b = 4$, así que $a = 1$, $b = 0$: $P(x) = x^2 + 2$ y $P(10) = 102$.",
+  "solution": "**Respuesta: $102$.**\n\n**Paso 1, forma general.** $P(x) = ax^2 + bx + c$.\n\n**Paso 2, las condiciones.** $P(0) = c = 2$. $P(1) = a + b + 2 = 3$, así $a + b = 1$. $P(2) = 4a + 2b + 2 = 6$, así $2a + b = 2$.\n\n**Paso 3, resolver.** Restando: $a = 1$, $b = 0$. $P(x) = x^2 + 2$.\n\n**Paso 4, evaluar.** $P(10) = 102$.",
   "answerHash": "c4d4d626d87cb0b47967423d15eb1a157dbd1c3e7d2638789b3f3ae6ac50e837"
 }

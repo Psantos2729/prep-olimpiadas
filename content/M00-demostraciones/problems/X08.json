@@ -19,5 +19,5 @@
       "points": 3
     }
   ],
-  "solution": "**Base.** $n = 1$: $4 + 15 - 1 = 18$.\n\n**Paso.** Si $9 \\mid 4^n + 15n - 1$:\n$$4^{n+1} + 15(n+1) - 1 = 4(4^n + 15n - 1) - 60n + 4 + 15n + 14 = 4(4^n + 15n - 1) - 45n + 18.$$\nEl primer término es múltiplo de $9$ por hipótesis, y $45n$ y $18$ también. $\\blacksquare$"
+  "solution": "**Paso 1, base.** $n = 1$: $4 + 15 - 1 = 18 = 9 \\cdot 2$. ✓\n\n**Paso 2, hipótesis y meta.** Supón que $A = 4^n + 15n - 1$ es múltiplo de $9$. Meta: $4^{n+1} + 15(n + 1) - 1$ también.\n\n**Paso 3, escribir la meta usando $A$.** $4^{n+1} = 4 \\cdot 4^n$, y $4^n = A - 15n + 1$. Entonces\n$$4^{n+1} + 15n + 14 = 4(A - 15n + 1) + 15n + 14 = 4A - 45n + 18.$$\n\n**Paso 4, cierre.** $4A$ es múltiplo de $9$ por hipótesis, $45n = 9 \\cdot 5n$ y $18 = 9 \\cdot 2$. La suma es múltiplo de $9$. $\\blacksquare$\n\n**Comprobación.** $n = 2$: $16 + 30 - 1 = 45 = 9 \\cdot 5$. ✓"
 }

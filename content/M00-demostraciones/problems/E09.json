@@ -26,5 +26,5 @@
       "points": 1
     }
   ],
-  "solution": "**Base.** Con $n=1$: $1 = \\frac{1 \\cdot 2 \\cdot 3}{6}$. ✓\n\n**Paso.** Supongamos que vale para $n$. Entonces\n$$1^2 + \\cdots + n^2 + (n+1)^2 = \\frac{n(n+1)(2n+1)}{6} + (n+1)^2 = \\frac{(n+1)\\left(2n^2 + n + 6n + 6\\right)}{6} = \\frac{(n+1)(n+2)(2n+3)}{6},$$\nporque $2n^2 + 7n + 6 = (n+2)(2n+3)$. Esa es la fórmula para $n+1$. Por inducción, vale para todo $n \\ge 1$. $\\blacksquare$"
+  "solution": "**Paso 1, base.** $n = 1$: el lado izquierdo es $1^2 = 1$ y el derecho es $\\frac{1 \\cdot 2 \\cdot 3}{6} = 1$. ✓\n\n**Paso 2, hipótesis y meta.** Supón que $1^2 + \\dots + n^2 = \\frac{n(n+1)(2n+1)}{6}$. Meta: $1^2 + \\dots + (n+1)^2 = \\frac{(n+1)(n+2)(2n+3)}{6}$ (la fórmula con $n + 1$ en lugar de $n$).\n\n**Paso 3, el puente.** La suma hasta $n + 1$ es la suma hasta $n$ más $(n + 1)^2$. Por la hipótesis:\n$$\\frac{n(n+1)(2n+1)}{6} + (n+1)^2.$$\n\n**Paso 4, factor común.** Saca $\\frac{n+1}{6}$: queda $\\frac{n+1}{6}\\left(n(2n+1) + 6(n+1)\\right) = \\frac{n+1}{6}\\left(2n^2 + 7n + 6\\right)$.\n\n**Paso 5, factorizar.** $2n^2 + 7n + 6 = (n + 2)(2n + 3)$. Compruébalo multiplicando: $2n^2 + 3n + 4n + 6$. ✓ Así la suma es $\\frac{(n+1)(n+2)(2n+3)}{6}$, que es la meta. $\\blacksquare$\n\n> **Qué aprender:** en el paso, escribe la meta **antes** de hacer cuentas. Así sabes qué factorización buscar."
 }

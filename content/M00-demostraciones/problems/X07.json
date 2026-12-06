@@ -5,6 +5,6 @@
   "source": "Clásico",
   "statement": "Se dibujan $10$ rectas en el plano, sin dos paralelas y sin tres que pasen por un mismo punto. ¿En cuántas regiones queda dividido el plano?",
   "hints": [],
-  "solution": "**$56$.** Si $R_n$ es el número con $n$ rectas, la recta $n$ corta a las otras $n - 1$ en $n - 1$ puntos distintos, que la parten en $n$ trozos, y cada trozo divide una región en dos: $R_n = R_{n-1} + n$. Con $R_0 = 1$, $R_n = 1 + \\frac{n(n+1)}{2}$, y $R_{10} = 56$.",
+  "solution": "**Respuesta: $56$.**\n\n**Paso 1, casos pequeños.** $0$ rectas: $1$ región. $1$ recta: $2$. $2$ rectas que se cortan: $4$. $3$ rectas en posición general: $7$.\n\n**Paso 2, qué pasa al agregar una recta.** Con $n - 1$ rectas dibujadas, la recta número $n$ corta a cada una en un punto distinto: $n - 1$ puntos. Esos puntos la parten en $n$ trozos. Cada trozo atraviesa una región y la parte en dos: aparecen $n$ regiones nuevas. Así $R_n = R_{n-1} + n$.\n\n**Paso 3, sumar.** $R_n = 1 + (1 + 2 + \\dots + n) = 1 + \\frac{n(n+1)}{2}$. Comprobación: $R_3 = 1 + 6 = 7$. ✓\n\n**Paso 4, evaluar.** $R_{10} = 1 + 55 = 56$.",
   "answerHash": "aada75259a975cb9c3577697d90907a790a90ec379d5b34880c1fb293d9b4ecc"
 }

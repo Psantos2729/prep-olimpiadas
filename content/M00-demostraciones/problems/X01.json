@@ -5,6 +5,6 @@
   "source": "Clásico",
   "statement": "¿Cuántos enteros $n$ con $1 \\le n \\le 2025$ cumplen que $n^3 - n$ es múltiplo de $24$?",
   "hints": [],
-  "solution": "**$1266$.** $n^3 - n = (n-1)n(n+1)$ siempre es múltiplo de $3$, así que basta el $8$. Si $n$ es impar, $n - 1$ y $n + 1$ son pares consecutivos y uno es múltiplo de $4$: el producto es múltiplo de $8$. Son $1013$ impares. Si $n$ es par, $n \\pm 1$ son impares y hace falta $8 \\mid n$: son $253$. Total $1013 + 253 = 1266$.",
+  "solution": "**Respuesta: $1266$.**\n\n**Paso 1, factorizar.** $n^3 - n = (n - 1)\\,n\\,(n + 1)$, tres consecutivos.\n\n**Paso 2, partir el $24$.** $24 = 3 \\cdot 8$, sin factores comunes. Entre tres consecutivos uno es múltiplo de $3$: el $3$ siempre está. Solo hay que ver cuándo es múltiplo de $8$.\n\n**Paso 3, $n$ impar.** Entonces $n - 1$ y $n + 1$ son pares consecutivos (como $4$ y $6$). De dos pares seguidos, uno es múltiplo de $4$. Así el producto tiene un $2$ y un $4$: múltiplo de $8$. Todos los impares sirven: de $1$ a $2025$ hay $1013$.\n\n**Paso 4, $n$ par.** Entonces $n - 1$ y $n + 1$ son impares y no aportan doses. Hace falta que $n$ mismo sea múltiplo de $8$. De $1$ a $2025$: $\\lfloor 2025/8 \\rfloor = 253$ (el último es $2024$).\n\n**Paso 5, sumar.** $1013 + 253 = 1266$.",
   "answerHash": "7967d9b3368f913baf1e226eeb8c39f5541534de41ac57d2e2d0a426feb073f1"
 }

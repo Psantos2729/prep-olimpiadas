@@ -26,5 +26,5 @@
       "points": 1
     }
   ],
-  "solution": "**Base.** $2^5 = 32 > 25 = 5^2$.\n\n**Paso.** Supongamos $2^n > n^2$ con $n \\ge 5$. Entonces $2^{n+1} = 2 \\cdot 2^n > 2n^2$. Además $2n^2 - (n+1)^2 = n^2 - 2n - 1 = (n-1)^2 - 2 > 0$ porque $n - 1 \\ge 4$. Así $2^{n+1} > 2n^2 > (n+1)^2$. Por inducción vale para todo $n \\ge 5$. $\\blacksquare$\n\n(Para $n = 2, 3, 4$ la desigualdad es falsa: $4 = 4$, $8 < 9$, $16 = 16$.)"
+  "solution": "**Paso 1, base.** $n = 5$: $2^5 = 32 > 25 = 5^2$. ✓\n\n**Paso 2, hipótesis y meta.** Supón $2^n > n^2$ con $n \\ge 5$. Meta: $2^{n+1} > (n + 1)^2$.\n\n**Paso 3, usar la hipótesis.** $2^{n+1} = 2 \\cdot 2^n > 2n^2$.\n\n**Paso 4, comparar $2n^2$ con $(n+1)^2$.** Basta ver que $2n^2 > (n + 1)^2$. Resta: $2n^2 - (n^2 + 2n + 1) = n^2 - 2n - 1 = (n - 1)^2 - 2$. Con $n \\ge 5$, $(n - 1)^2 \\ge 16$, así que la resta es positiva.\n\n**Paso 5, cierre.** $2^{n+1} > 2n^2 > (n + 1)^2$. Por inducción, vale para todo $n \\ge 5$. $\\blacksquare$\n\n**Por qué la base es $5$.** Para $n = 2, 3, 4$ falla: $4 = 4$, $8 < 9$, $16 = 16$.\n\n> **Qué aprender:** en desigualdades, el paso suele ser \"hipótesis, y luego una desigualdad extra que vale para $n$ grande\". Esa desigualdad extra decide desde dónde arranca la base."
 }

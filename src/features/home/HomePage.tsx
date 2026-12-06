@@ -37,8 +37,9 @@ export function HomePage() {
 
   return (
     <main className={`stage stage--${state}`} style={{ '--zone': z.color, '--bg': `url(${bgUrl(z.backgrounds[0])})` } as CSSProperties}>
-      <div className="stage__blur" key={`b${z.n}`} aria-hidden="true" />
-      <img className="stage__img" key={z.n} src={bgUrl(z.backgrounds[0])} alt="" />
+      {/* Sin key: al cambiar de zona se reusan las capas grandes; solo el velo se rehace para el fundido */}
+      <div className="stage__blur" aria-hidden="true" />
+      <img className="stage__img" src={bgUrl(z.backgrounds[0])} alt="" />
       <div className="stage__veil" key={`v${z.n}`} aria-hidden="true" />
       <Ambient zone={z.n} />
 

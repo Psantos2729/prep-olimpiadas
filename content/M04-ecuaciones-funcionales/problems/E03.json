@@ -8,6 +8,6 @@
     "¿Qué valor de $x$ hace que el argumento de la izquierda sea $0$?",
     "Con $x = f(y)$ sale $f(y)$ en función de $y$ y de $f(0)$."
   ],
-  "solution": "**$-\\frac{4049}{2}$.** Con $x = f(y)$: $f(0) = 1 - f(y) - y$, así que $f(y) = c - y$ con $c = 1 - f(0)$. Con $y = 0$, $f(0) = c$, así que $c = 1 - c$ y $c = \\frac12$. Verificación: $f(x - \\frac12 + y) = \\frac12 - x + \\frac12 - y = 1 - x - y$. ✓ Entonces $f(2025) = \\frac12 - 2025 = -\\frac{4049}{2}$.",
+  "solution": "**Respuesta: $-\\frac{4049}{2}$.**\n\n**Paso 1, anular el argumento.** Elige $x = f(y)$: el lado izquierdo es $f(0)$. Queda $f(0) = 1 - f(y) - y$, así que $f(y) = 1 - f(0) - y$.\n\n**Paso 2, forma.** $f(y) = c - y$ con $c = 1 - f(0)$.\n\n**Paso 3, hallar $c$.** En $y = 0$: $f(0) = c$. Y $c = 1 - f(0) = 1 - c$, así $c = \\frac12$. Entonces $f(y) = \\frac12 - y$.\n\n**Paso 4, verificar.** $f(x - f(y)) = f\\left(x - \\frac12 + y\\right) = \\frac12 - x + \\frac12 - y = 1 - x - y$. ✓\n\n**Paso 5, evaluar.** $f(2025) = \\frac12 - 2025 = -\\frac{4049}{2}$.",
   "answerHash": "5b715fedd339de729f11e99d1f540b90e70225b25f9454100c318acc8819a45e"
 }

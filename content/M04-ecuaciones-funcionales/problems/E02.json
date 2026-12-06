@@ -9,6 +9,6 @@
     "$g$ tiene ciclo de longitud $3$: escribe tres ecuaciones con $f(x)$, $f(g(x))$ y $f(g(g(x)))$.",
     "Con $x = 2$: $g(2) = \\frac12$ y $g(\\frac12) = -1$."
   ],
-  "solution": "**$\\frac34$.** Con $g(x) = \\frac{x-1}{x}$: $g(2) = \\frac12$, $g(\\frac12) = -1$, $g(-1) = 2$. Sean $A = f(2)$, $B = f(\\frac12)$, $C = f(-1)$. La ecuación en $x = 2, \\frac12, -1$ da $A + B = 3$, $B + C = \\frac32$, $C + A = 0$. Sumando, $A + B + C = \\frac94$, y $A = \\frac94 - \\frac32 = \\frac34$.\n\n(En general $f(x) = \\frac{x^3 - x^2 - 1}{2x(x-1)}$.)",
+  "solution": "**Respuesta: $\\frac34$.**\n\n**Paso 1, seguir la transformación.** Sea $g(x) = \\frac{x - 1}{x}$. Empezando en $2$: $g(2) = \\frac12$, $g\\left(\\frac12\\right) = \\frac{-1/2}{1/2} = -1$, $g(-1) = \\frac{-2}{-1} = 2$. Vuelve a $2$ en tres pasos.\n\n**Paso 2, tres ecuaciones.** Con $A = f(2)$, $B = f\\left(\\frac12\\right)$, $C = f(-1)$, la ecuación en $x = 2$, $\\frac12$, $-1$ da:\n$A + B = 3$, $\\;B + C = \\frac32$, $\\;C + A = 0$.\n\n**Paso 3, sumar.** $2(A + B + C) = \\frac92$, así $A + B + C = \\frac94$.\n\n**Paso 4, despejar.** $A = (A + B + C) - (B + C) = \\frac94 - \\frac32 = \\frac34$.\n\n> **Qué aprender:** si aplicar la transformación varias veces vuelve al inicio, obtienes un sistema cerrado.",
   "answerHash": "1a039094246f35b4514937929cdaddf1c59aba25675e25ee8e3cf0352b4e0295"
 }

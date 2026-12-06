@@ -23,5 +23,5 @@
       "points": 1
     }
   ],
-  "solution": "**Respuesta:** $f(x) = x$ y $f(x) = -x$.\n\nCon $x = 1$: $f(f(y) + 1) = y + f(1)$, que recorre todos los reales, así que $f$ es sobreyectiva. Sea $a$ con $f(a) = -1$. Con $y = a$: $f(0) = xa + f(x)$, es decir $f(x) = c - ax$ con $c = f(0)$. Sustituyendo $f(x) = kx + c$: $k(x(ky + c) + x) + c = xy + kx + c$, o sea $k^2xy + kcx = xy$ para todos $x, y$. Así $k^2 = 1$ y $kc = 0$, de donde $c = 0$ y $k = \\pm1$. Las dos cumplen: $\\pm(\\pm xy + x) = xy \\pm x$. ✓ $\\blacksquare$"
+  "solution": "**Respuesta:** $f(x) = x$ y $f(x) = -x$.\n\n**Paso 1, sobreyectiva.** Con $x = 1$: $f(f(y) + 1) = y + f(1)$, que toma todos los valores reales.\n\n**Paso 2, un punto especial.** Sea $a$ con $f(a) = -1$. Con $y = a$: $f(-x + x) = f(0) = xa + f(x)$. Así $f(x) = c - ax$ con $c = f(0)$: es lineal, $f(x) = kx + c$.\n\n**Paso 3, sustituir.** Izquierda: $k\\left(x(ky + c) + x\\right) + c = k^2xy + kcx + kx + c$. Derecha: $xy + kx + c$. Para todos $x, y$: $k^2 = 1$ y $kc = 0$.\n\n**Paso 4, conclusión.** $k = \\pm 1$, $c = 0$. Verificación: con $f(x) = x$, $xy + x = xy + x$ ✓; con $f(x) = -x$, $-(-xy + x) = xy - x$ ✓. $\\blacksquare$"
 }

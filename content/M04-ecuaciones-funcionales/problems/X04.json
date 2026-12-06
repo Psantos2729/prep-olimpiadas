@@ -12,5 +12,5 @@
     "No existe tal $f$"
   ],
   "answer": 0,
-  "solution": "Si $f(a) = f(b)$, entonces $a + 1 = f(f(a)) = f(f(b)) = b + 1$: $f$ es inyectiva. $f(0) = 0$ daría $f(f(0)) = 0 \\ne 1$; constante daría $f(f(x))$ constante; y $f(x) = x + \\frac12$ muestra que sí existe."
+  "solution": "**Paso 1, inyectiva.** Si $f(a) = f(b)$, aplicando $f$: $a + 1 = b + 1$, $a = b$. Verdadera.\n\n**Paso 2, descartar las otras.** $f(0) = 0$ daría $f(f(0)) = 0 \\ne 1$. Si $f$ fuera constante, $f(f(x))$ sería constante, no $x + 1$. Y $f(x) = x + \\frac12$ cumple ($x + \\frac12 + \\frac12 = x + 1$), así que sí existe."
 }

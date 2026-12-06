@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "$f$ está definida en los enteros positivos por $f(1) = 1$, $f(2n) = f(n)$ y $f(2n + 1) = f(n) + 1$. Calcula $f(2025)$.",
-  "solution": "**$8$.** $f(n)$ cuenta los unos de $n$ en base $2$ (por inducción: quitar el último dígito binario). $2025 = 11111101001_2$ tiene $8$ unos.",
+  "solution": "**Respuesta: $8$.**\n\n**Paso 1, qué hace $f$.** En base $2$, $2n$ es $n$ con un $0$ al final y $2n + 1$ es $n$ con un $1$ al final. Las reglas dicen: quitar un $0$ final no cambia $f$; quitar un $1$ final baja $f$ en $1$. Con $f(1) = 1$: $f(n)$ = número de unos de $n$ en base $2$.\n\n**Paso 2, $2025$ en base $2$.** $2025 = 1024 + 512 + 256 + 128 + 64 + 32 + 8 + 1$: $11111101001_2$.\n\n**Paso 3, contar.** $8$ unos.",
   "answerHash": "63f9d3d88dc3711171cf37c7defeb79daf00cca13e505b937f39b46a81e78468"
 }

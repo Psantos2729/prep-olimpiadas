@@ -21,5 +21,5 @@
       "points": 1
     }
   ],
-  "solution": "La recta $PAB$ corta a las dos circunferencias en $A$ y $B$. Por potencia de un punto, $PC^2 = PA \\cdot PB$ y $PD^2 = PA \\cdot PB$. Así $PC = PD$. $\\blacksquare$"
+  "solution": "**Paso 1, potencia en la primera circunferencia.** $P$ está fuera. La recta $PAB$ la corta en $A$ y $B$, y $PC$ es tangente. Por potencia de un punto:\n$$PC^2 = PA \\cdot PB.$$\n\n**Paso 2, en la segunda.** La misma recta corta a la segunda circunferencia también en $A$ y $B$, y $PD$ es tangente:\n$$PD^2 = PA \\cdot PB.$$\n\n**Paso 3, cierre.** $PC^2 = PD^2$ y ambas son longitudes positivas: $PC = PD$. $\\blacksquare$\n\n> **Qué aprender:** la recta $AB$ es el **eje radical**: sus puntos tienen la misma potencia respecto a las dos circunferencias."
 }

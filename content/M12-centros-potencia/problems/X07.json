@@ -19,5 +19,5 @@
       "points": 2
     }
   ],
-  "solution": "Sean $D, E, F$ los puntos de tangencia en $BC, CA, AB$. Las tangentes desde un punto son iguales: $AE = AF = x$, $BF = BD = y$, $CD = CE = z$. Entonces $x + y = AB$, $y + z = BC$, $z + x = CA$. Sumando las dos primeras y restando la tercera: $2y = AB + BC - CA$. $\\blacksquare$"
+  "solution": "**Paso 1, nombrar.** Sean $D$, $E$, $F$ los puntos de tangencia en $BC$, $CA$, $AB$. Las dos tangentes desde un punto son iguales:\n$$AE = AF = x, \\qquad BF = BD = y, \\qquad CD = CE = z.$$\n\n**Paso 2, los lados.** $AB = x + y$, $BC = y + z$, $CA = z + x$.\n\n**Paso 3, despejar $y$.** $AB + BC - CA = (x + y) + (y + z) - (z + x) = 2y$. Así $BD = y = \\frac{AB + BC - CA}{2}$. $\\blacksquare$"
 }

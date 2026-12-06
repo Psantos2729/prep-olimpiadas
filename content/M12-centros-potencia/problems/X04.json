@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "Una circunferencia tiene centro $(0, 0)$ y radio $4$; otra, centro $(10, 0)$ y radio $6$. Su eje radical es la recta $x = k$. Calcula $k$.",
-  "solution": "**$4$.** $x^2 - 16 = (x - 10)^2 - 36$ da $20x = 80$.",
+  "solution": "**Respuesta: $4$.**\n\n**Paso 1.** Igualar potencias: $x^2 + y^2 - 16 = (x - 10)^2 + y^2 - 36$.\n\n**Paso 2.** $-16 = -20x + 100 - 36$, o sea $20x = 80$ y $x = 4$.",
   "answerHash": "b8c97a835059dc9dbf5276be38026fd5b5cc99c507896b1fc55dc1f76fb226f0"
 }

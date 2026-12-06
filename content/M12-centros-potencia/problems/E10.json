@@ -7,6 +7,6 @@
   "hints": [
     "$BD = s - b$ y $BD' = s - c$."
   ],
-  "solution": "**$2$.** $BD = s - b = 6$ y $BD' = s - c = 8$, así que $DD' = |b - c| = 2$.",
+  "solution": "**Respuesta: $2$.**\n\n**Paso 1, el incírculo.** $BD = s - b = 21 - 15 = 6$.\n\n**Paso 2, el excírculo opuesto a $A$.** Por el ejemplo 4 de la lección, toca $BC$ en $D'$ con $BD' = s - c = 21 - 13 = 8$ (los papeles de $B$ y $C$ se intercambian: $BD' = CD$).\n\n**Paso 3, la distancia.** Los dos están medidos desde $B$ sobre el mismo segmento: $DD' = 8 - 6 = 2$.\n\n**Comprobación.** En general $DD' = |(s - c) - (s - b)| = |b - c| = |15 - 13| = 2$. ✓",
   "answerHash": "23f2f9c9bdb5c25df63e09024f3ffb72d47cf36962e825f795bcbf55beac127e"
 }

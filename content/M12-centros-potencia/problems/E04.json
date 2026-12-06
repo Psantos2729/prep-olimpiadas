@@ -8,6 +8,6 @@
     "$R = \\frac{65}{8}$ (lo calculaste en el módulo anterior).",
     "$OH^2 = 9R^2 - (a^2 + b^2 + c^2)$."
   ],
-  "solution": "**$\\frac{265}{64}$.** $9R^2 = \\frac{9 \\cdot 4225}{64} = \\frac{38025}{64}$ y $a^2 + b^2 + c^2 = 590 = \\frac{37760}{64}$. La diferencia es $\\frac{265}{64}$.",
+  "solution": "**Respuesta: $\\frac{265}{64}$.**\n\n**Paso 1, la fórmula.** Del ejemplo 5 de la lección del ortocentro: $OH^2 = 9R^2 - (a^2 + b^2 + c^2)$.\n\n**Paso 2, el radio $R$.** Lo calculamos en M11-E10: con base $14$, la altura mide $12$, y $R = \\frac{65}{8}$. Así\n$$9R^2 = 9 \\cdot \\frac{4225}{64} = \\frac{38025}{64}.$$\n\n**Paso 3, los cuadrados.** $13^2 + 14^2 + 15^2 = 169 + 196 + 225 = 590 = \\frac{590 \\cdot 64}{64} = \\frac{37760}{64}$.\n\n**Paso 4, restar.** $OH^2 = \\frac{38025 - 37760}{64} = \\frac{265}{64}$.\n\n**Comprobación.** Es positivo y pequeño ($\\approx 4.1$): el triángulo es acutángulo y \"casi equilátero\", así que $O$ y $H$ están cerca.\n\n> **Qué aprender:** con fracciones, pasa todo al mismo denominador antes de restar.",
   "answerHash": "55ac49bae8db338a3d18bcff58480aacfc864bbddbc5817490b5c50818c05a52"
 }

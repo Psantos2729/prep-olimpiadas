@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "Las cuerdas $AB$ y $CD$ se cortan en $P$ con $AP = 3$, $PB = 8$ y $CP = 4$. Calcula $PD$.",
-  "solution": "**$6$.** $4\\,PD = 24$.",
+  "solution": "**Respuesta: $6$.**\n\n**Paso 1.** Cuerdas que se cortan: $PA \\cdot PB = PC \\cdot PD$.\n\n**Paso 2.** $3 \\cdot 8 = 4 \\cdot PD$, así que $PD = 6$.",
   "answerHash": "08019094564f3573748ec805c8b1c55189bb20b9988531bcb7c64e5c6178f5de"
 }

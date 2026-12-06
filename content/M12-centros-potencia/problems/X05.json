@@ -12,5 +12,5 @@
     "El ortocentro"
   ],
   "answer": 1,
-  "solution": "El circuncentro es el centro de la circunferencia que pasa por los vértices. El incentro equidista de los **lados**."
+  "solution": "**Respuesta: el circuncentro.**\n\n**Paso 1.** El circuncentro es el centro de la circunferencia que pasa por los tres vértices: está a distancia $R$ de los tres.\n\n**Paso 2.** El incentro equidista de los tres **lados**, no de los vértices. El baricentro y el ortocentro no equidistan en general."
 }

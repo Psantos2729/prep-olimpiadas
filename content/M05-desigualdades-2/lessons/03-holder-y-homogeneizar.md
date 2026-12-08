@@ -87,7 +87,7 @@ El truco es **elegir las tres listas** para que el producto de cada columna sea 
 
 **Paso 4, aplicar.** $S \cdot S \cdot \sum a(b + c) \ge (a + b + c)^3 = 27$.
 
-**Paso 5, acotar la tercera suma.** $\sum a(b + c) = 2(ab + bc + ca)$, y por M02, $ab + bc + ca \le \frac{(a + b + c)^2}{3} = 3$. Así $\sum a(b + c) \le 6$.
+**Paso 5, acotar la tercera suma.** $\sum a(b + c) = 2(ab + bc + ca)$, y $ab + bc + ca \le \frac{(a + b + c)^2}{3} = 3$. Esa cota es la forma $(a+b+c)^2 \ge 3(ab + bc + ca)$ del ejemplo 1 de M02, lección «Reordenamiento y tácticas». Así $\sum a(b + c) \le 6$.
 
 **Paso 6, despejar.** $S^2 \cdot 6 \ge S^2 \sum a(b + c) \ge 27$, así que $S^2 \ge \frac92$ y $S \ge \frac{3}{\sqrt 2}$. $\blacksquare$
 

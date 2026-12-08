@@ -9,13 +9,14 @@ import { Markdown } from '@/ui/primitives/Markdown';
 import { sceneOf } from '@/content/zones';
 import { Panel } from '@/ui/primitives/Panel';
 import { Scene } from '@/ui/Scene';
+import { problemNote } from '@/features/notebook/blanks';
 import { AutoAnswer } from './AutoAnswer';
 import { Hints } from './Hints';
 import { PROOF_PASS, ProofAnswer } from './ProofAnswer';
 
 export function ProblemPage() {
   const { problemId = '' } = useParams();
-  const { exams, saveProblem } = useProgress();
+  const { exams, saveProblem, saveNote } = useProgress();
   const [hints, setHints] = useState(0);
   const [finished, setFinished] = useState(false);
   const problem = getProblem(problemId);
@@ -28,9 +29,15 @@ export function ProblemPage() {
 
   const list = problemsOf(mod.id).filter((p) => !isExamOnly(p));
   const next = list[list.findIndex((p) => p.id === problem.id) + 1];
+  const note = problemNote(problem);
+  const end = () => {
+    setFinished(true);
+    // Al terminar, el problema entra solo al cuaderno; si ya estaba, no se pisa lo que anotaste.
+    if (!useProgress.getState().notes.some((n) => n.id === note.id)) saveNote(note);
+  };
   const finish = (solved: boolean, score?: number) => {
     saveProblem(problem.id, { solved, hintsUsed: hints, ...(score !== undefined ? { score } : {}) });
-    if (solved || score !== undefined) setFinished(true);
+    if (solved || score !== undefined) end();
   };
 
   return (
@@ -65,10 +72,13 @@ export function ProblemPage() {
               ))}
             </p>
           ) : null}
+          <Link className="small" to={`/cuaderno?editar=${encodeURIComponent(note.id)}`}>
+            Guardado en tu cuaderno: anota qué intentaste y en qué fallaste →
+          </Link>
         </Panel>
       ) : (
         problem.kind !== 'proof' && (
-          <Button variant="ghost" onClick={() => { finish(false); setFinished(true); }}>
+          <Button variant="ghost" onClick={() => { finish(false); end(); }}>
             Me rindo: ver la solución
           </Button>
         )

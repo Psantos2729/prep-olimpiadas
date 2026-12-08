@@ -37,21 +37,34 @@ export interface Attempt {
   scores: Record<string, number>; // en el orden en que salieron los problemas
 }
 
+/** Entrada del cuaderno: un teorema, concepto o problema anotado por el alumno. Los campos dependen del tipo. */
+export interface Note {
+  id: string;
+  kind: 'theorem' | 'concept' | 'problem';
+  fields: Record<string, string>;
+  at: string; // ISO, última edición
+}
+
 export interface ProgressData {
-  version: 2;
+  version: 3;
   lessonsRead: string[];
   problems: Record<string, ProblemResult>;
   exams: Record<string, ExamRecord>;
   history: Attempt[];
   reviews: Record<string, ExamRun>; // repaso en curso por módulo
+  notes: Note[];
   lastBackupAt?: string;
 }
 
-export const EMPTY: ProgressData = { version: 2, lessonsRead: [], problems: {}, exams: {}, history: [], reviews: {} };
+export const EMPTY: ProgressData = { version: 3, lessonsRead: [], problems: {}, exams: {}, history: [], reviews: {}, notes: [] };
 
-/** Versión 1 → 2: se agregan historial y repasos vacíos. */
-export const migrate = (old: Record<string, unknown>): ProgressData =>
-  ({ ...EMPTY, ...old, version: 2, history: (old.history as Attempt[]) ?? [], reviews: (old.reviews as ProgressData['reviews']) ?? {} });
+/** Versión 1 → 2: historial y repasos vacíos. 2 → 3: cuaderno vacío. */
+export const migrate = (old: Record<string, unknown>): ProgressData => ({
+  ...EMPTY, ...old, version: 3,
+  history: (old.history as Attempt[]) ?? [],
+  reviews: (old.reviews as ProgressData['reviews']) ?? {},
+  notes: (old.notes as Note[]) ?? [],
+});
 
 interface Actions {
   markLesson: (id: string) => void;
@@ -59,6 +72,8 @@ interface Actions {
   setExam: (moduleId: string, e: ExamRecord) => void;
   setReview: (moduleId: string, run: ExamRun | undefined) => void;
   addAttempt: (a: Attempt) => void;
+  saveNote: (n: Note) => void; // crea o reemplaza por id
+  deleteNote: (id: string) => void;
   markBackup: () => void;
   replaceAll: (data: ProgressData) => void;
 }
@@ -90,15 +105,17 @@ export const useProgress = create<ProgressData & Actions>()(
           return { reviews };
         }),
       addAttempt: (a) => set((s) => ({ history: [...s.history, a] })),
+      saveNote: (n) => set((s) => ({ notes: [n, ...s.notes.filter((x) => x.id !== n.id)] })),
+      deleteNote: (id) => set((s) => ({ notes: s.notes.filter((x) => x.id !== id) })),
       markBackup: () => set({ lastBackupAt: now() }),
       replaceAll: (data) => set(data),
     }),
-    { name: 'prep-olimpiadas', version: 2, migrate: (old) => migrate(old as Record<string, unknown>) },
+    { name: 'prep-olimpiadas', version: 3, migrate: (old) => migrate(old as Record<string, unknown>) },
   ),
 );
 
 /** Solo los datos (sin las funciones), para el respaldo. */
 export function snapshot(s: ProgressData): ProgressData {
-  const { version, lessonsRead, problems, exams, history, reviews, lastBackupAt } = s;
-  return { version, lessonsRead, problems, exams, history, reviews, ...(lastBackupAt ? { lastBackupAt } : {}) };
+  const { version, lessonsRead, problems, exams, history, reviews, notes, lastBackupAt } = s;
+  return { version, lessonsRead, problems, exams, history, reviews, notes, ...(lastBackupAt ? { lastBackupAt } : {}) };
 }

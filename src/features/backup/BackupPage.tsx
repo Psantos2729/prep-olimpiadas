@@ -25,7 +25,7 @@ export function BackupPage() {
       const data = parseBackup(await file.text());
       if (!window.confirm('Esto reemplaza todo tu avance actual con el del respaldo. ¿Seguir?')) return;
       state.replaceAll(data);
-      setMsg({ ok: true, text: `Respaldo cargado: ${data.lessonsRead.length} lecciones y ${Object.keys(data.problems).length} problemas.` });
+      setMsg({ ok: true, text: `Respaldo cargado: ${data.lessonsRead.length} lecciones y ${Object.keys(data.problems).length} problemas y ${data.notes.length} entradas del cuaderno.` });
     } catch (e) {
       setMsg({ ok: false, text: (e as Error).message });
     }

@@ -125,7 +125,7 @@ Sea $\omega = e^{2\pi i/7}$. Calcula $\prod_{k=1}^{6}(2 - \omega^k)$.
 
 <details><summary>Pista</summary>
 
-Como en el ejemplo 1, $\prod_{k=1}^{6}(x - \omega^k) = 1 + x + \dots + x^6$. Evalúa en $x = 2$.
+En el ejemplo 1 (pasos 1 y 2, ahora con $n = 7$) vimos que $\prod_{k=1}^{6}(x - \omega^k) = 1 + x + \dots + x^6$, porque los dos lados multiplicados por $x - 1$ dan $x^7 - 1$. Evalúa en $x = 2$.
 
 </details>
 

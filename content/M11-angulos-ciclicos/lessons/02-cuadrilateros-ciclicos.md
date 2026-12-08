@@ -50,7 +50,7 @@ Según cómo caigan los puntos, dos ángulos pueden salir **iguales** en un dibu
 
 **Paso 1, el primer cíclico.** En $AFHE$, $\angle AFH = 90^\circ$ y $\angle AEH = 90^\circ$ son opuestos y suman $180^\circ$. Criterio 1: es cíclico (de diámetro $AH$).
 
-**Paso 2, otro cíclico.** Por el ejemplo 4 de la lección anterior, $BCEF$ es cíclico (diámetro $BC$).
+**Paso 2, otro cíclico.** Como $BE \perp AC$ y $CF \perp AB$, $\angle BEC = \angle BFC = 90^\circ$: $E$ y $F$ ven el segmento $BC$ en ángulo recto, así que están en la circunferencia de diámetro $BC$ (es el ejemplo 4 de «Ángulos inscritos»). Entonces $BCEF$ es cíclico.
 
 **Paso 3, criterio 3.** En $BCEF$, el ángulo exterior en $E$ es $\angle AEF$ (prolongando $CE$ hasta $A$). Es igual al interior opuesto, el de $B$: $\angle FBC = \angle ABC$. $\blacksquare$
 

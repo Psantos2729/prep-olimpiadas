@@ -63,7 +63,7 @@ Igualar productos de segmentos sin buscar triángulos semejantes cada vez, y pro
 
 **Paso 3, cancelar.** Se van $x^2$ y $y^2$: $2dx = d^2 + r_1^2 - r_2^2$. Divide entre $2d$. $\blacksquare$
 
-**Comprobación.** Con $d = 6$, $r_1 = r_2 = 5$: $x = \frac{36}{12} = 3$, como en el ejemplo muy simple. ✓
+**Comprobación.** Con $d = 6$, $r_1 = r_2 = 5$: $x = \frac{36}{12} = 3$, igual que en el ejemplo muy simple de arriba, donde las dos circunferencias se cortaban en $(3, \pm 4)$ y el eje era $x = 3$. ✓
 
 > **Qué aprender:** la $y$ y los cuadrados se **cancelan**: por eso el eje radical es siempre una recta perpendicular a $O_1O_2$.
 

@@ -87,7 +87,7 @@ En el examen te califican lo que **escribes**, no lo que sabes. Una buena soluci
 
 ## Inténtalo tú
 
-Escribe en limpio la solución de "Cuba 2006" de arriba como si fuera tu examen, y califícala con esta rúbrica: plantear la suposición (2), contar las tarjetas por pares (3), llegar a la contradicción (2).
+Escribe en limpio la solución de "Cuba 2006" (el ejemplo 2 de esta lección) como si fuera tu examen, y califícala con esta rúbrica: plantear la suposición (2), contar las tarjetas por pares (3), llegar a la contradicción (2).
 
 <details><summary>Pista</summary>
 

@@ -7,6 +7,6 @@
   "hints": [
     "Teorema de Ptolomeo."
   ],
-  "solution": "**Respuesta: $39$.**\n\n**Paso 1, la herramienta.** El teorema de Ptolomeo (ejemplo 4 de la lección de semejanza): en un cuadrilátero cíclico, el producto de las diagonales es la suma de los productos de lados opuestos:\n$$AC \\cdot BD = AB \\cdot CD + BC \\cdot DA.$$\n\n**Paso 2, sustituir.** Lados opuestos: $AB$ con $CD$, y $BC$ con $DA$.\n$$AC \\cdot BD = 3 \\cdot 5 + 4 \\cdot 6 = 15 + 24 = 39.$$\n\n> **Qué aprender:** diagonales + cíclico + lados conocidos = Ptolomeo.",
+  "solution": "**Respuesta: $39$.**\n\n**Paso 1, la herramienta.** El teorema de Ptolomeo (lección «Semejanza», ejemplo 4): en un cuadrilátero cíclico, el producto de las diagonales es la suma de los productos de lados opuestos:\n$$AC \\cdot BD = AB \\cdot CD + BC \\cdot DA.$$\n\n**Paso 2, sustituir.** Lados opuestos: $AB$ con $CD$, y $BC$ con $DA$.\n$$AC \\cdot BD = 3 \\cdot 5 + 4 \\cdot 6 = 15 + 24 = 39.$$\n\n> **Qué aprender:** diagonales + cíclico + lados conocidos = Ptolomeo.",
   "answerHash": "083b3042e90f746c81b64d1fb9c590c14a7360f1a4554fb1ff315c22d652d56a"
 }

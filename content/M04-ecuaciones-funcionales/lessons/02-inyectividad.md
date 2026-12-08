@@ -45,7 +45,7 @@ Muchas ecuaciones funcionales no salen solo con sustituciones: hace falta saber 
 
 **Problema.** Halla todas las $f: \mathbb R \to \mathbb R$ **crecientes** con $f(x + f(y)) = f(x) + y$ para todo $x, y$.
 
-**Paso 1, $x = 0$.** $f(f(y)) = f(0) + y$. El lado derecho recorre todos los reales, así que (como en el ejemplo 1) $f$ es biyectiva.
+**Paso 1, $x = 0$.** $f(f(y)) = f(0) + y$. El lado derecho recorre todos los reales, así que $f$ es biyectiva, con el mismo razonamiento del ejemplo 1: si $f(a) = f(b)$, aplicando $f$ sale $f(0) + a = f(0) + b$, o sea $a = b$ (inyectiva); y para cada $t$, tomando $y = t - f(0)$ queda $f(f(y)) = t$, así que $t$ es un valor de $f$ (sobreyectiva).
 
 **Paso 2, elegir el cero.** Por sobreyectividad existe $a$ con $f(a) = 0$. Con $y = a$ en la ecuación original: $f(x + 0) = f(x) + a$, así que $a = 0$. Es decir, $f(0) = 0$.
 
@@ -53,7 +53,7 @@ Muchas ecuaciones funcionales no salen solo con sustituciones: hace falta saber 
 
 **Paso 4, aparece Cauchy.** En la ecuación original cambia $y$ por $f(y)$: $f(x + f(f(y))) = f(x) + f(y)$, y como $f(f(y)) = y$: $\;f(x + y) = f(x) + f(y)$.
 
-**Paso 5, usar que es creciente.** Una $f$ creciente con $f(x + y) = f(x) + f(y)$ es $f(x) = cx$ (lo probamos en la lección 3). Entonces $f(f(x)) = c^2 x = x$, así que $c^2 = 1$, y como es creciente, $c = 1$.
+**Paso 5, usar que es creciente.** Usamos un hecho que se prueba en la lección siguiente («Cauchy», ejemplo 2): una $f$ creciente con $f(x + y) = f(x) + f(y)$ es $f(x) = cx$ para alguna constante $c$. Entonces $f(f(x)) = c^2 x = x$, así que $c^2 = 1$, y como es creciente, $c = 1$.
 
 **Paso 6, verificar.** $f(x) = x$: $\;x + y = x + y$. ✓ $\blacksquare$
 

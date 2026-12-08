@@ -121,7 +121,7 @@ $$g(x + y) = f(x + y) - (x + y)^2 = f(x) + f(y) + 2xy - x^2 - y^2 - 2xy = g(x) +
 
 **Paso 5, combinar.** (A) $+$ (B) $-$ (C): los $f(-t)$ y $f(\pi + t)$ se cancelan y queda $2f(t) = 2f(0)\cos t + 2f(\frac\pi2)\sin t$.
 
-**Paso 6, respuesta.** $f(t) = a\cos t + b\sin t$ con $a = f(0)$, $b = f(\frac\pi2)$. Verificación: con las fórmulas $\cos(x \pm y)$ y $\sin(x \pm y)$, el lado izquierdo da $2(a\cos x + b\sin x)\cos y$. ✓ $\blacksquare$
+**Paso 6, respuesta.** $f(t) = a\cos t + b\sin t$ con $a = f(0)$, $b = f(\frac\pi2)$. Verificación: usa las fórmulas de suma de ángulos, $\cos(x \pm y) = \cos x\cos y \mp \sin x\sin y$ y $\sin(x \pm y) = \sin x\cos y \pm \cos x\sin y$. Al sumar $f(x + y) + f(x - y)$, los términos con $\sin y$ se cancelan y queda $2a\cos x\cos y + 2b\sin x\cos y = 2(a\cos x + b\sin x)\cos y = 2f(x)\cos y$. ✓ $\blacksquare$
 
 > **Qué aprender:** elige sustituciones cuyos lados **compartan términos** y combínalas como un sistema.
 

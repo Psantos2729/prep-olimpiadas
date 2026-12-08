@@ -5,6 +5,6 @@
   "source": "Clásico",
   "hints": [],
   "statement": "¿Cuántas permutaciones de $\\{1, 2, \\dots, 7\\}$ no dejan ningún número en su lugar?",
-  "solution": "**Respuesta: $1854$.**\n\n**Paso 1, recurrencia.** $D_n = (n - 1)(D_{n-1} + D_{n-2})$, con $D_5 = 44$, $D_6 = 265$.\n\n**Paso 2, calcular.** $D_7 = 6(265 + 44) = 6 \\cdot 309 = 1854$.",
+  "solution": "**Respuesta: $1854$.**\n\n**Paso 1, recurrencia.** La de los desarreglos (lección «Recurrencias y Catalan», ejemplo 5): $D_n = (n - 1)(D_{n-1} + D_{n-2})$ con $D_1 = 0$, $D_2 = 1$. Paso a paso: $D_3 = 2(1 + 0) = 2$, $D_4 = 3(2 + 1) = 9$, $D_5 = 4(9 + 2) = 44$, $D_6 = 5(44 + 9) = 265$.\n\n**Paso 2, calcular.** $D_7 = 6(265 + 44) = 6 \\cdot 309 = 1854$.",
   "answerHash": "ac24beae8fd07cccd06c05044f74b77b8a8bf77ae21100741b518515d2443b9f"
 }

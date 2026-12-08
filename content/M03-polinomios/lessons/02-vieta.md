@@ -69,7 +69,7 @@ Los signos se **alternan**: $-, +, -$. Para grado $2$, $x^2 + bx + c$ con raíce
 
 **Paso 2, sumar las tres.** $r^3 + s^3 + t^3 = 2(r^2 + s^2 + t^2) + 3(r + s + t) - 3 \cdot 5$. (El $-5$ aparece tres veces.)
 
-**Paso 3, sustituir lo que ya sabemos.** $\sum r^2 = 10$ (ejemplo 1) y $\sum r = 2$: $\;2 \cdot 10 + 3 \cdot 2 - 15 = 11$. $\blacksquare$
+**Paso 3, sustituir lo que ya sabemos.** Del ejemplo 1 (mismas raíces): $\sum r^2 = 10$ (su paso 3) y $\sum r = e_1 = 2$ (su paso 1): $\;2 \cdot 10 + 3 \cdot 2 - 15 = 11$. $\blacksquare$
 
 > **Qué aprender:** **usa la ecuación** que cumple cada raíz para bajar potencias.
 
@@ -121,7 +121,7 @@ Sean $r, s, t$ las raíces de $x^3 - x - 1$. Calcula $r^5 + s^5 + t^5$.
 
 <details><summary>Pista</summary>
 
-Calcula en orden $p_1, p_2, p_3, p_4, p_5$ (con $p_k = r^k + s^k + t^k$) usando que $r^{k+3} = r^{k+1} + r^k$.
+Calcula en orden $p_1, p_2, p_3, p_4, p_5$ (con $p_k = r^k + s^k + t^k$) usando que $r^{k+3} = r^{k+1} + r^k$. Esa igualdad sale de la ecuación: $r^3 - r - 1 = 0$ da $r^3 = r + 1$, y multiplicando por $r^k$ queda $r^{k+3} = r^{k+1} + r^k$ (igual para $s$ y $t$). Para empezar: $p_1 = 0$ y $p_2 = p_1^2 - 2e_2 = 2$ (como en el ejemplo 1), y $p_3 = p_1 + 3 = 3$ (como en el ejemplo 3).
 
 </details>
 

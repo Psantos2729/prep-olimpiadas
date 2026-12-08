@@ -97,7 +97,7 @@ Prueba que en un grafo bipartito donde todos los vértices tienen grado $d \ge 1
 
 <details><summary>Pista</summary>
 
-Por el ejemplo 1 hay un emparejamiento perfecto. Quítalo: queda un grafo $(d - 1)$-regular. Inducción.
+El ejemplo 1 dice que un bipartito con todos los grados iguales a $d \ge 1$ tiene un emparejamiento perfecto: tómalo. Quítalo: queda un grafo $(d - 1)$-regular. Inducción.
 
 </details>
 

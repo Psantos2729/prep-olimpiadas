@@ -75,9 +75,9 @@ Ambas técnicas te dan **algo con qué trabajar** cuando la hipótesis sola no a
 
 **Paso 3, quitar la raíz.** Elevando al cuadrado: $2 = \frac{a^2}{b^2}$, o sea $a^2 = 2b^2$. Entonces $a^2$ es par.
 
-**Paso 4, $a$ es par.** Si $a$ fuera impar, $a^2$ sería impar (lección 1). Por eso $a$ es par: $a = 2c$.
+**Paso 4, $a$ es par.** Si $a$ fuera impar, $a^2$ sería impar: es lo que probamos arriba en «Un ejemplo muy simple de contrapositiva» ($a = 2k+1$ da $a^2 = 2(2k^2+2k)+1$). Pero $a^2$ es par, así que $a$ es par: $a = 2c$ para algún entero $c$.
 
-**Paso 5, $b$ es par.** Sustituyendo, $4c^2 = 2b^2$, es decir $b^2 = 2c^2$. Con el mismo argumento, $b$ es par.
+**Paso 5, $b$ es par.** Sustituyendo, $4c^2 = 2b^2$, es decir $b^2 = 2c^2$. Ahora $b^2$ es par, y repitiendo el razonamiento del paso 4 (si $b$ fuera impar, $b^2$ sería impar), $b$ es par.
 
 **Paso 6, contradicción.** $a$ y $b$ son pares, así que $2$ divide a los dos, pero habíamos pedido $\gcd(a,b) = 1$. Imposible. Entonces $\sqrt2$ es irracional. $\blacksquare$
 
@@ -101,7 +101,7 @@ Ambas técnicas te dan **algo con qué trabajar** cuando la hipótesis sola no a
 
 **Paso 1, suponer lo contrario.** Supongamos que sí existen enteros $a, b$ con $a^2 - 4b = 2$.
 
-**Paso 2, paridad de $a$.** Despejando, $a^2 = 4b + 2 = 2(2b + 1)$, que es par. Como en el ejemplo 3, $a$ es par: $a = 2c$.
+**Paso 2, paridad de $a$.** Despejando, $a^2 = 4b + 2 = 2(2b + 1)$, que es par. Igual que en el paso 4 del ejemplo 3: si $a$ fuera impar, $a^2$ sería impar; como $a^2$ es par, $a$ es par: $a = 2c$.
 
 **Paso 3, sustituir.** $4c^2 = 4b + 2$. Dividiendo entre $2$: $2c^2 = 2b + 1$.
 

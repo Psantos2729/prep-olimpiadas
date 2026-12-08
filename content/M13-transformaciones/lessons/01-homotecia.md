@@ -86,7 +86,7 @@ Probar **alineaciones** y **paralelismos**, y trasladar información de una figu
 
 **Paso 3, cuál de las dos.** El excírculo tiene dos tangentes paralelas a $BC$: la propia $BC$ y otra más lejos de $A$. La tangente en $D'$ es la del incírculo **más cercana** a $A$, y $h$ conserva ese orden: su imagen es la más cercana, $BC$. Así $h(D')$ es el punto de tangencia con $BC$.
 
-**Paso 4, alineados.** $A$, $D'$ y $h(D')$ están en línea: $h(D') = AD' \cap BC = E$. Por la lección de incentro y excentros, $BE = s - c = CD$. $\blacksquare$
+**Paso 4, alineados.** $A$, $D'$ y $h(D')$ están en línea: $h(D') = AD' \cap BC = E$. Ahora usamos dos hechos de M12 (lección «Incentro y excentros»): el incírculo toca $BC$ con $CD = s - c$ (ejemplo 1) y la exinscrita opuesta a $A$ lo toca a distancia $BE = s - c$ de $B$ (ejemplo 4). Así $BE = s - c = CD$. $\blacksquare$
 
 > **Qué aprender:** este lema aparece en muchísimos problemas con incírculo. Si ves un diámetro del incírculo, piensa en el excírculo.
 

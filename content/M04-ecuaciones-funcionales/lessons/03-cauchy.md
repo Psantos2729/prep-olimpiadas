@@ -56,7 +56,7 @@ Muchas ecuaciones, después de restar algo (como $x^2$ o $f(0)$), se convierten 
 
 **Problema.** $f: \mathbb R \to \mathbb R$ es creciente y cumple Cauchy. Prueba que $f(x) = cx$ con $c = f(1)$.
 
-**Paso 1, en los racionales ya sabemos.** Por el ejemplo 1, $f(q) = cq$ para todo racional $q$. Además $c = f(1) \ge f(0) = 0$ (creciente).
+**Paso 1, en los racionales ya sabemos.** El ejemplo 1 probó que una $f$ que cumple Cauchy vale $f(q) = q\,f(1) = cq$ para todo racional $q$ (solo usó la ecuación, así que sirve aquí). Además $c = f(1) \ge f(0) = 0$ (creciente).
 
 **Paso 2, apretar.** Sea $x$ real cualquiera y $p < x < q$ dos racionales. Por ser creciente: $f(p) \le f(x) \le f(q)$, o sea $cp \le f(x) \le cq$.
 
@@ -74,7 +74,7 @@ Muchas ecuaciones, después de restar algo (como $x^2$ o $f(0)$), se convierten 
 
 **Paso 3, aparece Cauchy.** $g(x + y) = 2\,g\!\left(\frac{x + y}{2}\right)$ (paso 2 con $x + y$) $= 2 \cdot \frac{g(x) + g(y)}{2} = g(x) + g(y)$.
 
-**Paso 4, regularidad.** $g$ es continua (porque $f$ lo es), así que $g(x) = cx$.
+**Paso 4, regularidad.** $g$ cumple Cauchy y es continua (porque $f$ lo es). Por el ejemplo 1, $g(q) = cq$ en los racionales, con $c = g(1)$. Para un real $x$, toma racionales $q$ cada vez más cerca de $x$: $g(q) = cq$ se acerca a $cx$ y, por ser continua, $g(q)$ se acerca a $g(x)$. Así $g(x) = cx$ (es el mismo "apretar" del ejemplo 2, con continuidad en lugar de monotonía).
 
 **Paso 5, respuesta.** $f(x) = cx + d$. Verificación: $c\frac{x + y}{2} + d = \frac{(cx + d) + (cy + d)}{2}$. ✓ $\blacksquare$
 
@@ -88,7 +88,7 @@ Muchas ecuaciones, después de restar algo (como $x^2$ o $f(0)$), se convierten 
 
 **Paso 2, restar.** $g(x) = f(x) - \frac{x^2}{2}$. Entonces $g(x + y) = f(x) + f(y) + xy - \frac{x^2}{2} - \frac{y^2}{2} - xy = g(x) + g(y)$.
 
-**Paso 3, racionales.** Por el ejemplo 1 (no hace falta regularidad en $\mathbb Q$): $g(x) = cx$.
+**Paso 3, racionales.** $g$ cumple Cauchy en los racionales, y el ejemplo 1 dice que entonces $g(x) = x\,g(1)$; llama $c = g(1)$. (En $\mathbb Q$ no hace falta regularidad.) Así $g(x) = cx$.
 
 **Paso 4, respuesta.** $f(x) = \frac{x^2}{2} + cx$ con $c$ racional. Todas cumplen (rehaz el paso 2 al revés). $\blacksquare$
 
@@ -104,7 +104,7 @@ Muchas ecuaciones, después de restar algo (como $x^2$ o $f(0)$), se convierten 
 
 **Paso 3, usar la condición.** $f(y - x) \ge 0$, así que $f(y) \ge f(x)$: $f$ es **creciente**.
 
-**Paso 4, concluir.** Por el ejemplo 2, $f(x) = cx$, con $c = f(1) \ge 0$. Todas estas cumplen. $\blacksquare$
+**Paso 4, concluir.** El ejemplo 2 probó que una $f$ creciente que cumple Cauchy es $f(x) = cx$ con $c = f(1)$. Aquí $c = f(1) \ge 0$ por la condición. Todas estas cumplen. $\blacksquare$
 
 > **Qué aprender:** "$f \ge 0$ en los positivos" más Cauchy da monotonía.
 

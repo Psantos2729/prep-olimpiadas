@@ -76,7 +76,7 @@ $$(a-b)^2 + (b-c)^2 + (c-a)^2 = 2a^2 + 2b^2 + 2c^2 - 2ab - 2bc - 2ca.$$
 
 **Paso 3, desarrollar.** Multiplicando por $3$: $3a^2 + 3b^2 + 3c^2 \ge a^2 + b^2 + c^2 + 2ab + 2bc + 2ca$, o sea $2(a^2 + b^2 + c^2) \ge 2(ab + bc + ca)$.
 
-**Paso 4, ya lo sabemos.** Es el ejemplo 1. $\blacksquare$
+**Paso 4, ya lo sabemos.** Dividiendo entre $2$ queda $a^2 + b^2 + c^2 \ge ab + bc + ca$, que es exactamente lo que probamos en el ejemplo 1 (la diferencia es $\frac12\left[(a-b)^2 + (b-c)^2 + (c-a)^2\right] \ge 0$). $\blacksquare$
 
 > **Qué aprender:** con la condición, cada número se "disfraza" del grado que necesitas.
 
@@ -102,7 +102,7 @@ $$(a-b)^2 + (b-c)^2 + (c-a)^2 = 2a^2 + 2b^2 + 2c^2 - 2ab - 2bc - 2ca.$$
 
 **Paso 2, todo a un lado y por $2$.** $2x^2 + 2y^2 + 2 - 2xy - 2x - 2y = 0$.
 
-**Paso 3, cuadrados.** Como en el ejemplo 1: $(x - y)^2 + (x - 1)^2 + (y - 1)^2 = 0$.
+**Paso 3, cuadrados.** Es el truco del paso 2 del ejemplo 1, con $a = x$, $b = y$, $c = 1$. Desarrolla: $(x - y)^2 + (x - 1)^2 + (y - 1)^2 = (x^2 - 2xy + y^2) + (x^2 - 2x + 1) + (y^2 - 2y + 1) = 2x^2 + 2y^2 + 2 - 2xy - 2x - 2y$, que es justo el lado izquierdo del paso 2. Así la ecuación es $(x - y)^2 + (x - 1)^2 + (y - 1)^2 = 0$.
 
 **Paso 4, cada uno es cero.** Una suma de cuadrados vale $0$ solo si **cada** cuadrado es $0$: $x = y$, $x = 1$, $y = 1$.
 
@@ -112,7 +112,7 @@ $$(a-b)^2 + (b-c)^2 + (c-a)^2 = 2a^2 + 2b^2 + 2c^2 - 2ab - 2bc - 2ca.$$
 
 ## Inténtalo tú
 
-Sean $a, b, c > 0$. Prueba que $\dfrac{a + b + c}{3} \le \sqrt{\dfrac{a^2 + b^2 + c^2}{3}}$ usando el ejemplo 3, y después que $a^4 + b^4 + c^4 \ge abc(a + b + c)$.
+Sean $a, b, c > 0$. Prueba que $\dfrac{a + b + c}{3} \le \sqrt{\dfrac{a^2 + b^2 + c^2}{3}}$ usando lo que se probó en los pasos 2 y 3 del ejemplo 3 (que $a^2 + b^2 + c^2 \ge \frac{(a+b+c)^2}{3}$ para cualesquiera $a, b, c$), y después que $a^4 + b^4 + c^4 \ge abc(a + b + c)$.
 
 <details><summary>Pista</summary>
 

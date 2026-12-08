@@ -89,7 +89,7 @@ El orden divide a **todo exponente que dé $1$**. El objetivo típico es encontr
 
 **Paso 2, reducir.** Módulo $7$, $10 \equiv 3$, así que buscamos $\operatorname{ord}_7(3)$.
 
-**Paso 3, usar el ejemplo 1.** Es $6$.
+**Paso 3, usar el ejemplo 1.** Su paso 3 ya lo calculó: $3^1 \equiv 3$, $3^2 \equiv 2$, $3^3 \equiv 6$, ninguno es $1$, así que $\operatorname{ord}_7(3) = 6$.
 
 **Paso 4, comprobar.** $\frac17 = 0{,}\overline{142857}$: $6$ cifras. ✓ $\blacksquare$
 
@@ -103,7 +103,7 @@ El orden divide a **todo exponente que dé $1$**. El objetivo típico es encontr
 
 **Paso 2, construir.** $N = (2p_1 \cdots p_k)^2 + 1$. Es impar (un par al cuadrado más $1$) y mayor que $1$, así que tiene un factor primo impar $p$.
 
-**Paso 3, ejemplo 3.** $p \mid (\text{algo})^2 + 1$, así que $p \equiv 1 \pmod 4$.
+**Paso 3, ejemplo 3.** $p$ es un primo impar que divide a $n^2 + 1$ con $n = 2p_1 \cdots p_k$. El ejemplo 3 probó que todo primo impar que divide a un número de la forma $n^2 + 1$ cumple $p \equiv 1 \pmod 4$ (porque el orden de $n$ módulo $p$ es $4$ y divide a $p - 1$).
 
 **Paso 4, contradicción.** Dividir $N$ entre cualquier $p_i$ deja resto $1$, así que $p$ no es ningún $p_i$. Pero la lista tenía todos. $\blacksquare$
 

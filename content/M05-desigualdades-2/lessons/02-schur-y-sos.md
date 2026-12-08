@@ -31,7 +31,7 @@ El objetivo es reconocer cuál aplica y llevar la expresión a esa forma.
 1. Prueba valores: ¿hay igualdad en $(1, 1, 1)$? ¿Y en $(1, 1, 0)$? Si sí, piensa en Schur.
 2. Pasa a $p, q, r$ o desarrolla y compara con la forma de Schur.
 3. Si no es Schur, intenta escribir la diferencia como suma de cuadrados, por parejas si se puede.
-4. Para probar algo cíclico, **ordena** las variables (spdg $a \ge b \ge c$) y agrupa.
+4. Para probar algo cíclico, **ordena** las variables (sin pérdida de generalidad, $a \ge b \ge c$) y agrupa.
 
 ## Cómo saber si lo hiciste bien
 
@@ -43,7 +43,7 @@ El objetivo es reconocer cuál aplica y llevar la expresión a esa forma.
 
 **Problema.** Prueba la desigualdad de Schur.
 
-**Paso 1, ordenar.** La expresión es simétrica, así que spdg $a \ge b \ge c \ge 0$.
+**Paso 1, ordenar.** La expresión no cambia si intercambias $a$, $b$, $c$, así que podemos suponer, sin pérdida de generalidad (M00, «Casos y paridad»), que $a \ge b \ge c \ge 0$.
 
 **Paso 2, el tercer término.** $c(c - a)(c - b)$: $c \ge 0$, $c - a \le 0$, $c - b \le 0$. Dos negativos multiplicados dan positivo: el término es $\ge 0$.
 
@@ -76,7 +76,7 @@ $$(a - b)\big[a(a - c) - b(b - c)\big].$$
 
 **Paso 1, factorizar.** Multiplicando se comprueba $(a + b + c)(a^2 + b^2 + c^2 - ab - bc - ca) = a^3 + b^3 + c^3 - 3abc$ (los términos como $a^2 b$ se cancelan de a dos).
 
-**Paso 2, el segundo factor.** De M02: $a^2 + b^2 + c^2 - ab - bc - ca = \frac12\left[(a-b)^2 + (b-c)^2 + (c-a)^2\right]$.
+**Paso 2, el segundo factor.** Es la identidad del ejemplo 1 de M02, lección «Reordenamiento y tácticas»: $a^2 + b^2 + c^2 - ab - bc - ca = \frac12\left[(a-b)^2 + (b-c)^2 + (c-a)^2\right]$ (desarrolla los tres cuadrados y divide entre $2$).
 
 **Paso 3, signo.** Si $a + b + c \ge 0$, es un no negativo por una suma de cuadrados: $\ge 0$. $\blacksquare$
 
@@ -90,7 +90,7 @@ $$(a - b)\big[a(a - c) - b(b - c)\big].$$
 
 **Paso 2, desarrollar.** Desarrollando con paciencia: $(a + b - c)(b + c - a)(c + a - b) = \sum ab(a + b) - (a^3 + b^3 + c^3) - 2abc$.
 
-**Paso 3, restar.** $abc - (\dots) = a^3 + b^3 + c^3 + 3abc - \sum ab(a + b)$, que es la forma desarrollada de Schur. $\ge 0$. $\blacksquare$
+**Paso 3, restar.** $abc - (\dots) = a^3 + b^3 + c^3 + 3abc - \sum ab(a + b)$. La forma desarrollada de Schur (arriba, en «La desigualdad») dice justo que $a^3 + b^3 + c^3 + 3abc \ge \sum ab(a + b)$, así que esto es $\ge 0$. $\blacksquare$
 
 > **Qué aprender:** muchas desigualdades de grado $3$ son **Schur disfrazada**.
 

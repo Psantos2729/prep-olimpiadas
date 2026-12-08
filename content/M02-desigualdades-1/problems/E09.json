@@ -7,7 +7,7 @@
   "hints": [
     "Toma logaritmos: queda una desigualdad entre sumas de productos.",
     "$a \\ln a + b \\ln b + c \\ln c \\ge \\frac{(a+b+c)(\\ln a + \\ln b + \\ln c)}{3}$. ¿Las listas $(a,b,c)$ y $(\\ln a, \\ln b, \\ln c)$ están ordenadas igual?",
-    "Desigualdad de Chebyshev (ejemplo 4 de la lección 3)."
+    "Desigualdad de Chebyshev (lección «Reordenamiento, homogeneizar y sumas de cuadrados», ejemplo 4): si dos listas están ordenadas en el mismo sentido, el promedio de los productos es al menos el producto de los promedios."
   ],
   "rubric": [
     {

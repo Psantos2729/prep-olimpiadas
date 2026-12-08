@@ -6,7 +6,7 @@
   "statement": "Sean $e_0, \\dots, e_{n-1}$ las raíces $n$-ésimas de la unidad, con $n \\equiv 2 \\pmod 4$. Prueba que $$\\prod_{k=0}^{n-1}\\left(a + b\\,e_k^2\\right) = \\left(a^{n/2} + b^{n/2}\\right)^2.$$",
   "hints": [
     "Con $n = 2m$, los cuadrados $e_k^2$ son las raíces $m$-ésimas de la unidad. ¿Cuántas veces sale cada una?",
-    "$m$ es impar: usa el ejemplo 4 de la lección."
+    "$m$ es impar: usa el ejemplo 4 de «Números complejos y raíces de la unidad», $\\prod_{\\zeta^m = 1}(a + b\\zeta) = a^m + b^m$."
   ],
   "rubric": [
     {

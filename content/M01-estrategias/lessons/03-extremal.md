@@ -66,7 +66,7 @@ El objeto extremo te da una desigualdad gratis: "**nadie** es mayor que él". El
 
 **Paso 1, suponer y elegir la mínima.** Supón que hay soluciones. Entre todas, toma una con $z$ **mínimo** (existe: $z$ es entero positivo).
 
-**Paso 2, residuos entre $3$.** Un cuadrado deja residuo $0$ o $1$ entre $3$. El lado derecho, $3z^2$, deja $0$. Las sumas posibles de dos cuadrados: $0+0$, $0+1$, $1+0$, $1+1$; solo $0+0$ da residuo $0$. Así que $3 \mid x$ y $3 \mid y$.
+**Paso 2, residuos entre $3$.** Usamos el dato de M00 (lección «Casos y paridad», ejemplo 2): $(3k)^2$ deja residuo $0$ entre $3$, y $(3k+1)^2$ y $(3k+2)^2$ dejan residuo $1$. O sea, un cuadrado deja $0$ o $1$, y deja $0$ solo si el número es múltiplo de $3$. El lado derecho, $3z^2$, deja $0$. Las sumas posibles de dos cuadrados: $0+0$, $0+1$, $1+0$, $1+1$; solo $0+0$ da residuo $0$. Así $x^2$ y $y^2$ dejan $0$, y por el dato, $3 \mid x$ y $3 \mid y$.
 
 **Paso 3, sustituir.** $x = 3a$, $y = 3b$: $\;9a^2 + 9b^2 = 3z^2$, o sea $z^2 = 3(a^2 + b^2)$. Entonces $3 \mid z^2$ y, como $3$ es primo, $3 \mid z$: $z = 3c$.
 

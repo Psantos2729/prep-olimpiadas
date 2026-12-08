@@ -1,6 +1,7 @@
 import { useCallback, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { getModule, getProblem, problemsOf } from '@/content/load';
+import { logProblems } from '@/features/notebook/blanks';
 import { sceneOf } from '@/content/zones';
 import { examPercent } from '@/state/mastery';
 import { useProgress } from '@/state/progress';
@@ -29,6 +30,7 @@ export function ReviewPage() {
       const at = new Date().toISOString();
       addAttempt({ kind: 'review', moduleId: mod.id, at, percent, passed, answers: run.answers,
         scores: Object.fromEntries(run.problemIds.map((id) => [id, scores[id] ?? 0])) });
+      logProblems(run.problemIds, run.answers);
       if (!passed) setExam(mod.id, { ...useProgress.getState().exams[mod.id], reopened: true });
       setReview(mod.id, undefined);
       navigate(`/historial/${encodeURIComponent(at)}`, { state: { fresh: true } }); // fresh: recién terminado, muestra la medalla

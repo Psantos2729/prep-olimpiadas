@@ -10,3 +10,17 @@ it('la lista del cuaderno usa módulos que existen y no repite títulos', () => 
     expect(new Set(BLANKS[kind].map((b) => b.id)).size).toBe(BLANKS[kind].length);
   }
 });
+
+it('logProblems guarda tu respuesta y no pisa lo ya anotado', async () => {
+  const { useProgress } = await import('@/state/progress');
+  const { PROBLEMS } = await import('@/content/load');
+  const { logProblems, problemNoteId } = await import('./blanks');
+  const choice = PROBLEMS.find((p) => p.kind === 'choice')!;
+  const proof = PROBLEMS.find((p) => p.kind === 'proof')!;
+  logProblems([choice.id, proof.id], { [choice.id]: '0', [proof.id]: 'Mi prueba' });
+  const get = (id: string) => useProgress.getState().notes.find((n) => n.id === problemNoteId(id))!;
+  expect(get(choice.id).fields.tried).toBe(`Elegí: ${choice.options[0]}`);
+  expect(get(proof.id).fields.tried).toBe('Mi prueba');
+  logProblems([proof.id], { [proof.id]: 'otra' });
+  expect(get(proof.id).fields.tried).toBe('Mi prueba');
+});

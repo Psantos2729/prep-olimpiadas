@@ -92,7 +92,7 @@ Las valuaciones convierten "¿divide $p^k$ a este número?" en una cuenta. El ob
 
 **Paso 2, $p \mid S$.** Como $b \equiv a \pmod p$, cada término es $\equiv a^{p-1}$, y hay $p$ términos: $S \equiv p\,a^{p-1} \equiv 0 \pmod p$.
 
-**Paso 3, $p^2 \nmid S$.** Escribe $b = a + tp$. Módulo $p^2$, $(a + tp)^i \equiv a^i + i\,tp\,a^{i-1}$ (los demás términos tienen $p^2$). Así el término $a^{p-1-i}b^i \equiv a^{p-1} + i\,tp\,a^{p-2}$.
+**Paso 3, $p^2 \nmid S$.** Como $p \mid b - a$, escribe $b = a + tp$. Módulo $p^2$, $(a + tp)^i \equiv a^i + i\,tp\,a^{i-1}$. Por qué: $(a + tp)^i$ es el producto de $i$ paréntesis $(a + tp)$. Eligiendo $a$ en todos sale $a^i$; eligiendo $tp$ en uno solo ($i$ formas) sale $i\,tp\,a^{i-1}$; eligiendo $tp$ en dos o más sale un múltiplo de $p^2$. Así el término $a^{p-1-i}b^i \equiv a^{p-1} + i\,tp\,a^{p-2}$.
 
 **Paso 4, sumar.** $S \equiv p\,a^{p-1} + tp\,a^{p-2}(0 + 1 + \cdots + (p - 1)) = p\,a^{p-1} + tp\,a^{p-2}\frac{p(p-1)}{2}$. Como $p$ es impar, $\frac{p - 1}{2}$ es entero y el segundo término es múltiplo de $p^2$. Queda $S \equiv p\,a^{p-1} \pmod{p^2}$, que no es $0$ porque $p \nmid a$. $\blacksquare$
 
@@ -102,7 +102,7 @@ Las valuaciones convierten "¿divide $p^k$ a este número?" en una cuenta. El ob
 
 **Problema.** Prueba que $\binom{2n}{n} = \frac{(2n)!}{n!\,n!}$ es par para todo $n \ge 1$.
 
-**Paso 1, fórmula útil.** De Legendre se deduce $v_2(m!) = m - s_2(m)$. (Compruébalo con $m = 10 = 1010_2$: $10 - 2 = 8$, igual que arriba. ✓)
+**Paso 1, fórmula útil.** De Legendre se deduce $v_2(m!) = m - s_2(m)$. Por qué: escribe $m$ en base $2$. Dividir entre $2$ y quitar decimales ($\lfloor m/2 \rfloor$) es borrar la última cifra; $\lfloor m/4 \rfloor$ es borrar las dos últimas, y así. Un $1$ que está en la posición que vale $2^j$ aporta $2^{j-1}$ a $\lfloor m/2 \rfloor$, $2^{j-2}$ a $\lfloor m/4 \rfloor$, …, $1$ a $\lfloor m/2^j \rfloor$: en total $2^{j-1} + \dots + 1 = 2^j - 1$. Sumando sobre todos los unos de $m$: $\sum (2^j - 1) = m - s_2(m)$. (Compruébalo con $m = 10 = 1010_2$: $10 - 2 = 8$, igual que el $v_2(10!) = 8$ del ejemplo muy simple de Legendre. ✓)
 
 **Paso 2, restar valuaciones.** $v_2\binom{2n}{n} = v_2((2n)!) - 2v_2(n!) = (2n - s_2(2n)) - 2(n - s_2(n)) = 2s_2(n) - s_2(2n)$.
 

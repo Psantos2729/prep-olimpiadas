@@ -12,5 +12,5 @@
     "Los subconjuntos de $4$ elementos de $\\{1, \\dots, 12\\}$ sin consecutivos"
   ],
   "answer": 3,
-  "solution": "**Paso 1, calcular cada una.** $\\binom{10}{4} = 210$. Las tres primeras opciones valen $210$ (estrellas y barras, caminos, y $\\binom{10}{6} = \\binom{10}4$).\n\n**Paso 2, la distinta.** Subconjuntos de $4$ sin consecutivos de $\\{1, \\dots, 12\\}$: $\\binom{12 - 4 + 1}{4} = \\binom94 = 126$."
+  "solution": "**Paso 1, calcular cada una.** $\\binom{10}{4} = 210$. Las tres primeras opciones valen $210$ (estrellas y barras, caminos, y $\\binom{10}{6} = \\binom{10}4$).\n\n**Paso 2, la distinta.** Subconjuntos de $4$ sin consecutivos de $\\{1, \\dots, 12\\}$: con el \"aplastar\" de la lección «Biyecciones y binomiales» (ejemplo 2), $a < b < c < d$ pasa a $a < b - 1 < c - 2 < d - 3$, cuatro números cualesquiera de $\\{1, \\dots, 9\\}$. Son $\\binom94 = 126$, no $210$."
 }

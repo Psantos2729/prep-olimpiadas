@@ -1,0 +1,37 @@
+{
+  "theorem": {
+    "M00": ["Teorema fundamental de la aritmética", "Hay infinitos primos", "Principio de inducción", "Inducción fuerte"],
+    "M01": ["Principio del palomar", "Principio del palomar (versión general)", "Principio extremal"],
+    "M02": ["Desigualdad AM-GM", "Desigualdad de Cauchy-Schwarz", "Lema de Titu (Cauchy-Schwarz con fracciones)", "Desigualdad de reordenamiento"],
+    "M03": ["Teorema del resto", "Teorema del factor", "Fórmulas de Vieta", "Teorema de la raíz racional", "a − b divide a P(a) − P(b)", "Interpolación de polinomios"],
+    "M04": ["Ecuación de Cauchy (soluciones lineales con regularidad)"],
+    "M05": ["Desigualdad de Jensen", "Desigualdad de Schur", "Desigualdad de Hölder"],
+    "M06": ["Algoritmo de Euclides", "Identidad de Bézout", "Pequeño teorema de Fermat", "Teorema de Euler", "Teorema de Wilson", "Teorema chino del resto"],
+    "M07": ["El orden divide a todo exponente que da 1", "Fórmula de Legendre", "Lema LTE (Lifting the Exponent)"],
+    "M08": ["Teorema del binomio", "Estrellas y barras", "Lema del apretón de manos"],
+    "M09": ["Teorema de Mantel", "Teorema de Turán"],
+    "M10": ["Teorema de Hall", "Linealidad de la esperanza", "Teorema de Ramsey R(3,3) = 6"],
+    "M11": ["Teorema del ángulo inscrito", "Ángulo entre tangente y cuerda", "Criterio del cuadrilátero cíclico", "Criterios de semejanza", "Ley de senos", "Teorema de Ptolomeo", "Teorema de Miquel"],
+    "M12": ["Lema del incentro y el excentro", "Recta de Euler", "Circunferencia de nueve puntos", "Reflejo del ortocentro sobre un lado", "Potencia de un punto", "Eje radical y centro radical"],
+    "M13": ["Composición de homotecias", "Teorema de Monge", "Propiedades de la inversión", "Centro de la semejanza espiral", "Teorema de La Hire"],
+    "M14": ["Raíces de la unidad", "Teorema de Ceva", "Recta de Simson", "Teorema de Apolonio (mediana)"]
+  },
+  "concept": {
+    "M00": ["Divisibilidad (a | b)", "Contrapositiva", "Reducción al absurdo", "Contraejemplo", "Paridad", "Sin pérdida de generalidad"],
+    "M01": ["Invariante", "Monovariante", "Descenso infinito", "Posiciones ganadoras y perdedoras", "Trabajar hacia atrás", "Congruencia módulo n"],
+    "M02": ["Caso de igualdad", "Cota y mínimo", "Homogeneizar", "Suma de cuadrados (SOS)"],
+    "M03": ["Raíz de un polinomio", "Polinomio mónico", "Expresiones simétricas", "Diferencias finitas"],
+    "M04": ["Ecuación funcional", "Función inyectiva", "Función sobreyectiva", "Necesidad y suficiencia (verificar la respuesta)"],
+    "M05": ["Función convexa y cóncava", "Truco de la recta tangente", "Expresión simétrica y cíclica", "Sustitución p, q, r"],
+    "M06": ["Máximo común divisor", "Primos entre sí", "Inverso modular", "Función φ de Euler"],
+    "M07": ["Orden de un número módulo n", "Raíz primitiva", "Valuación p-ádica", "Ecuación diofántica"],
+    "M08": ["Biyección", "Número binomial", "Doble conteo", "Recurrencia", "Desarreglo", "Números de Catalan"],
+    "M09": ["Algoritmo que termina", "Coloración", "Teselado", "Cota y construcción"],
+    "M10": ["Grafo", "Árbol", "Grafo bipartito", "Emparejamiento", "Variable indicadora", "Método probabilístico"],
+    "M11": ["Arco y ángulo central", "Cuadrilátero cíclico", "Triángulos semejantes"],
+    "M12": ["Incentro", "Excentro", "Ortocentro", "Circuncentro", "Antípoda", "Base media"],
+    "M13": ["Homotecia", "Inversión", "Semejanza espiral", "Polo y polar"],
+    "M14": ["Número complejo: módulo y conjugado", "Circunferencia unitaria con complejos", "Coordenadas baricéntricas", "Área con determinante"],
+    "M15": ["Solución parcial", "Cómo se reparten los puntos"]
+  }
+}

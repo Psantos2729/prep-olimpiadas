@@ -4,15 +4,15 @@ import { Button } from '@/ui/primitives/Button';
 import { Markdown } from '@/ui/primitives/Markdown';
 import { KINDS, withFormula, type Field } from './kinds';
 
-/** Formulario de una entrada del cuaderno. Sin `note` crea una nueva. */
-export function NoteForm({ kind, note, onSave, onCancel }: {
-  kind: Note['kind'];
-  note?: Note;
+/** Formulario de una entrada del cuaderno. Una entrada sin fecha (`at`) aún no está guardada. */
+export function NoteForm({ note, onSave, onCancel }: {
+  note: Note;
   onSave: (n: Note) => void;
   onCancel: () => void;
 }) {
+  const { kind } = note;
   const { one, fields } = KINDS[kind];
-  const [values, setValues] = useState<Record<string, string>>(note?.fields ?? {});
+  const [values, setValues] = useState<Record<string, string>>(note.fields);
   const set = (key: string, v: string) => setValues((s) => ({ ...s, [key]: v }));
   const name = values.name?.trim() ?? '';
 
@@ -20,12 +20,12 @@ export function NoteForm({ kind, note, onSave, onCancel }: {
     e.preventDefault();
     if (!name) return;
     const clean = Object.fromEntries(Object.entries(values).filter(([, v]) => v.trim()));
-    onSave({ id: note?.id ?? crypto.randomUUID(), kind, fields: clean, at: new Date().toISOString() });
+    onSave({ id: note.id, kind, fields: clean, at: new Date().toISOString() });
   }
 
   return (
     <form className="panel note-form enter" onSubmit={save}>
-      <strong className="note-form__title">{note ? `Editar ${one}` : `Nuevo ${one}`}</strong>
+      <strong className="note-form__title">{note.at ? `Editar ${one}` : note.fields.name ? `Llenar ${one}` : `Nuevo ${one}`}</strong>
       {fields.map((f, i) =>
         f.type === 'long' ? (
           <LongField key={f.key} field={f} value={values[f.key] ?? ''} onChange={(v) => set(f.key, v)} />

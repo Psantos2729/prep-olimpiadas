@@ -1,7 +1,9 @@
 import { useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { useProgress, type Note } from '@/state/progress';
 import { Button } from '@/ui/primitives/Button';
 import { Markdown } from '@/ui/primitives/Markdown';
+import { BLANKS, blankNote } from './blanks';
 import { KINDS, matches } from './kinds';
 import { NoteCard } from './NoteCard';
 import { NoteForm } from './NoteForm';
@@ -9,18 +11,33 @@ import './notebook.css';
 
 const TABS = Object.keys(KINDS) as Note['kind'][];
 
-/** Cuaderno personal: teoremas, conceptos y problemas que vas aprendiendo. Se guarda con el resto del avance. */
+/** Cuaderno personal: teoremas, conceptos y problemas. Los teoremas y conceptos de los módulos ya vienen como títulos por llenar. */
 export function NotebookPage() {
   const { notes, saveNote, deleteNote } = useProgress();
-  const [kind, setKind] = useState<Note['kind']>('theorem');
-  const [editing, setEditing] = useState<string | null>(null); // id, 'new' o nada
+  const [params] = useSearchParams();
+  const linked = notes.find((n) => n.id === params.get('editar')); // viene de "llenar en el cuaderno" al terminar un problema
+  const [kind, setKind] = useState<Note['kind']>(linked?.kind ?? 'theorem');
+  const [editing, setEditing] = useState<Note | null>(linked ?? null);
   const [q, setQ] = useState('');
   const mine = notes.filter((n) => n.kind === kind);
-  const list = mine.filter((n) => matches(n, q));
+  const byId = new Map(mine.map((n) => [n.id, n]));
+  const blanks = BLANKS[kind];
+  const own = mine.filter((n) => !blanks.some((b) => b.id === n.id)); // las que no salen de la lista: arriba, la más nueva primero
+  const rows = [
+    ...own.map((note) => ({ note, module: '' })),
+    ...blanks.map((b) => ({ note: byId.get(b.id) ?? blankNote(b), module: b.module })),
+  ].filter((r) => matches(r.note, q));
+  const filled = blanks.filter((b) => byId.has(b.id)).length;
   const { label, one } = KINDS[kind];
 
+  function open(n: Note) {
+    setEditing(n);
+    window.scrollTo(0, 0);
+  }
   function remove(n: Note) {
-    if (window.confirm(`¿Borrar «${n.fields.name}» del cuaderno?`)) deleteNote(n.id);
+    const blank = blanks.some((b) => b.id === n.id);
+    if (window.confirm(blank ? `¿Vaciar «${n.fields.name}»? El título se queda en la lista.` : `¿Borrar «${n.fields.name}» del cuaderno?`))
+      deleteNote(n.id);
   }
 
   return (
@@ -37,24 +54,34 @@ export function NotebookPage() {
       </div>
 
       {editing ? (
-        <NoteForm key={editing} kind={kind} note={notes.find((n) => n.id === editing)}
-          onSave={(n) => { saveNote(n); setEditing(null); }} onCancel={() => setEditing(null)} />
+        <NoteForm key={editing.id} note={editing} onSave={(n) => { saveNote(n); setEditing(null); }} onCancel={() => setEditing(null)} />
       ) : (
         <div className="row between">
           <input className="input note-search" type="search" value={q} placeholder={`Buscar en ${label.toLowerCase()}`}
             aria-label={`Buscar en ${label.toLowerCase()}`} onChange={(e) => setQ(e.target.value)} />
-          <Button onClick={() => setEditing('new')}>+ Nuevo {one}</Button>
+          <Button onClick={() => open({ id: crypto.randomUUID(), kind, fields: {}, at: '' })}>+ Nuevo {one}</Button>
         </div>
       )}
 
-      {!mine.length && !editing && (
-        <p className="muted center note-empty">Aún no has guardado ningún {one}. Empieza con el que más te costó hoy.</p>
+      {blanks.length > 0 && (
+        <p className="muted small">Llenaste {filled} de {blanks.length} {label.toLowerCase()} de los módulos. Toca uno para llenarlo.</p>
       )}
-      {mine.length > 0 && !list.length && <p className="muted">Nada coincide con «{q}».</p>}
+      {kind === 'problem' && !mine.length && !editing && (
+        <p className="muted center note-empty">Cada problema que termines aparece aquí solo, listo para anotar qué intentaste y en qué fallaste.</p>
+      )}
+      {q && !rows.length && <p className="muted">Nada coincide con «{q}».</p>}
       <div className="notes">
-        {list.map((n) => (
-          <NoteCard key={n.id} note={n} onEdit={() => { setEditing(n.id); window.scrollTo(0, 0); }} onDelete={() => remove(n)} />
-        ))}
+        {rows.map(({ note, module }) =>
+          note.at ? (
+            <NoteCard key={note.id} note={note} module={module} onEdit={() => open(note)} onDelete={() => remove(note)} />
+          ) : (
+            <button key={note.id} type="button" className="note note--blank" onClick={() => open(note)}>
+              <span className="note__name">{note.fields.name}</span>
+              <span className="tag">{module}</span>
+              <span className="note__fill">llenar</span>
+            </button>
+          ),
+        )}
       </div>
     </main>
   );

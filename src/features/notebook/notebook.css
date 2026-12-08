@@ -23,3 +23,9 @@
 .note__body { padding: 0 16px 16px; display: flex; flex-direction: column; gap: 12px; border-top: 2px solid var(--line); }
 .note__body .label { margin-top: 12px; }
 .note__img { max-width: 100%; height: auto; image-rendering: auto; border: 2px solid var(--line); background: #fff; }
+.note--blank { display: flex; align-items: center; gap: 12px; padding: 10px 16px; min-height: 48px; width: 100%; text-align: left;
+  font: inherit; color: var(--muted); border-style: dashed; box-shadow: none; cursor: pointer; }
+.note--blank .note__name { color: var(--muted); font-weight: 400; }
+.note--blank:hover, .note--blank:focus-visible { border-color: var(--zone); }
+.note--blank:hover .note__name { color: var(--text); }
+.note__fill { font: 14px var(--pixel); color: var(--zone); }

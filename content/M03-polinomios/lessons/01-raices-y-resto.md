@@ -80,7 +80,7 @@ Casi nunca hay que hacer la división larga. El objetivo es **elegir buenos punt
 
 **Paso 3, evaluar.** Resto $ax + b$. En $x = \omega$: $a\omega + b = \omega^{2026} + \omega^2 + 1 = \omega + \omega^2 + 1 = 0$ (porque $\omega$ es raíz de $x^2 + x + 1$). Igual con $\overline\omega$.
 
-**Paso 4, concluir.** $ax + b$ tiene grado $\le 1$ y **dos** raíces distintas. Por el hecho 3, es el polinomio $0$. Así que $x^2 + x + 1$ divide a $x^{2026} + x^2 + 1$. $\blacksquare$
+**Paso 4, concluir.** $ax + b$ tiene grado $\le 1$ y **dos** raíces distintas ($\omega$ y $\overline\omega$). El hecho 3 dice que un polinomio no nulo de grado $\le 1$ tiene a lo más $1$ raíz; como este tiene dos, es el polinomio $0$: $a = b = 0$. Así que $x^2 + x + 1$ divide a $x^{2026} + x^2 + 1$. $\blacksquare$
 
 > **Qué aprender:** con $x^2 + x + 1$, la clave es $\omega^3 = 1$: los exponentes se reducen módulo $3$.
 
@@ -122,7 +122,7 @@ Halla el resto de dividir $x^{2026} + x + 1$ entre $x^2 + x + 1$.
 
 <details><summary>Pista</summary>
 
-Como en el ejemplo 3, $\omega^{2026} = \omega$. Ahora el resto $ax + b$ cumple $a\omega + b = 2\omega + 1$.
+Igual que en el paso 2 del ejemplo 3: $\omega^3 = 1$ y $2026 = 3 \cdot 675 + 1$, así que $\omega^{2026} = \omega$. Ahora el resto $ax + b$ cumple $a\omega + b = \omega^{2026} + \omega + 1 = 2\omega + 1$, y lo mismo con $\overline\omega$. Dos raíces distintas para $(a - 2)x + (b - 1)$: ¿qué dice el hecho 3?
 
 </details>
 

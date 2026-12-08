@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { getProblem } from '@/content/load';
 import type { ModuleDef } from '@/content/types';
+import { problemNoteId } from '@/features/notebook/blanks';
 import { Markdown } from '@/ui/primitives/Markdown';
 import { Panel } from '@/ui/primitives/Panel';
 import { BossFight } from './Rewards';
@@ -24,6 +25,7 @@ export function ExamResult({ mod, percent, scores }: { mod: ModuleDef; percent: 
               <summary className="small">Ver solución modelo</summary>
               <Markdown text={p.solution} />
             </details>
+            <Link className="small" to={`/cuaderno?editar=${encodeURIComponent(problemNoteId(id))}`}>Anotarlo en el cuaderno →</Link>
           </Panel>
         ) : null;
       })}

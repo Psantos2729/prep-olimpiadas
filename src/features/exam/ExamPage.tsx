@@ -1,6 +1,7 @@
 import { useCallback, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { getModule, getProblem, problemsOf } from '@/content/load';
+import { logProblems } from '@/features/notebook/blanks';
 import { isExamOnly } from '@/content/types';
 import { examPercent, moduleStatus, retryWaitMs } from '@/state/mastery';
 import { useProgress } from '@/state/progress';
@@ -41,6 +42,7 @@ export function ExamPage() {
       const run = prev.run;
       addAttempt({ kind: 'exam', moduleId: mod.id, at, percent, passed, answers: run?.answers ?? {},
         scores: Object.fromEntries((run?.problemIds ?? Object.keys(scores)).map((id) => [id, scores[id] ?? 0])) });
+      logProblems(run?.problemIds ?? Object.keys(scores), run?.answers);
       setResult({ percent, scores });
     },
     [mod, setExam, addAttempt],

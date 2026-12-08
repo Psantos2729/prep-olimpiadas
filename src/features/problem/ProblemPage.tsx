@@ -9,14 +9,14 @@ import { Markdown } from '@/ui/primitives/Markdown';
 import { sceneOf } from '@/content/zones';
 import { Panel } from '@/ui/primitives/Panel';
 import { Scene } from '@/ui/Scene';
-import { problemNote } from '@/features/notebook/blanks';
+import { logProblems, problemNoteId } from '@/features/notebook/blanks';
 import { AutoAnswer } from './AutoAnswer';
 import { Hints } from './Hints';
 import { PROOF_PASS, ProofAnswer } from './ProofAnswer';
 
 export function ProblemPage() {
   const { problemId = '' } = useParams();
-  const { exams, saveProblem, saveNote } = useProgress();
+  const { exams, saveProblem } = useProgress();
   const [hints, setHints] = useState(0);
   const [finished, setFinished] = useState(false);
   const problem = getProblem(problemId);
@@ -29,11 +29,9 @@ export function ProblemPage() {
 
   const list = problemsOf(mod.id).filter((p) => !isExamOnly(p));
   const next = list[list.findIndex((p) => p.id === problem.id) + 1];
-  const note = problemNote(problem);
   const end = () => {
     setFinished(true);
-    // Al terminar, el problema entra solo al cuaderno; si ya estaba, no se pisa lo que anotaste.
-    if (!useProgress.getState().notes.some((n) => n.id === note.id)) saveNote(note);
+    logProblems([problem.id]);
   };
   const finish = (solved: boolean, score?: number) => {
     saveProblem(problem.id, { solved, hintsUsed: hints, ...(score !== undefined ? { score } : {}) });
@@ -72,7 +70,7 @@ export function ProblemPage() {
               ))}
             </p>
           ) : null}
-          <Link className="small" to={`/cuaderno?editar=${encodeURIComponent(note.id)}`}>
+          <Link className="small" to={`/cuaderno?editar=${encodeURIComponent(problemNoteId(problem.id))}`}>
             Guardado en tu cuaderno: anota qué intentaste y en qué fallaste →
           </Link>
         </Panel>

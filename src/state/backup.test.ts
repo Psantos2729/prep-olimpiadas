@@ -13,9 +13,17 @@ describe('parseBackup', () => {
     expect(parseBackup(JSON.stringify(v1))).toEqual({ ...EMPTY, lessonsRead: ['M00-L01'] });
   });
 
+  it('conserva el cuaderno y migra la versión 2 con cuaderno vacío', () => {
+    const note = { id: 'n1', kind: 'theorem' as const, fields: { name: 'Pitágoras' }, at: 'x' };
+    expect(parseBackup(JSON.stringify({ ...EMPTY, notes: [note] })).notes).toEqual([note]);
+    const v2 = { version: 2, lessonsRead: [], problems: {}, exams: {}, history: [], reviews: {} };
+    expect(parseBackup(JSON.stringify(v2))).toEqual(EMPTY);
+  });
+
   it.each([
     ['no JSON', 'hola'],
-    ['otra versión', '{"version":3}'],
+    ['otra versión', '{"version":4}'],
+    ['cuaderno dañado', '{"version":3,"lessonsRead":[],"problems":{},"exams":{},"notes":[{"id":"a","fields":{"x":1}}]}'],
     ['historial dañado', '{"version":2,"lessonsRead":[],"problems":{},"exams":{},"history":[{}]}'],
     ['lecciones dañadas', '{"version":1,"lessonsRead":[1],"problems":{},"exams":{}}'],
     ['problemas dañados', '{"version":1,"lessonsRead":[],"problems":{"a":{}},"exams":{}}'],

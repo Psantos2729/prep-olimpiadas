@@ -1,0 +1,25 @@
+/* Cuaderno: pestañas, formulario con fórmulas y entradas desplegables */
+.note-count { font-size: 13px; opacity: 0.75; margin-left: 4px; }
+.note-search { flex: 1; min-width: 180px; }
+.note-form { border-color: var(--zone); gap: 14px; }
+.note-form__title { font: 600 20px var(--pixel); color: var(--zone); }
+.note-form__actions { justify-content: flex-end; }
+.note-field { display: flex; flex-direction: column; gap: 6px; }
+.note-field .label { margin: 0; }
+.note-input { width: 100%; min-height: 96px; resize: vertical; font: 15px/1.6 var(--mono); }
+.note-sigma { border-bottom: 3px solid var(--line); min-height: 36px; padding: 2px 12px; }
+.note-sigma:hover { color: var(--zone); border-color: var(--zone); }
+.note-empty { padding: 32px 16px; }
+
+.notes { display: flex; flex-direction: column; gap: 8px; }
+.note { background: var(--panel); border: 3px solid var(--line); box-shadow: 4px 4px 0 #000; }
+.note[open] { border-color: var(--zone); }
+.note > summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px;
+  cursor: pointer; list-style: none; min-height: 48px; }
+.note > summary::-webkit-details-marker { display: none; }
+.note > summary::before { content: '▸'; color: var(--zone); font-family: var(--pixel); }
+.note[open] > summary::before { content: '▾'; }
+.note__name { flex: 1; font: 600 18px var(--pixel); color: var(--text); overflow-wrap: anywhere; }
+.note__body { padding: 0 16px 16px; display: flex; flex-direction: column; gap: 12px; border-top: 2px solid var(--line); }
+.note__body .label { margin-top: 12px; }
+.note__img { max-width: 100%; height: auto; image-rendering: auto; border: 2px solid var(--line); background: #fff; }

@@ -8,7 +8,7 @@ import { reviewState } from '@/state/reviews';
 export function Layout() {
   const { pathname } = useLocation();
   const lastBackupAt = useProgress((s) => s.lastBackupAt);
-  const hasWork = useProgress((s) => Object.keys(s.problems).length > 0);
+  const hasWork = useProgress((s) => Object.keys(s.problems).length > 0 || s.notes.length > 0);
   const exams = useProgress((s) => s.exams);
   const history = useProgress((s) => s.history);
   const due = MODULES.filter((m) => reviewState(m.id, exams[m.id], history)?.due || exams[m.id]?.reopened).length;
@@ -31,6 +31,7 @@ export function Layout() {
           <NavLink to="/repasos">repasos{due > 0 && <span className="badge">{due}</span>}</NavLink>
           <NavLink to="/practica">práctica</NavLink>
           <NavLink to="/historial">historial</NavLink>
+          <NavLink to="/cuaderno">cuaderno</NavLink>
           <NavLink to="/respaldo">respaldo</NavLink>
         </nav>
         {remind && (

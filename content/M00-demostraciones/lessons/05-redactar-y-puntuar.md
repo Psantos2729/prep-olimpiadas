@@ -83,7 +83,7 @@ En olimpiada cada problema vale **7 puntos**. Una solución completa y bien escr
 
 **Problema.** Prueba que si $a^2 + b^2$ es múltiplo de $3$, entonces $a$ y $b$ lo son.
 
-**Solución.** *Lema: un cuadrado deja residuo $0$ o $1$ entre $3$, y deja $0$ solo si el número es múltiplo de $3$.* (Se prueba con los casos $3k$, $3k+1$, $3k+2$, como en la lección anterior.)
+**Solución.** *Lema: un cuadrado deja residuo $0$ o $1$ entre $3$, y deja $0$ solo si el número es múltiplo de $3$.* (Se prueba con los casos de la lección «Casos y paridad», ejemplo 2: $(3k)^2 = 3(3k^2)$ deja residuo $0$; $(3k+1)^2 = 3(3k^2+2k)+1$ y $(3k+2)^2 = 3(3k^2+4k+1)+1$ dejan residuo $1$. Así el residuo es $0$ justo cuando el número es $3k$.)
 
 *Paso 1, combinaciones.* Por el lema, $a^2$ y $b^2$ dejan residuo $0$ o $1$ cada uno. Las cuatro combinaciones dan para $a^2 + b^2$ los residuos $0 + 0 = 0$, $0 + 1 = 1$, $1 + 0 = 1$ y $1 + 1 = 2$.
 

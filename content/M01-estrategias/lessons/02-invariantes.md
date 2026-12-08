@@ -71,11 +71,11 @@ El **objetivo** es encontrar la cantidad correcta. Casi todo el trabajo es proba
 
 **Problema.** Se escribe $2^{2026}$, se reemplaza por la suma de sus dígitos, y así hasta que quede un número de un dígito. ¿Cuál es?
 
-**Paso 1, dato conocido.** Un número y la suma de sus dígitos dejan **el mismo residuo entre $9$**. (Porque $10 \equiv 1$, así que $100 \equiv 1$, $1000 \equiv 1$, … y $d_2 d_1 d_0 = 100 d_2 + 10 d_1 + d_0 \equiv d_2 + d_1 + d_0$.) Ese residuo es el invariante.
+**Paso 1, dato conocido.** Un número y la suma de sus dígitos dejan **el mismo residuo entre $9$**. Por qué, con un número de tres cifras $d_2 d_1 d_0$: vale $100 d_2 + 10 d_1 + d_0 = (99 d_2 + 9 d_1) + (d_2 + d_1 + d_0)$. El primer paréntesis es múltiplo de $9$, así que el número y $d_2 + d_1 + d_0$ se diferencian en un múltiplo de $9$: dejan el mismo residuo. Con más cifras es igual, porque $1000 - 1 = 999$, $10000 - 1 = 9999$, … también son múltiplos de $9$. Ese residuo es el invariante.
 
 **Paso 2, monovariante.** Si un número tiene dos o más dígitos, la suma de sus dígitos es **menor** que él. Así que el número baja hasta tener un dígito: el proceso termina.
 
-**Paso 3, residuo de $2^{2026}$ entre $9$.** Potencias de $2$ entre $9$: $2, 4, 8, 16 \equiv 7, 14 \equiv 5, 10 \equiv 1$. Así $2^6 \equiv 1$. Como $2026 = 6 \cdot 337 + 4$, $\;2^{2026} = (2^6)^{337} \cdot 2^4 \equiv 1 \cdot 16 \equiv 7$.
+**Paso 3, residuo de $2^{2026}$ entre $9$.** Para el residuo de una potencia solo importa el residuo de la anterior (multiplicar por $2$ un múltiplo de $9$ da otro múltiplo de $9$). Residuos de $2^1, 2^2, \dots$ entre $9$: $2, 4, 8$, luego $16$ deja $7$, $2 \cdot 7 = 14$ deja $5$, $2 \cdot 5 = 10$ deja $1$. Así $2^6 = 64 = 9 \cdot 7 + 1$ deja residuo $1$, y desde ahí los residuos se repiten cada $6$. Como $2026 = 6 \cdot 337 + 4$, el residuo de $2^{2026}$ es el mismo que el de $2^4 = 16$: $7$.
 
 **Paso 4, conclusión.** Termina en un dígito con residuo $7$ entre $9$. El único es $7$. $\blacksquare$
 

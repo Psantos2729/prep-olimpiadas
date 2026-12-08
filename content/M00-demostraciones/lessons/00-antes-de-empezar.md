@@ -6,6 +6,8 @@ Esta lección no tiene nada de olimpiada todavía. Junta las herramientas de ari
 
 - **$a$ divide a $b$** (se escribe $a \mid b$) si $b = a \cdot k$ para algún entero $k$. Se dice también que $b$ es **múltiplo** de $a$, o que $a$ es **divisor** de $b$.
   - *Ejemplo:* $3 \mid 12$ porque $12 = 3 \cdot 4$. Pero $5 \nmid 12$ (no divide): $12 / 5 = 2{,}4$ no es entero.
+- **Sumas y restas de múltiplos:** si $d \mid A$ y $d \mid B$, entonces $d \mid A + B$ y $d \mid A - B$. Razón: si $A = d\,a$ y $B = d\,b$, entonces $A \pm B = d\,(a \pm b)$. También $d \mid c \cdot A$ para cualquier entero $c$.
+  - *Ejemplo:* $7 \mid 21$ y $7 \mid 35$, así que $7 \mid 35 - 21 = 14$.
 - **División con resto:** al dividir $n$ entre $m$ siempre se puede escribir $n = m \cdot q + r$ con $0 \le r < m$. $q$ es el **cociente** y $r$ el **resto** (o **residuo**).
   - *Ejemplo:* $23 = 5 \cdot 4 + 3$: al dividir $23$ entre $5$ el cociente es $4$ y el resto $3$.
   - $m \mid n$ es lo mismo que "el resto es $0$".
@@ -40,6 +42,7 @@ Esta lección no tiene nada de olimpiada todavía. Junta las herramientas de ari
 - Reglas: $a^m \cdot a^n = a^{m+n}$, $\;(a^m)^n = a^{mn}$, $\;a^0 = 1$, $\;(ab)^n = a^n b^n$.
   - *Ejemplo:* $4^3 = (2^2)^3 = 2^6 = 64$.
 - **Cuadrado perfecto:** un número que es un entero al cuadrado: $0, 1, 4, 9, 16, 25, \dots$
+- **Parte entera** $\lfloor x \rfloor$ ("piso de $x$"): el mayor entero que no pasa de $x$. $\lfloor 3{,}7 \rfloor = 3$, $\lfloor 5 \rfloor = 5$. Sirve para contar múltiplos: entre $1$ y $N$ hay $\lfloor N/m \rfloor$ múltiplos de $m$. Por ejemplo, entre $1$ y $20$ hay $\lfloor 20/6 \rfloor = 3$ múltiplos de $6$ ($6, 12, 18$).
 
 ## Factorizar expresiones
 

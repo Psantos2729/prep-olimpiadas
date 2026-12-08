@@ -90,7 +90,7 @@ Los casos pequeños te dan la respuesta "gratis"; tu objetivo después es **demo
 
 **Paso 3, potencias de 2.** Si $n = 2^k$, en la primera vuelta salen todos los pares y quedan $2^{k-1}$ personas, con el turno otra vez en el $1$. Repitiendo (es una inducción), queda el $1$.
 
-**Paso 4, el resto.** Si $n = 2^k + \ell$ con $0 \le \ell < 2^k$: después de eliminar a $\ell$ personas (las $2, 4, \dots, 2\ell$) quedan exactamente $2^k$, y el turno empieza en la persona $2\ell + 1$. Por el paso 3, esa es la que queda: $J(n) = 2\ell + 1$.
+**Paso 4, el resto.** Si $n = 2^k + \ell$ con $0 \le \ell < 2^k$: después de eliminar a $\ell$ personas (las $2, 4, \dots, 2\ell$) quedan exactamente $2^k$, y el turno empieza en la persona $2\ell + 1$. Renumera a los que quedan empezando por ella: la persona $2\ell + 1$ pasa a ser la «nueva $1$». Ahora es una ronda de $2^k$ personas que empieza en la nueva $1$, justo la situación del paso 3, donde queda la $1$. Así que queda la nueva $1$, que es la persona $2\ell + 1$: $J(n) = 2\ell + 1$.
 
 **Paso 5, aplicar.** $100 = 64 + 36$, así que $\ell = 36$ y queda la persona $2 \cdot 36 + 1 = 73$. $\blacksquare$
 

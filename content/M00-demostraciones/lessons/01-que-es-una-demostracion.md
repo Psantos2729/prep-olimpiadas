@@ -120,17 +120,24 @@ $$n^4 + 4 = n^4 + 4n^2 + 4 - 4n^2 = (n^2 + 2)^2 - (2n)^2.$$
 
 **Problema.** Prueba que para todo entero $n$, el número $n^2 + 3n + 5$ no es múltiplo de $121$.
 
-**Paso 1, observar.** $121 = 11^2$. Queremos un cuadrado perfecto para aprovechar eso. Multiplicamos por $4$ para completar el cuadrado: $4n^2 + 12n + 20 = (2n + 3)^2 + 11$ (comprueba: $(2n+3)^2 = 4n^2 + 12n + 9$).
+**Paso 1, preparar un cuadrado.** $121 = 11 \cdot 11$, un cuadrado. Nos conviene que en la expresión también aparezca un cuadrado. Multiplicamos por $4$ (así el $n^2$ pasa a ser $4n^2 = (2n)^2$) y acomodamos:
+$$4(n^2 + 3n + 5) = 4n^2 + 12n + 20 = \underbrace{4n^2 + 12n + 9}_{(2n+3)^2} + 11 = (2n + 3)^2 + 11.$$
+Comprueba el binomio: $(2n+3)^2 = 4n^2 + 12n + 9$. Guarda esta igualdad: la usaremos en los pasos 2, 3 y 4.
 
-**Paso 2, suponer lo contrario.** Supón que $121 \mid n^2 + 3n + 5$. Entonces también divide a $4$ veces eso: $121 \mid (2n+3)^2 + 11$.
+**Una regla que vamos a usar dos veces.** Si un número $d$ divide a $A$ y también divide a $B$, entonces divide a su resta $A - B$. Razón: si $A = d \cdot a$ y $B = d \cdot b$, entonces $A - B = d\,(a - b)$, que es múltiplo de $d$.
 
-**Paso 3, bajar a $11$.** Si $121$ divide a un número, $11$ también. Así $11 \mid (2n+3)^2 + 11$, y restando el $11$, $11 \mid (2n+3)^2$. Como $11$ es primo, si divide a un cuadrado divide a la base: $11 \mid 2n + 3$.
+**Paso 2, suponer lo contrario.** Supón que $121 \mid n^2 + 3n + 5$. Si $121$ divide a un número, divide también a $4$ veces ese número. Por el paso 1, $4(n^2 + 3n + 5)$ es lo mismo que $(2n+3)^2 + 11$. Así obtenemos el dato central:
+$$121 \mid (2n+3)^2 + 11. \qquad (\star)$$
 
-**Paso 4, subir a $121$.** Si $2n+3 = 11t$, entonces $(2n+3)^2 = 121t^2$, múltiplo de $121$. Restando de $(2n+3)^2 + 11$, obtenemos $121 \mid 11$. Eso es falso.
+**Paso 3, bajar a $11$.** Como $121 = 11 \cdot 11$, todo múltiplo de $121$ es múltiplo de $11$; de $(\star)$ sale $11 \mid (2n+3)^2 + 11$. También $11 \mid 11$. Por la regla de la resta, $11$ divide a $\big((2n+3)^2 + 11\big) - 11 = (2n+3)^2$. Ahora usa el hecho de la lección «Antes de empezar» (su ejemplo 4): si un primo divide a un producto, divide a uno de los factores. Aquí el producto es $(2n+3) \cdot (2n+3)$ y $11$ es primo, así que $11 \mid 2n + 3$.
+
+**Paso 4, volver a $121$.** Que $11 \mid 2n + 3$ (paso 3) significa que $2n + 3 = 11t$ para algún entero $t$. Elevando al cuadrado: $(2n+3)^2 = 121\,t^2$, así que $121 \mid (2n+3)^2$. Junta esto con $(\star)$ del paso 2, que dice $121 \mid (2n+3)^2 + 11$. Por la regla de la resta, $121$ divide a
+$$\big((2n+3)^2 + 11\big) - (2n+3)^2 = 11.$$
+Pero $121$ no puede dividir a $11$, que es más chico y positivo. Es falso.
 
 **Paso 5, cerrar.** Suponer lo contrario llevó a algo falso, así que $121$ nunca divide a $n^2 + 3n + 5$. $\blacksquare$
 
-> **Qué aprender:** trabajaste con un $n$ **arbitrario**. Y usaste "suponer lo contrario", el tema de la lección siguiente.
+> **Qué aprender:** trabajaste con un $n$ **arbitrario**. El truco fue pasar por $11$ y luego volver a $121$, usando dos veces el mismo dato $(\star)$. Y usaste "suponer lo contrario", el tema de la lección siguiente.
 
 ## Inténtalo tú
 
@@ -138,7 +145,9 @@ Prueba que $n^4 + 4^n$ no es primo para ningún entero $n > 1$.
 
 <details><summary>Pista</summary>
 
-Si $n$ es par, es fácil. Si $n = 2k+1$, escribe $4^n = 4\,(2^k)^4$ y usa la factorización del ejemplo 5 con $2^k$ en lugar de $1$.
+Si $n$ es par, $n^4$ y $4^n$ son pares, así que la suma es par y mayor que $2$. Si $n = 2k+1$, escribe $4^n = 4 \cdot 4^{2k} = 4\,(2^k)^4$ y llama $b = 2^k$. El ejemplo 5 sumó y restó $4n^2$ para $n^4 + 4$, que es el caso $b = 1$. Con $b$ cualquiera, suma y resta $4n^2b^2$:
+$$n^4 + 4b^4 = (n^2 + 2b^2)^2 - (2nb)^2 = (n^2 - 2nb + 2b^2)(n^2 + 2nb + 2b^2).$$
+Falta ver que el factor chico, $(n - b)^2 + b^2$, es mayor que $1$.
 
 </details>
 

@@ -77,7 +77,7 @@ Fermat y Euler dicen que las potencias **se repiten en ciclos**: el exponente so
 
 **Problema.** Explica por qué $(p - 1)! \equiv -1 \pmod p$ si $p$ es primo.
 
-**Paso 1, inversos.** Cada $a \in \{1, \dots, p - 1\}$ tiene un inverso $b$ en ese mismo conjunto (por Bézout, porque $\gcd(a, p) = 1$).
+**Paso 1, inversos.** Cada $a \in \{1, \dots, p - 1\}$ tiene un inverso $b$ en ese mismo conjunto (como $\gcd(a, p) = 1$, Bézout da enteros $x, y$ con $ax + py = 1$; entonces $ax \equiv 1 \pmod p$, y el resto de $x$ entre $p$ es el inverso $b$).
 
 **Paso 2, ¿quién es su propio inverso?** $a \cdot a \equiv 1$ significa $p \mid a^2 - 1 = (a - 1)(a + 1)$. Como $p$ es primo, $p \mid a - 1$ o $p \mid a + 1$: $a = 1$ o $a = p - 1$.
 

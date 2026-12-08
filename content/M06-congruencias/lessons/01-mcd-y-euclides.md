@@ -75,7 +75,7 @@ El objetivo es casi siempre **eliminar la variable**: combinar los dos números 
 
 **Paso 2, restar un múltiplo.** Si $m > n$: $\;2^{m-n}(2^n - 1) = 2^m - 2^{m-n}$. Así $(2^m - 1) - 2^{m-n}(2^n - 1) = 2^{m-n} - 1$.
 
-**Paso 3, hecho 1.** $\gcd(2^m - 1, 2^n - 1) = \gcd(2^{m-n} - 1, 2^n - 1)$. Los **exponentes** pasaron de $(m, n)$ a $(m - n, n)$: es el algoritmo de Euclides en los exponentes.
+**Paso 3, hecho 1.** El hecho 1 dice que restar un múltiplo de uno de los números no cambia el mcd. Restamos $2^{m-n}$ veces $2^n - 1$ (paso 2): $\gcd(2^m - 1, 2^n - 1) = \gcd(2^{m-n} - 1, 2^n - 1)$. Los **exponentes** pasaron de $(m, n)$ a $(m - n, n)$: es el algoritmo de Euclides en los exponentes.
 
 **Paso 4, al final.** Repitiendo, los exponentes llegan a $(\gcd(m, n), 0)$, y $\gcd(2^g - 1, 2^0 - 1) = \gcd(2^g - 1, 0) = 2^g - 1$. $\blacksquare$
 

@@ -76,7 +76,7 @@ Si **cada pieza** cubre siempre la misma cantidad de cada color, el tablero comp
 
 **Problema.** Prueba que en un tablero de $5 \times 5$ un caballo no puede visitar todas las casillas exactamente una vez y volver a la de inicio.
 
-**Paso 1, coloración.** Ajedrez. Cada salto de caballo **cambia de color** (lo viste en M01).
+**Paso 1, coloración.** Ajedrez. Cada salto de caballo **cambia de color**: suma $\pm 2$ a una coordenada y $\pm 1$ a la otra, así que $x + y$ cambia en un impar y cambia su paridad (M01, lección «Invariantes», ejemplo 5).
 
 **Paso 2, recorrido cerrado.** Alterna negro, blanco, negro, blanco… y vuelve al inicio. Para cerrar, el número de casillas tiene que ser **par**.
 

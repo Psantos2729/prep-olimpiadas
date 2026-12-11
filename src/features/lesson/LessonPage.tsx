@@ -5,6 +5,7 @@ import { sceneOf, zoneOf } from '@/content/zones';
 import { type Section, splitLesson } from '@/lib/examples';
 import { useProgress } from '@/state/progress';
 import { Markdown } from '@/ui/primitives/Markdown';
+import { Mapache } from '@/ui/Mapache';
 import { Scene } from '@/ui/Scene';
 import { Examples } from './Examples';
 import { Quiz, sectionId } from './Quiz';
@@ -51,6 +52,7 @@ export function LessonPage() {
       {examples.length > 0 && <Examples examples={examples} />}
       <Sections list={after} />
       {lesson.quiz && <Quiz key={lesson.id} questions={lesson.quiz} passed={quizzesPassed.includes(lesson.id)} onPass={() => passQuiz(lesson.id)} />}
+      <p className="pal"><Mapache /> {next ? 'Mapache: una lección más y dormimos.' : 'Mapache: ahora el examen… y luego a dormir.'}</p>
       <div className="row between">
         <Link to={`/modulo/${mod.id}`} className="btn btn--ghost">Volver al módulo</Link>
         {next && <Link to={`/leccion/${next.id}`} className="btn btn--primary">Siguiente: {next.title}</Link>}

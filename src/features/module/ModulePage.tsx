@@ -7,6 +7,7 @@ import { moduleStatus } from '@/state/mastery';
 import { useProgress } from '@/state/progress';
 import { Ambient } from '@/ui/Ambient';
 import { Hero } from '@/ui/Hero';
+import { Mapache } from '@/ui/Mapache';
 import { Panel } from '@/ui/primitives/Panel';
 import { Scene } from '@/ui/Scene';
 import { pathSteps, type Step } from './path';
@@ -100,7 +101,7 @@ export function ModulePage() {
             chapter && <li key={`c-${s.kind}`} className="trail__chapter"><span>{CHAPTER[s.kind]}</span></li>,
             <li key={s.id} className={`step step--${s.state} step--${where} step--${s.kind} ${s.challenge ? 'step--challenge' : ''}`}>
               <span className="step__node" aria-hidden="true"><span>{s.state === 'done' ? '✓' : s.state === 'locked' ? '·' : c.mark}</span></span>
-              {s.state === 'next' && <Hero px={4} className="step__hero" />}
+              {s.state === 'next' && <span className="step__hero"><Hero px={4} /><Mapache /></span>}
               {s.state === 'locked' ? (
                 <div className="step__card" aria-disabled="true">{body}</div>
               ) : (

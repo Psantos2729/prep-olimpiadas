@@ -8,6 +8,7 @@ import { useProgress } from '@/state/progress';
 import { reviewState } from '@/state/reviews';
 import { Ambient } from '@/ui/Ambient';
 import { Hero } from '@/ui/Hero';
+import { Mapache } from '@/ui/Mapache';
 import { ProgressBar } from '@/ui/primitives/ProgressBar';
 import './home.css';
 
@@ -60,7 +61,7 @@ export function HomePage() {
         <span className="chip">Resueltos <b>{solved}</b></span>
       </div>
 
-      {state === 'here' && <Hero className="stage__hero" />}
+      {state === 'here' && <div className="stage__party"><Hero className="stage__hero" /><Mapache className="stage__pal" /></div>}
 
       <div className="stage__cards">
         {state === 'locked' && <p className="stage__lock">Vence a {ZONES[z.n - 2].enemy} para entrar a esta zona.</p>}

@@ -1,0 +1,44 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Con $F_1 = F_2 = 1$ y $F_{n+2} = F_{n+1} + F_n$, ¿cuánto vale $F_8$?",
+    "answer": "21",
+    "why": "$1, 1, 2, 3, 5, 8, 13, 21$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuánto vale el número de Catalan $C_4$?",
+    "answer": "14",
+    "why": "La lista es $1, 1, 2, 5, 14, \\dots$ empezando en $C_0$. Con la fórmula: $\\frac15 \\binom84 = \\frac{70}{5} = 14$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿De cuántas formas se sube una escalera de $5$ escalones con pasos de $1$ o $2$?",
+    "answer": "8",
+    "why": "$e_n = e_{n-1} + e_{n-2}$ según el último paso, con $e_1 = 1$, $e_2 = 2$: $1, 2, 3, 5, 8$."
+  },
+  {
+    "section": "La receta",
+    "q": "Para armar una recurrencia, ¿cómo se separan los casos?",
+    "options": [
+      "Al azar",
+      "Según el primer (o último) paso, de modo que lo que queda sea un objeto más chico del mismo tipo",
+      "Por paridad de $n$",
+      "Listando todos los objetos"
+    ],
+    "answer": 1,
+    "why": "Cada caso debe quedar como $a_{\\text{algo más chico}}$; así sale la regla."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "En tu recurrencia, un mismo objeto cae en dos de los casos. ¿Qué problema hay?",
+    "options": [
+      "Ninguno",
+      "Falta una condición inicial",
+      "Lo cuentas dos veces: los casos deben ser disjuntos",
+      "Hay que restar $1$ al final"
+    ],
+    "answer": 2,
+    "why": "Los casos tienen que ser disjuntos y cubrir todo."
+  }
+]

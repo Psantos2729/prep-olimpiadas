@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál de estas expresiones es **cíclica** pero no simétrica?",
+    "options": [
+      "$a + b + c$",
+      "$a^2 b + b^2 c + c^2 a$",
+      "$abc$",
+      "$a^2 + b^2 + c^2$"
+    ],
+    "answer": 1,
+    "why": "Rotar $a \\to b \\to c \\to a$ no la cambia, pero intercambiar solo $a$ y $b$ da $b^2 a + a^2 c + c^2 b$, que es distinta."
+  },
+  {
+    "section": "La desigualdad de Schur",
+    "q": "Evalúa $a(a - b)(a - c) + b(b - a)(b - c) + c(c - a)(c - b)$ en $a = 3$, $b = 1$, $c = 0$.",
+    "answer": "16",
+    "why": "$3 \\cdot 2 \\cdot 3 + 1 \\cdot (-2) \\cdot 1 + 0 = 18 - 2 = 16 \\ge 0$, como dice Schur."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "Una desigualdad de grado $3$ tiene igualdad en $(1, 1, 1)$ y también en $(1, 1, 0)$. ¿Qué herramienta sugiere eso?",
+    "options": [
+      "AM-GM",
+      "Jensen",
+      "Schur",
+      "Cauchy-Schwarz"
+    ],
+    "answer": 2,
+    "why": "AM-GM, Cauchy y Jensen solo tienen igualdad con todas las variables iguales. Schur también la tiene en $(t, t, 0)$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Escribiste la diferencia como $S_a(b - c)^2 + S_b(c - a)^2 + S_c(a - b)^2$. ¿Cuándo terminaste?",
+    "options": [
+      "En cuanto la escribes así",
+      "Cuando $S_a = S_b$",
+      "Cuando pruebas que $S_a, S_b, S_c \\ge 0$",
+      "Cuando $a = b = c$"
+    ],
+    "answer": 2,
+    "why": "Los cuadrados son $\\ge 0$, pero si algún coeficiente es negativo la suma podría serlo."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "¿Qué condición sobre las variables necesita Schur?",
+    "options": [
+      "Que sumen $1$",
+      "Que sean no negativas",
+      "Que sean enteras",
+      "Que sean distintas"
+    ],
+    "answer": 1,
+    "why": "El enunciado es para $a, b, c \\ge 0$; con negativos puede fallar."
+  }
+]

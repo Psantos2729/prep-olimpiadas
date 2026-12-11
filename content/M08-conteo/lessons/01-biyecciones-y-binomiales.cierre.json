@@ -1,0 +1,44 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuánto vale $\\binom 52$?",
+    "answer": "10",
+    "why": "$\\binom 52 = \\frac{5!}{2!\\,3!} = \\frac{120}{2 \\cdot 6} = 10$: hay $10$ parejas entre $5$ personas."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Por qué $\\binom{7}{2} = \\binom{7}{5}$?",
+    "options": [
+      "Porque $2 + 5 = 7$ es impar",
+      "Por casualidad",
+      "A cada subconjunto de $2$ le corresponde el de $5$ que queda afuera",
+      "Porque ambos valen $7$"
+    ],
+    "answer": 2,
+    "why": "\"Quedarse con lo de afuera\" es una biyección entre subconjuntos de $2$ y de $5$, así que hay la misma cantidad."
+  },
+  {
+    "section": "Herramientas básicas",
+    "q": "¿Cuántas soluciones en enteros $\\ge 0$ tiene $x_1 + x_2 + x_3 = 4$?",
+    "answer": "15",
+    "why": "Estrellas y barras: $\\binom{4 + 3 - 1}{3 - 1} = \\binom{6}{2} = 15$."
+  },
+  {
+    "section": "Herramientas básicas",
+    "q": "¿Cuántos caminos hay de $(0, 0)$ a $(3, 2)$ con pasos a la derecha y arriba?",
+    "answer": "10",
+    "why": "Cada camino es una palabra con $3$ letras D y $2$ letras A: $\\binom{5}{3} = 10$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Tu codificación manda dos objetos distintos al mismo código. ¿Qué pasó con tu conteo?",
+    "options": [
+      "Contaste de más",
+      "Está bien",
+      "Hay que multiplicar por $2$",
+      "Contaste de menos: la codificación no es uno a uno"
+    ],
+    "answer": 3,
+    "why": "Para que el conteo sea exacto, de cada código se debe recuperar un único objeto."
+  }
+]

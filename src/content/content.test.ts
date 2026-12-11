@@ -5,8 +5,6 @@ import { ZONES } from './zones';
 import { splitLesson } from '@/lib/examples';
 import { isRight } from '@/features/lesson/Quiz';
 
-// Módulos que aún no tienen sus preguntas de cierre; se vacía conforme se escriben.
-const QUIZ_PENDING = ['M04', 'M05', 'M06', 'M07', 'M08', 'M09', 'M10', 'M11', 'M12', 'M13', 'M14', 'M15'];
 
 /** Todas las fórmulas $...$ de un texto deben compilar en KaTeX. */
 function checkMath(text: string) {
@@ -42,8 +40,7 @@ describe('lecciones', () => {
   it.each(LESSONS.map((l) => [l.id, l]))('%s trae al menos 4 ejemplos', (_, l) =>
     expect(splitLesson(l.body).examples.length).toBeGreaterThanOrEqual(4));
 
-  const withQuiz = LESSONS.filter((l) => !QUIZ_PENDING.includes(l.moduleId));
-  it.each(withQuiz.map((l) => [l.id, l]))('%s: cierre de 4 a 6 preguntas válidas', (_, l) => {
+  it.each(LESSONS.map((l) => [l.id, l]))('%s: cierre de 4 a 6 preguntas válidas', (_, l) => {
     const quiz = l.quiz ?? [];
     expect(quiz.length).toBeGreaterThanOrEqual(4);
     expect(quiz.length).toBeLessThanOrEqual(6);

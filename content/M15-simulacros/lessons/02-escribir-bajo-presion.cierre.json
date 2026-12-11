@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Un problema pide \"halla todos\". ¿Qué dos cosas debes probar?",
+    "options": [
+      "Que hay al menos uno y que es único",
+      "Que los que das funcionan y que no hay más",
+      "La respuesta y un ejemplo",
+      "Un caso par y uno impar"
+    ],
+    "answer": 1,
+    "why": "Falta cualquiera de las dos y la solución queda incompleta."
+  },
+  {
+    "section": "Lista de control antes de entregar",
+    "q": "Diste una construcción. ¿Qué más hay que escribir?",
+    "options": [
+      "La cuenta que prueba que cumple todo lo pedido",
+      "Nada",
+      "Otra construcción distinta",
+      "Un dibujo grande"
+    ],
+    "answer": 0,
+    "why": "Las construcciones se verifican explícitamente."
+  },
+  {
+    "section": "Lista de control antes de entregar",
+    "q": "Usas Fermat en un paso. ¿Cómo lo escribes?",
+    "options": [
+      "Nombrándolo y diciendo a qué números lo aplicas",
+      "Sin mencionarlo",
+      "Escribiendo \"es claro que\"",
+      "Copiando su demostración completa"
+    ],
+    "answer": 0,
+    "why": "Los lemas con nombre ayudan al jurado a seguir el argumento."
+  },
+  {
+    "section": "Lista de control antes de entregar",
+    "q": "Un caso de tu solución es trivial. ¿Qué haces?",
+    "options": [
+      "Lo omites",
+      "Lo dices en una línea, pero lo dices",
+      "Lo dejas para el final sin escribir",
+      "Lo juntas con otro sin avisar"
+    ],
+    "answer": 1,
+    "why": "El jurado solo ve tu hoja: un caso sin nombrar parece olvidado."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "¿Qué frase es señal de un hueco en tu solución?",
+    "options": [
+      "\"Caso 1: $n$ par\"",
+      "\"Respuesta: $1, 2, 3$\"",
+      "\"Por AM-GM aplicado a $a$ y $b$\"",
+      "\"Es claro que…\" sin razón"
+    ],
+    "answer": 3,
+    "why": "Si algo es claro, cuesta poco decir por qué; si no lo dices, el jurado no lo cuenta."
+  }
+]

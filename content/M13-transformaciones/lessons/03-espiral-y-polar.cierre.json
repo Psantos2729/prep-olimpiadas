@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué es una **semejanza espiral**?",
+    "options": [
+      "Una rotación seguida de una homotecia con el mismo centro",
+      "Dos reflexiones seguidas",
+      "Una inversión de radio $1$",
+      "Una traslación"
+    ],
+    "answer": 0,
+    "why": "Gira y hace zoom desde el mismo punto."
+  },
+  {
+    "section": "Semejanza espiral: los dos hechos",
+    "q": "Una semejanza espiral de centro $X$ manda $A \\mapsto C$ y $B \\mapsto D$. ¿Qué otra cosa hace el mismo $X$?",
+    "options": [
+      "Nada más",
+      "Manda $A \\mapsto D$",
+      "Es el punto medio de $AC$",
+      "Es centro de una espiral que manda $A \\mapsto B$ y $C \\mapsto D$"
+    ],
+    "answer": 3,
+    "why": "Las espirales vienen en pares."
+  },
+  {
+    "section": "Semejanza espiral: los dos hechos",
+    "q": "Las rectas $AB$ y $CD$ se cortan en $P$. ¿Dónde está el centro de la espiral que manda $A \\mapsto C$, $B \\mapsto D$?",
+    "options": [
+      "En el segundo corte de las circunferencias $PAC$ y $PBD$",
+      "En $P$",
+      "En el punto medio de $AC$",
+      "En el corte de $AC$ y $BD$"
+    ],
+    "answer": 0,
+    "why": "Es el hecho que explica por qué tantas circunferencias pasan por un mismo punto."
+  },
+  {
+    "section": "Polo y polar: los dos hechos",
+    "q": "$P$ está fuera de la circunferencia. ¿Cuál es su polar?",
+    "options": [
+      "La recta $OP$",
+      "La tangente más cercana",
+      "La recta que une los dos puntos de tangencia desde $P$",
+      "Una recta paralela a $OP$"
+    ],
+    "answer": 2,
+    "why": "Además es perpendicular a $OP$ y pasa por el inverso de $P$."
+  },
+  {
+    "section": "Polo y polar: los dos hechos",
+    "q": "¿Qué dice el teorema de La Hire?",
+    "options": [
+      "La polar de $P$ pasa por $P$",
+      "Toda polar pasa por el centro",
+      "$P$ está en la polar de $Q$ si y solo si $Q$ está en la polar de $P$",
+      "La polar de $P$ es paralela a $OP$"
+    ],
+    "answer": 2,
+    "why": "Es la herramienta para probar alineaciones y concurrencias con polares."
+  }
+]

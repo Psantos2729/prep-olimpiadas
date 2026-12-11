@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Los tres hechos",
+    "q": "Usando que restar múltiplos no cambia el mcd, calcula $\\gcd(91, 35)$.",
+    "answer": "7",
+    "why": "$\\gcd(91, 35) = \\gcd(91 - 2 \\cdot 35, 35) = \\gcd(21, 35) = \\gcd(21, 14) = \\gcd(7, 14) = 7$."
+  },
+  {
+    "section": "Los tres hechos",
+    "q": "¿Qué dice el teorema de Bézout?",
+    "options": [
+      "Existen enteros $x, y$ con $ax + by = \\gcd(a, b)$",
+      "$\\gcd(a, b) = a \\cdot b$",
+      "Si $a \\mid bc$ entonces $a \\mid b$",
+      "$\\gcd(a, b) = \\gcd(a + b, b)$ solo si $a > b$"
+    ],
+    "answer": 0,
+    "why": "El mcd siempre es una combinación entera de $a$ y $b$, con coeficientes que pueden ser negativos."
+  },
+  {
+    "section": "Los tres hechos",
+    "q": "Si $5 \\mid 3c$, ¿qué puedes concluir?",
+    "options": [
+      "$5 \\mid c$, porque $\\gcd(5, 3) = 1$",
+      "Nada",
+      "$5 \\mid 3$",
+      "$3 \\mid c$"
+    ],
+    "answer": 0,
+    "why": "Lema de Euclides: si $a \\mid bc$ y $\\gcd(a, b) = 1$, entonces $a \\mid c$."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "$d$ divide a $n + 5$ y a $n + 2$. ¿Qué valores puede tener $d$ (positivo)?",
+    "options": [
+      "$1$ o $3$",
+      "Cualquiera",
+      "Solo $1$",
+      "$1$, $2$, $5$"
+    ],
+    "answer": 0,
+    "why": "$d$ divide a la resta $(n + 5) - (n + 2) = 3$. La variable desapareció."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Probaste que $\\gcd(n + 5, n + 2)$ divide a $3$. ¿Qué falta para decir que el mcd puede ser $3$?",
+    "options": [
+      "Nada",
+      "Probar que nunca es $1$",
+      "Factorizar $n$",
+      "Mostrar un $n$ concreto donde vale $3$, como $n = 1$"
+    ],
+    "answer": 3,
+    "why": "Dividir a $3$ solo deja los candidatos $1$ y $3$. Con $n = 1$: $\\gcd(6, 3) = 3$, así que el $3$ sí aparece."
+  }
+]

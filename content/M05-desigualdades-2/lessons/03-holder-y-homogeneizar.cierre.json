@@ -1,0 +1,56 @@
+[
+  {
+    "section": "La desigualdad de Hölder (tres factores)",
+    "q": "¿Qué dice Hölder con tres listas de positivos?",
+    "options": [
+      "El producto de las tres sumas es al menos el cubo de la suma de las raíces cúbicas de cada columna",
+      "La suma de los productos es al menos el producto de las sumas",
+      "El producto de las sumas es igual a la suma de los cubos",
+      "El producto de las sumas es a lo más la suma de los productos"
+    ],
+    "answer": 0,
+    "why": "$(\\sum a_i)(\\sum b_i)(\\sum c_i) \\ge \\left(\\sum \\sqrt[3]{a_i b_i c_i}\\right)^3$, con igualdad si las listas son proporcionales."
+  },
+  {
+    "section": "La desigualdad de Hölder (tres factores)",
+    "q": "Con las listas $(1, 8)$, $(1, 1)$, $(1, 1)$, ¿cuánto vale el lado derecho de Hölder?",
+    "answer": "27",
+    "why": "Las columnas dan $\\sqrt[3]{1} = 1$ y $\\sqrt[3]{8} = 2$, así que el lado derecho es $(1 + 2)^3 = 27$. El izquierdo es $9 \\cdot 2 \\cdot 2 = 36$."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "¿Para qué sirve sobre todo Hölder en olimpiada?",
+    "options": [
+      "Para resolver ecuaciones funcionales",
+      "Para contar subconjuntos",
+      "Para quitar raíces de los denominadores",
+      "Para hallar raíces de polinomios"
+    ],
+    "answer": 2,
+    "why": "Eligiendo bien las listas, el producto de cada columna cancela la raíz."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "Con la condición $a + b + c = 3$, ¿cómo se homogeneiza un $1$ en una desigualdad de grado $2$?",
+    "options": [
+      "Cambiándolo por $\\left(\\frac{a + b + c}{3}\\right)^2$",
+      "Cambiándolo por $a + b + c$",
+      "Cambiándolo por $abc$",
+      "Dejándolo igual"
+    ],
+    "answer": 0,
+    "why": "$\\frac{a + b + c}{3}$ vale $1$, y su cuadrado tiene grado $2$ como el resto de los términos."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Aplicaste Hölder. ¿Qué conviene escribir para comprobar que elegiste bien las listas?",
+    "options": [
+      "Solo el resultado final",
+      "El producto de una columna, para ver que se simplifica como esperabas",
+      "Un ejemplo con números negativos",
+      "Nada"
+    ],
+    "answer": 1,
+    "why": "Si el producto de cada columna no se simplifica, el lado derecho no queda en términos de algo conocido."
+  }
+]

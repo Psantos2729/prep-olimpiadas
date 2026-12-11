@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué es una pieza **balanceada** para una coloración?",
+    "options": [
+      "Una que cubre la misma cantidad de cada color",
+      "Una que es simétrica",
+      "Una que cubre un solo color",
+      "Una de $1 \\times 2$"
+    ],
+    "answer": 0,
+    "why": "Si todas las piezas son balanceadas, el tablero cubierto también tendría que serlo."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Por qué no se puede cubrir un tablero de $3 \\times 3$ con dominós?",
+    "options": [
+      "Porque es cuadrado",
+      "Por el coloreo de ajedrez solamente",
+      "Los dominós cubren un número par de casillas y hay $9$",
+      "Sí se puede"
+    ],
+    "answer": 2,
+    "why": "Cualquier cantidad de dominós cubre un número par de casillas."
+  },
+  {
+    "section": "Coloraciones útiles",
+    "q": "Para piezas rectas de $1 \\times 4$, ¿qué coloración conviene?",
+    "options": [
+      "Ajedrez",
+      "Todo de un color",
+      "Color de $(i, j)$ igual a $i + j \\bmod 4$",
+      "Por filas pares e impares"
+    ],
+    "answer": 2,
+    "why": "Una pieza recta de $1 \\times k$ cubre un color de cada uno con la coloración diagonal módulo $k$."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "Cada pieza cubre $2$ casillas negras y $2$ blancas, pero el tablero tiene $18$ negras y $14$ blancas. ¿Qué concluyes?",
+    "options": [
+      "Que no se puede cubrir",
+      "Que se puede cubrir",
+      "Que faltan $4$ piezas",
+      "Nada"
+    ],
+    "answer": 0,
+    "why": "Cubierto con piezas balanceadas, el tablero tendría tantas negras como blancas."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Contaste los colores de una pieza solo en posición horizontal. ¿Qué falta?",
+    "options": [
+      "Revisar todas sus posiciones: vertical y girada",
+      "Nada",
+      "Revisar el tablero de nuevo",
+      "Usar otra pieza"
+    ],
+    "answer": 0,
+    "why": "Una pieza podría estar balanceada en una posición y no en otra."
+  }
+]

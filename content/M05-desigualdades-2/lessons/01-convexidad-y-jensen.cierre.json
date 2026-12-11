@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué significa que $f$ sea **convexa** en un intervalo?",
+    "options": [
+      "Su gráfica tiene forma de ∩",
+      "Es creciente",
+      "Es una recta",
+      "Su gráfica tiene forma de U: toda cuerda queda por encima"
+    ],
+    "answer": 3,
+    "why": "Convexa: forma de U, $f'' \\ge 0$. Cóncava: forma de ∩, toda cuerda queda por debajo."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuánto vale la derivada de $x^3$ en $x = 2$?",
+    "answer": "12",
+    "why": "La derivada de $x^3$ es $3x^2$; en $x = 2$ da $3 \\cdot 4 = 12$."
+  },
+  {
+    "section": "La desigualdad de Jensen",
+    "q": "Si $f$ es **cóncava**, ¿qué dice Jensen?",
+    "options": [
+      "El promedio de las $f$ es al menos la $f$ del promedio",
+      "Son siempre iguales",
+      "Nada",
+      "El promedio de las $f$ es a lo más la $f$ del promedio"
+    ],
+    "answer": 3,
+    "why": "Convexa da $\\ge$; cóncava da $\\le$. Por ejemplo $\\sqrt x$ es cóncava."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "¿Cuándo conviene usar Jensen?",
+    "options": [
+      "Cuando conoces $abc$",
+      "Cuando hay raíces en el denominador",
+      "Cuando la expresión es $f(a) + f(b) + f(c)$ y conoces $a + b + c$",
+      "En cualquier ecuación funcional"
+    ],
+    "answer": 2,
+    "why": "Así el lado derecho, $f$ del promedio, es un número fijo."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Comprobaste que $f'' \\ge 0$ solo cerca del punto de igualdad. ¿Basta?",
+    "options": [
+      "Sí",
+      "Sí, si la igualdad es en $a = b = c$",
+      "Solo hay que revisarla en $0$",
+      "No: la convexidad debe valer en todo el rango de las variables"
+    ],
+    "answer": 3,
+    "why": "Si $f$ no es convexa en todo el rango, Jensen no aplica; ahí entra el truco de la recta tangente."
+  }
+]

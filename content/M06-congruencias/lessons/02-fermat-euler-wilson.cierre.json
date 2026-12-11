@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué significa $a \\equiv b \\pmod m$?",
+    "options": [
+      "$a = b \\cdot m$",
+      "$a$ y $b$ dejan el mismo resto al dividir entre $m$",
+      "$a$ divide a $b$",
+      "$a + b = m$"
+    ],
+    "answer": 1,
+    "why": "Equivale a $m \\mid a - b$. Por ejemplo $17 \\equiv 2 \\pmod 5$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál es el inverso de $2$ módulo $7$ (entre $1$ y $6$)?",
+    "answer": "4",
+    "why": "$2 \\cdot 4 = 8 \\equiv 1 \\pmod 7$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuánto vale $\\varphi(12)$?",
+    "answer": "4",
+    "why": "Los números de $1$ a $12$ primos con $12$ son $1, 5, 7, 11$."
+  },
+  {
+    "section": "La receta",
+    "q": "¿Qué resto deja $2^{100}$ al dividirlo entre $7$?",
+    "answer": "2",
+    "why": "Por Fermat $2^6 \\equiv 1 \\pmod 7$. Como $100 = 6 \\cdot 16 + 4$, queda $2^4 = 16 \\equiv 2$. (También sirve que $2^3 \\equiv 1$.)"
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Para calcular $a^n \\pmod p$ con Fermat, ¿módulo qué reduces el exponente $n$?",
+    "options": [
+      "Módulo $p$",
+      "Módulo $p - 1$",
+      "Módulo $n$",
+      "No se reduce"
+    ],
+    "answer": 1,
+    "why": "Como $a^{p-1} \\equiv 1$, el exponente solo importa módulo $p - 1$ (cuando $p \\nmid a$)."
+  },
+  {
+    "section": "Los tres teoremas",
+    "q": "Por Wilson, ¿qué resto deja $6!$ al dividirlo entre $7$?",
+    "answer": "6",
+    "why": "$(p - 1)! \\equiv -1 \\pmod p$, y $-1 \\equiv 6 \\pmod 7$. En efecto, $720 = 102 \\cdot 7 + 6$."
+  }
+]

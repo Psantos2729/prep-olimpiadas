@@ -1,0 +1,44 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué es el **incentro**?",
+    "options": [
+      "El punto donde se cortan las alturas",
+      "El punto donde se cortan las medianas",
+      "El centro de la circunferencia por los tres vértices",
+      "El punto donde se cortan las tres bisectrices interiores"
+    ],
+    "answer": 3,
+    "why": "Está a la misma distancia de los tres lados, así que es el centro de la circunferencia inscrita."
+  },
+  {
+    "section": "Dos hechos base",
+    "q": "Desde $P$ con $OP = 13$ se traza una tangente a una circunferencia de radio $5$. ¿Cuánto mide?",
+    "answer": "12",
+    "why": "El radio es perpendicular a la tangente: $\\sqrt{13^2 - 5^2} = \\sqrt{144} = 12$."
+  },
+  {
+    "section": "Dos hechos base",
+    "q": "Un triángulo tiene área $84$ y semiperímetro $21$. ¿Cuánto mide su radio inscrito?",
+    "answer": "4",
+    "why": "$\\text{área} = r \\cdot s$, así que $r = 84 / 21 = 4$. (Es el triángulo $13, 14, 15$.)"
+  },
+  {
+    "section": "Fórmulas que salen de aquí",
+    "q": "En el triángulo de lados $a = 5$, $b = 6$, $c = 7$, ¿cuánto mide la tangente desde $A$ a la circunferencia inscrita?",
+    "answer": "4",
+    "why": "$s = 9$ y $AE = AF = s - a = 9 - 5 = 4$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Llamaste $x, y, z$ a las tangentes desde $A$, $B$ y $C$. ¿Cuánto debe dar $x + y + z$?",
+    "options": [
+      "El semiperímetro $s$",
+      "El perímetro",
+      "$2s$",
+      "El área"
+    ],
+    "answer": 0,
+    "why": "Cada lado es suma de dos tangentes, así que $2(x + y + z) = a + b + c$."
+  }
+]

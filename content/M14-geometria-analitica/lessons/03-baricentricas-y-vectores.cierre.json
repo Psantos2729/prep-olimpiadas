@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Lo que hay que saber",
+    "q": "¿Qué coordenadas baricéntricas (sin normalizar) tiene el baricentro?",
+    "options": [
+      "$(a : b : c)$",
+      "$(0 : 1 : 1)$",
+      "$(1 : 0 : 0)$",
+      "$(1 : 1 : 1)$"
+    ],
+    "answer": 3,
+    "why": "El baricentro parte el triángulo en tres de igual área. El incentro es $(a : b : c)$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué coordenadas tiene el punto medio de $BC$?",
+    "options": [
+      "$(0 : 1 : 1)$",
+      "$(1 : 1 : 0)$",
+      "$(1 : 1 : 1)$",
+      "$(0 : 2 : 1)$"
+    ],
+    "answer": 0,
+    "why": "Es $\\frac12 B + \\frac12 C$: peso $0$ en $A$ y pesos iguales en $B$ y $C$."
+  },
+  {
+    "section": "La receta",
+    "q": "Un punto $D$ de $BC$ cumple $BD : DC = 1 : 3$. ¿Cuáles son sus coordenadas?",
+    "options": [
+      "$(0 : 1 : 3)$",
+      "$(0 : 3 : 1)$",
+      "$(1 : 3 : 0)$",
+      "$(0 : 1 : 1)$"
+    ],
+    "answer": 1,
+    "why": "Más cerca de $B$ significa más peso en $B$: $(0 : n : m)$ con $BD : DC = m : n$."
+  },
+  {
+    "section": "Lo que hay que saber",
+    "q": "Si $P = (u, v, w)$ normalizadas, ¿qué significa $u$?",
+    "options": [
+      "La distancia de $P$ a $A$",
+      "$\\dfrac{[PAB]}{[ABC]}$",
+      "El ángulo en $A$",
+      "$\\dfrac{[PBC]}{[ABC]}$"
+    ],
+    "answer": 3,
+    "why": "Cada coordenada es el área del triángulo opuesto a ese vértice, entre el área total."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Calculaste las coordenadas normalizadas de un punto y suman $\\frac54$. ¿Qué pasa?",
+    "options": [
+      "Está bien",
+      "Hay un error: normalizadas deben sumar $1$",
+      "El punto está fuera del triángulo",
+      "Hay que multiplicar por $4$"
+    ],
+    "answer": 1,
+    "why": "Normalizar es dividir entre la suma, para que $u + v + w = 1$."
+  }
+]

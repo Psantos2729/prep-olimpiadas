@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las cuatro ideas",
+    "q": "¿Por qué $x^2 = 4y + 3$ no tiene soluciones enteras?",
+    "options": [
+      "Porque $3$ es primo",
+      "Módulo $4$ un cuadrado es $0$ o $1$, y el lado derecho es $3$",
+      "Porque $y$ tendría que ser negativo",
+      "Sí tiene soluciones"
+    ],
+    "answer": 1,
+    "why": "Mirar módulo algo: si los dos lados no pueden coincidir, no hay soluciones."
+  },
+  {
+    "section": "Las cuatro ideas",
+    "q": "¿Cuántas parejas de enteros **positivos** $(x, y)$ cumplen $xy = 12$?",
+    "answer": "6",
+    "why": "$(1, 12), (2, 6), (3, 4), (4, 3), (6, 2), (12, 1)$: una por cada divisor de $12$."
+  },
+  {
+    "section": "Las cuatro ideas",
+    "q": "Probaste que $k^2 < n^2 + n < (k + 1)^2$ con $k = n$. ¿Qué concluyes?",
+    "options": [
+      "$n^2 + n = k^2$",
+      "$n^2 + n$ no es cuadrado perfecto (para $n \\ge 1$)",
+      "$n = 0$",
+      "Nada"
+    ],
+    "answer": 1,
+    "why": "Entre dos cuadrados consecutivos no hay ningún otro cuadrado: $n^2 < n^2 + n < (n + 1)^2$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Las variables pueden ser negativas y llegaste a $(x - 1)(y - 2) = 5$. ¿Qué casos hay que revisar?",
+    "options": [
+      "Solo $1 \\cdot 5$ y $5 \\cdot 1$",
+      "Solo $5 \\cdot 1$",
+      "Ninguno: no hay soluciones",
+      "Los cuatro: $1 \\cdot 5$, $5 \\cdot 1$, $(-1)(-5)$, $(-5)(-1)$"
+    ],
+    "answer": 3,
+    "why": "Con enteros que pueden ser negativos, también cuentan los divisores negativos."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "Encontraste las soluciones candidatas. ¿Qué paso final no se puede saltar?",
+    "options": [
+      "Elevar al cuadrado",
+      "Mirar módulo $9$",
+      "Verificar cada una en la ecuación original",
+      "Nada"
+    ],
+    "answer": 2,
+    "why": "Como en todo \"hallar todos\", hay que probar las dos direcciones: que no hay otras y que estas sí funcionan."
+  }
+]

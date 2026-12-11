@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál de estas funciones de $\\mathbb R$ en $\\mathbb R$ es **inyectiva**?",
+    "options": [
+      "$f(x) = 3x - 1$",
+      "$f(x) = x^2$",
+      "$f(x) = 5$",
+      "$f(x) = |x|$"
+    ],
+    "answer": 0,
+    "why": "Inyectiva: nunca repite salidas. $x^2$ y $|x|$ repiten ($f(2) = f(-2)$), y una constante repite todo."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Por qué $f(x) = x^2$ no es **sobreyectiva** en los reales?",
+    "options": [
+      "Porque repite valores",
+      "Porque nunca da valores negativos, como $-1$",
+      "Porque no es lineal",
+      "Sí es sobreyectiva"
+    ],
+    "answer": 1,
+    "why": "Sobreyectiva: alcanza todos los valores. Ningún $x$ real cumple $x^2 = -1$."
+  },
+  {
+    "section": "Para qué sirve cada una",
+    "q": "Sabes que $f$ es inyectiva y que $f(2x) = f(x + 4)$. ¿Qué concluyes?",
+    "options": [
+      "Nada",
+      "$2x = x + 4$, o sea $x = 4$",
+      "$f$ es constante",
+      "$f(4) = 0$"
+    ],
+    "answer": 1,
+    "why": "La inyectividad permite cancelar la $f$: de $f(\\text{algo}) = f(\\text{otra cosa})$ se pasa a algo $=$ otra cosa."
+  },
+  {
+    "section": "Cómo se prueban",
+    "q": "Si $f(x + 1) = 3x$ para todo $x$, ¿qué propiedad de $f$ se puede probar de inmediato?",
+    "options": [
+      "Que es constante",
+      "Que no es inyectiva",
+      "Ninguna",
+      "Que es sobreyectiva: para obtener $t$, toma $x = \\frac t3$"
+    ],
+    "answer": 3,
+    "why": "El lado derecho $3x$ recorre todos los reales, así que $f$ alcanza cualquier valor."
+  },
+  {
+    "section": "Errores típicos",
+    "q": "Escribes \"sea $a$ tal que $f(a) = 0$\" sin más. ¿Qué falta?",
+    "options": [
+      "Nada",
+      "Probar que ese $a$ existe (por ejemplo, con sobreyectividad)",
+      "Probar que $f$ es inyectiva",
+      "Calcular $f(1)$"
+    ],
+    "answer": 1,
+    "why": "Usar un valor que quizá $f$ nunca toma deja la prueba sin base."
+  }
+]

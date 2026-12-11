@@ -1,0 +1,13 @@
+{
+  "id": "M18-E01",
+  "kind": "numeric",
+  "title": "Cuadrados en 5 × 5",
+  "source": "Clásico",
+  "statement": "¿Cuántos cuadrados de cualquier tamaño hay en una cuadrícula de $5 \\times 5$?",
+  "hints": [
+    "Clasifica por el tamaño del lado.",
+    "Un cuadrado de lado $k$ se decide por su esquina de arriba a la izquierda."
+  ],
+  "solution": "**Respuesta: $55$.**\n\n**Paso 1, clasificar por tamaño.** Lado $k$ de $1$ a $5$.\n\n**Paso 2, contar esquinas.** La esquina de arriba a la izquierda de un cuadrado de lado $k$ tiene $6 - k$ posiciones en cada dirección: $(6 - k)^2$ cuadrados.\n\n**Paso 3, sumar.** $25 + 16 + 9 + 4 + 1 = 55$.\n\n> **Qué aprender:** identifica cada figura por una esquina.",
+  "answerHash": "cdbaee2eaf11e408a076d3acb06ce56ed19244144d753deff3738f9117c93ce3"
+}

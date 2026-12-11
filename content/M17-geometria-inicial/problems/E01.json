@@ -1,0 +1,13 @@
+{
+  "id": "M17-E01",
+  "kind": "numeric",
+  "title": "Un isósceles obtuso",
+  "source": "Clásico",
+  "statement": "En el triángulo $ABC$, $AB = AC$ y $\\angle A = 100^\\circ$. ¿Cuánto mide $\\angle B$ en grados?",
+  "hints": [
+    "Los ángulos opuestos a lados iguales son iguales.",
+    "Los tres suman $180^\\circ$."
+  ],
+  "solution": "**Respuesta: $40$.**\n\n**Paso 1, isósceles.** $AB = AC$, así que $\\angle B = \\angle C$.\n\n**Paso 2, sumar.** $100 + 2\\angle B = 180$, así que $\\angle B = 40^\\circ$.\n\n> **Qué aprender:** en un isósceles, el ángulo distinto decide los otros dos.",
+  "answerHash": "55fd3a21b0b8cdfcb4e9c27a021db3f899624187b1f32ca8d3c1fcc2a5912c83"
+}

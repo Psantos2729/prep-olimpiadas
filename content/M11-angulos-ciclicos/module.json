@@ -1,7 +1,7 @@
 {
   "id": "M11",
   "position": 11,
-  "zone": 5,
+  "zone": 6,
   "title": "Ángulos y cíclicos",
   "summary": "Ángulos inscritos, cuadriláteros cíclicos, ángulos dirigidos y semejanza.",
   "prerequisites": [

@@ -1,0 +1,44 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Al clasificar para contar, ¿qué deben cumplir los grupos?",
+    "options": [
+      "No encimarse y cubrir todo",
+      "Tener el mismo tamaño",
+      "Ser exactamente dos",
+      "Tener números pares"
+    ],
+    "answer": 0,
+    "why": "Así cada objeto se cuenta exactamente una vez."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "¿Cuántos rectángulos (de cualquier largo) hay en una tira de $1 \\times 5$?",
+    "answer": "15",
+    "why": "Por largo: $5 + 4 + 3 + 2 + 1 = 15$."
+  },
+  {
+    "section": "La receta",
+    "q": "¿Cuántos cuadrados de cualquier tamaño hay en una cuadrícula de $3 \\times 3$?",
+    "answer": "14",
+    "why": "Lado $1$: $9$; lado $2$: $4$; lado $3$: $1$. Total $14$."
+  },
+  {
+    "section": "La receta",
+    "q": "¿Cuántos números de dos cifras tienen sus dos cifras pares?",
+    "answer": "20",
+    "why": "Primera cifra $2, 4, 6, 8$ (no $0$): $4$. Segunda: $0, 2, 4, 6, 8$: $5$. $4 \\cdot 5 = 20$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "¿Cuál es una buena forma de comprobar un conteo?",
+    "options": [
+      "Contar otra vez igual",
+      "Redondear",
+      "Contar de otra forma o hacer el caso chico a mano",
+      "Multiplicar por $2$"
+    ],
+    "answer": 2,
+    "why": "Dos métodos distintos que coinciden dan confianza."
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "M16-E05",
+  "kind": "numeric",
+  "title": "Cifras escondidas y el 45",
+  "source": "Clásico",
+  "statement": "¿Cuántos números de cuatro cifras de la forma $\\overline{3a6b}$ son múltiplos de $45$?",
+  "hints": [
+    "$45 = 5 \\cdot 9$.",
+    "La regla del $5$ deja $b = 0$ o $b = 5$. Para cada uno, usa la del $9$."
+  ],
+  "solution": "**Respuesta: $3$.**\n\n**Paso 1, partir el $45$.** $45 = 5 \\cdot 9$, sin divisores comunes. Revisamos las dos reglas.\n\n**Paso 2, regla del $5$.** $b = 0$ o $b = 5$.\n\n**Paso 3, $b = 0$.** Suma de cifras $3 + a + 6 + 0 = 9 + a$, múltiplo de $9$: $a = 0$ o $a = 9$. Números $3060$ y $3969$.\n\n**Paso 4, $b = 5$.** Suma $14 + a$: el múltiplo de $9$ alcanzable es $18$, así que $a = 4$. Número $3465$.\n\n**Paso 5, contar.** $3$ números. Comprobación: $3465 = 45 \\cdot 77$. ✓\n\n> **Qué aprender:** con dos cifras escondidas, fija primero la que tiene menos opciones.",
+  "answerHash": "548248c8070573d2fcc8322523f21c3749069205a4f2c36a1a54039e15dd1dda"
+}

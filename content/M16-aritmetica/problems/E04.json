@@ -1,0 +1,13 @@
+{
+  "id": "M16-E04",
+  "kind": "numeric",
+  "title": "Múltiplos de 3 o de 5",
+  "source": "Clásico",
+  "statement": "¿Cuántos números del $1$ al $100$ son múltiplos de $3$ o de $5$ (o de los dos)?",
+  "hints": [
+    "Cuenta los múltiplos de $3$ y los de $5$ por separado.",
+    "Los que son de los dos son múltiplos de $15$: no los cuentes dos veces."
+  ],
+  "solution": "**Respuesta: $47$.**\n\n**Paso 1, múltiplos de $3$.** $3, 6, \\dots, 99$: son $99 / 3 = 33$.\n\n**Paso 2, múltiplos de $5$.** $5, 10, \\dots, 100$: son $20$.\n\n**Paso 3, los contados dos veces.** Los múltiplos de $3$ y de $5$ a la vez son los múltiplos de $\\operatorname{mcm}(3, 5) = 15$: $15, 30, \\dots, 90$, que son $6$. Aparecieron en las dos listas.\n\n**Paso 4, corregir.** $33 + 20 - 6 = 47$.\n\n> **Qué aprender:** al juntar dos listas, resta lo que está en ambas. Los múltiplos comunes son los del mcm.",
+  "answerHash": "523d5d8eede4eb31c552931bf4fe13c13cda58f8bf8b349c964648c97ceed5f5"
+}

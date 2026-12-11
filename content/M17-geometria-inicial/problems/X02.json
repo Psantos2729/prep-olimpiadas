@@ -1,0 +1,10 @@
+{
+  "id": "M17-X02",
+  "kind": "numeric",
+  "title": "Una estrella torcida",
+  "source": "Clásico",
+  "statement": "En una estrella de cinco puntas (no regular), cuatro puntas miden $30^\\circ$, $35^\\circ$, $40^\\circ$ y $45^\\circ$. ¿Cuánto mide la quinta, en grados?",
+  "hints": [],
+  "solution": "**Respuesta: $30$.**\n\n**Paso 1, el hecho.** Las cinco puntas de cualquier estrella de cinco puntas suman $180^\\circ$ (con un triángulo y dos ángulos exteriores).\n\n**Paso 2, restar.** $180 - (30 + 35 + 40 + 45) = 180 - 150 = 30$.",
+  "answerHash": "6aceabb988a58e0f7b17e8d908f1b0d4fbcd135ecfb8aaf9158f712e62f58dd7"
+}

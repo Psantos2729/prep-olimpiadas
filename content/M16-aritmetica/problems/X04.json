@@ -1,0 +1,10 @@
+{
+  "id": "M16-X04",
+  "kind": "numeric",
+  "title": "Un telescopio largo",
+  "source": "Clásico",
+  "statement": "Calcula $\\dfrac{1}{1 \\cdot 2} + \\dfrac{1}{2 \\cdot 3} + \\cdots + \\dfrac{1}{2024 \\cdot 2025}$.",
+  "hints": [],
+  "solution": "**Respuesta: $\\frac{2024}{2025}$.**\n\n**Paso 1, partir cada término.** $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$ (comprueba: $\\frac{(k+1) - k}{k(k+1)}$).\n\n**Paso 2, escribir la suma.** $\\left(1 - \\frac12\\right) + \\left(\\frac12 - \\frac13\\right) + \\cdots + \\left(\\frac{1}{2024} - \\frac{1}{2025}\\right)$.\n\n**Paso 3, cancelar.** Cada fracción del medio aparece una vez con $+$ y una con $-$. Queda $1 - \\frac{1}{2025} = \\frac{2024}{2025}$.",
+  "answerHash": "be78a09db51496e6940c134c98e271d8856f6485b385c3678598a6babd8f422a"
+}

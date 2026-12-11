@@ -1,0 +1,38 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuánto vale $5!$?",
+    "answer": "120",
+    "why": "$5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1 = 120$."
+  },
+  {
+    "section": "La receta",
+    "q": "¿De cuántas formas se sientan $4$ personas en fila si Ana debe ir en la primera silla?",
+    "answer": "6",
+    "why": "Ana fija; los otros $3$ se ordenan de $3! = 6$ formas."
+  },
+  {
+    "section": "La receta",
+    "q": "¿De cuántas formas se sientan $4$ personas en fila si Ana y Beto van juntos?",
+    "answer": "12",
+    "why": "Bloque más $2$ personas: $3! = 6$; dentro del bloque $2$. $6 \\cdot 2 = 12$."
+  },
+  {
+    "section": "La receta",
+    "q": "¿Cuántos anagramas tiene $\\text{OSO}$?",
+    "answer": "3",
+    "why": "$\\frac{3!}{2!} = 3$: OSO, OOS, SOO."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Contaste $48$ órdenes con Ana y Beto juntos y $70$ con ellos separados, de un total de $120$. ¿Qué concluyes?",
+    "options": [
+      "Todo está bien",
+      "El total está mal",
+      "Hay un error: juntos más separados debe dar $120$",
+      "Es normal que no sumen"
+    ],
+    "answer": 2,
+    "why": "Cada orden es \"juntos\" o \"separados\", nunca los dos: deben sumar el total."
+  }
+]

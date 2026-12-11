@@ -1,7 +1,7 @@
 {
   "id": "M13",
   "position": 13,
-  "zone": 5,
+  "zone": 6,
   "title": "Transformaciones y proyectiva",
   "summary": "Homotecia, semejanza espiral, inversión, polo y polar.",
   "prerequisites": [

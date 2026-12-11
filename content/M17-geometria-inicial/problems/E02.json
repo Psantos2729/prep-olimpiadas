@@ -1,0 +1,13 @@
+{
+  "id": "M17-E02",
+  "kind": "numeric",
+  "title": "El dodecágono",
+  "source": "Clásico",
+  "statement": "¿Cuánto mide, en grados, cada ángulo interior de un polígono regular de $12$ lados?",
+  "hints": [
+    "¿Cuánto mide cada ángulo exterior?",
+    "Interior y exterior suman $180^\\circ$."
+  ],
+  "solution": "**Respuesta: $150$.**\n\n**Paso 1, exterior.** Los exteriores suman $360^\\circ$; cada uno mide $360 / 12 = 30^\\circ$.\n\n**Paso 2, interior.** $180 - 30 = 150$. Comprobación: $(12 - 2) \\cdot 180 / 12 = 150$. ✓\n\n> **Qué aprender:** en polígonos regulares, empieza por el exterior.",
+  "answerHash": "159fc0dee6516e8b595c4543bb3291b98bfb5f8d5f3c5012e1adc01cfce1b6df"
+}

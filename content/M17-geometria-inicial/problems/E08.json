@@ -1,0 +1,26 @@
+{
+  "id": "M17-E08",
+  "kind": "proof",
+  "title": "Los ángulos de un cuadrilátero",
+  "source": "Clásico",
+  "statement": "Prueba que los cuatro ángulos interiores de un cuadrilátero convexo $ABCD$ suman $360^\\circ$.",
+  "hints": [
+    "Traza una diagonal.",
+    "Cada triángulo aporta $180^\\circ$."
+  ],
+  "rubric": [
+    {
+      "criterion": "Traza una diagonal y explica que parte al cuadrilátero en dos triángulos.",
+      "points": 2
+    },
+    {
+      "criterion": "Explica cómo se reparten los ángulos en los vértices que toca la diagonal.",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye $2 \\cdot 180^\\circ = 360^\\circ$.",
+      "points": 2
+    }
+  ],
+  "solution": "**Paso 1, partir.** Traza la diagonal $AC$. Como el cuadrilátero es convexo, queda adentro y lo parte en los triángulos $ABC$ y $ACD$.\n\n**Paso 2, repartir los ángulos.** En $A$, la diagonal parte $\\angle A$ en $\\angle BAC + \\angle CAD$. En $C$, parte $\\angle C$ en $\\angle BCA + \\angle ACD$. Los ángulos $\\angle B$ y $\\angle D$ quedan enteros en un triángulo cada uno.\n\n**Paso 3, sumar.** Los ángulos de $ABC$ suman $180^\\circ$ y los de $ACD$ también. Juntos son exactamente $\\angle A + \\angle B + \\angle C + \\angle D$, así que suman $360^\\circ$. $\\blacksquare$\n\n> **Qué aprender:** una diagonal convierte un cuadrilátero en dos triángulos."
+}

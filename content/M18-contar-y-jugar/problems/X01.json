@@ -1,0 +1,10 @@
+{
+  "id": "M18-X01",
+  "kind": "numeric",
+  "title": "Un abanico más grande",
+  "source": "Clásico",
+  "statement": "Desde el vértice $A$ de un triángulo salen $5$ segmentos hasta el lado opuesto, partiéndolo en $6$ pedazos. ¿Cuántos triángulos hay en el dibujo?",
+  "hints": [],
+  "solution": "**Respuesta: $21$.**\n\n**Paso 1, qué decide un triángulo.** Todos tienen vértice $A$; los otros dos vértices son $2$ de los $7$ puntos del lado opuesto.\n\n**Paso 2, contar parejas.** $6 + 5 + 4 + 3 + 2 + 1 = 21$.",
+  "answerHash": "b09ef7d45f6a5375dcc6d7fa8491ecacd82be65f6d5d5b03ce3655a4cdf0bab8"
+}

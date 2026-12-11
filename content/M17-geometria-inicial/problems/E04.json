@@ -1,0 +1,13 @@
+{
+  "id": "M17-E04",
+  "kind": "numeric",
+  "title": "Una escalera",
+  "source": "Clásico",
+  "statement": "Una escalera de $17$ m está apoyada en una pared. Su pie está a $8$ m de la pared. ¿A qué altura toca la pared?",
+  "hints": [
+    "Pared y suelo forman un ángulo recto.",
+    "La escalera es la hipotenusa."
+  ],
+  "solution": "**Respuesta: $15$ m.**\n\n**Paso 1, el triángulo.** Pared y suelo forman $90^\\circ$. La escalera es la hipotenusa ($17$); la distancia al pie, un cateto ($8$).\n\n**Paso 2, Pitágoras.** $h^2 = 17^2 - 8^2 = 289 - 64 = 225$, $h = 15$.\n\n> **Qué aprender:** busca el ángulo recto escondido en la situación.",
+  "answerHash": "afa7e590bac7f1ea97ae6500ee2429914751055db905f367b1f339ba6a047ed3"
+}

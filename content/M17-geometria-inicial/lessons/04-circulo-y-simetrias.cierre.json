@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué es un ángulo inscrito?",
+    "options": [
+      "Uno con vértice en el centro",
+      "Uno con vértice sobre la circunferencia y lados que son cuerdas",
+      "Uno de $90^\\circ$",
+      "Uno formado por dos radios"
+    ],
+    "answer": 1,
+    "why": "El de vértice en el centro es el **central**."
+  },
+  {
+    "section": "Las reglas",
+    "q": "Un ángulo central mide $110^\\circ$. ¿Cuánto mide (en grados) un ángulo inscrito que abarca el mismo arco?",
+    "answer": "55",
+    "why": "El inscrito es la mitad del central."
+  },
+  {
+    "section": "Las reglas",
+    "q": "$AB$ es diámetro y $C$ está en la circunferencia. ¿Cuánto mide $\\angle ACB$?",
+    "options": [
+      "$180^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "Depende de dónde esté $C$"
+    ],
+    "answer": 1,
+    "why": "Abarca medio círculo: la mitad de $180^\\circ$."
+  },
+  {
+    "section": "La receta",
+    "q": "Una tangente desde $P$ toca en $T$ un círculo de centro $O$ y radio $6$. Si $PO = 10$, ¿cuánto mide $PT$?",
+    "answer": "8",
+    "why": "$OT \\perp PT$: $PT^2 = 100 - 36 = 64$."
+  },
+  {
+    "section": "La receta",
+    "q": "Debes ir de $A$ a una recta y luego a $B$ (los dos del mismo lado) por el camino más corto. ¿Qué haces?",
+    "options": [
+      "Ir derecho a la recta desde $A$",
+      "Ir al punto medio de la recta",
+      "Reflejar $B$ en la recta y unir $A$ con el reflejo",
+      "Reflejar la recta"
+    ],
+    "answer": 2,
+    "why": "El reflejo convierte el camino quebrado en uno recto, y la recta es lo más corto."
+  }
+]

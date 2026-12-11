@@ -1,0 +1,10 @@
+{
+  "id": "M17-X04",
+  "kind": "numeric",
+  "title": "Rectángulo por su diagonal",
+  "source": "Clásico",
+  "statement": "Un rectángulo tiene diagonal $25$ y un lado $7$. Halla su área.",
+  "hints": [],
+  "solution": "**Respuesta: $168$.**\n\n**Paso 1, triángulo rectángulo.** La diagonal parte el rectángulo en dos triángulos rectángulos con hipotenusa $25$ y un cateto $7$.\n\n**Paso 2, Pitágoras.** El otro lado: $\\sqrt{625 - 49} = \\sqrt{576} = 24$.\n\n**Paso 3, área.** $7 \\cdot 24 = 168$.",
+  "answerHash": "ca34a68ce3b04d9bacca617e9a229e5e340b6305c895e63eab2926ed1895fc9c"
+}

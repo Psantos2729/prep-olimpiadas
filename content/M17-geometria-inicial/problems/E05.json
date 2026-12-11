@@ -1,0 +1,13 @@
+{
+  "id": "M17-E05",
+  "kind": "numeric",
+  "title": "Área de un isósceles",
+  "source": "Clásico",
+  "statement": "Halla el área de un triángulo de lados $5$, $5$ y $6$.",
+  "hints": [
+    "Traza la altura sobre el lado $6$.",
+    "Cae en el punto medio: usa Pitágoras con $5$ y $3$."
+  ],
+  "solution": "**Respuesta: $12$.**\n\n**Paso 1, la altura.** Desde el vértice entre los lados $5$, la altura cae en el punto medio de la base $6$: la parte en $3$ y $3$.\n\n**Paso 2, Pitágoras.** $h^2 = 25 - 9 = 16$, $h = 4$.\n\n**Paso 3, área.** $\\frac{6 \\cdot 4}{2} = 12$. Con Herón: $s = 8$, $\\sqrt{8 \\cdot 3 \\cdot 3 \\cdot 2} = \\sqrt{144} = 12$. ✓\n\n> **Qué aprender:** en un isósceles, la altura a la base la parte por la mitad.",
+  "answerHash": "f358f3b2adda7a4e99a5ad4866795bc5c3362957dba45cab1f9a7db44cc6e212"
+}

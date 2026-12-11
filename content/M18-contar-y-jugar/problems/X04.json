@@ -1,0 +1,16 @@
+{
+  "id": "M18-X04",
+  "kind": "choice",
+  "title": "¿Sin levantar el lápiz?",
+  "source": "Clásico",
+  "statement": "Una red conectada tiene seis vértices con grados $2$, $3$, $4$, $3$, $5$ y $1$. ¿Se puede recorrer pasando exactamente una vez por cada arista?",
+  "options": [
+    "Sí, empezando en el vértice de grado $5$",
+    "Sí, porque la suma de grados es par",
+    "Sí, empezando en cualquier vértice",
+    "No, porque tiene cuatro vértices de grado impar"
+  ],
+  "answer": 3,
+  "hints": [],
+  "solution": "**Paso 1, contar impares.** Grados impares: $3$, $3$, $5$, $1$. Son cuatro.\n\n**Paso 2, la regla.** Solo el vértice donde empiezas y el donde terminas pueden tener grado impar: a lo más dos.\n\n**Paso 3, conclusión.** Con cuatro, no se puede."
+}

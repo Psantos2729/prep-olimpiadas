@@ -1,0 +1,13 @@
+{
+  "id": "M16-E01",
+  "kind": "numeric",
+  "title": "Un producto que casi se cancela",
+  "source": "Clásico",
+  "statement": "Calcula $2025^2 - 2024 \\cdot 2026$ sin calculadora.",
+  "hints": [
+    "Escribe $2024$ y $2026$ usando $2025$.",
+    "$(a - 1)(a + 1) = a^2 - 1$."
+  ],
+  "solution": "**Respuesta: $1$.**\n\n**Paso 1, ver la forma.** $2024 = 2025 - 1$ y $2026 = 2025 + 1$.\n\n**Paso 2, diferencia de cuadrados.** $(2025 - 1)(2025 + 1) = 2025^2 - 1$.\n\n**Paso 3, restar.** $2025^2 - (2025^2 - 1) = 1$.\n\n> **Qué aprender:** escribe los números alrededor de uno central; muchas cuentas grandes se cancelan.",
+  "answerHash": "194d4a4cc0dd0db1a6ce99f715db17d1fee6c61db8845ea6fec4b33912b4cf26"
+}

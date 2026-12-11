@@ -1,0 +1,10 @@
+{
+  "id": "M16-X06",
+  "kind": "numeric",
+  "title": "Cifras escondidas y el 36",
+  "source": "Clásico",
+  "statement": "¿Cuántos números de la forma $\\overline{5a7b}$ son múltiplos de $36$?",
+  "hints": [],
+  "solution": "**Respuesta: $3$.**\n\n**Paso 1, partir.** $36 = 4 \\cdot 9$, sin divisores comunes.\n\n**Paso 2, regla del $4$.** $\\overline{7b}$ múltiplo de $4$: $72$ o $76$. Así $b = 2$ o $b = 6$.\n\n**Paso 3, regla del $9$.** Suma $12 + a + b$. Con $b = 2$: $14 + a$, solo $a = 4$. Con $b = 6$: $18 + a$, $a = 0$ o $a = 9$.\n\n**Paso 4, contar.** $5472$, $5076$, $5976$: tres números.",
+  "answerHash": "77850f0a497f45f1a0464b23ae71ead13df994ee3033e9ed37923d74fee14816"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "M18-E03",
+  "kind": "numeric",
+  "title": "Anagramas de AMAPOLA",
+  "source": "Clásico",
+  "statement": "¿Cuántos anagramas (con o sin sentido) tiene la palabra $\\text{AMAPOLA}$?",
+  "hints": [
+    "Cuenta como si las tres $A$ fueran distintas.",
+    "Cada palabra real se contó $3!$ veces."
+  ],
+  "solution": "**Respuesta: $840$.**\n\n**Paso 1, como distintas.** $7$ letras: $7! = 5040$ órdenes.\n\n**Paso 2, repetidas.** Hay tres $A$; reordenarlas no cambia la palabra: $3! = 6$ veces cada una.\n\n**Paso 3, dividir.** $5040 / 6 = 840$.\n\n> **Qué aprender:** divide entre las formas de reordenar las letras repetidas.",
+  "answerHash": "066703850113fb4f0213f102e9727e87f79dfef5508809c85386a2578225d3a6"
+}

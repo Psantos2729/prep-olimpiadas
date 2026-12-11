@@ -1,0 +1,10 @@
+{
+  "id": "M18-X06",
+  "kind": "numeric",
+  "title": "Dos caras en el cubo de 6",
+  "source": "Clásico",
+  "statement": "Un cubo de $6 \\times 6 \\times 6$ se pinta por fuera y se corta en cubitos de $1$. ¿Cuántos tienen exactamente dos caras pintadas?",
+  "hints": [],
+  "solution": "**Respuesta: $48$.**\n\n**Paso 1, dónde están.** En las aristas, sin las esquinas (que tienen tres).\n\n**Paso 2, por arista.** $6 - 2 = 4$ cubitos.\n\n**Paso 3, total.** $12$ aristas por $4$: $48$.",
+  "answerHash": "bd3bae8f45cc5163d601af21ff05805bff3d6d2201b05c2acb64d9983b13afb3"
+}

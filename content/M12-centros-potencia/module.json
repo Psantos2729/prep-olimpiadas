@@ -1,7 +1,7 @@
 {
   "id": "M12",
   "position": 12,
-  "zone": 5,
+  "zone": 6,
   "title": "Centros y potencia",
   "summary": "Incentro y excentro, ortocentro, potencia de un punto y eje radical.",
   "prerequisites": [

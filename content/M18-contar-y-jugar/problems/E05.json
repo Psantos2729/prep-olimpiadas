@@ -1,0 +1,13 @@
+{
+  "id": "M18-E05",
+  "kind": "numeric",
+  "title": "Cifras distintas",
+  "source": "Clásico",
+  "statement": "¿Cuántos números de tres cifras tienen sus tres cifras distintas?",
+  "hints": [
+    "La primera cifra no puede ser $0$.",
+    "Llena las cifras de izquierda a derecha."
+  ],
+  "solution": "**Respuesta: $648$.**\n\n**Paso 1, la primera.** No puede ser $0$: $9$ opciones.\n\n**Paso 2, la segunda.** Cualquiera menos la primera (el $0$ ya se vale): $9$.\n\n**Paso 3, la tercera.** Cualquiera menos las dos usadas: $8$.\n\n**Paso 4, producto.** $9 \\cdot 9 \\cdot 8 = 648$.\n\n> **Qué aprender:** llena primero el lugar con restricción (la primera cifra).",
+  "answerHash": "a4b09fd007664fb807e9dbdc562e00a51e4c245c23615473d9aa594b87f29183"
+}

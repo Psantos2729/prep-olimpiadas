@@ -14,9 +14,11 @@ function checkMath(text: string) {
 }
 
 describe('módulos', () => {
-  it('progresión lineal: cada módulo pide solo el anterior y las zonas suben de 1 a 6', () => {
+  it('progresión lineal: los de El Inicio están abiertos, el siguiente pide todos ellos y luego cada uno pide el anterior', () => {
+    const base = MODULES.filter((m) => m.zone === 1).map((m) => m.id);
     MODULES.forEach((m, i) => {
-      expect(m.prerequisites, m.id).toEqual(i ? [MODULES[i - 1].id] : []);
+      const want = m.zone === 1 ? [] : i === base.length ? base : [MODULES[i - 1].id];
+      expect(m.prerequisites, m.id).toEqual(want);
       expect(m.zone, m.id).toBeGreaterThanOrEqual(i ? MODULES[i - 1].zone : 1);
       expect(m.zone, m.id).toBeLessThanOrEqual(i ? MODULES[i - 1].zone + 1 : 1);
     });

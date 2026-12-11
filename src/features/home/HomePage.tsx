@@ -20,7 +20,7 @@ export function HomePage() {
   const mastered = MODULES.filter((m) => moduleStatus(m, exams) === 'mastered').length;
   const solved = Object.values(problems).filter((p) => p.solved).length;
   const current = MODULES.find((m) => moduleStatus(m, exams) !== 'mastered');
-  const hereZone = current?.zone ?? ZONES.length + 1; // 7 = ya venciste todo
+  const hereZone = current?.zone ?? ZONES.length + 1; // una más que la última = ya venciste todo
   const [shown, setShown] = useState(Math.min(hereZone, ZONES.length));
 
   const z = ZONES[shown - 1];
@@ -67,7 +67,7 @@ export function HomePage() {
         {mods.map((m) => {
           const status: ModuleStatus = moduleStatus(m, exams);
           const [done, total] = progressOf(m);
-          const prev = m.prerequisites[0];
+          const prev = m.prerequisites.find((p) => !exams[p]?.passedAt);
           return (
             <Link key={m.id} to={`/modulo/${m.id}`} className={`mcard mcard--${status} ${isBoss(m) ? 'mcard--boss' : ''}`}>
               <span className="mcard__tag">{m.id} · {isBoss(m) && status !== 'mastered' ? 'PELEA DE ZONA' : TAG[status]}</span>

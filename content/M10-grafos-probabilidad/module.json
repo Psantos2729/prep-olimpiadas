@@ -1,7 +1,7 @@
 {
   "id": "M10",
   "position": 10,
-  "zone": 4,
+  "zone": 5,
   "title": "Grafos y probabilidad",
   "summary": "Grados, caminos, Hall, esperanza y método probabilístico.",
   "prerequisites": [

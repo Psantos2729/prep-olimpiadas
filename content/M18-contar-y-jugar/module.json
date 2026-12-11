@@ -1,0 +1,14 @@
+{
+  "id": "M18",
+  "position": -1,
+  "zone": 1,
+  "title": "Contar y jugar",
+  "summary": "Contar figuras, factorial y permutaciones, poliminós y dados, caminos de Euler y Hamilton, Hanoi y juegos.",
+  "prerequisites": [],
+  "sources": [
+    "oma-teoria-comb",
+    "ext-rocks"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

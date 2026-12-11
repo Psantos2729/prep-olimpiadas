@@ -6,20 +6,20 @@ import { ZONES } from '@/content/zones';
 import { useProgress } from '@/state/progress';
 import { Button } from '@/ui/primitives/Button';
 
-/** Práctica suelta: todos los problemas de los módulos ya dominados, mezclados. Se abre al vencer la zona 1. */
+/** Práctica suelta: todos los problemas de los módulos ya dominados, mezclados. Se abre al vencer el Valle (zona 2). */
 export function PracticePage() {
   const { exams, problems } = useProgress();
   const navigate = useNavigate();
   const [zone, setZone] = useState(0); // 0 = todas
   const [pending, setPending] = useState(true);
   const won = MODULES.filter((m) => exams[m.id]?.passedAt);
-  const open = MODULES.filter((m) => m.zone === 1).every((m) => exams[m.id]?.passedAt);
+  const open = MODULES.filter((m) => m.zone <= 2).every((m) => exams[m.id]?.passedAt);
 
   if (!open)
     return (
       <main className="col">
         <h1 className="display">Práctica general</h1>
-        <p className="muted">Se abre al vencer al {ZONES[0].enemy}, el jefe del {ZONES[0].name}.</p>
+        <p className="muted">Se abre al vencer al {ZONES[1].enemy}, el jefe del {ZONES[1].name}.</p>
       </main>
     );
 

@@ -1,0 +1,26 @@
+{
+  "id": "M16-E08",
+  "kind": "proof",
+  "title": "Cinco consecutivos",
+  "source": "Clásico",
+  "statement": "Prueba que la suma de cinco enteros consecutivos siempre es múltiplo de $5$.",
+  "hints": [
+    "Llama $n$ al número del medio.",
+    "Escribe los cinco y suma: los extremos se cancelan."
+  ],
+  "rubric": [
+    {
+      "criterion": "Escribe los cinco números con una sola letra, sin usar ejemplos concretos.",
+      "points": 2
+    },
+    {
+      "criterion": "Calcula la suma correctamente ($5n$ o $5m + 10$).",
+      "points": 3
+    },
+    {
+      "criterion": "Concluye que es múltiplo de $5$ explicando por qué.",
+      "points": 2
+    }
+  ],
+  "solution": "**Paso 1, nombrar.** Llama $n$ al del medio. Los cinco son $n - 2, n - 1, n, n + 1, n + 2$.\n\n**Paso 2, sumar.** Los $-2$ y $+2$ se cancelan, igual que $-1$ y $+1$: la suma es $5n$.\n\n**Paso 3, concluir.** $5n$ es $5$ veces un entero: múltiplo de $5$. $\\blacksquare$\n\n**Comprobación.** $3 + 4 + 5 + 6 + 7 = 25 = 5 \\cdot 5$. ✓\n\n> **Qué aprender:** con una cantidad impar de consecutivos, ponle nombre al del medio: la suma queda simétrica."
+}

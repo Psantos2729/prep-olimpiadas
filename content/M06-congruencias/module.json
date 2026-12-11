@@ -1,7 +1,7 @@
 {
   "id": "M06",
   "position": 6,
-  "zone": 3,
+  "zone": 4,
   "title": "Divisibilidad y congruencias",
   "summary": "mcd, Euclides, Fermat, Euler, Wilson y teorema chino del resto.",
   "prerequisites": [

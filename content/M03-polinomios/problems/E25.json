@@ -1,0 +1,18 @@
+{
+  "id": "M03-E25",
+  "kind": "choice",
+  "title": "¿Cuál es irreducible?",
+  "source": "Clásico",
+  "statement": "¿Cuál de estos polinomios es irreducible por el criterio de Eisenstein aplicado directamente?",
+  "options": [
+    "$x^2 + 6x + 9$",
+    "$x^3 + 2x + 3$",
+    "$x^3 + 6x + 3$",
+    "$x^2 + 4$"
+  ],
+  "answer": 2,
+  "hints": [
+    "El primo debe dividir exactamente una vez al término independiente."
+  ],
+  "solution": "**Paso 1, revisar cada uno.** $x^3 + 6x + 3$: con $p = 3$, divide a $6$, a $3$ y al $0$; no al $1$; $9 \\nmid 3$. ✓\n\n**Paso 2, los otros.** $x^2 + 6x + 9$: el único primo de $9$ es $3$ y $9 \\mid 9$, falla. $x^3 + 2x + 3$: $2$ y $3$ no tienen un primo común. $x^2 + 4$: $p = 2$ falla porque $4 \\mid 4$.\n\n> **Qué aprender:** revisa las tres condiciones, sobre todo la de $p^2$."
+}

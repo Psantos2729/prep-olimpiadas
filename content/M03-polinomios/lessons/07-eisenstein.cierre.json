@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué significa que un polinomio entero sea irreducible?",
+    "options": [
+      "No es producto de dos polinomios enteros de grado $\\ge 1$",
+      "No tiene raíces reales",
+      "Su grado es primo",
+      "Sus coeficientes son primos"
+    ],
+    "answer": 0,
+    "why": "Es la versión de \"primo\" para polinomios."
+  },
+  {
+    "section": "El criterio",
+    "q": "Para aplicar Eisenstein con el primo $p$, ¿qué **no** debe pasar?",
+    "options": [
+      "Que $p$ divida al término independiente",
+      "Que $p^2$ divida al término independiente",
+      "Que $p$ divida a los coeficientes del medio",
+      "Que el polinomio sea mónico"
+    ],
+    "answer": 1,
+    "why": "Las condiciones: $p$ divide a todos menos el principal, no al principal, y $p^2$ no divide al independiente."
+  },
+  {
+    "section": "El criterio",
+    "q": "¿Con qué primo se aplica Eisenstein a $x^3 + 14x + 7$?",
+    "answer": "7",
+    "why": "$7$ divide a $14$, $7$ y al $0$ de $x^2$; no al $1$; $49 \\nmid 7$."
+  },
+  {
+    "section": "La receta",
+    "q": "Ningún primo sirve para $P(x)$. ¿Qué intentas?",
+    "options": [
+      "Concluir que factoriza",
+      "Aplicar Eisenstein a $P(x + 1)$",
+      "Concluir que es irreducible",
+      "Multiplicar $P$ por $2$"
+    ],
+    "answer": 1,
+    "why": "Trasladar la variable no cambia si factoriza o no, y puede hacer aparecer el primo."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Eisenstein no aplica a un polinomio. ¿Qué puedes concluir?",
+    "options": [
+      "Que factoriza",
+      "Que tiene raíces racionales",
+      "Nada por eso solo",
+      "Que es irreducible"
+    ],
+    "answer": 2,
+    "why": "Es un criterio suficiente, no necesario: $x^2 + 1$ es irreducible y no hay primo directo."
+  }
+]

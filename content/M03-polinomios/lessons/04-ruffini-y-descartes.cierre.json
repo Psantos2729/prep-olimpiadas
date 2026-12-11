@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las tres herramientas",
+    "q": "Con Ruffini, ¿qué resto deja $x^3 + 2x^2 - x + 4$ al dividir entre $x - 2$?",
+    "answer": "18",
+    "why": "$P(2) = 8 + 8 - 2 + 4 = 18$."
+  },
+  {
+    "section": "Las tres herramientas",
+    "q": "¿Cuál de estos **no** puede ser raíz racional de $3x^3 + x - 2$?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$1$",
+      "$-\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "why": "El denominador debe dividir a $3$; el $2$ no lo divide."
+  },
+  {
+    "section": "Las tres herramientas",
+    "q": "$P(x)$ tiene coeficientes con signos $+, -, +, -$. ¿Cuántas raíces positivas puede tener?",
+    "options": [
+      "$3$ o $1$",
+      "Exactamente $3$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": 0,
+    "why": "Hay $3$ cambios de signo; Descartes permite $3$ o $3 - 2 = 1$."
+  },
+  {
+    "section": "La receta",
+    "q": "Encontraste que $r$ es raíz de un cúbico con Ruffini. ¿Qué haces ahora?",
+    "options": [
+      "Resolver la cuadrática que quedó como cociente",
+      "Probar otros candidatos en el cúbico original",
+      "Usar Descartes",
+      "Nada, ya terminaste"
+    ],
+    "answer": 0,
+    "why": "Bajar el grado es el objetivo: el cociente es una cuadrática que resuelves con la fórmula."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "¿Cómo compruebas una división con Ruffini?",
+    "options": [
+      "Haciendo Ruffini otra vez",
+      "Sumando los coeficientes",
+      "No se puede comprobar",
+      "Multiplicando $(x - r)$ por el cociente y sumando el resto"
+    ],
+    "answer": 3,
+    "why": "Debe reconstruir $P(x)$. También el resto debe ser $P(r)$."
+  }
+]

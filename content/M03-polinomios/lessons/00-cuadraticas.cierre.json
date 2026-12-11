@@ -1,0 +1,44 @@
+[
+  {
+    "section": "La fórmula",
+    "q": "¿Cuánto vale el discriminante de $3x^2 - 4x + 1$?",
+    "answer": "4",
+    "why": "$b^2 - 4ac = 16 - 12 = 4$."
+  },
+  {
+    "section": "La fórmula",
+    "q": "Si $\\Delta < 0$, ¿cuántas raíces reales tiene la cuadrática?",
+    "options": [
+      "Ninguna",
+      "Una doble",
+      "Dos",
+      "Depende de $a$"
+    ],
+    "answer": 0,
+    "why": "La raíz cuadrada de un negativo no es real: las dos raíces son complejas."
+  },
+  {
+    "section": "La receta",
+    "q": "¿Cuál es el valor mínimo de $x^2 + 4x + 10$?",
+    "answer": "6",
+    "why": "$(x + 2)^2 + 6$: el cuadrado es como mínimo $0$."
+  },
+  {
+    "section": "La receta",
+    "q": "¿Para qué $k$ positivo tiene raíz doble $x^2 - kx + 16$?",
+    "answer": "8",
+    "why": "$\\Delta = k^2 - 64 = 0$, así que $k = 8$ (o $-8$)."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Cambiaste $y = x^2$ y obtuviste $y = 4$ e $y = -1$. ¿Qué soluciones reales tiene la ecuación original?",
+    "options": [
+      "$x = 4$ y $x = -1$",
+      "$x = 2$ y $x = -2$",
+      "$x = \\pm 2$ y $x = \\pm 1$",
+      "Solo $x = 2$"
+    ],
+    "answer": 1,
+    "why": "$x^2 = -1$ no tiene solución real. Vuelve siempre a la variable original y descarta."
+  }
+]

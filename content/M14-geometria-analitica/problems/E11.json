@@ -1,0 +1,13 @@
+{
+  "id": "M14-E11",
+  "kind": "numeric",
+  "title": "Una potencia con De Moivre",
+  "source": "Clásico",
+  "statement": "Calcula $\\left(\\sqrt3 + i\\right)^{6}$.",
+  "hints": [
+    "Escribe $\\sqrt3 + i$ en forma polar.",
+    "Su ángulo es $30^\\circ$."
+  ],
+  "solution": "**Respuesta: $-64$.**\n\n**Paso 1, polar.** $|\\sqrt3 + i| = \\sqrt{3 + 1} = 2$; el ángulo es $30^\\circ$ (coseno $\\frac{\\sqrt3}{2}$, seno $\\frac12$).\n\n**Paso 2, De Moivre.** $2^6 e^{i \\cdot 180^\\circ} = 64 \\cdot (-1) = -64$.\n\n**Comprobación.** $(\\sqrt3 + i)^2 = 2 + 2\\sqrt3 i$ y $(\\sqrt3 + i)^3 = (2 + 2\\sqrt3 i)(\\sqrt3 + i) = 8i$; al cuadrado, $-64$. ✓\n\n> **Qué aprender:** módulo a la $n$, ángulo por $n$.",
+  "answerHash": "363c98e2d0f3f53a0c851e2242a4a0ba311b42d92cc87452de135b736551282e"
+}

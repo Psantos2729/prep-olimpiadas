@@ -1,0 +1,13 @@
+{
+  "id": "M03-E24",
+  "kind": "numeric",
+  "title": "Cubos de las raíces",
+  "source": "Clásico",
+  "statement": "$a, b, c$ son las raíces de $x^3 - 3x^2 + x + 2$. Calcula $a^3 + b^3 + c^3$.",
+  "hints": [
+    "Saca $e_1, e_2, e_3$ con Vieta (ojo con los signos).",
+    "$p_3 = e_1^3 - 3e_1e_2 + 3e_3$."
+  ],
+  "solution": "**Respuesta: $12$.**\n\n**Paso 1, Vieta.** Comparando con $x^3 - e_1x^2 + e_2x - e_3$: $e_1 = 3$, $e_2 = 1$, $e_3 = -2$.\n\n**Paso 2, la identidad.** $p_3 = e_1^3 - 3e_1e_2 + 3e_3 = 27 - 9 - 6 = 12$.\n\n**Paso 3, comprobar de otra forma.** Cada raíz cumple $x^3 = 3x^2 - x - 2$. Sumando las tres: $p_3 = 3p_2 - p_1 - 6$, con $p_1 = 3$ y $p_2 = e_1^2 - 2e_2 = 7$: $21 - 3 - 6 = 12$. ✓\n\n> **Qué aprender:** cuidado con el signo de $e_3$: el término independiente es $-e_3$.",
+  "answerHash": "94c2d0afe872fc51ee89cbbda4ea188ad9bb2d9483888422cebf99a464844cf8"
+}

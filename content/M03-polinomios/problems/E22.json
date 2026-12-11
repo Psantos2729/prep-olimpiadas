@@ -1,0 +1,13 @@
+{
+  "id": "M03-E22",
+  "kind": "numeric",
+  "title": "Raíces de un cúbico",
+  "source": "Clásico",
+  "statement": "Las raíces de $2x^3 - 9x^2 + 7x + 6$ son tres números racionales. ¿Cuál es la mayor?",
+  "hints": [
+    "Haz la lista de candidatos $\\pm\\frac{p}{q}$.",
+    "Prueba $x = 2$ y divide con Ruffini."
+  ],
+  "solution": "**Respuesta: $3$.**\n\n**Paso 1, candidatos.** $\\pm 1, \\pm 2, \\pm 3, \\pm 6, \\pm \\frac12, \\pm \\frac32$.\n\n**Paso 2, probar.** $P(2) = 16 - 36 + 14 + 6 = 0$. ✓\n\n**Paso 3, Ruffini con $2$.** $2, -5, -3, 0$: cociente $2x^2 - 5x - 3 = (2x + 1)(x - 3)$.\n\n**Paso 4, las raíces.** $2$, $3$, $-\\frac12$. La mayor es $3$.\n\n> **Qué aprender:** una raíz basta para bajar a una cuadrática.",
+  "answerHash": "b7cbd5c0f874497988207cce9e8bcaefdbe9ed5d416d1f450e6a1b4614ddca15"
+}

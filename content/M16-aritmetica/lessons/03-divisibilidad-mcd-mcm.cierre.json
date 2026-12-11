@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué significa $a \\mid b$?",
+    "options": [
+      "$a$ es múltiplo de $b$",
+      "$a$ dividido entre $b$",
+      "$a$ y $b$ son primos",
+      "$b$ es múltiplo de $a$"
+    ],
+    "answer": 3,
+    "why": "$4 \\mid 20$ porque $20 = 4 \\cdot 5$: $a$ es divisor de $b$."
+  },
+  {
+    "section": "Las reglas",
+    "q": "¿Es $7425$ múltiplo de $9$?",
+    "options": [
+      "No, porque termina en $5$",
+      "No, porque es impar",
+      "No se puede saber sin dividir",
+      "Sí: sus cifras suman $18$"
+    ],
+    "answer": 3,
+    "why": "$7 + 4 + 2 + 5 = 18$, múltiplo de $9$. La última cifra no importa para el $9$."
+  },
+  {
+    "section": "Las reglas",
+    "q": "¿Qué cifra va en el cuadro para que $73\\square 4$ sea múltiplo de $9$?",
+    "answer": "4",
+    "why": "$7 + 3 + \\square + 4 = 14 + \\square$ debe ser múltiplo de $9$: $\\square = 4$ (da $18$)."
+  },
+  {
+    "section": "La receta",
+    "q": "Calcula $\\gcd(84, 120)$.",
+    "answer": "12",
+    "why": "$120 - 84 = 36$; $\\gcd(84, 36)$: $84 = 2 \\cdot 36 + 12$ y $36 = 3 \\cdot 12$. El mcd es $12$."
+  },
+  {
+    "section": "La receta",
+    "q": "Calcula $\\operatorname{mcm}(8, 12)$.",
+    "answer": "24",
+    "why": "$\\gcd(8, 12) = 4$, así que $\\operatorname{mcm} = \\frac{8 \\cdot 12}{4} = 24$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Para revisar si un número es múltiplo de $12$, ¿cómo partes el $12$?",
+    "options": [
+      "$2 \\cdot 6$",
+      "$12 \\cdot 1$",
+      "$4 \\cdot 3$",
+      "$2 \\cdot 2 \\cdot 3$ y revisas el $2$ dos veces"
+    ],
+    "answer": 2,
+    "why": "Los factores no deben compartir divisores. $2$ y $6$ comparten el $2$; $4$ y $3$ no comparten nada."
+  }
+]

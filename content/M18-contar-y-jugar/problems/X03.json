@@ -1,0 +1,10 @@
+{
+  "id": "M18-X03",
+  "kind": "numeric",
+  "title": "Anagramas de BALLENA",
+  "source": "Clásico",
+  "statement": "¿Cuántos anagramas tiene la palabra $\\text{BALLENA}$?",
+  "hints": [],
+  "solution": "**Respuesta: $1260$.**\n\n**Paso 1, como distintas.** $7! = 5040$.\n\n**Paso 2, repetidas.** Dos $A$ y dos $L$: cada palabra se contó $2 \\cdot 2 = 4$ veces.\n\n**Paso 3, dividir.** $5040 / 4 = 1260$.",
+  "answerHash": "77f60d72f5f5bee4772322f9dcbc9c9210690087c862c31ff43a9a0581b0871d"
+}

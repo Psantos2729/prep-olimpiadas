@@ -1,0 +1,13 @@
+{
+  "id": "M17-E03",
+  "kind": "numeric",
+  "title": "Diagonales de un polígono grande",
+  "source": "Clásico",
+  "statement": "¿Cuántas diagonales tiene un polígono convexo de $20$ lados?",
+  "hints": [
+    "¿Cuántas diagonales salen de un vértice?",
+    "Cada diagonal tiene dos puntas."
+  ],
+  "solution": "**Respuesta: $170$.**\n\n**Paso 1, desde un vértice.** Salen $20 - 3 = 17$ diagonales (no a sí mismo ni a sus dos vecinos).\n\n**Paso 2, todos.** $20 \\cdot 17 = 340$, pero cada diagonal se contó desde sus dos puntas.\n\n**Paso 3, dividir.** $340 / 2 = 170$.\n\n> **Qué aprender:** al contar segmentos desde cada punta, divide entre $2$.",
+  "answerHash": "188f08ad5f59a057eb3019b97cdef7f58fb8512982c03bbac316880be55b3979"
+}

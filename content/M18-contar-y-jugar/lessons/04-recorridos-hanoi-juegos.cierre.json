@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué es el grado de un vértice?",
+    "options": [
+      "Su ángulo",
+      "Su distancia al centro",
+      "Cuántas aristas salen de él",
+      "Cuántos vértices hay"
+    ],
+    "answer": 2,
+    "why": "Es lo que se cuenta para decidir si hay recorrido de Euler."
+  },
+  {
+    "section": "Las reglas",
+    "q": "Una red conectada tiene $2$ vértices de grado impar. ¿Se puede dibujar sin levantar el lápiz?",
+    "options": [
+      "Sí, empezando en uno de los impares",
+      "No",
+      "Sí, empezando en cualquier vértice",
+      "Solo si tiene pocos vértices"
+    ],
+    "answer": 0,
+    "why": "Con $2$ impares, el recorrido empieza en uno y termina en el otro."
+  },
+  {
+    "section": "Las reglas",
+    "q": "¿Cuántos movimientos hacen falta para la torre de Hanoi con $6$ discos?",
+    "answer": "63",
+    "why": "$2^6 - 1 = 63$."
+  },
+  {
+    "section": "La receta",
+    "q": "Juego: $30$ fichas, se quitan $1$ o $2$ por turno, gana quien quita la última. Si empiezas, ¿cuántas fichas debes quitar para ganar? (Escribe $0$ si no se puede ganar.)",
+    "answer": "0",
+    "why": "Las perdedoras son los múltiplos de $3$, y $30$ lo es: empiezas en perdedora, así que no puedes asegurar el triunfo."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "¿Qué revisas para estar seguro de que una posición es perdedora?",
+    "options": [
+      "Que alguna jugada lleva a una ganadora",
+      "Que quedan pocas fichas",
+      "Que toda jugada desde ella lleva a una ganadora",
+      "Que el rival tiene menos fichas"
+    ],
+    "answer": 2,
+    "why": "Perdedora: no hay escapatoria. Una sola jugada a una perdedora la volvería ganadora."
+  }
+]

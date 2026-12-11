@@ -1,0 +1,14 @@
+{
+  "id": "M17",
+  "position": -2,
+  "zone": 1,
+  "title": "Geometría desde cero",
+  "summary": "Ángulos, triángulos, áreas, Pitágoras, polígonos, círculo básico y transformaciones.",
+  "prerequisites": [],
+  "sources": [
+    "oma-teoria-geo",
+    "ec-constructions"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

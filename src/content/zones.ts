@@ -1,7 +1,7 @@
 import { MODULES } from './load';
 import type { ModuleDef } from './types';
 
-// Las 6 zonas de El Ascenso: el héroe sube de la 1 a la 6. El enemigo de cada zona es el examen
+// Las 7 zonas de El Ascenso: el héroe sube de la 1 a la 7. El enemigo de cada zona es el examen
 // de dominio de su último módulo. Fondos en public/zonas/ (imágenes de Paolo, con permiso).
 export interface Zone {
   n: number;
@@ -13,12 +13,13 @@ export interface Zone {
 }
 
 export const ZONES: Zone[] = [
-  { n: 1, name: 'Valle de los Condenados', enemy: 'Caballero Perdido', color: '#b9c0c8', backgrounds: ['valle-1', 'valle-2'], bossBackground: 'valle-2' },
-  { n: 2, name: 'Selva de la Perdición', enemy: 'Bestia de la Jungla', color: '#ff5d73', backgrounds: ['selva-2', 'selva-1'], bossBackground: 'selva-1' },
-  { n: 3, name: 'Entrada al Palacio', enemy: 'Guardia Real', color: '#b69cff', backgrounds: ['entrada-1', 'entrada-2'], bossBackground: 'entrada-2' },
-  { n: 4, name: 'Salones Reales', enemy: 'Caballero del Rey', color: '#ffc45a', backgrounds: ['salones-2', 'salones-1'], bossBackground: 'salones-1' },
-  { n: 5, name: 'Pilares del Rey', enemy: 'El Rey (eres tú, en paralelo)', color: '#ff7a45', backgrounds: ['pilares-1'], bossBackground: 'pilares-rey' },
-  { n: 6, name: 'Valhalla', enemy: 'Tú mismo, en el interior', color: '#8fe3f0', backgrounds: ['valhalla-1', 'valhalla-2'], bossBackground: 'valhalla-1' },
+  { n: 1, name: 'El Inicio', enemy: 'El Espantapájaros', color: '#9fd36a', backgrounds: ['inicio-1'], bossBackground: 'inicio-1' },
+  { n: 2, name: 'Valle de los Condenados', enemy: 'Caballero Perdido', color: '#b9c0c8', backgrounds: ['valle-1', 'valle-2'], bossBackground: 'valle-2' },
+  { n: 3, name: 'Selva de la Perdición', enemy: 'Bestia de la Jungla', color: '#ff5d73', backgrounds: ['selva-2', 'selva-1'], bossBackground: 'selva-1' },
+  { n: 4, name: 'Entrada al Palacio', enemy: 'Guardia Real', color: '#b69cff', backgrounds: ['entrada-1', 'entrada-2'], bossBackground: 'entrada-2' },
+  { n: 5, name: 'Salones Reales', enemy: 'Caballero del Rey', color: '#ffc45a', backgrounds: ['salones-2', 'salones-1'], bossBackground: 'salones-1' },
+  { n: 6, name: 'Pilares del Rey', enemy: 'El Rey (eres tú, en paralelo)', color: '#ff7a45', backgrounds: ['pilares-1'], bossBackground: 'pilares-rey' },
+  { n: 7, name: 'Valhalla', enemy: 'Tú mismo, en el interior', color: '#8fe3f0', backgrounds: ['valhalla-1', 'valhalla-2'], bossBackground: 'valhalla-1' },
 ];
 
 export const zoneOf = (n: number) => ZONES[n - 1];

@@ -1,0 +1,13 @@
+{
+  "id": "M18-E02",
+  "kind": "numeric",
+  "title": "Rectángulos en 2 × 3",
+  "source": "Clásico",
+  "statement": "¿Cuántos rectángulos (incluyendo cuadrados) hay en una cuadrícula de $2$ filas y $3$ columnas?",
+  "hints": [
+    "Un rectángulo queda definido por dos líneas verticales y dos horizontales.",
+    "¿Cuántas líneas verticales hay?"
+  ],
+  "solution": "**Respuesta: $18$.**\n\n**Paso 1, líneas.** Hay $4$ líneas verticales y $3$ horizontales. Un rectángulo se decide eligiendo $2$ verticales y $2$ horizontales.\n\n**Paso 2, parejas.** De $4$ verticales: $3 + 2 + 1 = 6$ parejas. De $3$ horizontales: $2 + 1 = 3$.\n\n**Paso 3, producto.** $6 \\cdot 3 = 18$.\n\n> **Qué aprender:** cuenta lo que define la figura (sus líneas), no la figura.",
+  "answerHash": "e53ad755a0010ce52917ee2ed5808c39d3ba8f448b7e62aa02ffc4d4d0068b6e"
+}

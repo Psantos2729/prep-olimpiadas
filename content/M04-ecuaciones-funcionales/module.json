@@ -1,7 +1,7 @@
 {
   "id": "M04",
   "position": 4,
-  "zone": 2,
+  "zone": 3,
   "title": "Ecuaciones funcionales",
   "summary": "Sustituciones, inyectividad, sobreyectividad y Cauchy.",
   "prerequisites": [

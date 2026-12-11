@@ -1,0 +1,13 @@
+{
+  "id": "M17-E06",
+  "kind": "numeric",
+  "title": "Sobre el diámetro",
+  "source": "Clásico",
+  "statement": "$AB$ es diámetro de una circunferencia y $C$ un punto de ella con $\\angle CAB = 35^\\circ$. ¿Cuánto mide $\\angle ABC$ en grados?",
+  "hints": [
+    "¿Cuánto mide el ángulo en $C$?",
+    "Un ángulo inscrito que abarca un diámetro mide $90^\\circ$."
+  ],
+  "solution": "**Respuesta: $55$.**\n\n**Paso 1, el ángulo recto.** $\\angle ACB$ abarca el diámetro: mide $90^\\circ$.\n\n**Paso 2, sumar.** $\\angle ABC = 180 - 90 - 35 = 55$.\n\n> **Qué aprender:** diámetro más punto en la circunferencia da ángulo recto.",
+  "answerHash": "6a837fdfb242e0ba0ab69d9a6140a0aa86735d2dbb209c2094ea3cacd564309f"
+}

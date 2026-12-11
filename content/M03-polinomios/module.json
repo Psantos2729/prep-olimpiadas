@@ -1,7 +1,7 @@
 {
   "id": "M03",
   "position": 3,
-  "zone": 2,
+  "zone": 3,
   "title": "Polinomios",
   "summary": "Vieta, raíces, teorema del resto, interpolación y polinomios enteros.",
   "prerequisites": [

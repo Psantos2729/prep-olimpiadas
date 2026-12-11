@@ -1,0 +1,14 @@
+{
+  "id": "M16",
+  "position": -3,
+  "zone": 1,
+  "title": "Aritmética de olimpiada",
+  "summary": "Operar con astucia, patrones y sucesiones, reglas de divisibilidad, mcd y mcm, primos y criptaritmos.",
+  "prerequisites": [],
+  "sources": [
+    "oma-teoria-tn",
+    "ext-zeitz"
+  ],
+  "passScore": 85,
+  "examMinutes": 60
+}

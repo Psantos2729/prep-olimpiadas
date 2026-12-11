@@ -1,0 +1,13 @@
+{
+  "id": "M16-E02",
+  "kind": "numeric",
+  "title": "La última cifra de una potencia",
+  "source": "Clásico",
+  "statement": "¿Cuál es la última cifra de $2^{2025}$?",
+  "hints": [
+    "Escribe las últimas cifras de $2^1, 2^2, \\dots, 2^6$.",
+    "Se repiten cada $4$. ¿Qué resto deja $2025$ entre $4$?"
+  ],
+  "solution": "**Respuesta: $2$.**\n\n**Paso 1, casos chicos.** Las últimas cifras de $2^1, 2^2, 2^3, 2^4, 2^5$ son $2, 4, 8, 6, 2$. La última cifra solo depende de la última cifra anterior, así que se repite cada $4$.\n\n**Paso 2, el resto.** $2025 = 4 \\cdot 506 + 1$. El exponente $2025$ está en la misma posición del ciclo que el $1$.\n\n**Paso 3, leer.** La última cifra de $2^1$ es $2$.\n\n> **Qué aprender:** un patrón que se repite cada $k$ pasos se lee con el resto entre $k$.",
+  "answerHash": "0d4732e76bdec205fdbc2b146a9357bf560930b06b118d136820e6fb67ce530c"
+}

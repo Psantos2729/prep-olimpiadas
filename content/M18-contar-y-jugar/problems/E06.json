@@ -1,0 +1,13 @@
+{
+  "id": "M18-E06",
+  "kind": "numeric",
+  "title": "Cubitos pintados",
+  "source": "Clásico",
+  "statement": "Un cubo de $4 \\times 4 \\times 4$ se pinta por fuera y se corta en $64$ cubitos. ¿Cuántos cubitos tienen **al menos** una cara pintada?",
+  "hints": [
+    "¿Cuáles no tienen ninguna cara pintada?",
+    "El interior es un cubo más chico."
+  ],
+  "solution": "**Respuesta: $56$.**\n\n**Paso 1, al revés.** Los que no tienen ninguna cara pintada forman el interior, un cubo de $2 \\times 2 \\times 2 = 8$.\n\n**Paso 2, restar.** $64 - 8 = 56$.\n\n> **Qué aprender:** \"al menos uno\" se cuenta como total menos \"ninguno\".",
+  "answerHash": "48e8639cf9cda66cd76d6dcfac700126c3b83d87afd117fa1a35a3050e3a503c"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "M17-X06",
+  "kind": "numeric",
+  "title": "La tangente",
+  "source": "Clásico",
+  "statement": "Desde un punto $P$ a distancia $17$ del centro de una circunferencia de radio $8$ se traza una tangente que toca en $T$. ¿Cuánto mide $PT$?",
+  "hints": [],
+  "solution": "**Respuesta: $15$.**\n\n**Paso 1, ángulo recto.** El radio al punto de tangencia es perpendicular a la tangente.\n\n**Paso 2, Pitágoras.** $PT^2 = 17^2 - 8^2 = 289 - 64 = 225$, $PT = 15$.",
+  "answerHash": "59fe822cb0136a250587cb3d1166473800e16aae40821cfc0da119f09ee4fd99"
+}

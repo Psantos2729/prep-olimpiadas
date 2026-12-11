@@ -1,0 +1,44 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué es una diagonal de un polígono?",
+    "options": [
+      "Un segmento entre dos vértices que no son vecinos",
+      "Cualquier lado",
+      "Un segmento del centro a un vértice",
+      "La línea que lo parte por la mitad"
+    ],
+    "answer": 0,
+    "why": "Los vecinos ya están unidos por un lado."
+  },
+  {
+    "section": "Las fórmulas",
+    "q": "¿Cuánto suman (en grados) los ángulos interiores de un heptágono ($7$ lados)?",
+    "answer": "900",
+    "why": "$(7 - 2) \\cdot 180 = 900$."
+  },
+  {
+    "section": "Las fórmulas",
+    "q": "¿Cuántas diagonales tiene un polígono de $9$ lados?",
+    "answer": "27",
+    "why": "$\\frac{9 \\cdot 6}{2} = 27$."
+  },
+  {
+    "section": "La receta",
+    "q": "Cada ángulo exterior de un polígono regular mide $20^\\circ$. ¿Cuántos lados tiene?",
+    "answer": "18",
+    "why": "Los exteriores suman $360^\\circ$: $360 / 20 = 18$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "¿Con qué polígono pruebas rápido una fórmula de ángulos o diagonales?",
+    "options": [
+      "Con el cuadrado: $360^\\circ$ y $2$ diagonales",
+      "Con uno de $100$ lados",
+      "Con el círculo",
+      "Con ninguno, se confía en la fórmula"
+    ],
+    "answer": 0,
+    "why": "Un caso chico que conoces de memoria detecta errores de inmediato."
+  }
+]

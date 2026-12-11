@@ -1,10 +1,14 @@
 {
   "id": "M00",
   "position": 0,
-  "zone": 1,
+  "zone": 2,
   "title": "Demostraciones y redacción",
   "summary": "Qué es una prueba, contradicción, contrapositiva, inducción y cómo redactar una solución.",
-  "prerequisites": [],
+  "prerequisites": [
+    "M16",
+    "M17",
+    "M18"
+  ],
   "sources": [
     "ec-naturalproof",
     "ec-english",

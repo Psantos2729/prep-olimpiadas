@@ -1,0 +1,44 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Calcula de cabeza $99 \\cdot 37$ (piensa en $100 - 1$).",
+    "answer": "3663",
+    "why": "$99 \\cdot 37 = 100 \\cdot 37 - 37 = 3700 - 37 = 3663$."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "Calcula $\\frac{1}{2} \\cdot \\frac{2}{3} \\cdot \\frac{3}{4} \\cdots \\frac{9}{10}$.",
+    "answer": "1/10",
+    "why": "Cada numerador se cancela con el denominador anterior: queda $\\frac{1}{10}$."
+  },
+  {
+    "section": "La receta",
+    "q": "¿Cuál es mayor, $2^{30}$ o $3^{20}$?",
+    "options": [
+      "$2^{30}$",
+      "Son iguales",
+      "No se puede saber sin calculadora",
+      "$3^{20}$"
+    ],
+    "answer": 3,
+    "why": "$2^{30} = (2^3)^{10} = 8^{10}$ y $3^{20} = (3^2)^{10} = 9^{10}$. Con el mismo exponente gana la base mayor."
+  },
+  {
+    "section": "La receta",
+    "q": "Calcula $\\frac{1}{1 \\cdot 2} + \\frac{1}{2 \\cdot 3} + \\cdots + \\frac{1}{9 \\cdot 10}$.",
+    "answer": "9/10",
+    "why": "Cada término es $\\frac{1}{k} - \\frac{1}{k+1}$; todo se cancela menos $1 - \\frac{1}{10}$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Calculaste $98 \\cdot 102 = 9996$. ¿Cómo lo compruebas rápido?",
+    "options": [
+      "Repitiendo la misma cuenta",
+      "Con $(100-2)(100+2) = 10000 - 4$",
+      "Viendo que termina en $6$ y ya",
+      "No hace falta comprobar"
+    ],
+    "answer": 1,
+    "why": "Comprobar es calcular de **otra** forma. La diferencia de cuadrados da $10000 - 4 = 9996$."
+  }
+]

@@ -72,7 +72,9 @@ export function ModulePage() {
         <Panel tone="warn" className="mod__note">
           <p>
             Puedes leer las lecciones, pero las pruebas y el examen se abren al dominar{' '}
-            {mod.prerequisites.map((p) => <Link key={p} to={`/modulo/${p}`}>{p} </Link>)}.
+            {mod.prerequisites.map((p, i) => (
+              <span key={p}>{i ? ', ' : ''}<Link to={`/modulo/${p}`}>{p}</Link></span>
+            ))}.
           </p>
         </Panel>
       )}

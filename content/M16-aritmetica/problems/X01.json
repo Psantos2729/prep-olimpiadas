@@ -1,0 +1,10 @@
+{
+  "id": "M16-X01",
+  "kind": "numeric",
+  "title": "Un mcd grande",
+  "source": "Clásico",
+  "statement": "Calcula $\\gcd(1001, 1155)$.",
+  "hints": [],
+  "solution": "**Respuesta: $77$.**\n\n**Paso 1, restar.** $\\gcd(1001, 1155) = \\gcd(1001, 154)$, porque $1155 - 1001 = 154$.\n\n**Paso 2, dividir.** $1001 = 6 \\cdot 154 + 77$, así que buscamos $\\gcd(154, 77)$.\n\n**Paso 3, terminar.** $154 = 2 \\cdot 77$: el mcd es $77$. Comprobación: $1001 = 7 \\cdot 11 \\cdot 13$ y $1155 = 3 \\cdot 5 \\cdot 7 \\cdot 11$; comunes $7 \\cdot 11 = 77$. ✓",
+  "answerHash": "51e5108f594d0f9bbdfdcdd02e4a7611dfc498b12de9c12f5a65ace161badf2e"
+}

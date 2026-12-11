@@ -1,0 +1,13 @@
+{
+  "id": "M17-E07",
+  "kind": "numeric",
+  "title": "Triángulo dentro de un cuadrado",
+  "source": "Clásico",
+  "statement": "El cuadrado $ABCD$ tiene lado $10$ y $M$ es el punto medio de $BC$. Halla el área del triángulo $AMD$.",
+  "hints": [
+    "Usa $AD$ como base.",
+    "¿A qué distancia de $AD$ está cualquier punto de $BC$?"
+  ],
+  "solution": "**Respuesta: $50$.**\n\n**Paso 1, base.** Toma $AD$ como base: mide $10$.\n\n**Paso 2, altura.** $M$ está sobre el lado $BC$, que es paralelo a $AD$ y está a distancia $10$. La altura desde $M$ es $10$.\n\n**Paso 3, área.** $\\frac{10 \\cdot 10}{2} = 50$, la mitad del cuadrado, sin importar dónde esté $M$ en $BC$.\n\n> **Qué aprender:** un triángulo con base en un lado y vértice en el lado paralelo ocupa la mitad del rectángulo.",
+  "answerHash": "7ec4fe5c05687cf43af8bccc5ca0fbd22e5f36a0499b7490347609a2ce2de57e"
+}

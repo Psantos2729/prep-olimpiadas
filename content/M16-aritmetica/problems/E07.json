@@ -1,0 +1,13 @@
+{
+  "id": "M16-E07",
+  "kind": "numeric",
+  "title": "Un número y su reverso",
+  "source": "Clásico",
+  "statement": "$\\overline{ABC}$ es un número de tres cifras con $C \\ne 0$, y $\\overline{ABC} - \\overline{CBA} = 297$. ¿Cuántos números $\\overline{ABC}$ cumplen esto?",
+  "hints": [
+    "Escribe $\\overline{ABC} = 100A + 10B + C$.",
+    "Al restar, ¿qué pasa con $B$?"
+  ],
+  "solution": "**Respuesta: $60$.**\n\n**Paso 1, escribir con cifras.** $\\overline{ABC} = 100A + 10B + C$ y $\\overline{CBA} = 100C + 10B + A$.\n\n**Paso 2, restar.** $(100A + 10B + C) - (100C + 10B + A) = 99A - 99C = 99(A - C)$. La $B$ desaparece.\n\n**Paso 3, la ecuación.** $99(A - C) = 297$, así que $A - C = 3$.\n\n**Paso 4, contar.** $C$ va de $1$ a $6$ (para que $A = C + 3 \\le 9$): $6$ opciones. $B$ es cualquiera de $0$ a $9$: $10$ opciones. Total $60$.\n\n> **Qué aprender:** escribe cada número con sus cifras. Lo que no aparece en la ecuación (aquí $B$) queda libre.",
+  "answerHash": "994148f654ffe19f1dc59d011a44ec414524ade46e1caf7bb0b86aab2950c800"
+}

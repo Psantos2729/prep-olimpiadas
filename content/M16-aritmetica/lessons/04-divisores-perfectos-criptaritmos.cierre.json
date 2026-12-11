@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál es la factorización en primos de $90$?",
+    "options": [
+      "$9 \\cdot 10$",
+      "$2 \\cdot 3 \\cdot 15$",
+      "$2^2 \\cdot 3 \\cdot 5$",
+      "$2 \\cdot 3^2 \\cdot 5$"
+    ],
+    "answer": 3,
+    "why": "$90 = 2 \\cdot 45 = 2 \\cdot 3 \\cdot 15 = 2 \\cdot 3 \\cdot 3 \\cdot 5$. Todas las piezas deben ser primas."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "¿Cuántos divisores tiene $2^3 \\cdot 3^2$?",
+    "answer": "12",
+    "why": "Exponente del $2$ de $0$ a $3$ ($4$ opciones), del $3$ de $0$ a $2$ ($3$): $4 \\cdot 3 = 12$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál de estos números es perfecto?",
+    "options": [
+      "$12$",
+      "$28$",
+      "$20$",
+      "$30$"
+    ],
+    "answer": 1,
+    "why": "$1 + 2 + 4 + 7 + 14 = 28$. Los otros no dan su propio valor."
+  },
+  {
+    "section": "La receta",
+    "q": "En un criptaritmo $\\text{AB} + \\text{CD} = \\text{EFG}$ (números de dos cifras), ¿qué sabes de $E$ sin hacer nada más?",
+    "options": [
+      "$E = 9$",
+      "$E$ es par",
+      "$E = 1$",
+      "Nada"
+    ],
+    "answer": 2,
+    "why": "Dos números de dos cifras suman menos de $200$. Si el resultado tiene tres cifras, empieza con $1$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Resolviste un criptaritmo. ¿Qué debes revisar al final?",
+    "options": [
+      "Que la cuenta da y que letras distintas tienen cifras distintas",
+      "Solo que la cuenta da",
+      "Que todas las cifras sean impares",
+      "Nada si la ecuación salió"
+    ],
+    "answer": 0,
+    "why": "Las dos condiciones son parte del problema. También que ningún número empiece con $0$."
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "En $\\angle ABC$, ¿cuál es el vértice?",
+    "options": [
+      "$A$",
+      "$C$",
+      "$B$",
+      "Depende del dibujo"
+    ],
+    "answer": 2,
+    "why": "La letra del medio es el vértice."
+  },
+  {
+    "section": "Las reglas",
+    "q": "Un triángulo tiene ángulos de $48^\\circ$ y $67^\\circ$. ¿Cuánto mide el tercero (en grados)?",
+    "answer": "65",
+    "why": "$180 - 48 - 67 = 65$."
+  },
+  {
+    "section": "Las reglas",
+    "q": "Un ángulo exterior de un triángulo mide $130^\\circ$ y uno de los interiores que no están a su lado mide $50^\\circ$. ¿Cuánto mide el otro?",
+    "answer": "80",
+    "why": "El exterior es la suma de los dos interiores lejanos: $130 - 50 = 80$."
+  },
+  {
+    "section": "La receta",
+    "q": "En un triángulo isósceles con $AB = AC$, $\\angle B = 52^\\circ$. ¿Cuánto mide $\\angle A$?",
+    "answer": "76",
+    "why": "$\\angle C = \\angle B = 52^\\circ$, así que $\\angle A = 180 - 104 = 76$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Al perseguir ángulos te salió un ángulo de $190^\\circ$ dentro de un triángulo. ¿Qué significa?",
+    "options": [
+      "Que el triángulo es obtuso",
+      "Nada raro",
+      "Hay un error: dentro de un triángulo todo ángulo mide menos de $180^\\circ$",
+      "Que hay que restar $360^\\circ$"
+    ],
+    "answer": 2,
+    "why": "Los tres suman $180^\\circ$, así que ninguno puede pasar de $180^\\circ$."
+  }
+]

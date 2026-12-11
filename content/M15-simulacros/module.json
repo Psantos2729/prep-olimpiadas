@@ -1,7 +1,7 @@
 {
   "id": "M15",
   "position": 15,
-  "zone": 6,
+  "zone": 7,
   "title": "Simulacros con tiempo",
   "summary": "Exámenes con reloj: problemas de entrenamiento olímpico y un simulacro final de 4,5 horas.",
   "prerequisites": [

@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "En un dado normal, ¿qué cara está opuesta al $2$?",
+    "options": [
+      "El $6$",
+      "El $4$",
+      "El $5$",
+      "El $1$"
+    ],
+    "answer": 2,
+    "why": "Las caras opuestas suman $7$."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "Para probar que un tablero **no** se puede cubrir con ciertas piezas, ¿qué sirve?",
+    "options": [
+      "Probar varias formas y que ninguna funcione",
+      "Dibujar un cubrimiento",
+      "Una razón que valga para cualquier acomodo, como un coloreo",
+      "Contar las piezas"
+    ],
+    "answer": 2,
+    "why": "Fallar al probar no demuestra nada; un coloreo que toda pieza respeta sí."
+  },
+  {
+    "section": "La receta",
+    "q": "Cada dominó en un tablero pintado como ajedrez tapa…",
+    "options": [
+      "Dos blancas",
+      "Una casilla blanca y una negra",
+      "Dos del mismo color",
+      "Depende de si es horizontal o vertical"
+    ],
+    "answer": 1,
+    "why": "Dos casillas vecinas siempre tienen colores distintos."
+  },
+  {
+    "section": "La receta",
+    "q": "Un cubo de $5 \\times 5 \\times 5$ se pinta por fuera y se corta en cubitos de $1$. ¿Cuántos tienen exactamente una cara pintada?",
+    "answer": "54",
+    "why": "Centro de cada cara: $3 \\times 3 = 9$, por $6$ caras: $54$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Clasificaste los cubitos de un cubo de $3 \\times 3 \\times 3$ y te dieron $8 + 12 + 6 + 2$. ¿Qué pasa?",
+    "options": [
+      "Todo bien",
+      "Hay un error: deben sumar $27$",
+      "Falta el cubito del centro, que no se cuenta",
+      "Así es siempre"
+    ],
+    "answer": 1,
+    "why": "$8 + 12 + 6 + 1 = 27$: el interior es un solo cubito."
+  }
+]

@@ -3,6 +3,10 @@ import { describe, expect, it } from 'vitest';
 import { LESSONS, MODULES, PROBLEMS } from './load';
 import { ZONES } from './zones';
 import { splitLesson } from '@/lib/examples';
+import { isRight } from '@/features/lesson/Quiz';
+
+// Módulos que aún no tienen sus preguntas de cierre; se vacía conforme se escriben.
+const QUIZ_PENDING = ['M04', 'M05', 'M06', 'M07', 'M08', 'M09', 'M10', 'M11', 'M12', 'M13', 'M14', 'M15'];
 
 /** Todas las fórmulas $...$ de un texto deben compilar en KaTeX. */
 function checkMath(text: string) {
@@ -37,6 +41,23 @@ describe('lecciones', () => {
   // Pedido de Paolo: muchos ejemplos trabajados por lección.
   it.each(LESSONS.map((l) => [l.id, l]))('%s trae al menos 4 ejemplos', (_, l) =>
     expect(splitLesson(l.body).examples.length).toBeGreaterThanOrEqual(4));
+
+  const withQuiz = LESSONS.filter((l) => !QUIZ_PENDING.includes(l.moduleId));
+  it.each(withQuiz.map((l) => [l.id, l]))('%s: cierre de 4 a 6 preguntas válidas', (_, l) => {
+    const quiz = l.quiz ?? [];
+    expect(quiz.length).toBeGreaterThanOrEqual(4);
+    expect(quiz.length).toBeLessThanOrEqual(6);
+    const { before, after } = splitLesson(l.body);
+    const sections = [...before, ...after].map((s) => s.title);
+    for (const q of quiz) {
+      expect(sections, `"${q.section}" debe ser una sección de la lección`).toContain(q.section);
+      for (const t of [q.q, q.why, ...(q.options ?? [])]) checkMath(t);
+      if (q.options) {
+        expect(q.options.length).toBeGreaterThanOrEqual(2);
+        expect(Number.isInteger(q.answer) && +q.answer >= 0 && +q.answer < q.options.length, q.q).toBe(true);
+      } else expect(isRight(q, String(q.answer)), q.q).toBe(true); // la respuesta numérica se entiende
+    }
+  });
 });
 
 describe('problemas', () => {

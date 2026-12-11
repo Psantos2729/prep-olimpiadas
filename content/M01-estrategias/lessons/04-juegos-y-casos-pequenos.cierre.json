@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuándo una posición es **perdedora (P)**?",
+    "options": [
+      "Cuando alguna jugada lleva a una posición P",
+      "Cuando quedan pocas piedras",
+      "Cuando toda jugada lleva a una posición ganadora para el rival",
+      "Cuando el rival movió último"
+    ],
+    "answer": 2,
+    "why": "P: toda jugada deja al rival en N. N: alguna jugada deja al rival en P."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Hay $4$ piedras y cada uno quita $1$ o $2$; gana quien quita la última. ¿Qué es la posición de $4$ piedras?",
+    "options": [
+      "P",
+      "Empate",
+      "Depende del rival",
+      "N: quitas $1$ y dejas $3$, que es P"
+    ],
+    "answer": 3,
+    "why": "Con $3$ piedras, quites $1$ o $2$, el rival se lleva el resto: $3$ es P. Desde $4$ puedes llegar a $3$, así que $4$ es N."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué papel tienen los casos pequeños?",
+    "options": [
+      "Son la prueba",
+      "No sirven en olimpiada",
+      "Reemplazan a la inducción",
+      "Sirven para adivinar la respuesta; después hay que probarla"
+    ],
+    "answer": 3,
+    "why": "Los casos chicos dan una conjetura. Una conjetura no es una demostración."
+  },
+  {
+    "section": "La receta",
+    "q": "Para probar tu conjetura sobre las posiciones P, ¿qué dos cosas hay que revisar?",
+    "options": [
+      "Que P y N se alternan",
+      "Desde P solo se va a N, y desde N se puede ir a P",
+      "Que la primera posición es N",
+      "Que hay más N que P"
+    ],
+    "answer": 1,
+    "why": "Con esas dos propiedades, quien deja siempre al rival en P gana."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Tu estrategia gana si el rival siempre quita $1$. ¿Ya es una estrategia ganadora?",
+    "options": [
+      "Sí",
+      "No: debe ganar contra cualquier jugada del rival",
+      "Sí, si el rival es novato",
+      "Solo falta el caso final"
+    ],
+    "answer": 1,
+    "why": "Una estrategia ganadora funciona sin importar lo que haga el rival."
+  }
+]

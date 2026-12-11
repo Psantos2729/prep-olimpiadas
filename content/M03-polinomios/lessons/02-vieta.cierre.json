@@ -1,0 +1,44 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál de estos polinomios es **mónico**?",
+    "options": [
+      "$2x^2 + x$",
+      "$x^3 - 4x + 1$",
+      "$-x^2 + 1$",
+      "$3x^3 + x^3$"
+    ],
+    "answer": 1,
+    "why": "Mónico: el coeficiente principal es $1$."
+  },
+  {
+    "section": "El enunciado",
+    "q": "Si $r, s, t$ son las raíces de $x^3 - 6x^2 + 11x - 6$, ¿cuánto vale $r + s + t$?",
+    "answer": "6",
+    "why": "Con $x^3 + ax^2 + bx + c$, la suma es $-a = -(-6) = 6$. (Las raíces son $1, 2, 3$.)"
+  },
+  {
+    "section": "El enunciado",
+    "q": "Si $r, s, t$ son las raíces de $x^3 - 6x^2 + 11x - 6$, ¿cuánto vale $rst$?",
+    "answer": "6",
+    "why": "$rst = -c = -(-6) = 6$. Los signos alternan: $-a$, $+b$, $-c$."
+  },
+  {
+    "section": "La receta",
+    "q": "Si $r + s + t = 4$ y $rs + st + tr = 5$, ¿cuánto vale $r^2 + s^2 + t^2$?",
+    "answer": "6",
+    "why": "$\\sum r^2 = e_1^2 - 2e_2 = 16 - 10 = 6$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Te dan $2x^2 - 6x + 4$ con raíces $r, s$. ¿Cuánto vale $r + s$?",
+    "options": [
+      "$6$",
+      "$-6$",
+      "$3$",
+      "$-3$"
+    ],
+    "answer": 2,
+    "why": "No es mónico: divide entre $2$ primero, $x^2 - 3x + 2$. La suma es $3$ (las raíces son $1$ y $2$)."
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "En una prueba por inducción, ¿qué es la **hipótesis de inducción**?",
+    "options": [
+      "Suponer que $P(n)$ es verdadera para un $n$ cualquiera, para probar $P(n+1)$",
+      "Lo que queremos probar para todo $n$",
+      "Comprobar a mano $P(n_0)$",
+      "Suponer que $P(n+1)$ es verdadera"
+    ],
+    "answer": 0,
+    "why": "Es un \"supongamos que vale para $n$, ¿qué pasa con el siguiente?\". Suponer $P(n+1)$ sería suponer lo que quieres probar."
+  },
+  {
+    "section": "Para qué sirve y por qué funciona",
+    "q": "Un alumno prueba bien el paso de $n$ a $n+1$ pero no revisa ningún caso base. ¿Qué le falta?",
+    "options": [
+      "Nada, el paso basta",
+      "Probar el paso dos veces",
+      "Probar $P(n+2)$",
+      "La base: sin ella ninguna ficha empieza a caer"
+    ],
+    "answer": 3,
+    "why": "Las dos partes son necesarias: la base empuja la primera ficha y el paso hace que cada ficha tumbe a la siguiente."
+  },
+  {
+    "section": "La receta",
+    "q": "Quieres probar $P(n)$: \"$2^n \\ge n + 1$\". ¿Cuál es la **meta** que se escribe en el paso 4 de la receta?",
+    "options": [
+      "$2^{n+1} \\ge n + 1$",
+      "$2^n \\ge n + 2$",
+      "$2 \\cdot 2^n \\ge n$",
+      "$2^{n+1} \\ge n + 2$"
+    ],
+    "answer": 3,
+    "why": "La meta es $P(n+1)$: se cambia **cada** $n$ por $n+1$. Así $n + 1$ se vuelve $(n+1) + 1 = n + 2$."
+  },
+  {
+    "section": "Inducción fuerte",
+    "q": "El paso de tu prueba usa $P(n-2)$ para probar $P(n+1)$, es decir, un caso $3$ lugares atrás. ¿Cuántos casos base seguidos necesitas?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 2,
+    "why": "Si el paso salta $k$ lugares hacia atrás, hacen falta $k$ bases seguidas; si no, quedan fichas que nadie empuja."
+  },
+  {
+    "section": "Errores típicos",
+    "q": "Quieres probar $2^n > n^2$ por inducción. ¿Desde qué $n_0$ conviene empezar?",
+    "options": [
+      "$n_0 = 1$",
+      "$n_0 = 2$",
+      "$n_0 = 5$",
+      "$n_0 = 3$"
+    ],
+    "answer": 2,
+    "why": "La desigualdad es falsa para $n = 2, 3, 4$ (por ejemplo $2^4 = 16 = 4^2$). Desde $5$ sí vale: $32 > 25$."
+  },
+  {
+    "section": "Para qué sirve y por qué funciona",
+    "q": "Si sabes que $1 + 3 + 5 + \\cdots + (2n - 1) = n^2$, ¿cuánto vale $1 + 3 + 5 + \\cdots + 39$?",
+    "answer": "400",
+    "why": "$39 = 2n - 1$ da $n = 20$, así que la suma es $20^2 = 400$."
+  }
+]

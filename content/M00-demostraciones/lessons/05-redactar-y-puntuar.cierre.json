@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuánto suma siempre una rúbrica de olimpiada?",
+    "options": [
+      "$10$ puntos",
+      "$100$ puntos",
+      "$7$ puntos",
+      "Depende del problema"
+    ],
+    "answer": 2,
+    "why": "Cada problema vale $7$ y la rúbrica reparte esos $7$ entre los avances."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué es un **lema**?",
+    "options": [
+      "La respuesta final",
+      "Un ejemplo numérico",
+      "Un resultado pequeño que pruebas aparte para usarlo dentro de la prueba principal",
+      "Una pista del enunciado"
+    ],
+    "answer": 2,
+    "why": "Separar un lema hace que la prueba principal se lea limpia, como una función auxiliar en un programa."
+  },
+  {
+    "section": "Qué buscan los correctores",
+    "q": "Escribes \"es fácil ver que $n^2 + n$ es par\". ¿Qué piensa el corrector?",
+    "options": [
+      "Que está bien, si es fácil",
+      "Que no está justificado: hay que decir por qué (por ejemplo, $n(n+1)$ tiene un factor par)",
+      "Que sobra",
+      "Que es un lema"
+    ],
+    "answer": 1,
+    "why": "El corrector solo sabe lo que escribiste. \"Es fácil ver\" no justifica nada."
+  },
+  {
+    "section": "Qué buscan los correctores",
+    "q": "En un \"hallar todos los $n$\", probaste que ningún otro valor sirve, pero no comprobaste que tus valores funcionan. ¿Qué pasa?",
+    "options": [
+      "Está completo",
+      "Basta con dar la respuesta",
+      "Solo falta la notación",
+      "Falta una de las dos direcciones y se pierden puntos"
+    ],
+    "answer": 3,
+    "why": "\"Hallar todos\" pide dos cosas: que tus valores funcionan **y** que no hay otros."
+  },
+  {
+    "section": "Una estructura que funciona",
+    "q": "Si el problema pide una respuesta, ¿dónde conviene escribirla?",
+    "options": [
+      "Al principio de la solución",
+      "Solo al final",
+      "En medio, cuando aparece",
+      "No hace falta escribirla"
+    ],
+    "answer": 0,
+    "why": "La estructura recomendada es: respuesta, notación, pasos con su porqué y conclusión."
+  }
+]

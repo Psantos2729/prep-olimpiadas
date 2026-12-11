@@ -7,10 +7,11 @@ import { useProgress } from '@/state/progress';
 import { Markdown } from '@/ui/primitives/Markdown';
 import { Scene } from '@/ui/Scene';
 import { Examples } from './Examples';
+import { Quiz, sectionId } from './Quiz';
 
 const Sections = ({ list }: { list: Section[] }) =>
   list.map((s) => (
-    <section key={s.title} className={/^Inténtalo/i.test(s.title) ? 'panel try' : 'prose'}>
+    <section key={s.title} id={sectionId(s.title)} className={/^Inténtalo/i.test(s.title) ? 'panel try' : 'prose'}>
       <h2>{s.title}</h2>
       <Markdown text={s.body} />
     </section>
@@ -20,11 +21,13 @@ export function LessonPage() {
   const { lessonId = '' } = useParams();
   const markLesson = useProgress((s) => s.markLesson);
   const lessonsRead = useProgress((s) => s.lessonsRead);
+  const quizzesPassed = useProgress((s) => s.quizzesPassed);
+  const passQuiz = useProgress((s) => s.passQuiz);
   const lesson = getLesson(lessonId);
   const mod = lesson && getModule(lesson.moduleId);
 
   useEffect(() => {
-    if (lesson) markLesson(lesson.id); // leerla hasta abrirla cuenta como leída
+    if (lesson && !lesson.quiz) markLesson(lesson.id); // sin cierre, abrirla la completa
   }, [lesson, markLesson]);
 
   if (!lesson || !mod) return <p className="center muted">No existe la lección {lessonId}.</p>;
@@ -38,7 +41,7 @@ export function LessonPage() {
       <Scene zone={mod.zone} background={sceneOf(mod)} />
       <div className="row between crumbs">
         <Link to={`/modulo/${mod.id}`}>{zoneOf(mod.zone).name} · {mod.id} · lección {at + 1}/{siblings.length}</Link>
-        <span className="hearts" aria-label={`${siblings.filter((l) => lessonsRead.includes(l.id)).length} de ${siblings.length} lecciones leídas`}>
+        <span className="hearts" aria-label={`${siblings.filter((l) => lessonsRead.includes(l.id)).length} de ${siblings.length} lecciones completadas`}>
           {siblings.map((l) => <span key={l.id} className={lessonsRead.includes(l.id) ? 'heart heart--on' : 'heart'} />)}
         </span>
       </div>
@@ -47,6 +50,7 @@ export function LessonPage() {
       <Sections list={before} />
       {examples.length > 0 && <Examples examples={examples} />}
       <Sections list={after} />
+      {lesson.quiz && <Quiz key={lesson.id} questions={lesson.quiz} passed={quizzesPassed.includes(lesson.id)} onPass={() => passQuiz(lesson.id)} />}
       <div className="row between">
         <Link to={`/modulo/${mod.id}`} className="btn btn--ghost">Volver al módulo</Link>
         {next && <Link to={`/leccion/${next.id}`} className="btn btn--primary">Siguiente: {next.title}</Link>}

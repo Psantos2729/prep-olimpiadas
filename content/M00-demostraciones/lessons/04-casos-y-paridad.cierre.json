@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuáles de estos casos son **exhaustivos** para un entero $n$?",
+    "options": [
+      "$n = 3k$, $n = 3k + 1$, $n = 3k + 2$",
+      "$n = 3k$, $n = 3k + 1$",
+      "$n$ positivo, $n$ negativo",
+      "$n = 4k$, $n = 4k + 2$"
+    ],
+    "answer": 0,
+    "why": "Todo entero deja residuo $0$, $1$ o $2$ entre $3$, así que esos tres casos cubren todo. Las otras listas dejan huecos (el $0$, o los impares)."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué residuo deja $47$ al dividirlo entre $4$?",
+    "answer": "3",
+    "why": "$47 = 4 \\cdot 11 + 3$, y el residuo siempre está entre $0$ y $3$."
+  },
+  {
+    "section": "Reglas de paridad",
+    "q": "Si $a$ es impar y $b$ es par, ¿qué paridad tiene $a \\cdot b + a$?",
+    "options": [
+      "Impar",
+      "Par",
+      "Depende de $a$",
+      "Depende de $b$"
+    ],
+    "answer": 0,
+    "why": "$a \\cdot b$ es par (basta un factor par). Par más impar da impar."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿En cuál de estos problemas se puede decir \"sin pérdida de generalidad, $x \\le y \\le z$\"?",
+    "options": [
+      "Resolver $x^2 + y = z$",
+      "Probar que $x - y > z$",
+      "Resolver $x = 2y$ con $z = 1$",
+      "Probar que si $x + y + z = 3$ entonces $xy + yz + zx \\le 3$"
+    ],
+    "answer": 3,
+    "why": "Solo se vale si el problema es **simétrico**: intercambiar los nombres de las variables no lo cambia. $x + y + z$ y $xy + yz + zx$ lo son."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Partiste en casos según el residuo entre $4$ y revisaste los residuos $0$ y $2$. ¿Qué falta?",
+    "options": [
+      "Nada",
+      "Revisar el residuo $4$",
+      "Revisar los negativos aparte",
+      "Revisar los residuos $1$ y $3$"
+    ],
+    "answer": 3,
+    "why": "Entre $m$ hay $m$ residuos posibles: $0, 1, 2, 3$. Cada uno es un caso que hay que cerrar."
+  }
+]

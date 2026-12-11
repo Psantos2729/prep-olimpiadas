@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál de estos conjuntos **no** tiene mínimo?",
+    "options": [
+      "Los enteros positivos",
+      "$1, \\frac12, \\frac13, \\frac14, \\dots$",
+      "$\\{7, 3, 9\\}$",
+      "Los múltiplos positivos de $5$"
+    ],
+    "answer": 1,
+    "why": "En un conjunto finito siempre hay mínimo, y todo conjunto no vacío de enteros positivos también. En $1, \\frac12, \\frac13, \\dots$ siempre hay uno más chico."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué dice el **descenso infinito**?",
+    "options": [
+      "Toda sucesión baja para siempre",
+      "El mínimo siempre es $1$",
+      "Hay infinitas soluciones",
+      "Si de cada solución entera positiva fabricas otra más chica, no hay ninguna"
+    ],
+    "answer": 3,
+    "why": "Los enteros positivos no pueden bajar para siempre, así que la primera solución supuesta lleva a una contradicción."
+  },
+  {
+    "section": "La receta",
+    "q": "Al usar el principio extremal, ¿qué debes justificar antes de tomar \"el más grande\"?",
+    "options": [
+      "Que es único",
+      "Que es par",
+      "Nada",
+      "Que ese máximo existe (por ejemplo, porque hay una cantidad finita de objetos)"
+    ],
+    "answer": 3,
+    "why": "Con infinitos objetos puede no haber máximo. Sin esa justificación, el argumento tiene un hueco."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "En una fila de personas de estaturas distintas, ¿por qué la más alta es más alta que sus vecinos?",
+    "options": [
+      "Porque nadie en la fila es más alto que ella",
+      "Porque está en el centro",
+      "Porque sus vecinos son los más bajos",
+      "Por inducción"
+    ],
+    "answer": 0,
+    "why": "El objeto extremo da una desigualdad gratis: nadie lo supera. Eso basta."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Tomaste \"el camino más largo\" y la idea no funcionó. ¿Qué sugiere la lección?",
+    "options": [
+      "Rendirse",
+      "Probar con otra medida: elegir qué medir es casi todo el problema",
+      "Tomar el camino más corto siempre",
+      "Usar palomar"
+    ],
+    "answer": 1,
+    "why": "El objeto extremo depende de qué mides. Si una medida no choca con lo que quieres descartar, cambia de medida."
+  }
+]

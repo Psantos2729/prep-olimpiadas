@@ -1,0 +1,44 @@
+[
+  {
+    "section": "Las fórmulas",
+    "q": "¿Cuánto vale $\\tau(72)$?",
+    "answer": "12",
+    "why": "$72 = 2^3 \\cdot 3^2$: $(3 + 1)(2 + 1) = 12$."
+  },
+  {
+    "section": "Las fórmulas",
+    "q": "¿Cuánto vale $\\sigma(18)$?",
+    "answer": "39",
+    "why": "$18 = 2 \\cdot 3^2$: $(1 + 2)(1 + 3 + 9) = 3 \\cdot 13 = 39$."
+  },
+  {
+    "section": "Las fórmulas",
+    "q": "¿Cuánto vale $\\varphi(100)$?",
+    "answer": "40",
+    "why": "$100 \\cdot \\frac12 \\cdot \\frac45 = 40$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué significa que $f$ sea multiplicativa?",
+    "options": [
+      "$f(mn) = f(m)f(n)$ para todos",
+      "$f(n) = n \\cdot f(1)$",
+      "$f(m + n) = f(m) + f(n)$",
+      "$f(mn) = f(m)f(n)$ cuando $\\gcd(m, n) = 1$"
+    ],
+    "answer": 3,
+    "why": "Solo se exige para números sin factores comunes: $\\tau(4) = 3 \\ne \\tau(2)\\tau(2) = 4$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Te salió que $\\tau(n)$ es impar. ¿Qué sabes de $n$?",
+    "options": [
+      "Es primo",
+      "Es impar",
+      "Es potencia de $2$",
+      "Es un cuadrado perfecto"
+    ],
+    "answer": 3,
+    "why": "Todos los exponentes son pares; los divisores vienen en parejas salvo $\\sqrt n$."
+  }
+]

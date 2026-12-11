@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál de estas es una ecuación de Pell?",
+    "options": [
+      "$x^2 - 4y^2 = 1$",
+      "$x^2 + 6y^2 = 1$",
+      "$x^2 - 6y^2 = 1$",
+      "$x^3 - 6y^2 = 1$"
+    ],
+    "answer": 2,
+    "why": "$d$ debe ser positivo y no cuadrado; con $d = 4$ la ecuación factoriza."
+  },
+  {
+    "section": "Los dos hechos",
+    "q": "La fundamental de $x^2 - 2y^2 = 1$ es $(3, 2)$. ¿Cuál es el $x$ de la siguiente solución?",
+    "answer": "17",
+    "why": "$(3 + 2\\sqrt2)^2 = 17 + 12\\sqrt2$."
+  },
+  {
+    "section": "Los dos hechos",
+    "q": "¿Qué fracción continua tiene $\\sqrt 2$?",
+    "options": [
+      "$[1; \\overline{1}]$",
+      "$[2; \\overline{1}]$",
+      "$[1; \\overline{2}]$",
+      "$[1; 4]$"
+    ],
+    "answer": 2,
+    "why": "$\\sqrt2 = 1 + (\\sqrt2 - 1)$ y $\\frac{1}{\\sqrt2 - 1} = \\sqrt2 + 1 = 2 + (\\sqrt2 - 1)$: se repite el $2$."
+  },
+  {
+    "section": "La receta",
+    "q": "¿Cómo conviertes $n^2 + n = 2m^2$ en una Pell?",
+    "options": [
+      "Dividiendo entre $n$",
+      "Elevando al cuadrado",
+      "Multiplicando por $4$ y sumando $1$: $(2n + 1)^2 - 2(2m)^2 = 1$",
+      "Sumando $m^2$"
+    ],
+    "answer": 2,
+    "why": "Completar el cuadrado de $n^2 + n$ pide $4n^2 + 4n + 1$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Encontraste soluciones $(X, Y)$ de la Pell que vino de un cambio de variables. ¿Qué falta?",
+    "options": [
+      "Volver a las variables originales y revisar que sean enteras",
+      "Nada",
+      "Elevarlas al cuadrado",
+      "Dividirlas entre $d$"
+    ],
+    "answer": 0,
+    "why": "Por ejemplo, $X = 2n + 1$ exige $X$ impar para que $n$ sea entero."
+  }
+]

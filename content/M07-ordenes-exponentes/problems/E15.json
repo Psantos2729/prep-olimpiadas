@@ -1,0 +1,13 @@
+{
+  "id": "M07-E15",
+  "kind": "numeric",
+  "title": "El menor con 18 divisores",
+  "source": "Clásico",
+  "statement": "Halla el menor entero positivo $n$ con $\\tau(n) = 18$.",
+  "hints": [
+    "Escribe $18$ como producto de todas las formas posibles.",
+    "Pon los exponentes grandes en los primos chicos."
+  ],
+  "solution": "**Respuesta: $180$.**\n\n**Paso 1, las formas.** $18 = 18 = 9 \\cdot 2 = 6 \\cdot 3 = 3 \\cdot 3 \\cdot 2$. Formas: $p^{17}$, $p^8 q$, $p^5 q^2$, $p^2 q^2 r$.\n\n**Paso 2, el menor de cada una.** $2^{17}$ es enorme; $2^8 \\cdot 3 = 768$; $2^5 \\cdot 3^2 = 288$; $2^2 \\cdot 3^2 \\cdot 5 = 180$.\n\n**Paso 3, el menor.** $180$.\n\n> **Qué aprender:** prueba todas las factorizaciones del número de divisores.",
+  "answerHash": "3d1ff0803e13fb52d8aef8f603cfa23cea8d6a79169b6f31b905ed6a7d944fa3"
+}

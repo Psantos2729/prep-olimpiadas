@@ -1,0 +1,13 @@
+{
+  "id": "M08-E13",
+  "kind": "numeric",
+  "title": "Un palo de hockey largo",
+  "source": "Clásico",
+  "statement": "Calcula $\\binom{4}{4} + \\binom54 + \\binom64 + \\cdots + \\binom{12}{4}$.",
+  "hints": [
+    "Es la identidad del palo de hockey.",
+    "Cuenta subconjuntos de $5$ elementos de $\\{1, \\dots, 13\\}$ según su mayor elemento."
+  ],
+  "solution": "**Respuesta: $1287$.**\n\n**Paso 1, la identidad.** Palo de hockey: $\\binom{r}{r} + \\cdots + \\binom{n}{r} = \\binom{n+1}{r+1}$ con $r = 4$, $n = 12$.\n\n**Paso 2, calcular.** $\\binom{13}{5} = \\frac{13 \\cdot 12 \\cdot 11 \\cdot 10 \\cdot 9}{120} = 1287$.\n\n> **Qué aprender:** clasificar subconjuntos de $5$ por su mayor elemento da esta suma.",
+  "answerHash": "ad7f91628b012eebf6078ba45b6a86a8ef57e1713c7f1081e02171ece9f7a2cd"
+}

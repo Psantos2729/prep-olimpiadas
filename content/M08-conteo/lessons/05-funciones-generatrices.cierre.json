@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "En una función generatriz, ¿qué representa el exponente de $x$?",
+    "options": [
+      "La posición del término (el tamaño que se cuenta)",
+      "Un valor donde se evalúa",
+      "Cuántas veces se repite el término",
+      "El número de factores"
+    ],
+    "answer": 0,
+    "why": "$x$ solo marca la posición; los coeficientes son los conteos."
+  },
+  {
+    "section": "La idea central",
+    "q": "¿Qué hace multiplicar dos generatrices?",
+    "options": [
+      "Combinar opciones; los tamaños (exponentes) se suman",
+      "Sumar los conteos",
+      "Restar los tamaños",
+      "Nada útil"
+    ],
+    "answer": 0,
+    "why": "$x^a \\cdot x^b = x^{a+b}$: elegir una pieza de cada tipo suma sus tamaños."
+  },
+  {
+    "section": "La receta",
+    "q": "¿De cuántas formas se pagan $6$ pesos con monedas de $1$ y $2$?",
+    "answer": "4",
+    "why": "Monedas de $2$: de $0$ a $3$; el resto con monedas de $1$. $4$ formas."
+  },
+  {
+    "section": "La receta",
+    "q": "Con dos dados, ¿de cuántas formas sale suma $4$?",
+    "answer": "3",
+    "why": "Coeficiente de $x^4$ en $(x + \\cdots + x^6)^2$: $(1,3), (2,2), (3,1)$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "¿Con qué valores evalúas $G(x)$ para sumar sus coeficientes pares?",
+    "options": [
+      "$G(0)$",
+      "$G(2) - G(1)$",
+      "$\\frac{G(1) + G(-1)}{2}$",
+      "$\\frac{G(1) - G(-1)}{2}$"
+    ],
+    "answer": 2,
+    "why": "En $G(-1)$ los términos impares cambian de signo y se cancelan al sumar con $G(1)$."
+  }
+]

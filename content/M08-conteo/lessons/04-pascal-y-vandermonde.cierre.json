@@ -1,0 +1,44 @@
+[
+  {
+    "section": "Las identidades",
+    "q": "Por la regla de Pascal, ¿cuánto vale $\\binom{6}{3}$ si $\\binom52 = 10$ y $\\binom53 = 10$?",
+    "answer": "20",
+    "why": "$\\binom63 = \\binom52 + \\binom53 = 20$."
+  },
+  {
+    "section": "Las identidades",
+    "q": "¿Cuánto suma la fila $7$ del triángulo de Pascal?",
+    "answer": "128",
+    "why": "$\\sum_k \\binom7k = 2^7 = 128$."
+  },
+  {
+    "section": "Las identidades",
+    "q": "Calcula $\\binom22 + \\binom32 + \\binom42 + \\binom52 + \\binom62$.",
+    "answer": "35",
+    "why": "Palo de hockey: $\\binom73 = 35$."
+  },
+  {
+    "section": "La receta",
+    "q": "Para probar una identidad contando, ¿qué debe cumplir la partición en casos?",
+    "options": [
+      "Que los casos tengan el mismo tamaño",
+      "Que haya dos casos",
+      "Que cada objeto caiga en exactamente un caso",
+      "Que los casos sean pares"
+    ],
+    "answer": 2,
+    "why": "Así la suma de los casos es el total, sin repetir ni olvidar."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "¿Cuánto vale $\\sum_{k=0}^{2} \\binom2k^2$ y qué identidad lo comprueba?",
+    "options": [
+      "$4 = 2^2$, suma de fila",
+      "$6 = \\binom42$, Vandermonde",
+      "$5$, Pascal",
+      "$6 = 3!$, factorial"
+    ],
+    "answer": 1,
+    "why": "$1 + 4 + 1 = 6 = \\binom{4}{2}$."
+  }
+]

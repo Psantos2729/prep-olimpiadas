@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué número de base $10$ es $\\overline{10110}_{(2)}$?",
+    "answer": "22",
+    "why": "$16 + 0 + 4 + 2 + 0 = 22$."
+  },
+  {
+    "section": "Los dos pasos",
+    "q": "Al pasar $n$ de base $10$ a base $b$ con divisiones sucesivas, ¿qué da el primer resto?",
+    "options": [
+      "La última cifra",
+      "La primera cifra",
+      "El número de cifras",
+      "La suma de cifras"
+    ],
+    "answer": 0,
+    "why": "Los restos salen de la última cifra hacia la primera; se leen al revés."
+  },
+  {
+    "section": "Los dos pasos",
+    "q": "¿Qué número de base $10$ es $\\overline{212}_{(3)}$?",
+    "answer": "23",
+    "why": "Horner: $2 \\cdot 3 + 1 = 7$, $7 \\cdot 3 + 2 = 23$."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "En base $8$, ¿entre qué número sabes decidir la divisibilidad mirando la suma de cifras?",
+    "options": [
+      "$8$",
+      "$9$",
+      "$7$",
+      "$3$"
+    ],
+    "answer": 2,
+    "why": "$8 \\equiv 1 \\pmod 7$, así que cada $8^k \\equiv 1$ y el número es congruente con su suma de cifras."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Escribiste un número en base $5$ y te salió la cifra $5$. ¿Qué pasa?",
+    "options": [
+      "Nada",
+      "Es la última cifra",
+      "Significa que es múltiplo de $5$",
+      "Hay un error: en base $5$ las cifras van de $0$ a $4$"
+    ],
+    "answer": 3,
+    "why": "Una cifra $5$ debe convertirse en un $1$ más en la posición siguiente."
+  }
+]

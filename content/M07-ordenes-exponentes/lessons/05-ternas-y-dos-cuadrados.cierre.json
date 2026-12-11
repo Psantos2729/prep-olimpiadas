@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Los dos teoremas",
+    "q": "¿Qué terna da la fórmula con $m = 5$, $n = 2$?",
+    "options": [
+      "$(25, 4, 29)$",
+      "$(21, 10, 29)$",
+      "$(7, 20, 29)$",
+      "$(21, 20, 29)$"
+    ],
+    "answer": 3,
+    "why": "$m^2 - n^2 = 21$, $2mn = 20$, $m^2 + n^2 = 29$."
+  },
+  {
+    "section": "Los dos teoremas",
+    "q": "¿Cuál de estos primos es suma de dos cuadrados?",
+    "options": [
+      "$37$",
+      "$31$",
+      "$43$",
+      "$19$"
+    ],
+    "answer": 0,
+    "why": "$37 \\equiv 1 \\pmod 4$: $37 = 1 + 36$. Los otros son $3$ módulo $4$."
+  },
+  {
+    "section": "Los dos teoremas",
+    "q": "¿Es $63 = 3^2 \\cdot 7$ suma de dos cuadrados?",
+    "options": [
+      "No: el $7$ aparece con exponente impar",
+      "Sí: el $3$ tiene exponente par",
+      "Sí, porque es impar",
+      "No se puede saber sin probar"
+    ],
+    "answer": 0,
+    "why": "Todo primo $4k + 3$ debe tener exponente par. El $3$ sí, el $7$ no."
+  },
+  {
+    "section": "La receta",
+    "q": "¿Cuántos triángulos rectángulos de lados enteros tienen un cateto igual a $8$?",
+    "answer": "2",
+    "why": "$64 = (c - a)(c + a)$ con ambos pares: $2 \\cdot 32$ da $(15, 8, 17)$; $4 \\cdot 16$ da $(6, 8, 10)$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "¿Qué resto deja al dividir entre $4$ una suma de dos cuadrados?",
+    "options": [
+      "Cualquiera",
+      "Solo $0$ o $1$",
+      "$0$, $1$ o $2$, nunca $3$",
+      "Solo $1$"
+    ],
+    "answer": 2,
+    "why": "Los cuadrados son $0$ o $1$ módulo $4$."
+  }
+]

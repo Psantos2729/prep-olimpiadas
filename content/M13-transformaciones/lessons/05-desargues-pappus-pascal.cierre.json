@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Dos triángulos están en perspectiva desde un punto. ¿Qué significa?",
+    "options": [
+      "Tienen el mismo tamaño",
+      "Sus lados son paralelos",
+      "$AA'$, $BB'$, $CC'$ concurren",
+      "Están inscritos en la misma circunferencia"
+    ],
+    "answer": 2,
+    "why": "Las rectas que unen vértices correspondientes pasan por un punto."
+  },
+  {
+    "section": "Los tres teoremas",
+    "q": "¿Qué dice Desargues?",
+    "options": [
+      "Los lados opuestos de un hexágono son paralelos",
+      "Tres rectas siempre concurren",
+      "Perspectiva desde un punto equivale a perspectiva desde una recta",
+      "El área se conserva"
+    ],
+    "answer": 2,
+    "why": "Concurrencia de $AA', BB', CC'$ equivale a colinealidad de los cortes de lados correspondientes."
+  },
+  {
+    "section": "Los tres teoremas",
+    "q": "En el hexágono inscrito $ABCDEF$, ¿cuál es un par de lados opuestos?",
+    "options": [
+      "$BC$ y $EF$",
+      "$AB$ y $BC$",
+      "$AB$ y $CD$",
+      "$AD$ y $BE$"
+    ],
+    "answer": 0,
+    "why": "Opuestos: primero con cuarto, segundo con quinto, tercero con sexto."
+  },
+  {
+    "section": "La receta",
+    "q": "En Pascal, ¿qué representa un \"lado\" $AA$ con vértice repetido?",
+    "options": [
+      "Un punto",
+      "La tangente en $A$",
+      "Un diámetro",
+      "Nada: no se permite"
+    ],
+    "answer": 1,
+    "why": "Repetir un vértice convierte el lado en la tangente a la circunferencia en ese punto."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "¿Cómo compruebas una colinealidad que sacaste de Pascal?",
+    "options": [
+      "Con un dibujo grande hecho con regla y compás",
+      "Contando los lados",
+      "Midiendo un solo ángulo",
+      "No se puede comprobar"
+    ],
+    "answer": 0,
+    "why": "Un buen dibujo debe mostrar los tres puntos alineados."
+  }
+]

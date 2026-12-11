@@ -1,0 +1,13 @@
+{
+  "id": "M07-E16",
+  "kind": "numeric",
+  "title": "Cuadrados triangulares",
+  "source": "Clásico",
+  "statement": "¿Cuál es el cuarto número triangular (contando el $1$) que también es cuadrado perfecto?",
+  "hints": [
+    "Escribe la condición como $X^2 - 2Y^2 = 1$.",
+    "Genera soluciones con $(3 + 2\\sqrt2)^k$."
+  ],
+  "solution": "**Respuesta: $41616$.**\n\n**Paso 1, Pell.** $\\frac{n(n+1)}{2} = m^2$ equivale a $(2n + 1)^2 - 2(2m)^2 = 1$.\n\n**Paso 2, soluciones.** $X + Y\\sqrt2 = (3 + 2\\sqrt2)^k$: $(3, 2), (17, 12), (99, 70), (577, 408)$.\n\n**Paso 3, la cuarta.** $X = 577$, $Y = 408$: $m = 204$, y $m^2 = 41616$. Comprobación: $n = 288$ y $\\frac{288 \\cdot 289}{2} = 144 \\cdot 289 = 41616$. ✓\n\n> **Qué aprender:** completar cuadrados lleva a Pell; las potencias dan todas las soluciones.",
+  "answerHash": "0e35eb135d91f6b0ed25bf21c87ca8828855be53ebb59e161fb69edbc36acb74"
+}

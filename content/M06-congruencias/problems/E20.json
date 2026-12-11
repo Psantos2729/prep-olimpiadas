@@ -1,0 +1,18 @@
+{
+  "id": "M06-E20",
+  "kind": "choice",
+  "title": "¿Cuándo $n^2 \\equiv 3$?",
+  "source": "Clásico",
+  "statement": "¿Para cuál de estos primos existe $n$ con $n^2 \\equiv 3 \\pmod p$?",
+  "options": [
+    "$5$",
+    "$11$",
+    "$7$",
+    "$17$"
+  ],
+  "answer": 1,
+  "hints": [
+    "Usa reciprocidad para pasar a módulo $3$."
+  ],
+  "solution": "**Paso 1, reciprocidad.** Para $p = 11$: los dos ($3$ y $11$) son $\\equiv 3 \\pmod 4$, así que $\\left(\\frac{3}{11}\\right) = -\\left(\\frac{11}{3}\\right) = -\\left(\\frac{2}{3}\\right) = -(-1) = 1$. Sí: $5^2 = 25 \\equiv 3$.\n\n**Paso 2, los otros.** $p = 5$: residuos $\\{1, 4\\}$, no. $p = 7$: residuos $\\{1, 2, 4\\}$, no. $p = 17$: $\\left(\\frac{3}{17}\\right) = \\left(\\frac{17}{3}\\right) = \\left(\\frac23\\right) = -1$, no.\n\n> **Qué aprender:** reciprocidad cambia el módulo grande por el $3$."
+}

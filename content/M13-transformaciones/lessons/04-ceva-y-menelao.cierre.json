@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Los dos teoremas",
+    "q": "¿Qué dice Ceva sobre cevianas $AD$, $BE$, $CF$ que concurren?",
+    "options": [
+      "La suma de las razones es $1$",
+      "El producto es $-1$",
+      "Las tres razones son iguales",
+      "$\\frac{BD}{DC} \\cdot \\frac{CE}{EA} \\cdot \\frac{AF}{FB} = 1$"
+    ],
+    "answer": 3,
+    "why": "Es un producto de tres razones recorriendo los vértices en orden."
+  },
+  {
+    "section": "Los dos teoremas",
+    "q": "$\\frac{BD}{DC} = 2$ y $\\frac{CE}{EA} = 3$. ¿Cuánto debe valer $\\frac{AF}{FB}$ para que las cevianas concurran?",
+    "answer": "1/6",
+    "why": "$2 \\cdot 3 \\cdot \\frac{AF}{FB} = 1$."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "¿Qué teorema usas para probar que tres puntos están alineados?",
+    "options": [
+      "Ceva",
+      "Pitágoras",
+      "Herón",
+      "Menelao"
+    ],
+    "answer": 3,
+    "why": "Ceva es para concurrencia; Menelao para colinealidad."
+  },
+  {
+    "section": "La receta",
+    "q": "¿Qué razón da el teorema de la bisectriz para la bisectriz desde $A$?",
+    "options": [
+      "$\\frac{BD}{DC} = 1$",
+      "$\\frac{BD}{DC} = \\frac{AC}{AB}$",
+      "$\\frac{BD}{DC} = \\frac{BC}{AB}$",
+      "$\\frac{BD}{DC} = \\frac{AB}{AC}$"
+    ],
+    "answer": 3,
+    "why": "La bisectriz parte el lado opuesto en la razón de los lados que la rodean."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "En Menelao sin signos, ¿cuántos de los tres puntos pueden estar fuera de su lado?",
+    "options": [
+      "Ninguno",
+      "Exactamente dos",
+      "Uno o tres",
+      "Cualquier número"
+    ],
+    "answer": 2,
+    "why": "Una recta no puede cortar los tres lados por dentro; corta dos por dentro y uno por fuera, o los tres por fuera."
+  }
+]

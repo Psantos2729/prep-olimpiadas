@@ -1,0 +1,13 @@
+{
+  "id": "M09-E13",
+  "kind": "numeric",
+  "title": "La jugada ganadora del Nim",
+  "source": "Clásico",
+  "statement": "Nim con montones de $7$, $9$ y $12$ fichas. Solo un montón permite la jugada ganadora. Si empiezas, ¿cuántas fichas debes **dejar** en ese montón?",
+  "hints": [
+    "Calcula $7 \\oplus 9 \\oplus 12$ en binario.",
+    "Busca un montón $a$ con $a \\oplus s < a$."
+  ],
+  "solution": "**Respuesta: $5$** (en el montón de $7$).\n\n**Paso 1, XOR.** $7 = 0111$, $9 = 1001$, $12 = 1100$. $0111 \\oplus 1001 = 1110$; $1110 \\oplus 1100 = 0010 = 2$. No es $0$: gana quien mueve.\n\n**Paso 2, buscar el montón.** Cambia $a$ por $a \\oplus 2$, que debe ser menor que $a$. $7 \\oplus 2 = 5 < 7$ ✓. $9 \\oplus 2 = 11$ y $12 \\oplus 2 = 14$ son mayores: no sirven.\n\n**Paso 3, jugar.** Deja $5$ en el montón de $7$. Queda $5 \\oplus 9 \\oplus 12 = 0101 \\oplus 1001 \\oplus 1100 = 0000$. ✓\n\n> **Qué aprender:** el montón correcto es uno que tiene un $1$ en el bit más alto del XOR.",
+  "answerHash": "20df2392af34f2f7a597f3dbda4fcb5aa542bf173933e4faae85365c186e1b08"
+}

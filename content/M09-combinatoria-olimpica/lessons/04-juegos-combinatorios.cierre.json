@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Calcula $6 \\oplus 3$ (XOR).",
+    "answer": "5",
+    "why": "$110 \\oplus 011 = 101 = 5$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuánto vale $\\operatorname{mex}\\{0, 1, 2, 4\\}$?",
+    "answer": "3",
+    "why": "El menor entero $\\ge 0$ que falta es $3$."
+  },
+  {
+    "section": "Los dos teoremas",
+    "q": "Nim con montones $1$, $2$, $3$. ¿Quién gana?",
+    "options": [
+      "El segundo jugador: $1 \\oplus 2 \\oplus 3 = 0$",
+      "El primero",
+      "Depende de la primera jugada",
+      "Es empate"
+    ],
+    "answer": 0,
+    "why": "XOR $0$ es posición P: quien mueve pierde con juego perfecto."
+  },
+  {
+    "section": "Los dos teoremas",
+    "q": "Un juego es suma de dos juegos con números de Grundy $3$ y $5$. ¿Cuál es su número?",
+    "options": [
+      "$6$",
+      "$8$",
+      "$2$",
+      "$15$"
+    ],
+    "answer": 0,
+    "why": "$3 \\oplus 5 = 011 \\oplus 101 = 110 = 6$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "¿Qué revisas para confirmar que una posición es P?",
+    "options": [
+      "Que alguna jugada lleva a una P",
+      "Que ninguna jugada lleva a otra posición P",
+      "Que quedan pocas fichas",
+      "Que el XOR es impar"
+    ],
+    "answer": 1,
+    "why": "Desde una P toda jugada debe ir a una N."
+  }
+]

@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Halla el mayor $k$ tal que $7^k$ divide a $2^{147} - 1$.",
   "hints": [
-    "$7$ no divide a $2 - 1$, así que LTE no se aplica directo. Escribe $2^{147} = 8^{49}$."
+    "$7$ no divide a $2 - 1$, así que LTE no se aplica directo. Escribe $2^{147} = 8^{49}$.",
+    "$2^{147} = 8^{49}$ y $7 \\mid 8 - 1$. Ahora sí: $v_7(8^{49} - 1) = v_7(8 - 1) + v_7(49)$."
   ],
   "solution": "**Respuesta: $3$.**\n\n**Paso 1, preparar.** $2^{147} = 2^{3 \\cdot 49} = 8^{49}$, y $7 \\mid 8 - 1$.\n\n**Paso 2, LTE.** $v_7(8^{49} - 1^{49}) = v_7(8 - 1) + v_7(49) = 1 + 2 = 3$.\n\n> **Qué aprender:** si el primo no divide a $x - y$, sube el exponente hasta que sí ($2^3 = 8 \\equiv 1 \\pmod 7$).",
   "answerHash": "5da2c5a80025bddec5ef42d047538a860ad490ea1288163e8789364763674fd8"

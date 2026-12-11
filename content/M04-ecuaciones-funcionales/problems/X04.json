@@ -3,7 +3,10 @@
   "kind": "choice",
   "title": "Composición que suma 1",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Revisa cada opción con valores concretos. Por ejemplo, ¿qué pasaría si $f(0) = 0$?",
+    "Para la inyectividad: si $f(a) = f(b)$, aplica $f$ a los dos lados. Para ver si existe alguna $f$, prueba una de la forma $f(x) = x + c$."
+  ],
   "statement": "$f: \\mathbb R \\to \\mathbb R$ cumple $f(f(x)) = x + 1$ para todo $x$. ¿Cuál afirmación es **verdadera**?",
   "options": [
     "$f$ es inyectiva",

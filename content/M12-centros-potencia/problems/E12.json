@@ -7,8 +7,7 @@
   "statement": "Sean $O$ e $I$ el circuncentro y el incentro de un triángulo con radios $R$ y $r$. Prueba que $OI^2 = R^2 - 2Rr$. (En particular, $R \\ge 2r$.)",
   "hints": [
     "La bisectriz $AI$ corta a la circunferencia circunscrita en $M$. La potencia de $I$ es $OI^2 - R^2 = -AI \\cdot IM$.",
-    "Por el lema del incentro-excentro, $IM = MB = 2R\\sin\\frac A2$.",
-    "$AI = \\frac{r}{\\sin(A/2)}$, mirando el triángulo rectángulo con el punto de tangencia en $AB$."
+    "Por el lema del incentro-excentro, $IM = MB = 2R\\sin\\frac A2$.\n\n$AI = \\frac{r}{\\sin(A/2)}$, mirando el triángulo rectángulo con el punto de tangencia en $AB$."
   ],
   "rubric": [
     {

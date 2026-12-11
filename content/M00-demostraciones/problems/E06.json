@@ -6,8 +6,7 @@
   "statement": "Prueba que la única solución en enteros de $$x^2 + y^2 + z^2 = 2xyz$$ es $x = y = z = 0$.",
   "hints": [
     "Mira la ecuación módulo $2$ y luego módulo $4$: ¿cuántos de $x, y, z$ pueden ser impares?",
-    "Los tres resultan pares. Escribe $x = 2x_1$, etc. ¿Qué ecuación cumplen $x_1, y_1, z_1$?",
-    "La nueva ecuación es $x_1^2 + y_1^2 + z_1^2 = 4x_1y_1z_1$. Repite con $2^k$ en lugar de $2$: si una solución no nula existe, toma la de $|x| + |y| + |z|$ mínimo, o muestra que todos son divisibles por cualquier potencia de $2$."
+    "Los tres resultan pares. Escribe $x = 2x_1$, etc. ¿Qué ecuación cumplen $x_1, y_1, z_1$?\n\nLa nueva ecuación es $x_1^2 + y_1^2 + z_1^2 = 4x_1y_1z_1$. Repite con $2^k$ en lugar de $2$: si una solución no nula existe, toma la de $|x| + |y| + |z|$ mínimo, o muestra que todos son divisibles por cualquier potencia de $2$."
   ],
   "rubric": [
     {

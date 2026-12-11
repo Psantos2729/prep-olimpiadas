@@ -4,7 +4,10 @@
   "title": "Ni pares ni múltiplos de 5",
   "source": "Clásico",
   "statement": "¿Cuántos enteros entre $1$ y $1000$ (inclusive) no son divisibles ni entre $2$ ni entre $5$?",
-  "hints": [],
+  "hints": [
+    "Es más fácil contar lo contrario: los que **sí** son divisibles entre $2$ o entre $5$.",
+    "Hay $500$ múltiplos de $2$ y $200$ de $5$, pero los múltiplos de $10$ se contaron dos veces: réstalos una vez. Luego resta ese total de $1000$."
+  ],
   "solution": "**Respuesta: $400$.**\n\n**Paso 1, contar lo contrario.** Es más fácil contar los que **sí** son divisibles entre $2$ o entre $5$ y restar.\n\n**Paso 2, cada uno.** Múltiplos de $2$ hasta $1000$: $500$. Múltiplos de $5$: $200$.\n\n**Paso 3, los contados dos veces.** Los múltiplos de $2$ y de $5$ a la vez son los de $10$: $100$. Al sumar $500 + 200$ se contaron dos veces, así que se restan una vez: $500 + 200 - 100 = 600$.\n\n**Paso 4, restar.** $1000 - 600 = 400$.",
   "answerHash": "e859585b9297d38995771c75f32fe36e9790acbf0004fcb0552c7cff762b10e8"
 }

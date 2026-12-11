@@ -6,8 +6,7 @@
   "statement": "Sean $a, b, c, d > 0$ con $a^4 + b^4 + c^4 + d^4 = 4abcd$. Prueba que $a = b = c = d$.",
   "hints": [
     "AM-GM con cuatro términos da $a^4+b^4+c^4+d^4 \\ge 4abcd$: estás en el caso de igualdad.",
-    "Para no depender del caso de igualdad, escribe la diferencia como suma de cuadrados.",
-    "$a^4 + b^4 - 2a^2b^2 = (a^2 - b^2)^2$."
+    "Para no depender del caso de igualdad, escribe la diferencia como suma de cuadrados.\n\n$a^4 + b^4 - 2a^2b^2 = (a^2 - b^2)^2$."
   ],
   "rubric": [
     {

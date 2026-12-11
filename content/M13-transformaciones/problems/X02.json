@@ -4,7 +4,10 @@
   "title": "Un punto invertido",
   "source": "Clásico",
   "statement": "Con una inversión de centro $O$ y radio $10$, ¿a qué distancia de $O$ queda la imagen de un punto a distancia $4$?",
-  "hints": [],
+  "hints": [
+    "Recuerda la regla que define la inversión: relaciona $OP$, $OP'$ y el radio.",
+    "$OP \\cdot OP' = r^2$. Sustituye $OP = 4$ y $r = 10$ y despeja."
+  ],
   "answerHash": "23d4818ab46bb91b7061bac7b4c2224d0691b694b1158c2565dce8f7e7a7bc5b",
   "solution": "**Respuesta: $25$.**\n\n**Paso 1.** La inversión cumple $OP \\cdot OP' = r^2$.\n\n**Paso 2.** $4 \\cdot OP' = 100$, así que $OP' = 25$."
 }

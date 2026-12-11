@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Mcd de potencias",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Hay una propiedad que relaciona $\\gcd(2^m - 1, 2^n - 1)$ con $\\gcd(m, n)$.",
+    "$\\gcd(2^m - 1, 2^n - 1) = 2^{\\gcd(m,n)} - 1$, porque restar un múltiplo baja el exponente como en el algoritmo de Euclides. Calcula $\\gcd(60, 84)$."
+  ],
   "statement": "Calcula $\\gcd(2^{60} - 1,\\; 2^{84} - 1)$.",
   "solution": "**Respuesta: $4095$.**\n\n**Paso 1, la propiedad.** $\\gcd(2^m - 1, 2^n - 1) = 2^{\\gcd(m, n)} - 1$ (lección «Mcd y Euclides», ejemplo 3). La idea: $(2^m - 1) - 2^{m-n}(2^n - 1) = 2^{m-n} - 1$, y restar un múltiplo no cambia el mcd; así los exponentes pasan de $(m, n)$ a $(m - n, n)$, como en el algoritmo de Euclides, hasta llegar a $\\gcd(m, n)$.\n\n**Paso 2, aplicar.** $\\gcd(60, 84) = 12$: $2^{12} - 1 = 4095$.",
   "answerHash": "ce575d7ebcbc98796e3362e0a361feb1719e3cdebc15ffe8c39adb56494780bc"

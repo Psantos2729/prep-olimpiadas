@@ -6,8 +6,7 @@
   "statement": "Cada punto del plano se pinta con uno de tres colores. Prueba que hay dos puntos a distancia $1$ del mismo color.",
   "hints": [
     "Supón que no. Dos triángulos equiláteros de lado $1$ que comparten un lado forman un rombo $ABCD$.",
-    "Prueba que los vértices opuestos $A$ y $D$ (a distancia $\\sqrt3$) tienen el mismo color.",
-    "Entonces toda la circunferencia de radio $\\sqrt3$ alrededor de un punto tiene su color. ¿Tiene esa circunferencia dos puntos a distancia $1$?"
+    "Prueba que los vértices opuestos $A$ y $D$ (a distancia $\\sqrt3$) tienen el mismo color.\n\nEntonces toda la circunferencia de radio $\\sqrt3$ alrededor de un punto tiene su color. ¿Tiene esa circunferencia dos puntos a distancia $1$?"
   ],
   "rubric": [
     {

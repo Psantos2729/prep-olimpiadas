@@ -3,7 +3,10 @@
   "kind": "choice",
   "title": "¿Qué centro?",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Si un punto está a la misma distancia de los tres vértices, es el centro de una circunferencia que pasa por ellos.",
+    "Esa circunferencia es la circunscrita. Ojo: el incentro equidista de los **lados**, no de los vértices."
+  ],
   "statement": "¿Qué punto notable de un triángulo está a la misma distancia de los tres **vértices**?",
   "options": [
     "El incentro",

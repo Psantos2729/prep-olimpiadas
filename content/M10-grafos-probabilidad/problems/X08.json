@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Marcas en el tablero",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Arma un grafo bipartito: filas de un lado, columnas del otro, una arista por cada marca.",
+    "Cada vértice tiene grado $k$. Verifica Hall contando las aristas entre un conjunto de filas $S$ y sus columnas vecinas $N(S)$: salen $k|S|$ y llegan a lo más $k|N(S)|$."
+  ],
   "statement": "En un tablero de $n \\times n$ se marcan casillas de modo que cada fila y cada columna tiene exactamente $k \\ge 1$ marcas. Prueba que se pueden elegir $n$ marcas sin dos en la misma fila ni en la misma columna.",
   "rubric": [
     {

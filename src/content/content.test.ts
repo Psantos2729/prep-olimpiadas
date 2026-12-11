@@ -63,6 +63,7 @@ describe('problemas', () => {
   it.each(PROBLEMS.map((p) => [p.id, p]))('%s es válido', (_, p) => {
     expect(MODULES.some((m) => p.id.startsWith(`${m.id}-`)), 'el id empieza con su módulo').toBe(true);
     expect(p.title && p.source && p.statement && p.solution).toBeTruthy();
+    expect(p.hints.length, 'dos pistas: idea pequeña e idea más grande (el nivel 3 es la solución)').toBe(2);
     for (const t of [p.statement, p.solution, ...p.hints]) checkMath(t);
     if (p.kind === 'numeric') expect(p.answerHash).toMatch(/^[0-9a-f]{64}$/);
     if (p.kind === 'choice') {

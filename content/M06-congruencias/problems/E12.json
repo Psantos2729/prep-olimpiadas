@@ -7,8 +7,7 @@
   "statement": "Prueba que existen infinitos enteros positivos $n$ tales que $n \\mid 2^n + 1$.",
   "hints": [
     "Prueba con potencias de $3$.",
-    "Si $a = 2^{3^k}$, entonces $2^{3^{k+1}} + 1 = a^3 + 1 = (a + 1)(a^2 - a + 1)$.",
-    "¿Qué pasa con $a^2 - a + 1$ módulo $3$ si $a \\equiv -1$?"
+    "Si $a = 2^{3^k}$, entonces $2^{3^{k+1}} + 1 = a^3 + 1 = (a + 1)(a^2 - a + 1)$.\n\n¿Qué pasa con $a^2 - a + 1$ módulo $3$ si $a \\equiv -1$?"
   ],
   "rubric": [
     {

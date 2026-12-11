@@ -7,8 +7,7 @@
   "statement": "Halla todos los polinomios $P(x)$ con coeficientes reales tales que $P(2014) = 1$ y, para algún entero $c$, se cumple\n$$x\\,P(x - c) = (x - 2014)\\,P(x) \\quad \\text{para todo real } x.$$",
   "hints": [
     "Evalúa en $x = 0$. Luego en $x = c$, $x = 2c$, …",
-    "Si $kc \\ne 2014$ para todo $k \\ge 1$, $P$ tendría infinitas raíces. ¿Qué dice eso de $c$?",
-    "Con $c > 0$ y $c \\mid 2014$, escribe $P(x) = x(x-c)\\cdots(x-(n-1)c)\\,R(x)$ con $n = 2014/c$ y prueba que $R$ es constante."
+    "Si $kc \\ne 2014$ para todo $k \\ge 1$, $P$ tendría infinitas raíces. ¿Qué dice eso de $c$?\n\nCon $c > 0$ y $c \\mid 2014$, escribe $P(x) = x(x-c)\\cdots(x-(n-1)c)\\,R(x)$ con $n = 2014/c$ y prueba que $R$ es constante."
   ],
   "rubric": [
     {

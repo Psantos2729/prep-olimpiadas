@@ -6,8 +6,7 @@
   "statement": "Sean $a, b, c > 0$. Prueba que $$\\frac{(a+b)^2}{c} + \\frac{c^2}{a} \\ge 4b.$$",
   "hints": [
     "Multiplica por $ac$: hay que probar $a(a+b)^2 + c^3 \\ge 4abc$.",
-    "Mira el lado izquierdo como función de $c$: AM-GM con $c^3$ y dos copias de $\\frac{a(a+b)^2}{2}$.",
-    "Al final necesitas $27(a+b)^4 \\ge 256ab^3$: parte $a + b = a + \\frac b3 + \\frac b3 + \\frac b3$."
+    "Mira el lado izquierdo como función de $c$: AM-GM con $c^3$ y dos copias de $\\frac{a(a+b)^2}{2}$.\n\nAl final necesitas $27(a+b)^4 \\ge 256ab^3$: parte $a + b = a + \\frac b3 + \\frac b3 + \\frac b3$."
   ],
   "rubric": [
     {

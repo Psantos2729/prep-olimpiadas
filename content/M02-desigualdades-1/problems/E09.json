@@ -6,8 +6,7 @@
   "statement": "Prueba que para $a, b, c > 0$,\n$$a^a\\, b^b\\, c^c \\ge (abc)^{\\frac{a+b+c}{3}}.$$",
   "hints": [
     "Toma logaritmos: queda una desigualdad entre sumas de productos.",
-    "$a \\ln a + b \\ln b + c \\ln c \\ge \\frac{(a+b+c)(\\ln a + \\ln b + \\ln c)}{3}$. ¿Las listas $(a,b,c)$ y $(\\ln a, \\ln b, \\ln c)$ están ordenadas igual?",
-    "Desigualdad de Chebyshev (lección «Reordenamiento, homogeneizar y sumas de cuadrados», ejemplo 4): si dos listas están ordenadas en el mismo sentido, el promedio de los productos es al menos el producto de los promedios."
+    "$a \\ln a + b \\ln b + c \\ln c \\ge \\frac{(a+b+c)(\\ln a + \\ln b + \\ln c)}{3}$. ¿Las listas $(a,b,c)$ y $(\\ln a, \\ln b, \\ln c)$ están ordenadas igual?\n\nDesigualdad de Chebyshev (lección «Reordenamiento, homogeneizar y sumas de cuadrados», ejemplo 4): si dos listas están ordenadas en el mismo sentido, el promedio de los productos es al menos el producto de los promedios."
   ],
   "rubric": [
     {

@@ -6,8 +6,7 @@
   "statement": "¿Cuántos $x \\in \\{0, 1, \\dots, 999\\}$ cumplen $x^3 \\equiv x \\pmod{1000}$?",
   "hints": [
     "Por el teorema chino, cuenta las soluciones módulo $8$ y módulo $125$ y multiplica.",
-    "Módulo $125$: $x(x-1)(x+1)$, y como mucho uno de los tres factores es múltiplo de $5$.",
-    "Módulo $8$: si $x$ es impar, $x^2 \\equiv 1$; si es par, $x^2 - 1$ es impar."
+    "Módulo $125$: $x(x-1)(x+1)$, y como mucho uno de los tres factores es múltiplo de $5$.\n\nMódulo $8$: si $x$ es impar, $x^2 \\equiv 1$; si es par, $x^2 - 1$ es impar."
   ],
   "solution": "**Respuesta: $15$.**\n\n**Paso 1, factorizar.** $x^3 - x = (x - 1)x(x + 1)$, y $1000 = 8 \\cdot 125$.\n\n**Paso 2, módulo $125$.** De $x - 1$, $x$, $x + 1$ a lo más uno es múltiplo de $5$ (dos de ellos difieren en $1$ o $2$). Para que el producto sea múltiplo de $125 = 5^3$, ese uno debe ser múltiplo de $125$: $x \\equiv 1, 0, -1$. Tres soluciones.\n\n**Paso 3, módulo $8$.** Si $x$ es impar, $x - 1$ y $x + 1$ son pares consecutivos, uno múltiplo de $4$: producto múltiplo de $8$. Sirven los $4$ impares. Si $x$ es par, $x \\pm 1$ son impares y hace falta $8 \\mid x$: solo $x \\equiv 0$. Total $5$.\n\n**Paso 4, teorema chino.** Cada combinación (resto entre $125$, resto entre $8$) da un único $x$ de $0$ a $999$: $3 \\cdot 5 = 15$.",
   "answerHash": "e8c68e20053988f39f714da78031cdc46a1d2a46aebd79abb2c6bc06519c26e3"

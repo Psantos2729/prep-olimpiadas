@@ -7,8 +7,7 @@
   "statement": "$P$ tiene grado $n$ y cumple $P(k) = 2^k$ para $k = 0, 1, \\dots, n$. Prueba que $P(n+1) = 2^{n+1} - 1$.",
   "hints": [
     "Piensa en $\\binom{x}{j} = \\frac{x(x-1)\\cdots(x-j+1)}{j!}$ como polinomio en $x$ de grado $j$.",
-    "$\\sum_{j=0}^{k} \\binom{k}{j} = 2^k$.",
-    "Prueba que $P(x) = \\sum_{j=0}^{n} \\binom{x}{j}$ por unicidad de la interpolación."
+    "$\\sum_{j=0}^{k} \\binom{k}{j} = 2^k$.\n\nPrueba que $P(x) = \\sum_{j=0}^{n} \\binom{x}{j}$ por unicidad de la interpolación."
   ],
   "rubric": [
     {

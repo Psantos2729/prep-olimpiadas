@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "En un torneo de $5$ equipos (todos contra todos, sin empates), cada partido lo gana cualquiera de los dos con probabilidad $\\frac12$, independientemente. Un **camino hamiltoniano** es un orden $T_1, T_2, \\dots, T_5$ de los equipos en que cada uno le ganó al siguiente. ¿Cuál es el número esperado de caminos hamiltonianos?",
   "hints": [
-    "Indicador por cada uno de los $5!$ órdenes."
+    "Indicador por cada uno de los $5!$ órdenes.",
+    "Un orden fijo es camino si se cumplen $4$ partidos concretos, cada uno con probabilidad $\\frac12$ e independientes. Multiplica esa probabilidad por el número de órdenes, $5!$."
   ],
   "solution": "**Respuesta: $\\frac{15}{2}$.**\n\n**Paso 1, partir en piezas.** Para cada orden de los $5$ equipos, una variable vale $1$ si ese orden es un camino hamiltoniano. El número de caminos es la suma de esas variables.\n\n**Paso 2, cuántos órdenes.** $5! = 120$.\n\n**Paso 3, probabilidad de cada orden.** El orden $T_1, \\dots, T_5$ es camino si $T_1$ le ganó a $T_2$, $T_2$ a $T_3$, $T_3$ a $T_4$ y $T_4$ a $T_5$. Son $4$ partidos distintos, independientes, cada uno con probabilidad $\\frac12$: $(\\frac12)^4 = \\frac1{16}$.\n\n**Paso 4, linealidad.** $E = 120 \\cdot \\frac1{16} = \\frac{15}{2}$.\n\n**Consecuencia.** El promedio sobre todos los torneos es $7.5$, así que algún torneo tiene **al menos** $8$ caminos hamiltonianos (no todos pueden estar por debajo del promedio).\n\n> **Qué aprender:** esperanza $=$ (número de objetos) $\\times$ (probabilidad de cada uno). Y \"si el promedio es $x$, alguien alcanza $x$\".",
   "answerHash": "c8c73e18d830c5f4d8e13238ad63b13ed19529752eed64e2a282a36bb1330c30"

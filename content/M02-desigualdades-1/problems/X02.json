@@ -4,7 +4,10 @@
   "title": "Producto con abc = 8",
   "source": "Clásico",
   "statement": "Sean $a, b, c > 0$ con $abc = 8$. Halla el mínimo de $(1+a)(1+b)(1+c)$.",
-  "hints": [],
+  "hints": [
+    "Desarrolla el producto $(1+a)(1+b)(1+c)$ y agrupa los términos por tipo.",
+    "Sale $1 + (a+b+c) + (ab+bc+ca) + abc$. Aplica AM-GM a $a + b + c$ y a $ab + bc + ca$ por separado, usando $abc = 8$. Revisa que la igualdad pase con $a = b = c$."
+  ],
   "solution": "**Respuesta: $27$.**\n\n**Paso 1, desarrollar.** $(1 + a)(1 + b)(1 + c) = 1 + (a + b + c) + (ab + bc + ca) + abc$.\n\n**Paso 2, AM-GM en cada grupo.** $a + b + c \\ge 3\\sqrt[3]{abc} = 3\\sqrt[3]8 = 6$. $ab + bc + ca \\ge 3\\sqrt[3]{(abc)^2} = 3\\sqrt[3]{64} = 12$.\n\n**Paso 3, sumar.** $\\ge 1 + 6 + 12 + 8 = 27$, con igualdad en $a = b = c = 2$: $3^3 = 27$. ✓",
   "answerHash": "478270f16814e56260e1ca1614728556b7bab025be7bae76f063d422f9a645c0"
 }

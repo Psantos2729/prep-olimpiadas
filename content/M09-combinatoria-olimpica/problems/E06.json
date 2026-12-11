@@ -5,7 +5,8 @@
   "source": "Clásico (Zeckendorf)",
   "statement": "Se escribe $2025$ como suma de números de Fibonacci distintos ($1, 2, 3, 5, 8, 13, \\dots$) eligiendo cada vez el mayor que cabe. ¿Cuántos sumandos se usan?",
   "hints": [
-    "Los Fibonacci cerca de $2025$ son $987$ y $1597$."
+    "Los Fibonacci cerca de $2025$ son $987$ y $1597$.",
+    "Resta cada vez el mayor Fibonacci que cabe: $2025 - 1597 = 428$, luego $428 - 377$, y así hasta llegar a $0$. Cuenta cuántos restaste."
   ],
   "solution": "**Respuesta: $6$.**\n\n**Paso 1, Fibonacci hasta $2025$.** $1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597$.\n\n**Paso 2, el mayor que cabe, una y otra vez.** $2025 - 1597 = 428$. $428 - 377 = 51$. $51 - 34 = 17$. $17 - 13 = 4$. $4 - 3 = 1$. $1 - 1 = 0$.\n\n**Paso 3, contar.** $1597, 377, 34, 13, 3, 1$: $6$ sumandos.",
   "answerHash": "c66da21af6f075c4b5168ff39d0a71c79638d927dfed927d8217902c6966d6e9"

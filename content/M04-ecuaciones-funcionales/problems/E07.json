@@ -6,8 +6,7 @@
   "statement": "Prueba que no existe ninguna función $f: \\mathbb N_0 \\to \\mathbb N_0$ (enteros $\\ge 0$) tal que $f(f(n)) = n + 1987$ para todo $n$.",
   "hints": [
     "Calcula $f(n + 1987)$ aplicando $f$ a la ecuación.",
-    "$f(n + 1987) = f(n) + 1987$: el residuo de $f(n)$ módulo $1987$ solo depende del de $n$.",
-    "Eso define una función $g$ en los residuos con $g(g(r)) = r$. Como $1987$ es impar, $g$ tiene un punto fijo."
+    "$f(n + 1987) = f(n) + 1987$: el residuo de $f(n)$ módulo $1987$ solo depende del de $n$.\n\nEso define una función $g$ en los residuos con $g(g(r)) = r$. Como $1987$ es impar, $g$ tiene un punto fijo."
   ],
   "rubric": [
     {

@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Elegir en dos pasos",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Busca una situación que los dos lados cuenten. Piensa en elegir un comité y, dentro, una subcomisión.",
+    "Comité de $k$ entre $n$ personas y subcomisión de $j$ dentro. Contando primero el comité sale el lado izquierdo. Contando primero la subcomisión, faltan $k - j$ miembros más, que salen de las $n - j$ personas restantes."
+  ],
   "statement": "Prueba con un argumento de conteo que $\\binom nk\\binom kj = \\binom nj\\binom{n - j}{k - j}$ para $0 \\le j \\le k \\le n$.",
   "rubric": [
     {

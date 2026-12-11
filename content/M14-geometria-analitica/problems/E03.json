@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Calcula $\\cos\\frac{2\\pi}{5} + \\cos\\frac{4\\pi}{5}$.",
   "hints": [
-    "Parte real de $1 + \\omega + \\omega^2 + \\omega^3 + \\omega^4 = 0$."
+    "Parte real de $1 + \\omega + \\omega^2 + \\omega^3 + \\omega^4 = 0$.",
+    "La parte real de $\\omega^k$ es $\\cos\\frac{2k\\pi}{5}$, y $\\omega^4$, $\\omega^3$ tienen la misma parte real que $\\omega$, $\\omega^2$ (son sus reflejos). Así sale $1 + 2\\cos\\frac{2\\pi}{5} + 2\\cos\\frac{4\\pi}{5} = 0$."
   ],
   "answerHash": "5dc37a85e12fe10eb9504184145caa222f829d7a62bd6f2a25399eee9118a605",
   "solution": "**Respuesta: $-\\frac12$.**\n\n**Paso 1, raíces quintas.** Con $\\omega = e^{2\\pi i/5}$: $1 + \\omega + \\omega^2 + \\omega^3 + \\omega^4 = 0$.\n\n**Paso 2, partes reales.** La parte real de $\\omega^k$ es $\\cos\\frac{2k\\pi}{5}$. Además $\\omega^4$ es el reflejo de $\\omega$ sobre el eje $x$ y $\\omega^3$ el de $\\omega^2$, así que tienen la misma parte real:\n$$1 + 2\\cos\\frac{2\\pi}{5} + 2\\cos\\frac{4\\pi}{5} = 0.$$\n\n**Paso 3, despejar.** $\\cos\\frac{2\\pi}5 + \\cos\\frac{4\\pi}5 = -\\frac12$.\n\n**Comprobación.** $\\cos 72^\\circ \\approx 0.309$ y $\\cos 144^\\circ \\approx -0.809$: suman $-0.5$. ✓"

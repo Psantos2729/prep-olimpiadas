@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Cuartas potencias",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "La función $t^4$ es convexa. ¿Qué desigualdad usa eso?",
+    "Jensen: $\\frac{x^4 + y^4 + z^4}{3} \\ge \\left(\\frac{x+y+z}{3}\\right)^4$. Sustituye $x + y + z = 6$ y multiplica por $3$."
+  ],
   "statement": "Sean $x, y, z$ reales con $x + y + z = 6$. Halla el mínimo de $x^4 + y^4 + z^4$.",
   "solution": "**Respuesta: $48$.**\n\n**Paso 1, convexa.** $t^4$ tiene segunda derivada $12t^2 \\ge 0$.\n\n**Paso 2, Jensen.** $\\frac{x^4 + y^4 + z^4}{3} \\ge \\left(\\frac{x + y + z}{3}\\right)^4 = 2^4 = 16$. Así la suma es $\\ge 48$, con igualdad en $x = y = z = 2$.",
   "answerHash": "1667491c1e600ed0edaa8975ee2e25a7d6e333cdfe9f1667091ffcac15245559"

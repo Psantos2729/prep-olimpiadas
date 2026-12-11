@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Antiparalela",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Busca un cuadrilátero cíclico con los puntos $B, C, E, F$. ¿Qué ángulos rectos ves?",
+    "$\\angle BEC = \\angle BFC = 90^\\circ$, así que $E$ y $F$ están en la circunferencia de diámetro $BC$. En un cuadrilátero cíclico, el ángulo exterior en un vértice es igual al interior del vértice opuesto."
+  ],
   "statement": "En el triángulo acutángulo $ABC$, $E$ y $F$ son los pies de las alturas desde $B$ y $C$. Prueba que $\\angle AEF = \\angle ABC$.",
   "rubric": [
     {

@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Cadenas sin unos seguidos",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Fíjate en cómo termina una cadena buena: en $0$ o en $1$. Si termina en $1$, ¿qué tiene justo antes?",
+    "Termina en $0$ (antes hay una buena de largo $n-1$) o en $01$ (antes, una de largo $n-2$). Así $b_n = b_{n-1} + b_{n-2}$ con $b_1 = 2$, $b_2 = 3$. Sigue hasta $b_{12}$."
+  ],
   "statement": "¿Cuántas cadenas de $12$ dígitos, cada uno $0$ o $1$, no tienen dos $1$ seguidos?",
   "solution": "**Respuesta: $377$.**\n\n**Paso 1, recurrencia.** Una cadena buena de largo $n$ termina en $0$ (antes, una buena de largo $n - 1$) o en $01$ (antes, una buena de largo $n - 2$): $b_n = b_{n-1} + b_{n-2}$.\n\n**Paso 2, inicio.** $b_1 = 2$, $b_2 = 3$.\n\n**Paso 3, calcular.** $5, 8, 13, 21, 34, 55, 89, 144, 233, 377$: $b_{12} = 377$.",
   "answerHash": "527ed60888f0ce4c00d50d4f066c565e122073ee2f3e627ee410b2565bb353a8"

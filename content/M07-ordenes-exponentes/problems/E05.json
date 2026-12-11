@@ -7,8 +7,7 @@
   "statement": "Halla todos los enteros $n > 1$ tales que $\\dfrac{2^n + 1}{n^2}$ es entero.",
   "hints": [
     "$n$ es impar. Sea $p$ su menor primo: $\\operatorname{ord}_p(2)$ divide a $2n$ y a $p - 1$.",
-    "Así el orden divide a $2$ y $p = 3$. Con LTE, $v_3(2^n + 1) = 1 + v_3(n)$: ¿cuánto puede valer $v_3(n)$?",
-    "Escribe $n = 3m$ con $3 \\nmid m$. Si $m > 1$, repite con el menor primo $q$ de $m$: el orden de $2$ divide a $6$."
+    "Así el orden divide a $2$ y $p = 3$. Con LTE, $v_3(2^n + 1) = 1 + v_3(n)$: ¿cuánto puede valer $v_3(n)$?\n\nEscribe $n = 3m$ con $3 \\nmid m$. Si $m > 1$, repite con el menor primo $q$ de $m$: el orden de $2$ divide a $6$."
   ],
   "rubric": [
     {

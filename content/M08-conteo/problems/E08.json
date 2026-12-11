@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Se escriben $6$ cartas y $6$ sobres con sus direcciones, y se meten las cartas en los sobres al azar, una por sobre. ¿De cuántas formas **ninguna** carta queda en su sobre?",
   "hints": [
-    "$D_n = (n - 1)(D_{n-1} + D_{n-2})$, o por inclusión-exclusión $D_n = n!\\sum_{k=0}^{n}\\frac{(-1)^k}{k!}$."
+    "$D_n = (n - 1)(D_{n-1} + D_{n-2})$, o por inclusión-exclusión $D_n = n!\\sum_{k=0}^{n}\\frac{(-1)^k}{k!}$.",
+    "Empieza con $D_1 = 0$ y $D_2 = 1$ y aplica la recurrencia paso a paso hasta $D_6$. Escribe cada cuenta para no equivocarte."
   ],
   "solution": "**Respuesta: $265$.**\n\n**Paso 1, desarreglos.** $D_n$ cuenta las formas de repartir $n$ cartas en $n$ sobres sin que ninguna quede en el suyo. En la lección «Recurrencias y Catalan» (ejemplo 5, los sombreros) se probó que $D_n = (n - 1)(D_{n-1} + D_{n-2})$, con $D_1 = 0$, $D_2 = 1$: la carta $1$ va al sobre de alguien $k$ ($n - 1$ opciones), y o la carta $k$ va al sobre $1$ (quedan $D_{n-2}$) o no (quedan $D_{n-1}$).\n\n**Paso 2, calcular.** $D_3 = 2(1 + 0) = 2$, $D_4 = 3(2 + 1) = 9$, $D_5 = 4(9 + 2) = 44$, $D_6 = 5(44 + 9) = 265$.",
   "answerHash": "ecd0ebb6dad057be4abc29cdbdd2f2b3eab34c7021cd8d09a4b415a479cb0c0c"

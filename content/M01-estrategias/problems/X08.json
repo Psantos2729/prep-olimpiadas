@@ -4,7 +4,10 @@
   "title": "Tetrominós T",
   "source": "Clásico",
   "statement": "Prueba que un tablero de $10 \\times 10$ no se puede cubrir, sin huecos ni superposiciones, con $25$ fichas en forma de **T** de cuatro casillas.",
-  "hints": [],
+  "hints": [
+    "Colorea el tablero como uno de ajedrez y cuenta cuántas casillas negras cubre una T.",
+    "Una T cubre $1$ o $3$ casillas negras: siempre un número impar. Suma lo que cubren $25$ fichas y compara con las $50$ casillas negras del tablero."
+  ],
   "rubric": [
     {
       "criterion": "Colorea como tablero de ajedrez y observa que hay $50$ casillas negras.",

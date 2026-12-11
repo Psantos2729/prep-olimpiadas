@@ -4,7 +4,10 @@
   "title": "Mónico de grado 3",
   "source": "Clásico",
   "statement": "$P$ es mónico de grado $3$ con $P(1) = 2$, $P(2) = 4$ y $P(3) = 6$. Calcula $P(4)$.",
-  "hints": [],
+  "hints": [
+    "Los valores $2, 4, 6$ son el doble de $1, 2, 3$. Compara $P(x)$ con $2x$.",
+    "$P(x) - 2x$ se anula en $1, 2, 3$ y es mónico de grado $3$, así que es $(x-1)(x-2)(x-3)$. Despeja $P(x)$ y evalúa en $4$."
+  ],
   "solution": "**Respuesta: $14$.**\n\n**Paso 1, el truco.** $P(x) - 2x$ se anula en $1, 2, 3$ y es mónico de grado $3$: $P(x) - 2x = (x - 1)(x - 2)(x - 3)$.\n\n**Paso 2, evaluar.** $P(4) = 8 + 3 \\cdot 2 \\cdot 1 = 14$.",
   "answerHash": "899de6d63e1a686fb78a0b766aebe33d43e1662b578c358fd47762a9777f5b45"
 }

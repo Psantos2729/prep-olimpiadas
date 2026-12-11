@@ -7,8 +7,7 @@
   "statement": "Prueba que todo conjunto de $n$ enteros no nulos tiene un subconjunto de más de $\\frac n3$ elementos que es **libre de sumas**: no contiene $a, b, c$ (no necesariamente distintos) con $a + b = c$.",
   "hints": [
     "Toma un primo $p = 3k + 2$ mayor que todos los $|a_i|$. El conjunto $C = \\{k + 1, \\dots, 2k + 1\\}$ es libre de sumas módulo $p$.",
-    "Elige $x \\in \\{1, \\dots, p - 1\\}$ al azar. Para cada $a_i$, $x a_i \\bmod p$ es uniforme entre los residuos no nulos.",
-    "El número esperado de $a_i$ con $x a_i \\bmod p \\in C$ es $n\\frac{k+1}{3k+1} > \\frac n3$."
+    "Elige $x \\in \\{1, \\dots, p - 1\\}$ al azar. Para cada $a_i$, $x a_i \\bmod p$ es uniforme entre los residuos no nulos.\n\nEl número esperado de $a_i$ con $x a_i \\bmod p \\in C$ es $n\\frac{k+1}{3k+1} > \\frac n3$."
   ],
   "rubric": [
     {

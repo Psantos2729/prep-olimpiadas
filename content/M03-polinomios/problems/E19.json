@@ -5,7 +5,8 @@
   "source": "Jóvenes Talento El Salvador 2015 (productos notables)",
   "statement": "Los reales $a$, $b$ cumplen $a^3 + b^3 + 3ab = 1$. ¿Qué puede valer $a + b$?",
   "hints": [
-    "Escribe $1 = -(-1)^3$ y usa $x^3+y^3+z^3-3xyz$ con $z = -1$."
+    "Escribe $1 = -(-1)^3$ y usa $x^3+y^3+z^3-3xyz$ con $z = -1$.",
+    "Con $z = -1$: $x^3 + y^3 + z^3 - 3xyz = (x+y+z)\\cdot\\frac12\\left[(x-y)^2 + (y-z)^2 + (z-x)^2\\right]$. El lado izquierdo vale $0$ por la condición. Uno de los dos factores es $0$: revisa cada caso."
   ],
   "options": [
     "Solo $1$",

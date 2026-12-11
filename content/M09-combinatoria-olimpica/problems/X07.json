@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Caballo en 7 × 7",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Colorea el tablero como de ajedrez. ¿Qué le pasa al color en cada salto de caballo?",
+    "Cada salto cambia de color, así que un recorrido cerrado alterna colores y tiene una cantidad par de casillas. Cuenta las casillas de $7 \\times 7$."
+  ],
   "statement": "Prueba que en un tablero de $7 \\times 7$ no existe un recorrido de caballo que visite cada casilla exactamente una vez y vuelva a la casilla inicial.",
   "rubric": [
     {

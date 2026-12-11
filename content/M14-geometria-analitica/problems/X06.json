@@ -4,7 +4,10 @@
   "title": "Cuerdas paralelas",
   "source": "Clásico",
   "statement": "Sean $a$, $b$, $c$, $d$ puntos distintos de la circunferencia unitaria. Prueba que $AB \\parallel CD$ si y solo si $ab = cd$.",
-  "hints": [],
+  "hints": [
+    "Dos segmentos son paralelos cuando el cociente de sus vectores es un número real. ¿Cómo se ve eso con conjugados?",
+    "$q = \\frac{a - b}{c - d}$ es real si $\\bar q = q$. Conjuga usando $\\bar a = \\frac1a$ (y lo mismo con $b, c, d$) y simplifica: debería salir $\\bar q = \\frac{cd}{ab}\\,q$."
+  ],
   "rubric": [
     {
       "criterion": "Plantea que $AB \\parallel CD$ equivale a que $\\frac{a-b}{c-d}$ sea real.",

@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "El circuncentro de BIC",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Para ser circuncentro de $BIC$, basta probar $MB = MI = MC$. Busca un triángulo isósceles.",
+    "En el triángulo $MBI$: $\\angle MBI = \\frac A2 + \\frac B2$ (un ángulo inscrito más la mitad de $B$) y $\\angle MIB = \\frac A2 + \\frac B2$ (ángulo exterior del triángulo $ABI$). Lo mismo con $C$."
+  ],
   "statement": "Sea $I$ el incentro de $ABC$ y $M$ el segundo corte de la bisectriz $AI$ con la circunferencia circunscrita. Prueba que $M$ es el circuncentro del triángulo $BIC$.",
   "rubric": [
     {

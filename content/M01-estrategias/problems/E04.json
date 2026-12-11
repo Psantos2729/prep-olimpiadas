@@ -6,8 +6,7 @@
   "statement": "Se tiene un tablero de $7 \\times 7$. Mateo coloca una moneda en una casilla. Luego Emi quiere cubrir las $48$ casillas restantes, sin huecos ni superposiciones, con $15$ rectángulos de $3 \\times 1$ (horizontales o verticales) y **un codo**: una ficha en forma de L que ocupa tres casillas de un cuadrado de $2 \\times 2$.\n\nProbar que Mateo puede colocar la moneda de modo que a Emi le resulte imposible.",
   "hints": [
     "Pinta la casilla $(i, j)$ con el color $(i + j)$ módulo $3$. ¿Cuántas casillas de cada color cubre un rectángulo de $3 \\times 1$?",
-    "Un codo puede cubrir los tres colores o dos casillas de un mismo color. Un solo coloreo no basta: usa también $(i - j)$ módulo $3$.",
-    "Muestra que todo codo cubre dos casillas del mismo color en **alguno** de los dos coloreos, y pon la moneda en una casilla que tenga color $0$ en ambos."
+    "Un codo puede cubrir los tres colores o dos casillas de un mismo color. Un solo coloreo no basta: usa también $(i - j)$ módulo $3$.\n\nMuestra que todo codo cubre dos casillas del mismo color en **alguno** de los dos coloreos, y pon la moneda en una casilla que tenga color $0$ en ambos."
   ],
   "rubric": [
     {

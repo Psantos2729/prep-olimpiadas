@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "LTE con suma",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Es una **suma** de potencias con exponente impar. Hay una versión de LTE para eso.",
+    "$3 \\mid 2 + 1$ y $81$ es impar, así que $v_3(2^{81} + 1) = v_3(2 + 1) + v_3(81)$."
+  ],
   "statement": "Halla el mayor $k$ tal que $3^k$ divide a $2^{81} + 1$.",
   "solution": "**Respuesta: $5$.**\n\n**Paso 1, LTE con suma.** $3 \\mid 2 + 1$ y $81$ es impar: $v_3(2^{81} + 1^{81}) = v_3(2 + 1) + v_3(81)$.\n\n**Paso 2, calcular.** $1 + 4 = 5$.",
   "answerHash": "2eb041998edf105d4405e430c7e852d9d68434622f0870e468dbaf381b84d617"

@@ -4,7 +4,10 @@
   "title": "Centro interior",
   "source": "Clásico",
   "statement": "Dos circunferencias de radios $2$ y $7$ tienen los centros a distancia $15$. ¿A qué distancia del centro de la pequeña está su centro de homotecia **interior**?",
-  "hints": [],
+  "hints": [
+    "El centro de homotecia interior queda **entre** los dos centros. ¿En qué razón parte la distancia entre ellos?",
+    "La parte en la razón de los radios, $2 : 7$. Reparte $15$ en $2 + 7 = 9$ partes iguales y toma las que le tocan a la pequeña."
+  ],
   "answerHash": "368108395ffa25e701e9d9b026b8d5e4722de3402a57246db3630d34d9cc643e",
   "solution": "**Respuesta: $\\frac{10}{3}$.**\n\n**Paso 1.** El centro interior está **entre** los centros y divide su distancia en la razón de los radios, $2 : 7$.\n\n**Paso 2.** $15$ se parte en $2 + 7 = 9$ partes de $\\frac{15}{9} = \\frac53$. Desde la pequeña: $2 \\cdot \\frac53 = \\frac{10}{3}$."
 }

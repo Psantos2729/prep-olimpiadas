@@ -5,7 +5,8 @@
   "source": "Jóvenes Talento El Salvador 2015 (guía 1 de grafos)",
   "statement": "En un grafo simple con $n \\ge 2$ vértices, ¿pueden ser todos los grados distintos?",
   "hints": [
-    "Los grados van de $0$ a $n - 1$. ¿Pueden estar a la vez el $0$ y el $n-1$?"
+    "Los grados van de $0$ a $n - 1$. ¿Pueden estar a la vez el $0$ y el $n-1$?",
+    "Si todos los grados fueran distintos, serían exactamente $0, 1, \\dots, n-1$. Piensa en el vértice de grado $n - 1$ y en el de grado $0$: ¿son vecinos o no?"
   ],
   "options": [
     "Sí, siempre se puede",

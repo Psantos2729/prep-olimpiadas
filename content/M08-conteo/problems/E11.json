@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "¿De cuántas formas se sube una escalera de $12$ escalones si en cada paso se suben $1$, $2$ o $3$ escalones?",
   "hints": [
-    "$t_n = t_{n-1} + t_{n-2} + t_{n-3}$ con $t_0 = 1$, $t_1 = 1$, $t_2 = 2$."
+    "$t_n = t_{n-1} + t_{n-2} + t_{n-3}$ con $t_0 = 1$, $t_1 = 1$, $t_2 = 2$.",
+    "Mira el último paso: subió $1$, $2$ o $3$ escalones. Por eso $t_n$ es la suma de los tres anteriores. Haz la tabla desde $t_3$ hasta $t_{12}$ con cuidado."
   ],
   "solution": "**Respuesta: $927$.**\n\n**Paso 1, recurrencia.** El último paso sube $1$, $2$ o $3$: $t_n = t_{n-1} + t_{n-2} + t_{n-3}$.\n\n**Paso 2, inicio.** $t_0 = 1$ (no moverse), $t_1 = 1$, $t_2 = 2$.\n\n**Paso 3, calcular.** $t_3 = 4$, $t_4 = 7$, $t_5 = 13$, $t_6 = 24$, $t_7 = 44$, $t_8 = 81$, $t_9 = 149$, $t_{10} = 274$, $t_{11} = 504$, $t_{12} = 927$.",
   "answerHash": "3731646de93dbead3d3d06fc09d79722a7c47182d49e353ff34d67094c7b2df9"

@@ -4,7 +4,10 @@
   "title": "Simulacro: una subsucesión monótona",
   "source": "Clásico (Erdős-Szekeres)",
   "statement": "Prueba que toda sucesión de $n^2 + 1$ números reales distintos tiene una subsucesión creciente de largo $n + 1$ o una decreciente de largo $n + 1$.",
-  "hints": [],
+  "hints": [
+    "A cada número ponle una etiqueta: el largo de la subsucesión creciente más larga que empieza en él.",
+    "Si alguna etiqueta llega a $n + 1$, listo. Si no, hay $n$ etiquetas posibles para $n^2 + 1$ números: por el palomar, $n + 1$ números tienen la misma. Prueba que esos números van bajando."
+  ],
   "rubric": [
     {
       "criterion": "A cada término le asigna el largo $\\ell_i$ de la subsucesión creciente más larga que empieza en él.",

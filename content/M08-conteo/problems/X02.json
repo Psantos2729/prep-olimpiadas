@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Caminos con un hueco",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Cuenta todos los caminos y quita los que pasan por $(2,2)$.",
+    "Total: $\\binom84$. Los que pasan por $(2,2)$: caminos hasta $(2,2)$ por caminos de $(2,2)$ a $(4,4)$. Resta."
+  ],
   "statement": "¿Cuántos caminos de $(0, 0)$ a $(4, 4)$, con pasos a la derecha o arriba, no pasan por $(2, 2)$?",
   "solution": "**Respuesta: $34$.**\n\n**Paso 1, total.** $\\binom84 = 70$.\n\n**Paso 2, por $(2, 2)$.** $\\binom42 \\cdot \\binom42 = 36$.\n\n**Paso 3, restar.** $70 - 36 = 34$.",
   "answerHash": "fda98136a7493715292b0f8ad9ee0144e2771af1770d081d090ba2a9c0902375"

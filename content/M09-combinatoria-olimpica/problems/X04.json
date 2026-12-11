@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "El menor que obliga",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Fíjate en un punto y sus segmentos. Con $6$ puntos, ¿cuántos segmentos salen de él y cuántos de un mismo color?",
+    "Con $6$ puntos, de cada uno salen $5$ segmentos y $3$ son del mismo color; mira los lados entre esos $3$ extremos. Para ver que $5$ no alcanza, pinta el pentágono: lados de un color, diagonales del otro."
+  ],
   "statement": "¿Cuál es el menor $n$ tal que, al pintar de rojo o azul todos los segmentos entre $n$ puntos, siempre hay un triángulo con los tres lados del mismo color?",
   "solution": "**Respuesta: $6$.**\n\n**Paso 1, con $6$ siempre hay.** Un punto tiene $5$ segmentos, $3$ del mismo color; los lados entre esos $3$ cierran un triángulo de un color.\n\n**Paso 2, con $5$ no.** Pentágono: lados rojos, diagonales azules.",
   "answerHash": "33fdb2c80785802c56466d48686a866d5c10b635ce5731ff2b98428ac6550125"

@@ -7,8 +7,7 @@
   "statement": "Sea $ABC$ un triángulo acutángulo con $AB \\ne AC$. La circunferencia de diámetro $BC$ corta a los lados $AB$ y $AC$ en $M$ y $N$. Sea $O$ el punto medio de $BC$. Las bisectrices de $\\angle BAC$ y $\\angle MON$ se cortan en $R$. Prueba que las circunferencias circunscritas de $BMR$ y $CNR$ tienen un punto común sobre $BC$.",
   "hints": [
     "$OM = ON$, así que la bisectriz de $\\angle MON$ es la mediatriz de $MN$.",
-    "La bisectriz de $\\angle MAN$ y la mediatriz de $MN$ se cortan en la circunferencia $AMN$ (en el punto medio del arco $MN$), porque $AM \\ne AN$.",
-    "Sea $L$ el corte de $AR$ con $BC$. Prueba que $BMRL$ es cíclico usando $\\angle ARM = \\angle ANM = \\angle ABC$."
+    "La bisectriz de $\\angle MAN$ y la mediatriz de $MN$ se cortan en la circunferencia $AMN$ (en el punto medio del arco $MN$), porque $AM \\ne AN$.\n\nSea $L$ el corte de $AR$ con $BC$. Prueba que $BMRL$ es cíclico usando $\\angle ARM = \\angle ANM = \\angle ABC$."
   ],
   "rubric": [
     {

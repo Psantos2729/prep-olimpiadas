@@ -4,7 +4,10 @@
   "title": "Punto medio del arco",
   "source": "Clásico",
   "statement": "$\\omega$ es tangente por dentro a $\\Omega$ en $T$, y la cuerda $AB$ de $\\Omega$ es tangente a $\\omega$ en $P$. La recta $TP$ corta otra vez a $\\Omega$ en $M$. Prueba que $MA^2 = MP \\cdot MT$.",
-  "hints": [],
+  "hints": [
+    "Hay una homotecia con centro en $T$ que manda $\\omega$ a $\\Omega$. ¿A dónde manda el punto $P$ y la recta $AB$?",
+    "Manda $P$ a $M$ y la tangente $AB$ a la tangente a $\\Omega$ en $M$, que es paralela a $AB$. Eso hace a $M$ el punto medio del arco $AB$. Luego busca dos triángulos semejantes: $MAP$ y $MTA$."
+  ],
   "rubric": [
     {
       "criterion": "Prueba con la homotecia de centro $T$ que $M$ es el punto medio del arco $AB$ que no contiene a $T$.",

@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Las cuerdas $AB$ y $CD$ de una circunferencia se cortan en $P$, con $AP = 5$, $PB = 8$ y $CP = 4$. Calcula $PD$.",
   "hints": [
-    "Potencia de $P$."
+    "Potencia de $P$.",
+    "Si dos cuerdas se cortan en $P$, se cumple $PA \\cdot PB = PC \\cdot PD$. Sustituye y despeja $PD$."
   ],
   "solution": "**Respuesta: $10$.**\n\n**Paso 1, potencia de un punto.** Si dos cuerdas se cortan en $P$: $PA \\cdot PB = PC \\cdot PD$.\n\n**Paso 2, sustituir.** $5 \\cdot 8 = 4 \\cdot PD$, así que $PD = \\frac{40}{4} = 10$.",
   "answerHash": "62cc0a7fb5ceb271c9f9442a119d4143d4c798d4cfeb057382428bc0cd867768"

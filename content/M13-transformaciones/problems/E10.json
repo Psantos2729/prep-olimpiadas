@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "En el triángulo $ABC$, $D$ está en $BC$ con $BD : DC = 3 : 2$ y $E$ en $CA$ con $CE : EA = 1 : 2$. Si $F$ está en $AB$ y $AD$, $BE$, $CF$ concurren, ¿cuánto vale $\\frac{AF}{FB}$?",
   "hints": [
-    "Escribe el producto de Ceva."
+    "Escribe el producto de Ceva.",
+    "Ceva: $\\frac{BD}{DC} \\cdot \\frac{CE}{EA} \\cdot \\frac{AF}{FB} = 1$, recorriendo $B \\to C \\to A \\to B$. Sustituye las dos razones conocidas y despeja la tercera."
   ],
   "solution": "**Respuesta: $\\frac43$.**\n\n**Paso 1, Ceva.** $\\frac{BD}{DC} \\cdot \\frac{CE}{EA} \\cdot \\frac{AF}{FB} = 1$.\n\n**Paso 2, sustituir.** $\\frac32 \\cdot \\frac12 \\cdot \\frac{AF}{FB} = 1$, así que $\\frac{AF}{FB} = \\frac43$.\n\n> **Qué aprender:** recorre los vértices en orden $B \\to C \\to A \\to B$.",
   "answerHash": "ce0a5df4d08ecfa0f45510aa34476e9977222cab42f1f2f045dc2ea94e13ac40"

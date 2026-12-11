@@ -6,8 +6,7 @@
   "statement": "¿Cuántos enteros $n$ con $1 \\le n \\le 1000$ cumplen que $n^2 + n + 1$ es múltiplo de $7$?",
   "hints": [
     "Solo importa el residuo de $n$ al dividir entre $7$: hay $7$ casos.",
-    "Revisa $n \\equiv 0, 1, \\dots, 6 \\pmod 7$. ¿En cuáles da $0$?",
-    "Cuenta con cuidado cuántos números de cada residuo hay hasta $1000$."
+    "Revisa $n \\equiv 0, 1, \\dots, 6 \\pmod 7$. ¿En cuáles da $0$?\n\nCuenta con cuidado cuántos números de cada residuo hay hasta $1000$."
   ],
   "solution": "**Respuesta: $286$.**\n\n**Paso 1, qué importa.** Ser múltiplo de $7$ es dejar residuo $0$ al dividir entre $7$. El residuo de $n^2 + n + 1$ solo depende del residuo de $n$: si cambias $n$ por $n + 7$, todo cambia en múltiplos de $7$. Así basta probar los $7$ residuos posibles de $n$: $0, 1, \\dots, 6$.\n\n**Paso 2, los siete casos.** Calcula $n^2 + n + 1$ y su residuo entre $7$:\n\n- $n = 0$: $1$, residuo $1$.\n- $n = 1$: $3$, residuo $3$.\n- $n = 2$: $7$, residuo $0$. ✓\n- $n = 3$: $13$, residuo $6$.\n- $n = 4$: $21$, residuo $0$. ✓\n- $n = 5$: $31$, residuo $3$.\n- $n = 6$: $43$, residuo $1$.\n\nSirven exactamente los $n$ que dejan residuo $2$ o $4$ entre $7$.\n\n**Paso 3, contar los de residuo $2$.** Son $2, 9, 16, \\dots$, es decir $2 + 7k$. El mayor que no pasa de $1000$: $2 + 7k \\le 1000$ da $k \\le 142{,}5$, así que $k = 0, 1, \\dots, 142$: $143$ números (el último es $996$).\n\n**Paso 4, contar los de residuo $4$.** $4 + 7k \\le 1000$ da $k \\le 142{,}2$: otra vez $k = 0, \\dots, 142$, $143$ números (el último es $998$).\n\n**Paso 5, sumar.** $143 + 143 = 286$.\n\n> **Qué aprender:** cuando la pregunta es \"¿es múltiplo de $m$?\", basta probar los $m$ residuos posibles. Es una cantidad finita de casos.",
   "answerHash": "2ee292448810a6bc684682b95e95e8b8228d05f1f07bb3f0cdb1136c2fddeac5"

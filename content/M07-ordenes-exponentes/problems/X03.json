@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Ceros de 100!",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Cada cero final viene de un $10 = 2 \\cdot 5$. ¿Qué factor escasea más?",
+    "Cuenta los cincos con Legendre: $\\lfloor 100/5 \\rfloor + \\lfloor 100/25 \\rfloor + \\dots$"
+  ],
   "statement": "¿En cuántos ceros termina $100!$?",
   "solution": "**Respuesta: $24$.**\n\n**Paso 1, contar cincos.** $\\lfloor 100/5 \\rfloor = 20$, $\\lfloor 100/25 \\rfloor = 4$, $\\lfloor 100/125 \\rfloor = 0$. Total $24$ (hay más doses).",
   "answerHash": "323922e6deee2f8635163e645b456f05dc92d53ed9ea2d35a20c6e9002ad2268"

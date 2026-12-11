@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Tangentes paralelas",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Dibuja la recta tangente común en $T$. Va a servir de puente entre las dos circunferencias.",
+    "Por el ángulo entre tangente y cuerda, el ángulo de la tangente en $A$ con $AT$ es igual al de la tangente común con $TA$; lo mismo en $B$. Los dos ángulos en $T$ son opuestos por el vértice. Termina con ángulos alternos."
+  ],
   "statement": "Dos circunferencias son tangentes exteriormente en $T$. Una recta por $T$ corta otra vez a las circunferencias en $A$ y $B$. Prueba que las tangentes en $A$ y en $B$ son paralelas.",
   "rubric": [
     {

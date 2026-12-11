@@ -11,7 +11,7 @@ import { Panel } from '@/ui/primitives/Panel';
 import { Scene } from '@/ui/Scene';
 import { ExamGrade } from './ExamGrade';
 import { ExamResult } from './ExamResult';
-import { ExamRun } from './ExamRun';
+import { ExamRun, nextHint } from './ExamRun';
 
 export function ExamPage() {
   const { moduleId = '' } = useParams();
@@ -40,7 +40,7 @@ export function ExamPage() {
         ...(passed ? {} : { lastFailAt: at }),
       });
       const run = prev.run;
-      addAttempt({ kind: 'exam', moduleId: mod.id, at, percent, passed, answers: run?.answers ?? {},
+      addAttempt({ kind: 'exam', moduleId: mod.id, at, percent, passed, answers: run?.answers ?? {}, ...(run?.hints ? { hints: run.hints } : {}),
         scores: Object.fromEntries((run?.problemIds ?? Object.keys(scores)).map((id) => [id, scores[id] ?? 0])) });
       logProblems(run?.problemIds ?? Object.keys(scores), run?.answers);
       setResult({ percent, scores });
@@ -70,13 +70,15 @@ export function ExamPage() {
       {run && grading && <ExamGrade run={run} problems={examProblems} onDone={done} />}
       {run && !grading && (
         <ExamRun run={run} problems={examProblems} minutes={mod.examMinutes} onSubmit={submit}
-          onAnswer={(id, v) => setExam(mod.id, { ...rec, run: { ...run, answers: { ...run.answers, [id]: v } } })} />
+          onAnswer={(id, v) => setExam(mod.id, { ...rec, run: { ...run, answers: { ...run.answers, [id]: v } } })}
+          onHint={(id) => setExam(mod.id, { ...rec, run: nextHint(run, id) })} />
       )}
       {!run && (
         <Panel>
           <p>
-            {problemsOf(mod.id).filter(isExamOnly).length} problemas, {mod.examMinutes} minutos, sin pistas. Cada problema
-            vale 7 puntos y apruebas con {mod.passScore} %. Si repruebas, puedes volver a intentarlo en 1 hora.
+            {problemsOf(mod.id).filter(isExamOnly).length} problemas, {mod.examMinutes} minutos. Cada problema
+            vale 7 puntos y apruebas con {mod.passScore} %. Puedes abrir pistas, pero bajan el tope del problema (idea
+            pequeña, máx. 5; idea grande, máx. 3; solución, 0). Si repruebas, puedes volver a intentarlo en 1 hora.
           </p>
           {problemsOf(mod.id).filter(isExamOnly).length === 0 ? (
             <p className="warn">Este examen todavía no tiene problemas: llega con el contenido del módulo.</p>

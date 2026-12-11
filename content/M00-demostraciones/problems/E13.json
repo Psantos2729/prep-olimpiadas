@@ -6,8 +6,7 @@
   "statement": "Prueba que hay infinitos primos que dejan residuo $3$ al dividirse entre $4$.",
   "hints": [
     "Imita a Euclides: supón que $p_1, \\dots, p_k$ son todos y construye un número nuevo.",
-    "Prueba con $N = 4p_1p_2\\cdots p_k - 1$. ¿Qué residuo deja entre 4?",
-    "Un producto de números de la forma $4k+1$ es de la forma $4k+1$."
+    "Prueba con $N = 4p_1p_2\\cdots p_k - 1$. ¿Qué residuo deja entre 4?\n\nUn producto de números de la forma $4k+1$ es de la forma $4k+1$."
   ],
   "rubric": [
     {

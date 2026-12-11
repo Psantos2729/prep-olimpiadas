@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Producto y suma",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Pon $y = 1$ y usa $f(1) = 2$.",
+    "Sale $f(x+1) = f(x) + 1$: cada paso sube $1$. Con $f(1) = 2$ eso da $f(n) = n + 1$ hacia arriba y hacia abajo. Comprueba que cumple la ecuación y evalúa en $-50$."
+  ],
   "statement": "$f: \\mathbb Z \\to \\mathbb Z$ cumple $f(1) = 2$ y $f(xy) = f(x)f(y) - f(x + y) + 1$ para todos los enteros $x, y$. Calcula $f(-50)$.",
   "solution": "**Respuesta: $-49$.**\n\n**Paso 1, $y = 1$.** $f(x) = 2f(x) - f(x + 1) + 1$, así $f(x + 1) = f(x) + 1$.\n\n**Paso 2, forma.** Con $f(1) = 2$, hacia arriba y hacia abajo: $f(n) = n + 1$.\n\n**Paso 3, verificar.** $(x + 1)(y + 1) - (x + y + 1) + 1 = xy + 1 = f(xy)$. ✓\n\n**Paso 4, evaluar.** $f(-50) = -49$.",
   "answerHash": "a0eace344cc80ea5fedd53c262231353515a91ac7a02376654727391cc06aa4f"

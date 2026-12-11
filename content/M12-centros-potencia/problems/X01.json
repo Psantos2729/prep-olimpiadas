@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Inscrita en 5-12-13",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Fíjate si el triángulo es rectángulo: así el área sale fácil.",
+    "$5^2 + 12^2 = 13^2$, así que el área es $\\frac{5 \\cdot 12}{2}$. Usa $\\text{área} = r \\cdot s$ con $s$ el semiperímetro."
+  ],
   "statement": "Calcula el radio de la circunferencia inscrita en el triángulo de lados $5$, $12$ y $13$.",
   "solution": "**Respuesta: $2$.**\n\n**Paso 1.** $5^2 + 12^2 = 169 = 13^2$: es rectángulo, con área $\\frac{5 \\cdot 12}{2} = 30$.\n\n**Paso 2.** $s = \\frac{5 + 12 + 13}{2} = 15$ y $r = \\frac{30}{15} = 2$.",
   "answerHash": "de50b3306b185559bc31d58b1748af7d85e1e7e083cc525fce0883d5a848af8f"

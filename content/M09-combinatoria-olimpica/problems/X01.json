@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Sin divisores, versión corta",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Agrupa los números en cadenas donde cada uno divide al siguiente. Piensa en la parte impar de cada número.",
+    "Hay $30$ cadenas, una por cada impar $m$: $m, 2m, 4m, \\dots$. En cada cadena cabe a lo más uno. Para el ejemplo, prueba con los números de $31$ a $60$."
+  ],
   "statement": "¿Cuántos números se pueden elegir como máximo de $\\{1, 2, \\dots, 60\\}$ de modo que ninguno divida a otro?",
   "solution": "**Respuesta: $30$.**\n\n**Paso 1, cota.** $30$ cadenas por parte impar ($1, 3, \\dots, 59$): a lo más $30$.\n\n**Paso 2, construcción.** $31, \\dots, 60$: el doble de cualquiera pasa de $60$.",
   "answerHash": "c75cf1d3efcd255e12210f2402457f6fefa2be72159303f54cfb294095be809e"

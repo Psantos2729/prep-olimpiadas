@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Sea $M$ el punto medio de $BC$ y $H$ el ortocentro de $ABC$. Prueba con complejos que el reflejo de $H$ respecto a $M$ es el punto diametralmente opuesto a $A$ en la circunferencia circunscrita.",
   "hints": [
-    "Pon la circunscrita como circunferencia unitaria: $h = a + b + c$."
+    "Pon la circunscrita como circunferencia unitaria: $h = a + b + c$.",
+    "El reflejo de $H$ respecto a $M$ es $x = 2m - h$, con $m = \\frac{b+c}{2}$. Calcula y mira qué punto sale."
   ],
   "rubric": [
     {

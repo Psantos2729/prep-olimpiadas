@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Raíces de uno",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Factoriza $105$ y resuelve $x^2 \\equiv 1$ módulo cada primo por separado.",
+    "$105 = 3 \\cdot 5 \\cdot 7$. Módulo un primo, $x^2 \\equiv 1$ tiene exactamente las soluciones $x \\equiv \\pm 1$. El teorema chino junta una elección por cada primo: multiplica las cantidades."
+  ],
   "statement": "¿Cuántos $x \\in \\{0, 1, \\dots, 104\\}$ cumplen $x^2 \\equiv 1 \\pmod{105}$?",
   "solution": "**Respuesta: $8$.**\n\n**Paso 1, factorizar.** $105 = 3 \\cdot 5 \\cdot 7$.\n\n**Paso 2, cada primo.** $x^2 \\equiv 1 \\pmod p$ es $p \\mid (x - 1)(x + 1)$: $x \\equiv \\pm 1$, dos soluciones.\n\n**Paso 3, teorema chino.** $2 \\cdot 2 \\cdot 2 = 8$.",
   "answerHash": "9ca71f58cb690bf47fd9865c99d69638bdfad196de15aff0abcc76c6040a17dc"

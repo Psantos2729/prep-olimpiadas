@@ -6,8 +6,7 @@
   "statement": "Prueba que para todo entero $n$, el número $n^3 - n$ es divisible entre $6$.",
   "hints": [
     "Calcula $n^3 - n$ para $n = 2, 3, 4, 5$. ¿Ves algún patrón? Prueba a factorizar.",
-    "$n^3 - n = (n-1)\\,n\\,(n+1)$: el producto de tres enteros consecutivos.",
-    "Entre tres consecutivos siempre hay un par y uno múltiplo de 3. ¿Por qué basta eso para el 6?"
+    "$n^3 - n = (n-1)\\,n\\,(n+1)$: el producto de tres enteros consecutivos.\n\nEntre tres consecutivos siempre hay un par y uno múltiplo de 3. ¿Por qué basta eso para el 6?"
   ],
   "rubric": [
     {

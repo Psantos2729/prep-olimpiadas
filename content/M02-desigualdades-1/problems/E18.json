@@ -7,8 +7,7 @@
   "statement": "Prueba que $$\\frac{x^2}{(x-1)^2} + \\frac{y^2}{(y-1)^2} + \\frac{z^2}{(z-1)^2} \\ge 1$$ para todos los reales $x, y, z$ distintos de $1$ con $xyz = 1$.",
   "hints": [
     "Llama $a = \\frac{x}{x-1}$, $b = \\frac{y}{y-1}$, $c = \\frac{z}{z-1}$. Despeja $x$ en función de $a$.",
-    "La condición $xyz = 1$ se vuelve $abc = (a-1)(b-1)(c-1)$.",
-    "Expande: aparece una relación entre $a+b+c$ y $ab+bc+ca$."
+    "La condición $xyz = 1$ se vuelve $abc = (a-1)(b-1)(c-1)$.\n\nExpande: aparece una relación entre $a+b+c$ y $ab+bc+ca$."
   ],
   "rubric": [
     {

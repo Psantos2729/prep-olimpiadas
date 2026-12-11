@@ -3,7 +3,10 @@
   "kind": "choice",
   "title": "¿Cuál tiene circuito de Euler?",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "¿Qué condición sobre los grados pide el teorema de Euler para que exista ese circuito?",
+    "Conexo y con todos los grados pares. Calcula el grado de cada vértice en cada opción ($K_n$ tiene grado $n - 1$)."
+  ],
   "statement": "¿Cuál de estos grafos tiene un circuito que usa cada arista exactamente una vez?",
   "options": [
     "$K_4$ (4 vértices, todos unidos)",

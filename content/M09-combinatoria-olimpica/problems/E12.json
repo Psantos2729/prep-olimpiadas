@@ -7,8 +7,7 @@
   "statement": "En los vértices de un pentágono regular se escriben enteros cuya suma es positiva. Si en tres vértices consecutivos están $x, y, z$ con $y < 0$, se permite reemplazarlos por $x + y$, $-y$, $z + y$. Se repite mientras haya algún negativo. Prueba que el proceso siempre termina.",
   "hints": [
     "La suma total $s$ no cambia.",
-    "Busca una cantidad entera no negativa que baje en cada paso. Prueba con $S = \\sum_i (x_i - x_{i+2})^2$ (índices módulo $5$).",
-    "Calcula el cambio de $S$: sale $2ys$."
+    "Busca una cantidad entera no negativa que baje en cada paso. Prueba con $S = \\sum_i (x_i - x_{i+2})^2$ (índices módulo $5$).\n\nCalcula el cambio de $S$: sale $2ys$."
   ],
   "rubric": [
     {

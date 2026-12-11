@@ -6,8 +6,7 @@
   "statement": "Sean $a, b, c > 0$ con $a + b + c = 3$. Prueba que $\\sqrt a + \\sqrt b + \\sqrt c \\ge ab + bc + ca$.",
   "hints": [
     "$2(ab + bc + ca) = (a+b+c)^2 - (a^2+b^2+c^2) = 9 - (a^2+b^2+c^2)$.",
-    "Basta probar $a^2 + 2\\sqrt a \\ge 3a$ para cada variable.",
-    "AM-GM con $a^2$, $\\sqrt a$, $\\sqrt a$."
+    "Basta probar $a^2 + 2\\sqrt a \\ge 3a$ para cada variable.\n\nAM-GM con $a^2$, $\\sqrt a$, $\\sqrt a$."
   ],
   "rubric": [
     {

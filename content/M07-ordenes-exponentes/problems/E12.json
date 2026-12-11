@@ -7,8 +7,7 @@
   "statement": "Halla todas las parejas de enteros $(x, y)$ tales que $1 + 2^x + 2^{2x+1} = y^2$.",
   "hints": [
     "Descarta $x < 0$ y revisa $x = 0, 1, 2$. Para $x \\ge 3$: $2^x(1 + 2^{x+1}) = (y - 1)(y + 1)$ con $y > 0$ impar.",
-    "Uno de $y \\pm 1$ es $\\equiv 2 \\pmod 4$, así que el otro es múltiplo de $2^{x-1}$: $y = 2^{x-1}m + \\varepsilon$ con $m$ impar y $\\varepsilon = \\pm 1$.",
-    "Sustituye: queda $1 - \\varepsilon m = 2^{x-2}(m^2 - 8)$. Separa los dos signos."
+    "Uno de $y \\pm 1$ es $\\equiv 2 \\pmod 4$, así que el otro es múltiplo de $2^{x-1}$: $y = 2^{x-1}m + \\varepsilon$ con $m$ impar y $\\varepsilon = \\pm 1$.\n\nSustituye: queda $1 - \\varepsilon m = 2^{x-2}(m^2 - 8)$. Separa los dos signos."
   ],
   "rubric": [
     {

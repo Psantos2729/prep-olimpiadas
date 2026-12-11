@@ -4,7 +4,10 @@
   "title": "Simulacro: siempre compuesto",
   "source": "Clásico",
   "statement": "Prueba que $n^4 + 4^n$ es compuesto para todo entero $n > 1$.",
-  "hints": [],
+  "hints": [
+    "Separa en $n$ par y $n$ impar. El caso par es rápido.",
+    "Si $n = 2k+1$, escribe $4^n = 4y^4$ con $y = 2^k$. Completa el cuadrado: $n^4 + 4y^4 = (n^2 + 2y^2)^2 - (2ny)^2$, una diferencia de cuadrados. Revisa que el factor chico sea mayor que $1$."
+  ],
   "rubric": [
     {
       "criterion": "Caso $n$ par: es par y mayor que $2$.",

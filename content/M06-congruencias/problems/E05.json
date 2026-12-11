@@ -5,7 +5,8 @@
   "source": "IMO 1959 P1",
   "statement": "Prueba que la fracción $\\dfrac{21n + 4}{14n + 3}$ es irreducible para todo entero positivo $n$.",
   "hints": [
-    "Busca una combinación de $21n + 4$ y $14n + 3$ en la que desaparezca $n$."
+    "Busca una combinación de $21n + 4$ y $14n + 3$ en la que desaparezca $n$.",
+    "$3(14n + 3) - 2(21n + 4) = 1$. Un divisor común de los dos números divide a esa combinación."
   ],
   "rubric": [
     {

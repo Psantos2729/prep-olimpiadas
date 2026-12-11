@@ -7,8 +7,7 @@
   "statement": "Halla todos los enteros $n \\ge 1$ para los que $x^n + 64$ es producto de dos polinomios no constantes con coeficientes enteros.",
   "hints": [
     "$64 = 4^3$: ¿qué pasa si $3 \\mid n$?",
-    "$64 = 4 \\cdot 2^4$ y la identidad de Sophie Germain: $X^4 + 4Y^4 = (X^2 + 2Y^2 + 2XY)(X^2 + 2Y^2 - 2XY)$.",
-    "Para la otra dirección, mira el módulo de las raíces: todas miden $2^{6/n}$."
+    "$64 = 4 \\cdot 2^4$ y la identidad de Sophie Germain: $X^4 + 4Y^4 = (X^2 + 2Y^2 + 2XY)(X^2 + 2Y^2 - 2XY)$.\n\nPara la otra dirección, mira el módulo de las raíces: todas miden $2^{6/n}$."
   ],
   "rubric": [
     {

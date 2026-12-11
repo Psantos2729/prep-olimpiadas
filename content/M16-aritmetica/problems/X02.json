@@ -4,7 +4,10 @@
   "title": "Tres luces",
   "source": "Clásico",
   "statement": "Tres luces se encienden cada $6$, $8$ y $15$ segundos. Se encienden juntas en el segundo $0$. ¿Cuántas veces más vuelven a encenderse las tres juntas en la primera hora ($3600$ segundos, contando el segundo $3600$)?",
-  "hints": [],
+  "hints": [
+    "Las tres se encienden juntas en los segundos que son múltiplos de $6$, de $8$ y de $15$ a la vez.",
+    "Esos segundos son los múltiplos del mcm. Factoriza $6$, $8$ y $15$ y toma cada primo con su mayor exponente. Luego cuenta cuántos múltiplos del mcm hay de $1$ a $3600$."
+  ],
   "solution": "**Respuesta: $30$.**\n\n**Paso 1, cuándo coinciden.** En los múltiplos comunes de $6$, $8$ y $15$: los múltiplos del mcm.\n\n**Paso 2, el mcm.** $6 = 2 \\cdot 3$, $8 = 2^3$, $15 = 3 \\cdot 5$. El mcm toma cada primo con su mayor exponente: $2^3 \\cdot 3 \\cdot 5 = 120$.\n\n**Paso 3, contar.** Múltiplos de $120$ de $120$ a $3600$: $3600 / 120 = 30$.",
   "answerHash": "8856ebdacc4b964373441cbe868cc6c9415229e07b04cd7da005048184b67097"
 }

@@ -3,7 +3,10 @@
   "kind": "choice",
   "title": "¿Cuál se puede cubrir?",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Una ficha de $1 \\times 4$ acostada o parada ocupa $4$ casillas seguidas. ¿Qué tiene que pasar con los lados del tablero?",
+    "Un rectángulo se cubre con fichas de $1 \\times k$ solo si $k$ divide a alguno de sus lados (coloreo en diagonal con $k$ colores). Revisa los lados de cada opción."
+  ],
   "statement": "¿Cuál de estos tableros **se puede** cubrir con fichas rectas de $1 \\times 4$?",
   "options": [
     "$10 \\times 10$",

@@ -6,8 +6,7 @@
   "statement": "Halla todas las $f: \\mathbb R \\to \\mathbb R$ tales que $f(x + y) = f(x) + f(y)$ y $f(x^2) = f(x)^2$ para todos los reales $x, y$.",
   "hints": [
     "¿Qué signo tiene $f(t)$ si $t \\ge 0$?",
-    "Con Cauchy y $f \\ge 0$ en $[0, \\infty)$, $f$ es creciente.",
-    "$f(x) = cx$ y $c = c^2$."
+    "Con Cauchy y $f \\ge 0$ en $[0, \\infty)$, $f$ es creciente.\n\n$f(x) = cx$ y $c = c^2$."
   ],
   "rubric": [
     {

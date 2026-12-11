@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Un triángulo rectángulo tiene catetos $6$ y $8$. ¿Cuánto mide la altura sobre la hipotenusa?",
   "hints": [
-    "Calcula el área de dos formas."
+    "Calcula el área de dos formas.",
+    "Con los catetos como base y altura, el área es $\\frac{6 \\cdot 8}{2}$. Con la hipotenusa (calcúlala con Pitágoras) como base, el área es $\\frac{\\text{hipotenusa} \\cdot h}{2}$. Iguala las dos."
   ],
   "solution": "**Respuesta: $\\frac{24}{5}$.**\n\n**Paso 1, la hipotenusa.** Por Pitágoras, $\\sqrt{6^2 + 8^2} = \\sqrt{100} = 10$.\n\n**Paso 2, el área de dos formas.** Con los catetos como base y altura: $\\frac{6 \\cdot 8}{2} = 24$. Con la hipotenusa como base y la altura $h$ buscada: $\\frac{10 \\cdot h}{2} = 5h$.\n\n**Paso 3, igualar.** $5h = 24$, así que $h = \\frac{24}{5}$.\n\n> **Qué aprender:** el área se puede calcular con cualquier lado como base; igualar dos cálculos da la altura.",
   "answerHash": "cfe44543e613983dde74d697147ed45321cfc8e7843d18e6fa05f985de9bc6c9"

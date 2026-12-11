@@ -4,7 +4,10 @@
   "title": "Divisores múltiplos de 6",
   "source": "Clásico",
   "statement": "¿Cuántos divisores de $432$ son múltiplos de $6$?",
-  "hints": [],
+  "hints": [
+    "Factoriza $432$ en primos.",
+    "$432 = 2^4 \\cdot 3^3$. Un divisor múltiplo de $6$ necesita al menos un $2$ y al menos un $3$. Cuenta las opciones para cada exponente y multiplica."
+  ],
   "solution": "**Respuesta: $12$.**\n\n**Paso 1, factorizar.** $432 = 2^4 \\cdot 3^3$.\n\n**Paso 2, la condición.** Múltiplo de $6$ quiere decir al menos un $2$ y al menos un $3$.\n\n**Paso 3, contar.** Exponente del $2$ de $1$ a $4$ ($4$ opciones), del $3$ de $1$ a $3$ ($3$). Total $12$.",
   "answerHash": "324969f34a3d0d79517b0342dc4701829e270d80d889090b9cc14a27f521c337"
 }

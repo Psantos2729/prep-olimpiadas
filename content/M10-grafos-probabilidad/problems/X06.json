@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Árboles con 4 vértices",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Dibuja las formas posibles de un árbol con $4$ vértices. Son solo dos.",
+    "Un camino o una estrella. Caminos: $4!$ órdenes, pero cada camino se lee en dos sentidos. Estrellas: basta elegir el centro."
+  ],
   "statement": "¿Cuántos árboles distintos hay con vértices $\\{1, 2, 3, 4\\}$?",
   "solution": "**Respuesta: $16$.**\n\n**Paso 1, formas.** Un árbol de $4$ vértices es un camino o una estrella (un centro de grado $3$).\n\n**Paso 2, caminos.** $4! = 24$ filas, y cada camino se lee en $2$ sentidos: $12$.\n\n**Paso 3, estrellas.** Elegir el centro: $4$.\n\n**Paso 4, total.** $12 + 4 = 16$.",
   "answerHash": "47edb17a46383e2c4863219a5842dae7e6943ef79a6d45cfe77566e466cde3a5"

@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "En un grafo bipartito con lados $A$ y $B$, cada vértice de $A$ tiene grado al menos $d \\ge 1$ y cada vértice de $B$ tiene grado a lo más $d$. Prueba que hay un emparejamiento que cubre todo $A$.",
   "hints": [
-    "Verifica Hall: para $S \\subseteq A$, cuenta las aristas entre $S$ y $N(S)$."
+    "Verifica Hall: para $S \\subseteq A$, cuenta las aristas entre $S$ y $N(S)$.",
+    "De $S$ salen al menos $d|S|$ aristas, y todas llegan a $N(S)$. Cada vértice de $N(S)$ recibe a lo más $d$. Compara las dos cuentas."
   ],
   "rubric": [
     {

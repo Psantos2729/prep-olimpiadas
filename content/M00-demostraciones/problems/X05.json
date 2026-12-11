@@ -4,7 +4,10 @@
   "title": "Adivina y prueba",
   "source": "Clásico",
   "statement": "Sea $a_1 = 1$, $a_2 = 3$ y $a_{n+2} = 3a_{n+1} - 2a_n$ para $n \\ge 1$. Calcula $a_{20}$.",
-  "hints": [],
+  "hints": [
+    "Calcula $a_3, a_4, a_5$ a mano. ¿Esos números se parecen a alguna potencia?",
+    "Los términos $1, 3, 7, 15, 31$ son uno menos que $2, 4, 8, 16, 32$. Conjetura $a_n = 2^n - 1$, pruébala por inducción fuerte (dos bases, $n = 1$ y $n = 2$) y evalúa en $n = 20$."
+  ],
   "solution": "**Respuesta: $1048575$.**\n\n**Paso 1, calcular términos.** $a_1 = 1$, $a_2 = 3$, $a_3 = 3 \\cdot 3 - 2 \\cdot 1 = 7$, $a_4 = 21 - 6 = 15$, $a_5 = 45 - 14 = 31$.\n\n**Paso 2, conjetura.** $1, 3, 7, 15, 31$ son uno menos que $2, 4, 8, 16, 32$: parece $a_n = 2^n - 1$.\n\n**Paso 3, prueba por inducción fuerte.** Vale para $n = 1$ y $n = 2$. Si vale para $n$ y $n + 1$:\n$$a_{n+2} = 3(2^{n+1} - 1) - 2(2^n - 1) = 3 \\cdot 2^{n+1} - 2^{n+1} - 3 + 2 = 2 \\cdot 2^{n+1} - 1 = 2^{n+2} - 1.$$\n\n**Paso 4, evaluar.** $a_{20} = 2^{20} - 1 = 1048576 - 1 = 1048575$.",
   "answerHash": "e9c95dc33edca4da34df280ed183fdd0f2940bbb52b7d7b0fe2f3a4df6809647"
 }

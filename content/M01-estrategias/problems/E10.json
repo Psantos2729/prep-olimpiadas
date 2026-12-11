@@ -6,8 +6,7 @@
   "statement": "Se tienen $13$ pesas de pesos enteros (no necesariamente distintos). Si se quita **cualquiera** de ellas, las $12$ restantes se pueden repartir en dos grupos de $6$ pesas con el mismo peso total. Prueba que las $13$ pesas pesan lo mismo.",
   "hints": [
     "Si las pesas cumplen la propiedad, también la cumplen si a todas les restas el mismo número.",
-    "Resta el menor peso: ahora hay una pesa de peso $0$. ¿Qué paridad tienen todos los pesos?",
-    "Si todos son pares, divide entre $2$ y repite. ¿Qué pasa si el mayor peso no es $0$?"
+    "Resta el menor peso: ahora hay una pesa de peso $0$. ¿Qué paridad tienen todos los pesos?\n\nSi todos son pares, divide entre $2$ y repite. ¿Qué pasa si el mayor peso no es $0$?"
   ],
   "rubric": [
     {

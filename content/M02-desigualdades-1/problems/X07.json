@@ -4,7 +4,10 @@
   "title": "Suma de cubos",
   "source": "Clásico",
   "statement": "Prueba que $a^3 + b^3 \\ge ab(a+b)$ para $a, b > 0$.",
-  "hints": [],
+  "hints": [
+    "Pasa todo a un lado y trata de factorizar $a^3 + b^3 - a^2b - ab^2$.",
+    "Agrupa: $a^2(a - b) - b^2(a - b) = (a - b)(a^2 - b^2)$, y $a^2 - b^2$ también se factoriza. Debería quedar un cuadrado por algo positivo."
+  ],
   "rubric": [
     {
       "criterion": "Reduce a $a^3 + b^3 - a^2 b - ab^2 \\ge 0$ y factoriza como $(a+b)(a-b)^2$ (o usa reordenamiento correctamente).",

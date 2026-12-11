@@ -4,7 +4,10 @@
   "title": "Ir al río",
   "source": "Clásico",
   "statement": "Tu casa $A$ está a $4$ km de un río recto y el establo $B$ a $8$ km, del mismo lado. Sus pies sobre el río están a $9$ km uno del otro. Vas de $A$ al río y luego a $B$. ¿Cuántos km mide el camino más corto?",
-  "hints": [],
+  "hints": [
+    "Refleja el establo $B$ al otro lado del río. ¿Qué pasa con la distancia de un punto del río a $B$?",
+    "Para todo punto $R$ del río, $RB = RB'$. El camino más corto es la línea recta de $A$ a $B'$. Mídela con Pitágoras: $9$ km a lo largo del río y $4 + 8$ km de lado a lado."
+  ],
   "solution": "**Respuesta: $15$.**\n\n**Paso 1, reflejar.** Refleja $B$ en el río: $B'$ queda al otro lado a $8$ km. Para todo punto $R$ del río, $RB = RB'$.\n\n**Paso 2, la recta.** El camino $AR + RB = AR + RB'$ es mínimo cuando $R$ está sobre la recta $AB'$.\n\n**Paso 3, medir.** A lo largo del río hay $9$ km; de lado a lado $4 + 8 = 12$ km. $\\sqrt{81 + 144} = \\sqrt{225} = 15$.",
   "answerHash": "8a21f2907b0f4754ad91d95f9770cc658dbad7e3062411a09ceb5d4b2600e429"
 }

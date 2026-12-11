@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Desde un punto $P$ se traza una tangente $PT$ con $PT = 12$ y una secante que corta a la circunferencia en $A$ y $B$, con $PA = 8$. Calcula la longitud de la cuerda $AB$.",
   "hints": [
-    "$PT^2 = PA \\cdot PB$."
+    "$PT^2 = PA \\cdot PB$.",
+    "$144 = 8 \\cdot PB$, así que sale $PB$. Como $A$ está entre $P$ y $B$, la cuerda es $AB = PB - PA$."
   ],
   "solution": "**Respuesta: $10$.**\n\n**Paso 1, potencia de un punto.** Con tangente $PT$ y secante $P, A, B$: $PT^2 = PA \\cdot PB$.\n\n**Paso 2, despejar $PB$.** $144 = 8 \\cdot PB$, así que $PB = 18$.\n\n**Paso 3, la cuerda.** $A$ está entre $P$ y $B$: $AB = PB - PA = 18 - 8 = 10$.",
   "answerHash": "d5a1d931b3d1b5a94585cfcc5b3fa772290666d2a2e102597afae0946b0fa026"

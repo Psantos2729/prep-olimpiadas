@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "OH en un rectángulo",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "En un triángulo rectángulo, ¿dónde se cortan las alturas? Mira los catetos.",
+    "Los catetos son alturas, así que $H$ es el vértice del ángulo recto. Por Tales, $O$ es el punto medio de la hipotenusa. ¿A qué distancia está $O$ de cada vértice?"
+  ],
   "statement": "En el triángulo rectángulo de catetos $6$ y $8$, calcula la distancia entre el circuncentro y el ortocentro.",
   "solution": "**Respuesta: $5$.**\n\n**Paso 1, el ortocentro.** En un triángulo rectángulo, los dos catetos son alturas, y se cortan en el vértice del ángulo recto: ahí está $H$.\n\n**Paso 2, el circuncentro.** Por Tales, la hipotenusa es diámetro, así que $O$ es su punto medio. La hipotenusa mide $\\sqrt{36 + 64} = 10$.\n\n**Paso 3, la distancia.** El punto medio de la hipotenusa está a la misma distancia de los tres vértices: $OH = R = 5$.",
   "answerHash": "458127a0d54c20a4aba68b4387c80cab0e60373cea758a3cddc305c483624077"

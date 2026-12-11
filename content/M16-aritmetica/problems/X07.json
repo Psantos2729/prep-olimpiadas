@@ -4,7 +4,10 @@
   "title": "Términos de una sucesión",
   "source": "Clásico",
   "statement": "La sucesión $7, 12, 17, 22, \\dots$ suma $5$ en cada paso. ¿Cuántos de sus términos son menores que $1000$?",
-  "hints": [],
+  "hints": [
+    "Escribe una fórmula para el término número $n$.",
+    "El término $n$ es $7 + 5(n-1)$. Resuelve $7 + 5(n-1) < 1000$ y toma el mayor $n$ entero que cumple."
+  ],
   "solution": "**Respuesta: $199$.**\n\n**Paso 1, el término $n$.** $7 + 5(n - 1)$.\n\n**Paso 2, la condición.** $7 + 5(n - 1) < 1000$ da $5(n - 1) < 993$, o sea $n - 1 < 198{,}6$. Así $n - 1 \\le 198$.\n\n**Paso 3, contar.** $n$ va de $1$ a $199$. El último es $7 + 5 \\cdot 198 = 997$. ✓",
   "answerHash": "559bb7b35b8ef5a77579e78b794f0bc0a1af5c50af4da045971ca057da91fc65"
 }

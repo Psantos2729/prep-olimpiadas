@@ -4,7 +4,10 @@
   "title": "Suma de productos",
   "source": "Clásico",
   "statement": "Sean $x, y, z$ reales positivos con $x + y + z = 6$. Halla el máximo de $xy + yz + zx$.",
-  "hints": [],
+  "hints": [
+    "Relaciona $xy + yz + zx$ con $(x + y + z)^2$. ¿Qué desigualdad conocida los une?",
+    "$(x+y+z)^2 \\ge 3(xy+yz+zx)$, porque la diferencia es la mitad de $(x-y)^2 + (y-z)^2 + (z-x)^2$. Sustituye $x + y + z = 6$ y revisa la igualdad con $x = y = z$."
+  ],
   "solution": "**Respuesta: $12$.**\n\n**Paso 1, la desigualdad.** $(x + y + z)^2 \\ge 3(xy + yz + zx)$, porque la diferencia es $\\frac12\\left((x - y)^2 + (y - z)^2 + (z - x)^2\\right) \\ge 0$.\n\n**Paso 2, sustituir.** $36 \\ge 3(xy + yz + zx)$, así que $xy + yz + zx \\le 12$.\n\n**Paso 3, igualdad.** $x = y = z = 2$: $4 + 4 + 4 = 12$. ✓",
   "answerHash": "aedaa1279f5312ef301e17847d36c19a3721cb556a27a5b35c713608cdef2473"
 }

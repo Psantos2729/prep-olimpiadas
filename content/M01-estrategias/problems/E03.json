@@ -6,8 +6,7 @@
   "statement": "En una fila hay escritos $51$ enteros positivos cuya suma es $100$. Un entero es **representable** si es la suma de varios números **consecutivos** de la fila (uno solo también vale). Prueba que para cada $k$ con $1 \\le k \\le 100$, alguno de los números $k$ o $100 - k$ es representable.",
   "hints": [
     "Un bloque consecutivo es una diferencia de sumas parciales $S_j - S_i$.",
-    "Mira los $51$ números $S_1, \\dots, S_{51}$ y los $51$ números $S_0 + k, \\dots, S_{50} + k$.",
-    "Son $102$ números y solo hay $100$ residuos entre $100$. ¿Por qué dentro de cada grupo no hay residuos repetidos?"
+    "Mira los $51$ números $S_1, \\dots, S_{51}$ y los $51$ números $S_0 + k, \\dots, S_{50} + k$.\n\nSon $102$ números y solo hay $100$ residuos entre $100$. ¿Por qué dentro de cada grupo no hay residuos repetidos?"
   ],
   "rubric": [
     {

@@ -6,8 +6,7 @@
   "statement": "Halla todas las ternas $(n, k, p)$ con $n$, $k$ enteros positivos y $p$ primo tales que $n^5 + n^4 + 1 = p^k$.",
   "hints": [
     "Factoriza: $n^5 + n^4 + 1 = (n^2 + n + 1)(n^3 - n + 1)$.",
-    "Si los dos factores son mayores que $1$, los dos son potencias de $p$. Mira un factor módulo el otro.",
-    "$n^3 - n + 1 = (n-1)(n^2+n+1) + (2 - n)$."
+    "Si los dos factores son mayores que $1$, los dos son potencias de $p$. Mira un factor módulo el otro.\n\n$n^3 - n + 1 = (n-1)(n^2+n+1) + (2 - n)$."
   ],
   "rubric": [
     {

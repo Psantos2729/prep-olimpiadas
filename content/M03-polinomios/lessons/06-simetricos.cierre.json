@@ -1,0 +1,44 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál de estas expresiones es simétrica en $a, b, c$?",
+    "options": [
+      "$a - b + c$",
+      "$a^2 b$",
+      "$a^2 + b^2 + c^2$",
+      "$ab + c$"
+    ],
+    "answer": 2,
+    "why": "No cambia al intercambiar cualquier par de variables."
+  },
+  {
+    "section": "Las identidades",
+    "q": "Si $e_1 = 5$ y $e_2 = 6$, ¿cuánto vale $a^2 + b^2 + c^2$?",
+    "answer": "13",
+    "why": "$e_1^2 - 2e_2 = 25 - 12 = 13$."
+  },
+  {
+    "section": "Las identidades",
+    "q": "Si $a + b + c = 0$ y $abc = 4$, ¿cuánto vale $a^3 + b^3 + c^3$?",
+    "answer": "12",
+    "why": "Con $e_1 = 0$, la identidad de los cubos da $3abc = 12$."
+  },
+  {
+    "section": "La receta",
+    "q": "$a, b, c$ son raíces de $x^3 - 2x^2 + 3x - 5$. ¿Cuánto vale $(a + b)(b + c)(c + a)$?",
+    "answer": "1",
+    "why": "$e_1 = 2$, $e_2 = 3$, $e_3 = 5$: $e_1 e_2 - e_3 = 6 - 5 = 1$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "¿Qué haces para comprobar rápido una identidad simétrica?",
+    "options": [
+      "Probarla con $a = 1, b = 2, c = 3$",
+      "Probarla con $a = b = c = 0$ solamente",
+      "Ver que tiene muchos términos",
+      "Confiar en la memoria"
+    ],
+    "answer": 0,
+    "why": "Valores distintos y pequeños detectan casi cualquier error."
+  }
+]

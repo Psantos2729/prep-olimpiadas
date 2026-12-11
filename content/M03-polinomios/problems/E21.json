@@ -1,0 +1,13 @@
+{
+  "id": "M03-E21",
+  "kind": "numeric",
+  "title": "Un parámetro sin raíces",
+  "source": "Clásico",
+  "statement": "¿Cuántos enteros $m$ hacen que $x^2 - 2mx + m + 6 = 0$ no tenga raíces reales?",
+  "hints": [
+    "Pide que el discriminante sea negativo.",
+    "Factoriza $m^2 - m - 6$."
+  ],
+  "solution": "**Respuesta: $4$.**\n\n**Paso 1, la condición.** Sin raíces reales significa $\\Delta < 0$: $4m^2 - 4(m + 6) < 0$, es decir $m^2 - m - 6 < 0$.\n\n**Paso 2, factorizar.** $m^2 - m - 6 = (m - 3)(m + 2)$. Un producto es negativo cuando los factores tienen signos distintos: $-2 < m < 3$.\n\n**Paso 3, contar enteros.** $m = -1, 0, 1, 2$: cuatro.\n\n> **Qué aprender:** \"sin raíces reales\" es $\\Delta < 0$; luego resuelves una desigualdad cuadrática.",
+  "answerHash": "896ca84cbeafb59f202a78fe4fbfbda52da51959edabd8300105ec830ce62b1d"
+}

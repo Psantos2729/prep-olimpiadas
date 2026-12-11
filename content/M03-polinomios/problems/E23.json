@@ -1,0 +1,13 @@
+{
+  "id": "M03-E23",
+  "kind": "numeric",
+  "title": "Un telescopio con saltos de tres",
+  "source": "Clásico",
+  "statement": "Calcula $\\sum_{k=1}^{n} \\frac{3}{k(k+3)}$ cuando $n$ es muy grande; es decir, ¿a qué número se acerca la suma? (Da el valor exacto.)",
+  "hints": [
+    "Parte $\\frac{3}{k(k+3)}$ en dos fracciones.",
+    "¿Qué términos no se cancelan con nadie?"
+  ],
+  "solution": "**Respuesta: $\\frac{11}{6}$.**\n\n**Paso 1, partir.** $\\frac{3}{k(k+3)} = \\frac1k - \\frac{1}{k+3}$ (truco de tapar: $A = \\frac33 = 1$, $B = -1$).\n\n**Paso 2, qué sobrevive.** Con saltos de $3$ sobreviven $\\frac11 + \\frac12 + \\frac13$ al inicio y $-\\frac{1}{n+1} - \\frac{1}{n+2} - \\frac{1}{n+3}$ al final.\n\n**Paso 3, $n$ grande.** Los del final se hacen tan chicos como queramos. La suma se acerca a $1 + \\frac12 + \\frac13 = \\frac{11}{6}$.\n\n> **Qué aprender:** con saltos de $j$ sobreviven $j$ términos de cada lado.",
+  "answerHash": "a2dac0388f7e547eaf56e215706b9a02bfd50a4eba6bee9d4173500dd6955ebb"
+}

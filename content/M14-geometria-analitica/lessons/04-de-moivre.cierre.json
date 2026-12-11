@@ -1,0 +1,56 @@
+[
+  {
+    "section": "La fórmula",
+    "q": "¿Qué dice la fórmula de De Moivre?",
+    "options": [
+      "$(\\cos\\theta + i\\sin\\theta)^n = \\cos^n\\theta + i\\sin^n\\theta$",
+      "$\\cos n\\theta = n\\cos\\theta$",
+      "$(\\cos\\theta + i\\sin\\theta)^n = \\cos n\\theta + i\\sin n\\theta$",
+      "$|z^n| = n|z|$"
+    ],
+    "answer": 2,
+    "why": "Elevar a la $n$ multiplica el ángulo por $n$."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "¿Cuánto vale $(1 + i)^4$?",
+    "answer": "-4",
+    "why": "$\\sqrt2^4 e^{i180^\\circ} = 4 \\cdot (-1) = -4$."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "¿Cuántas soluciones complejas tiene $z^5 = 32$ y a qué distancia del origen están?",
+    "options": [
+      "$1$, el $2$",
+      "$5$, a distancias distintas",
+      "$2$, a distancia $2$",
+      "$5$, todas a distancia $2$"
+    ],
+    "answer": 3,
+    "why": "$|z| = \\sqrt[5]{32} = 2$ y los ángulos se reparten cada $72^\\circ$."
+  },
+  {
+    "section": "La receta",
+    "q": "Para obtener $\\cos 3\\theta$ en función de $\\cos\\theta$, ¿qué parte de $(c + is)^3$ miras?",
+    "options": [
+      "La parte imaginaria",
+      "La parte real",
+      "El módulo",
+      "El argumento"
+    ],
+    "answer": 1,
+    "why": "Por De Moivre, la parte real es $\\cos 3\\theta$ y la imaginaria es $\\sin 3\\theta$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Obtuviste $\\cos 3\\theta = 4\\cos^3\\theta - 3\\cos\\theta$. ¿Cómo lo compruebas?",
+    "options": [
+      "Con $\\theta = 60^\\circ$: $-1 = \\frac12 - \\frac32$",
+      "Con $\\theta = 60^\\circ$ sale $\\cos 180^\\circ = 1$",
+      "No hace falta",
+      "Derivando"
+    ],
+    "answer": 0,
+    "why": "Un ángulo conocido detecta errores de signo o de coeficientes."
+  }
+]

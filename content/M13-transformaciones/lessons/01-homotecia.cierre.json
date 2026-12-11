@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Con centro en el origen y razón $k = 3$, ¿a dónde va el punto $(2, -1)$?",
+    "options": [
+      "$(5, 2)$",
+      "$(-6, 3)$",
+      "$(6, -3)$",
+      "$(\\frac23, -\\frac13)$"
+    ],
+    "answer": 2,
+    "why": "Cada coordenada se multiplica por $3$, del mismo lado del centro porque $k > 0$."
+  },
+  {
+    "section": "Lo que conserva",
+    "q": "¿Qué hace una homotecia con una recta que no pasa por el centro?",
+    "options": [
+      "La manda a una circunferencia",
+      "La manda a una recta paralela",
+      "La deja fija",
+      "La manda a una recta perpendicular"
+    ],
+    "answer": 1,
+    "why": "Rectas van a rectas paralelas; las longitudes se multiplican por $|k|$."
+  },
+  {
+    "section": "Lo que conserva",
+    "q": "¿Qué propiedad de la homotecia se usa más para probar alineaciones?",
+    "options": [
+      "Conserva áreas",
+      "Conserva distancias",
+      "Manda circunferencias a rectas",
+      "Un punto, su imagen y el centro están alineados"
+    ],
+    "answer": 3,
+    "why": "Si una homotecia con centro $P$ manda $Q$ a $R$, entonces $P$, $Q$, $R$ están en línea."
+  },
+  {
+    "section": "Lo que conserva",
+    "q": "Dos circunferencias son tangentes en $T$. ¿Qué es $T$?",
+    "options": [
+      "El centro de una de ellas",
+      "Un punto de su eje radical solamente",
+      "Un centro de homotecia entre ellas",
+      "Nada especial"
+    ],
+    "answer": 2,
+    "why": "La homotecia de centro $T$ que manda una a la otra fija el punto de contacto."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "La imagen de un punto quedó del otro lado del centro. ¿Qué signo tiene $k$?",
+    "options": [
+      "Positivo",
+      "Negativo",
+      "Cero",
+      "Depende de la distancia"
+    ],
+    "answer": 1,
+    "why": "$k > 0$ deja la imagen del mismo lado; $k < 0$ la pasa al otro."
+  }
+]

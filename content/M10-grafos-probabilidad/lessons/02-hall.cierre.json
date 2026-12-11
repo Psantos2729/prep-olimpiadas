@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué es un **emparejamiento** en un grafo bipartito?",
+    "options": [
+      "Todas las aristas del grafo",
+      "Un camino que pasa por todos",
+      "Una arista por cada vértice de $B$",
+      "Un conjunto de aristas sin vértices en común"
+    ],
+    "answer": 3,
+    "why": "Cada estudiante con a lo más un proyecto y cada proyecto con a lo más un estudiante."
+  },
+  {
+    "section": "El teorema de Hall",
+    "q": "¿Qué condición da Hall para que exista un emparejamiento que cubra $A$?",
+    "options": [
+      "$|A| = |B|$",
+      "Todos los grados son iguales",
+      "$|N(A)| \\ge |A|$ solamente",
+      "$|N(S)| \\ge |S|$ para todo $S \\subseteq A$"
+    ],
+    "answer": 3,
+    "why": "Hay que revisar **cada** grupo $S$, no solo el grupo completo."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "¿Qué basta para probar que **no** hay emparejamiento que cubra $A$?",
+    "options": [
+      "Que algún vértice tenga grado $1$",
+      "Un solo grupo $S$ con $|N(S)| < |S|$",
+      "Revisar todos los grupos",
+      "Que $|A| < |B|$"
+    ],
+    "answer": 1,
+    "why": "Si un grupo de $S$ estudiantes acepta menos de $|S|$ proyectos, no todos pueden recibir uno distinto."
+  },
+  {
+    "section": "El teorema de Hall",
+    "q": "Ana y Beto aceptan solo el proyecto $1$; Caro acepta $1$, $2$ y $3$. ¿Hay asignación con proyectos distintos?",
+    "options": [
+      "Sí",
+      "Sí, dando $2$ y $3$ a Caro",
+      "No: $S = \\{\\text{Ana}, \\text{Beto}\\}$ tiene $N(S) = \\{1\\}$",
+      "Depende de Caro"
+    ],
+    "answer": 2,
+    "why": "Dos estudiantes comparten un solo proyecto posible: viola la condición de Hall."
+  },
+  {
+    "section": "La receta",
+    "q": "Al aplicar Hall, ¿qué tipo de grupo $S$ debes tomar en la prueba?",
+    "options": [
+      "El más grande",
+      "Uno de tamaño $1$",
+      "El que más convenga",
+      "Uno cualquiera (arbitrario)"
+    ],
+    "answer": 3,
+    "why": "La condición debe valer para todo $S$, así que el argumento no puede depender de uno particular."
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Los dos teoremas",
+    "q": "¿Qué dice la recta de Euler?",
+    "options": [
+      "$O$, $I$ y $H$ están alineados",
+      "$HG = GO$",
+      "Las alturas son paralelas",
+      "$O$, $G$ y $H$ están alineados y $HG = 2\\,GO$"
+    ],
+    "answer": 3,
+    "why": "Circuncentro, baricentro y ortocentro están en una recta, con el baricentro a un tercio de $O$ a $H$."
+  },
+  {
+    "section": "Los dos teoremas",
+    "q": "¿Por cuáles puntos pasa la circunferencia de los nueve puntos?",
+    "options": [
+      "Los vértices, $O$ y $H$",
+      "Puntos medios de los lados, pies de las alturas y puntos medios de $AH$, $BH$, $CH$",
+      "Los tres excentros y el incentro",
+      "Los puntos medios y los vértices"
+    ],
+    "answer": 1,
+    "why": "Su centro es el punto medio de $OH$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "En un triángulo rectángulo de catetos $5$ y $12$, ¿cuánto mide la mediana a la hipotenusa?",
+    "answer": "13/2",
+    "why": "La hipotenusa mide $13$ y el punto medio está a la misma distancia de los tres vértices: $\\frac{13}{2}$."
+  },
+  {
+    "section": "Vectores en dos minutos",
+    "q": "¿Cuánto vale el producto escalar $(2, -3) \\cdot (6, 4)$?",
+    "answer": "0",
+    "why": "$12 - 12 = 0$: las flechas son perpendiculares."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "En un triángulo rectángulo, ¿dónde quedan $H$ y $O$?",
+    "options": [
+      "Los dos en el centro",
+      "$H$ en el vértice del ángulo recto y $O$ en el punto medio de la hipotenusa",
+      "$H$ fuera del triángulo",
+      "$O$ en el vértice del ángulo recto"
+    ],
+    "answer": 1,
+    "why": "Los catetos ya son alturas, y la hipotenusa es diámetro de la circunscrita."
+  }
+]

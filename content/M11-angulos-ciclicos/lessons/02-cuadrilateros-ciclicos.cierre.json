@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Los criterios",
+    "q": "Un cuadrilátero convexo tiene $\\angle A = 75^\\circ$ y $\\angle C = 105^\\circ$. ¿Es cíclico?",
+    "options": [
+      "Sí: los ángulos opuestos suman $180^\\circ$",
+      "No",
+      "Solo si $\\angle B = 90^\\circ$",
+      "No se puede saber"
+    ],
+    "answer": 0,
+    "why": "Ángulos opuestos suplementarios es uno de los criterios equivalentes."
+  },
+  {
+    "section": "Los criterios",
+    "q": "$ABCD$ es cíclico y $\\angle B = 112^\\circ$. ¿Cuánto mide $\\angle D$?",
+    "answer": "68",
+    "why": "Los ángulos opuestos de un cíclico suman $180^\\circ$: $180 - 112 = 68$."
+  },
+  {
+    "section": "Los criterios",
+    "q": "En un cuadrilátero convexo $ABCD$ sabes que $\\angle ABD = \\angle ACD$. ¿Qué concluyes?",
+    "options": [
+      "Que $ABCD$ es cíclico",
+      "Que es un paralelogramo",
+      "Que $AB = CD$",
+      "Nada"
+    ],
+    "answer": 0,
+    "why": "El lado $AD$ se ve con el mismo ángulo desde $B$ y desde $C$: criterio 2."
+  },
+  {
+    "section": "La receta",
+    "q": "Dos ángulos rectos miran el mismo segmento $XY$ desde los puntos $P$ y $Q$. ¿Qué sabes de $X, Y, P, Q$?",
+    "options": [
+      "Están alineados",
+      "Son concíclicos: están en la circunferencia de diámetro $XY$",
+      "Forman un cuadrado",
+      "Nada"
+    ],
+    "answer": 1,
+    "why": "Por Tales, $P$ y $Q$ están en la circunferencia de diámetro $XY$."
+  },
+  {
+    "section": "Ángulos dirigidos: para no depender del dibujo",
+    "q": "¿Para qué se usan los ángulos dirigidos?",
+    "options": [
+      "Para que la prueba no dependa de cómo caen los puntos en el dibujo",
+      "Para medir en radianes",
+      "Para calcular áreas",
+      "Para trazar tangentes"
+    ],
+    "answer": 0,
+    "why": "Según el dibujo, dos ángulos pueden salir iguales o suplementarios; los dirigidos evitan separar casos."
+  }
+]

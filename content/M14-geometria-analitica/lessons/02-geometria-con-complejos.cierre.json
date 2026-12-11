@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Si $a$ está en la circunferencia unitaria, ¿cuánto vale $\\bar a$?",
+    "options": [
+      "$-a$",
+      "$a$",
+      "$\\dfrac1a$",
+      "$a^2$"
+    ],
+    "answer": 2,
+    "why": "$a\\bar a = |a|^2 = 1$, así que conjugar es invertir."
+  },
+  {
+    "section": "El kit básico (con $|a| = |b| = |c| = 1$)",
+    "q": "Con $a, b, c$ en la circunferencia unitaria, ¿qué complejo es el ortocentro?",
+    "options": [
+      "$\\dfrac{a + b + c}{3}$",
+      "$0$",
+      "$a + b + c$",
+      "$abc$"
+    ],
+    "answer": 2,
+    "why": "El circuncentro es $0$, el baricentro $\\frac{a+b+c}{3}$ y el ortocentro $a + b + c$."
+  },
+  {
+    "section": "El kit básico (con $|a| = |b| = |c| = 1$)",
+    "q": "¿Cómo se prueba que $z$, $w$, $u$ están alineados?",
+    "options": [
+      "Viendo que $z + w + u = 0$",
+      "Viendo que $\\dfrac{z - u}{w - u}$ es imaginario puro",
+      "Viendo que $|z| = |w|$",
+      "Viendo que $\\dfrac{z - u}{w - u}$ es real"
+    ],
+    "answer": 3,
+    "why": "El cociente de dos vectores tiene como argumento el ángulo entre ellos; real significa ángulo $0$ o $180^\\circ$."
+  },
+  {
+    "section": "El kit básico (con $|a| = |b| = |c| = 1$)",
+    "q": "$\\dfrac{z - w}{u - v}$ resulta imaginario puro. ¿Qué concluyes?",
+    "options": [
+      "Que son paralelas",
+      "Que $zw$ es perpendicular a $uv$",
+      "Que los cuatro puntos están alineados",
+      "Nada"
+    ],
+    "answer": 1,
+    "why": "Imaginario puro significa un ángulo de $\\pm 90^\\circ$ entre los vectores."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "El problema es simétrico en $b$ y $c$, pero tu expresión cambia al intercambiarlos. ¿Qué sugiere?",
+    "options": [
+      "Está bien",
+      "Que el problema no es simétrico",
+      "Probablemente hay un error en la cuenta",
+      "Que hay que usar baricéntricas"
+    ],
+    "answer": 2,
+    "why": "Cuando el problema es simétrico, cada expresión también debería serlo."
+  }
+]

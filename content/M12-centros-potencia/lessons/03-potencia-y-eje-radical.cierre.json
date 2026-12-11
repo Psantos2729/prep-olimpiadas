@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Una circunferencia tiene radio $4$ y $OP = 6$. ¿Cuánto vale la potencia de $P$?",
+    "answer": "20",
+    "why": "$\\operatorname{pot}(P) = OP^2 - r^2 = 36 - 16 = 20$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Si la potencia de $P$ es negativa, ¿dónde está $P$?",
+    "options": [
+      "Fuera",
+      "Dentro de la circunferencia",
+      "Sobre la circunferencia",
+      "En el centro necesariamente"
+    ],
+    "answer": 1,
+    "why": "Positiva fuera, cero sobre ella, negativa dentro."
+  },
+  {
+    "section": "El teorema",
+    "q": "Desde $P$, una secante corta la circunferencia a distancias $3$ y $12$. ¿Cuánto mide la tangente desde $P$?",
+    "answer": "6",
+    "why": "$PT^2 = PX \\cdot PY = 36$, así que $PT = 6$."
+  },
+  {
+    "section": "El eje radical es una recta",
+    "q": "Dos circunferencias se cortan en $X$ e $Y$. ¿Cuál es su eje radical?",
+    "options": [
+      "La recta que une los centros",
+      "La mediatriz de los centros siempre",
+      "La recta $XY$",
+      "No tienen eje radical"
+    ],
+    "answer": 2,
+    "why": "$X$ e $Y$ tienen potencia $0$ respecto a las dos."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "Quieres probar que tres rectas concurren. ¿Qué idea da esta lección?",
+    "options": [
+      "Medir con transportador",
+      "Probar que son paralelas",
+      "Verlas como ejes radicales de tres circunferencias",
+      "Usar la ley de senos"
+    ],
+    "answer": 2,
+    "why": "Los tres ejes radicales de tres circunferencias pasan por un mismo punto, el centro radical."
+  }
+]

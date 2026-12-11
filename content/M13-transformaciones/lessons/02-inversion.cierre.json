@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Inversión de radio $3$. Un punto está a distancia $2$ del centro. ¿A qué distancia queda su inverso?",
+    "answer": "9/2",
+    "why": "$OP \\cdot OP' = r^2$: $2 \\cdot OP' = 9$, así que $OP' = \\frac92$."
+  },
+  {
+    "section": "Lo que hace",
+    "q": "¿Qué le pasa a una recta que **no** pasa por el centro de inversión?",
+    "options": [
+      "Se queda igual",
+      "Se vuelve una circunferencia que pasa por el centro",
+      "Se vuelve otra recta",
+      "Desaparece"
+    ],
+    "answer": 1,
+    "why": "Y al revés: una circunferencia por $O$ se vuelve una recta que no pasa por $O$."
+  },
+  {
+    "section": "Lo que hace",
+    "q": "¿Qué puntos quedan fijos en una inversión?",
+    "options": [
+      "Solo el centro",
+      "Los de la circunferencia de inversión",
+      "Ninguno",
+      "Los de una recta por el centro"
+    ],
+    "answer": 1,
+    "why": "Si $OP = r$, entonces $OP' = r^2 / r = r$."
+  },
+  {
+    "section": "Lo que hace",
+    "q": "Dos circunferencias son tangentes y ninguna pasa por el centro. Después de invertir, ¿qué pasa?",
+    "options": [
+      "Se cortan en dos puntos",
+      "Quedan separadas",
+      "Siguen siendo tangentes",
+      "Se vuelven rectas paralelas"
+    ],
+    "answer": 2,
+    "why": "La inversión conserva ángulos entre curvas, y por eso conserva tangencias."
+  },
+  {
+    "section": "La receta",
+    "q": "¿Dónde conviene poner el centro de inversión?",
+    "options": [
+      "Lejos de toda la figura",
+      "En el punto más simétrico",
+      "En el punto por donde pasan más circunferencias",
+      "Siempre en un vértice del triángulo"
+    ],
+    "answer": 2,
+    "why": "Las circunferencias por el centro se vuelven rectas, y la figura se simplifica."
+  }
+]

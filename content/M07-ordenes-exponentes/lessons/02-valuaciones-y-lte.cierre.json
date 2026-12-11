@@ -1,0 +1,38 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuánto vale $v_2(80)$?",
+    "answer": "4",
+    "why": "$80 = 2^4 \\cdot 5$: se puede dividir cuatro veces entre $2$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Si $v_3(a) = 2$ y $v_3(b) = 5$, ¿cuánto vale $v_3(ab)$?",
+    "answer": "7",
+    "why": "Al multiplicar, las valuaciones se suman: $2 + 5 = 7$."
+  },
+  {
+    "section": "Fórmula de Legendre (factoriales)",
+    "q": "¿Cuántos ceros tiene $25!$ al final?",
+    "answer": "6",
+    "why": "Los ceros los da $v_5(25!) = \\lfloor 25/5 \\rfloor + \\lfloor 25/25 \\rfloor = 5 + 1 = 6$ (hay más doses que cincos)."
+  },
+  {
+    "section": "Lema LTE (\"levantar el exponente\")",
+    "q": "Con LTE, calcula $v_5(6^{25} - 1)$.",
+    "answer": "3",
+    "why": "$5 \\mid 6 - 1$ y $5 \\nmid 6$: $v_5(6^{25} - 1) = v_5(5) + v_5(25) = 1 + 2 = 3$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Quieres aplicar LTE para $p = 3$ en $v_3(5^n - 2^n)$. ¿Se cumplen las hipótesis?",
+    "options": [
+      "Sí: $3 \\mid 5 - 2$, $3 \\nmid 5$ y $3 \\nmid 2$",
+      "No, porque $5$ y $2$ son primos",
+      "No, porque $3$ no divide a $5 + 2$",
+      "Solo si $n$ es par"
+    ],
+    "answer": 0,
+    "why": "LTE para $p$ impar pide $p \\mid a - b$ y que $p$ no divida a $a$ ni a $b$. Aquí todo se cumple, así que $v_3(5^n - 2^n) = 1 + v_3(n)$."
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuántas inversiones tiene la fila $4, 1, 3, 2$?",
+    "answer": "4",
+    "why": "Pares con el mayor a la izquierda: $(4,1), (4,3), (4,2), (3,2)$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué hace un algoritmo **voraz**?",
+    "options": [
+      "Prueba todas las opciones",
+      "En cada paso toma la mejor opción inmediata, sin pensar en el futuro",
+      "Retrocede cuando se equivoca",
+      "Elige al azar"
+    ],
+    "answer": 1,
+    "why": "Por ejemplo, pagar con la moneda más grande que quepa en cada paso."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "Cada movida baja en al menos $1$ un entero no negativo. ¿Qué garantiza eso?",
+    "options": [
+      "Que el proceso llega a $0$ exactamente",
+      "Que hay una sola movida posible",
+      "Que el proceso termina",
+      "Nada"
+    ],
+    "answer": 2,
+    "why": "Un entero no negativo no puede bajar para siempre, así que hay finitas movidas."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "Al intercambiar dos vecinos que están en el orden equivocado, ¿cuánto cambian las inversiones?",
+    "options": [
+      "Bajan $2$",
+      "No cambian",
+      "Suben $1$",
+      "Bajan exactamente $1$"
+    ],
+    "answer": 3,
+    "why": "Solo cambia el par de los dos vecinos intercambiados; los demás pares conservan su orden."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Tu cantidad baja con la movida que tú elegiste, pero el problema permite otras movidas. ¿Basta?",
+    "options": [
+      "No: debe bajar con cualquier movida permitida",
+      "Sí",
+      "Sí, si baja mucho",
+      "Solo hay que revisar la primera movida"
+    ],
+    "answer": 0,
+    "why": "Si alguna movida permitida no la baja, el proceso podría no terminar."
+  }
+]

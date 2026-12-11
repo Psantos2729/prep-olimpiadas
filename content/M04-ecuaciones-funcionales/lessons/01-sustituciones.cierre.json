@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "En una ecuación funcional, ¿qué es la incógnita?",
+    "options": [
+      "Una función entera",
+      "Un número",
+      "El valor $f(0)$ solamente",
+      "La variable $x$"
+    ],
+    "answer": 0,
+    "why": "Se buscan **todas** las funciones $f$ que cumplen la igualdad para todo $x, y$ del dominio."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "¿Qué dos partes tiene una respuesta completa?",
+    "options": [
+      "Caso base y paso inductivo",
+      "Hipótesis y conclusión",
+      "Necesidad (no hay otras funciones) y verificación (estas sí cumplen)",
+      "Una sustitución y su resultado"
+    ],
+    "answer": 2,
+    "why": "Sin la necesidad podría haber más soluciones; sin la verificación, tu candidata podría no cumplir la ecuación."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Si $f(x + y) = f(x) + f(y) + 3$ para todo $x, y$, ¿cuánto vale $f(0)$?",
+    "answer": "-3",
+    "why": "Con $x = y = 0$: $f(0) = 2f(0) + 3$, así que $f(0) = -3$."
+  },
+  {
+    "section": "Qué sustituir primero",
+    "q": "La ecuación mezcla $f(x)$ y $f(1 - x)$. ¿Qué conviene hacer?",
+    "options": [
+      "Suponer que $f$ es lineal",
+      "Poner $x = 1000$",
+      "Derivar",
+      "Cambiar $x$ por $1 - x$ y resolver el sistema de dos ecuaciones"
+    ],
+    "answer": 3,
+    "why": "Al cambiar $x$ por $1 - x$, $f(1 - x)$ se vuelve $f(x)$ y queda un sistema donde $f(x)$ se despeja."
+  },
+  {
+    "section": "Errores típicos",
+    "q": "Un alumno supone $f(x) = ax + b$, encuentra $a$ y $b$, y termina. ¿Qué le falta?",
+    "options": [
+      "Probar que no hay soluciones de otra forma",
+      "Nada",
+      "Verificar con $x = 0$",
+      "Calcular $f(1)$"
+    ],
+    "answer": 0,
+    "why": "Adivinar una forma solo encuentra las soluciones de esa forma. La necesidad debe valer para cualquier $f$."
+  }
+]

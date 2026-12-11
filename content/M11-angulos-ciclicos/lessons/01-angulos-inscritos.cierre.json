@@ -1,0 +1,62 @@
+[
+  {
+    "section": "El hecho principal: el inscrito es la mitad del central",
+    "q": "Un ángulo inscrito abarca un arco de $140^\\circ$. ¿Cuántos grados mide?",
+    "answer": "70",
+    "why": "El inscrito mide la mitad del arco que abarca: $140^\\circ / 2 = 70^\\circ$."
+  },
+  {
+    "section": "Consecuencias que se usan siempre",
+    "q": "$BC$ es un diámetro y $P$ es otro punto de la circunferencia. ¿Cuánto mide $\\angle BPC$?",
+    "options": [
+      "$90^\\circ$",
+      "$180^\\circ$",
+      "$45^\\circ$",
+      "Depende de $P$"
+    ],
+    "answer": 0,
+    "why": "El arco mide $180^\\circ$ y el inscrito es la mitad (Tales)."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué ángulo forma una tangente con el radio que va al punto de tangencia?",
+    "options": [
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "Depende del radio",
+      "$90^\\circ$"
+    ],
+    "answer": 3,
+    "why": "La tangente siempre es perpendicular al radio en el punto de contacto."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Un triángulo tiene ángulos interiores de $40^\\circ$ y $75^\\circ$. ¿Cuánto mide el ángulo exterior junto al tercer vértice?",
+    "answer": "115",
+    "why": "El exterior mide la suma de los dos interiores no vecinos: $40^\\circ + 75^\\circ = 115^\\circ$."
+  },
+  {
+    "section": "Consecuencias que se usan siempre",
+    "q": "$A$ y $D$ están del mismo lado de la cuerda $BC$ en una circunferencia. ¿Qué relación hay entre $\\angle BAC$ y $\\angle BDC$?",
+    "options": [
+      "Suman $180^\\circ$",
+      "Uno es el doble del otro",
+      "Son iguales, porque abarcan el mismo arco",
+      "Ninguna"
+    ],
+    "answer": 2,
+    "why": "Mismo arco, mismo ángulo: ambos son la mitad del arco $BC$."
+  },
+  {
+    "section": "Un hecho más: la ley de senos",
+    "q": "¿Qué dice la ley de senos en un triángulo con circunradio $R$?",
+    "options": [
+      "$a \\sin A = b \\sin B = c \\sin C$",
+      "$\\dfrac{a}{\\sin A} = R$",
+      "$\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C} = 2R$",
+      "$a^2 = b^2 + c^2$"
+    ],
+    "answer": 2,
+    "why": "Cada lado entre el seno del ángulo opuesto da el diámetro de la circunferencia circunscrita."
+  }
+]

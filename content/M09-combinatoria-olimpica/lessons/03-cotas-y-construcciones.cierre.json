@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Para afirmar que el máximo es $M$, ¿qué hace falta?",
+    "options": [
+      "Solo un ejemplo con $M$",
+      "Una cota superior (nunca más de $M$) y una construcción que alcance $M$",
+      "Solo la cota superior",
+      "Probar casos chicos"
+    ],
+    "answer": 1,
+    "why": "Con solo la cota, $M$ podría ser demasiado grande; con solo el ejemplo, podría haber algo mejor."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuántas torres, como máximo, caben en un tablero de $5 \\times 5$ sin atacarse?",
+    "answer": "5",
+    "why": "Cota: dos en la misma fila se atacan y hay $5$ filas. Construcción: la diagonal."
+  },
+  {
+    "section": "La receta",
+    "q": "¿Cómo se suele probar la cota superior?",
+    "options": [
+      "Mostrando un ejemplo",
+      "Partiendo todo en $M$ grupos donde a lo más cabe uno (palomar), o con doble conteo",
+      "Probando casos chicos",
+      "Con un algoritmo voraz"
+    ],
+    "answer": 1,
+    "why": "La cota debe valer para cualquier configuración, no solo para las probadas."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Tu cota dice \"a lo más $10$\" y tu mejor construcción tiene $9$. ¿Qué sabes?",
+    "options": [
+      "El máximo es $10$",
+      "El máximo es $9$",
+      "El máximo es $9{,}5$",
+      "Todavía no conoces el máximo: falta mejorar la cota o la construcción"
+    ],
+    "answer": 3,
+    "why": "Cota y construcción deben dar el mismo número."
+  },
+  {
+    "section": "La receta",
+    "q": "Para probar un **mínimo** $M$, ¿qué truco propone la receta?",
+    "options": [
+      "Encontrar un objeto muy grande",
+      "Encontrar $M$ objetos disjuntos que necesiten cada uno su propio elemento",
+      "Usar coloreo de ajedrez",
+      "Contar parejas"
+    ],
+    "answer": 1,
+    "why": "Si hay $M$ piezas que no comparten nada y cada una necesita algo propio, hacen falta al menos $M$."
+  }
+]

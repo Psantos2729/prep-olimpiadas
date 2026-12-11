@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Un plan para las 4,5 horas",
+    "q": "¿Qué conviene hacer en los primeros $20$ minutos del examen?",
+    "options": [
+      "Leer los tres problemas y anotar área, qué piden y una primera idea",
+      "Resolver el primero completo",
+      "Escribir en limpio",
+      "Empezar por el más difícil"
+    ],
+    "answer": 0,
+    "why": "Conocer los tres al inicio deja que tu cabeza trabaje en ellos aunque estés en otro."
+  },
+  {
+    "section": "Un plan para las 4,5 horas",
+    "q": "Llevas $40$ minutos en un problema sin ningún avance. ¿Qué recomienda el plan?",
+    "options": [
+      "Pasar a otro problema y volver después",
+      "Seguir hasta resolverlo",
+      "Rendirte en ese problema",
+      "Escribir la respuesta adivinada"
+    ],
+    "answer": 0,
+    "why": "Volver con la cabeza fresca funciona más de lo que parece."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué es una **solución parcial**?",
+    "options": [
+      "Una respuesta sin justificar",
+      "Un avance que no resuelve todo pero vale puntos: un caso, una cota, un ejemplo",
+      "Una solución con errores",
+      "La mitad de una hoja"
+    ],
+    "answer": 1,
+    "why": "Los correctores dan puntos por avances concretos aunque el problema no quede completo."
+  },
+  {
+    "section": "Un plan para las 4,5 horas",
+    "q": "¿Para qué se reservan los últimos $30$ minutos?",
+    "options": [
+      "Para escribir en limpio lo que tengas",
+      "Para empezar un problema nuevo",
+      "Para revisar los enunciados",
+      "Para descansar"
+    ],
+    "answer": 0,
+    "why": "Una idea brillante sin escribir no da puntos."
+  },
+  {
+    "section": "Un plan para las 4,5 horas",
+    "q": "¿Qué se hace antes de cualquier teoría según el plan?",
+    "options": [
+      "Casos pequeños: $n = 1, 2, 3$ o una figura bien dibujada",
+      "Buscar el teorema más fuerte",
+      "Escribir la conclusión",
+      "Hacer una tabla de fórmulas"
+    ],
+    "answer": 0,
+    "why": "Los casos chicos dan la conjetura; después se prueba."
+  }
+]

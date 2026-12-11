@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Los criterios: cuándo dos triángulos son semejantes",
+    "q": "Un triángulo tiene ángulos $50^\\circ$ y $60^\\circ$; otro tiene $60^\\circ$ y $70^\\circ$. ¿Son semejantes?",
+    "options": [
+      "No",
+      "Solo si tienen un lado igual",
+      "No se puede saber",
+      "Sí, por AA: los dos tienen $50^\\circ$, $60^\\circ$ y $70^\\circ$"
+    ],
+    "answer": 3,
+    "why": "El tercer ángulo del primero es $70^\\circ$, así que comparten dos ángulos."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Los triángulos de lados $3, 4, 5$ y $9, 12, 15$ son semejantes. ¿Cuál es la razón de semejanza (del primero al segundo)?",
+    "answer": "3",
+    "why": "Cada lado se multiplicó por $3$."
+  },
+  {
+    "section": "Tales: paralelas cortan en proporción",
+    "q": "En $\\triangle ABC$, $AB = 10$, $BC = 15$, y $DE \\parallel BC$ con $D$ en $AB$ y $AD = 4$. ¿Cuánto mide $DE$?",
+    "answer": "6",
+    "why": "$\\triangle ADE \\sim \\triangle ABC$ con razón $\\frac{4}{10}$, así que $DE = \\frac{4}{10} \\cdot 15 = 6$."
+  },
+  {
+    "section": "Tales: paralelas cortan en proporción",
+    "q": "$D$ y $E$ son los puntos medios de $AB$ y $AC$. ¿Qué se sabe de $DE$?",
+    "options": [
+      "$DE \\parallel BC$ y $DE = \\frac12 BC$",
+      "$DE = BC$",
+      "$DE \\perp BC$",
+      "$DE = \\frac13 BC$"
+    ],
+    "answer": 0,
+    "why": "Es la base media: razón $\\frac12$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Escribiste $\\triangle ABC \\sim \\triangle DEF$. ¿Qué lado le corresponde a $BC$?",
+    "options": [
+      "$DE$",
+      "$EF$",
+      "$DF$",
+      "Cualquiera"
+    ],
+    "answer": 1,
+    "why": "El orden de las letras importa: $B$ va con $E$ y $C$ con $F$."
+  }
+]

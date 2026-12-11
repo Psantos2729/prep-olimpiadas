@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Hechos básicos",
+    "q": "Un grafo tiene grados $3, 3, 2, 2, 2$. ¿Cuántas aristas tiene?",
+    "answer": "6",
+    "why": "La suma de los grados es $12 = 2 \\times$ aristas."
+  },
+  {
+    "section": "Hechos básicos",
+    "q": "¿Cuántas aristas tiene un árbol con $10$ vértices?",
+    "answer": "9",
+    "why": "Todo árbol con $n$ vértices tiene $n - 1$ aristas."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué es un **árbol**?",
+    "options": [
+      "Un grafo conexo sin ciclos",
+      "Un grafo con un solo vértice de grado alto",
+      "Un grafo sin aristas",
+      "Un ciclo"
+    ],
+    "answer": 0,
+    "why": "Conexo: se llega de cualquier vértice a cualquier otro. Sin ciclos: no hay caminos que vuelvan al inicio."
+  },
+  {
+    "section": "Hechos básicos",
+    "q": "Un grafo conexo tiene grados $2, 4, 2, 3, 3$. ¿Tiene un recorrido cerrado que use cada arista una vez?",
+    "options": [
+      "Sí",
+      "Sí, si tiene $5$ vértices",
+      "Depende de cómo se dibuje",
+      "No: hay vértices de grado impar"
+    ],
+    "answer": 3,
+    "why": "Euler: existe si y solo si todos los grados son pares."
+  },
+  {
+    "section": "Hechos básicos",
+    "q": "Un grafo tiene un ciclo de $5$ vértices. ¿Puede ser bipartito?",
+    "options": [
+      "No: un grafo es bipartito si y solo si no tiene ciclos impares",
+      "Sí",
+      "Sí, si es conexo",
+      "Solo si tiene $10$ vértices"
+    ],
+    "answer": 0,
+    "why": "Al pintar con dos colores alrededor de un ciclo impar, el último vértice choca con el primero."
+  }
+]

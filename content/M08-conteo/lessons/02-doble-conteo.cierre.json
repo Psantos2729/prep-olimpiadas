@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué es el **doble conteo**?",
+    "options": [
+      "Contar el mismo conjunto de dos maneras e igualar los resultados",
+      "Contar dos veces para no equivocarse",
+      "Multiplicar un conteo por $2$",
+      "Contar dos conjuntos distintos"
+    ],
+    "answer": 0,
+    "why": "Casi siempre se cuentan parejas relacionadas: por un tipo de objeto y luego por el otro."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "En una fiesta, $5$ personas saludan cada una a exactamente $4$ otras. ¿Cuántos apretones de manos hay?",
+    "answer": "10",
+    "why": "Contando por persona hay $5 \\cdot 4 = 20$ parejas (persona, apretón), y cada apretón se cuenta dos veces: $20 / 2 = 10$."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "¿Por qué la suma de los grados de todas las personas siempre es par?",
+    "options": [
+      "Porque hay un número par de personas",
+      "Porque es el doble del número de apretones",
+      "Porque cada grado es par",
+      "No siempre lo es"
+    ],
+    "answer": 1,
+    "why": "Cada apretón aporta $1$ al grado de cada una de sus dos personas."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuánto vale $d(12)$, el número de divisores positivos de $12$?",
+    "answer": "6",
+    "why": "$1, 2, 3, 4, 6, 12$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Contaste por filas las parejas (alumno, club) y por columnas las parejas (alumno, club con más de $3$ miembros). ¿Puedes igualar?",
+    "options": [
+      "Sí",
+      "Sí, si hay pocos clubes",
+      "No: las dos cuentas deben contar exactamente las mismas parejas",
+      "Solo si todos los clubes son grandes"
+    ],
+    "answer": 2,
+    "why": "Si cuentas cosas distintas, los resultados no tienen por qué coincidir."
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Qué se puede concluir",
+    "q": "$f$ cumple $f(x + y) = f(x) + f(y)$ y $f(1) = 4$. ¿Cuánto vale $f(5)$?",
+    "answer": "20",
+    "why": "Sumando de uno en uno, $f(n) = n \\cdot f(1)$ para enteros positivos: $f(5) = 20$."
+  },
+  {
+    "section": "Qué se puede concluir",
+    "q": "$f: \\mathbb Q \\to \\mathbb Q$ cumple Cauchy. ¿Qué se concluye?",
+    "options": [
+      "Nada sin regularidad",
+      "$f(q) = q \\cdot f(1)$ para todo racional $q$, sin necesitar nada más",
+      "$f$ es constante",
+      "$f(q) = q^2$"
+    ],
+    "answer": 1,
+    "why": "En los racionales la conclusión sale siempre. La regularidad solo hace falta en los reales."
+  },
+  {
+    "section": "Qué se puede concluir",
+    "q": "$f: \\mathbb R \\to \\mathbb R$ cumple Cauchy y nada más. ¿Puedes concluir que $f(x) = cx$?",
+    "options": [
+      "Sí, siempre",
+      "Sí, si $f(1) = 1$",
+      "No: sin regularidad hay soluciones que no son lineales",
+      "Sí, porque vale en los racionales"
+    ],
+    "answer": 2,
+    "why": "Hace falta una regularidad (monótona, continua o acotada en un intervalo) sacada del problema."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál de estas es una propiedad de **regularidad**?",
+    "options": [
+      "$f$ es creciente",
+      "$f(0) = 0$",
+      "$f$ es impar",
+      "$f(x + y) = f(x) + f(y)$"
+    ],
+    "answer": 0,
+    "why": "Regularidad: monótona, continua o acotada en un intervalo. $f(0) = 0$ y ser impar salen de la propia Cauchy."
+  },
+  {
+    "section": "La receta",
+    "q": "Tienes $f(x + y) = f(x) + f(y) + 2xy$. ¿Qué paso de la receta convierte esto en Cauchy?",
+    "options": [
+      "Definir $g(x) = f(x) - x^2$ y ver que $g$ cumple Cauchy",
+      "Poner $y = 1$",
+      "Suponer $f$ continua",
+      "Derivar ambos lados"
+    ],
+    "answer": 0,
+    "why": "$(x + y)^2 = x^2 + y^2 + 2xy$, así que al restar $x^2$ el término $2xy$ desaparece y queda $g(x + y) = g(x) + g(y)$."
+  }
+]

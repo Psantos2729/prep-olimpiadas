@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Lanzas una moneda $3$ veces. ¿Cuál es la esperanza del número de caras?",
+    "answer": "3/2",
+    "why": "Por linealidad, cada lanzamiento aporta $\\frac12$: $3 \\cdot \\frac12 = \\frac32$."
+  },
+  {
+    "section": "La herramienta clave: linealidad",
+    "q": "¿Cuándo vale $E[X + Y] = E[X] + E[Y]$?",
+    "options": [
+      "Solo si son independientes",
+      "Siempre, aunque $X$ e $Y$ no sean independientes",
+      "Solo si $X = Y$",
+      "Solo si son indicadores"
+    ],
+    "answer": 1,
+    "why": "Esa es justo la fuerza de la linealidad."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál es la esperanza del indicador de un evento?",
+    "options": [
+      "La probabilidad del evento",
+      "$1$",
+      "$0$",
+      "$\\frac12$"
+    ],
+    "answer": 0,
+    "why": "Vale $1$ con probabilidad $P$ y $0$ si no: $1 \\cdot P + 0 = P$."
+  },
+  {
+    "section": "El método probabilístico",
+    "q": "El número de aristas \"buenas\" tiene promedio $7{,}5$ al elegir al azar. ¿Qué puedes concluir?",
+    "options": [
+      "Siempre hay $7{,}5$",
+      "Existe una elección con al menos $8$ aristas buenas",
+      "Toda elección tiene al menos $7$",
+      "Nada"
+    ],
+    "answer": 1,
+    "why": "Algún caso está en el promedio o por encima; como el número es entero, al menos $8$."
+  },
+  {
+    "section": "La herramienta clave: linealidad",
+    "q": "Lanzas $4$ dados. ¿Cuál es la esperanza de la suma?",
+    "answer": "14",
+    "why": "Cada dado aporta $3{,}5$: $4 \\cdot 3{,}5 = 14$."
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál de estas listas de módulos es de **primos entre sí dos a dos**?",
+    "options": [
+      "$4, 6, 9$",
+      "$3, 9, 5$",
+      "$10, 15, 7$",
+      "$4, 9, 25$"
+    ],
+    "answer": 3,
+    "why": "Cada par debe tener mcd $1$. En las otras listas algún par comparte un factor ($4$ y $6$, $3$ y $9$, $10$ y $15$)."
+  },
+  {
+    "section": "El teorema",
+    "q": "$x \\equiv a \\pmod 4$ y $x \\equiv b \\pmod 9$. ¿Qué dice el teorema chino?",
+    "options": [
+      "Siempre hay solución, y es única módulo $36$",
+      "Hay solución solo si $a = b$",
+      "Hay exactamente una solución entera",
+      "Es única módulo $13$"
+    ],
+    "answer": 0,
+    "why": "Con módulos primos entre sí, hay solución única módulo el producto: todas las soluciones son $x_0 + 36t$."
+  },
+  {
+    "section": "El teorema",
+    "q": "¿Cuál es el menor entero positivo con $x \\equiv 1 \\pmod 3$ y $x \\equiv 3 \\pmod 5$?",
+    "answer": "13",
+    "why": "Los que cumplen la segunda son $3, 8, 13, \\dots$; sus restos entre $3$ son $0, 2, 1$. El $13$ sirve."
+  },
+  {
+    "section": "Despejar en congruencias",
+    "q": "Resuelve $3x \\equiv 4 \\pmod 7$ (da $x$ entre $0$ y $6$).",
+    "answer": "6",
+    "why": "El inverso de $3$ módulo $7$ es $5$. Multiplicando: $x \\equiv 20 \\equiv 6$. Comprobación: $3 \\cdot 6 = 18 \\equiv 4$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Una congruencia tiene $2$ soluciones módulo $3$ y $4$ soluciones módulo $5$. ¿Cuántas tiene módulo $15$?",
+    "options": [
+      "$6$",
+      "$8$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 1,
+    "why": "Por el teorema chino, cada pareja de soluciones (una módulo $3$, otra módulo $5$) da una sola módulo $15$: $2 \\cdot 4 = 8$."
+  }
+]

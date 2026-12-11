@@ -1,0 +1,44 @@
+[
+  {
+    "section": "Las fórmulas",
+    "q": "En un triángulo, $b = 3$, $c = 5$ y $A = 120^\\circ$. ¿Cuánto mide $a$?",
+    "answer": "7",
+    "why": "$a^2 = 9 + 25 - 30\\cos 120^\\circ = 34 + 15 = 49$."
+  },
+  {
+    "section": "Las fórmulas",
+    "q": "Si $a = 10$ y $A = 30^\\circ$, ¿cuánto vale $R$?",
+    "answer": "10",
+    "why": "$\\frac{a}{\\sin A} = 20 = 2R$."
+  },
+  {
+    "section": "Las fórmulas",
+    "q": "Un triángulo tiene área $30$ y semiperímetro $15$. ¿Cuánto vale $r$?",
+    "answer": "2",
+    "why": "$[ABC] = rs$: $r = 2$."
+  },
+  {
+    "section": "La receta",
+    "q": "Tienes los tres lados de un triángulo y quieres un ángulo. ¿Qué usas?",
+    "options": [
+      "La ley de senos",
+      "Viviani",
+      "Stewart",
+      "La ley de cosenos"
+    ],
+    "answer": 3,
+    "why": "La ley de cosenos relaciona los tres lados con un ángulo."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Te salió $\\cos A = 1{,}3$. ¿Qué significa?",
+    "options": [
+      "Que $A$ es obtuso",
+      "Hay un error: un coseno está entre $-1$ y $1$",
+      "Que $A$ es recto",
+      "Nada raro"
+    ],
+    "answer": 1,
+    "why": "Revisa la cuenta o los datos."
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "M12-E13",
+  "kind": "numeric",
+  "title": "Una mediana",
+  "source": "Clásico",
+  "statement": "En el triángulo $ABC$, $AB = 7$, $AC = 9$ y $BC = 8$. ¿Cuánto mide el **cuadrado** de la mediana desde $A$?",
+  "hints": [
+    "Usa Stewart con el punto medio de $BC$.",
+    "$m_a^2 = \\frac{2b^2 + 2c^2 - a^2}{4}$."
+  ],
+  "solution": "**Respuesta: $49$.**\n\n**Paso 1, la fórmula.** $m_a^2 = \\frac{2b^2 + 2c^2 - a^2}{4}$ con $a = 8$, $b = 9$, $c = 7$.\n\n**Paso 2, calcular.** $\\frac{162 + 98 - 64}{4} = \\frac{196}{4} = 49$. La mediana mide $7$.\n\n> **Qué aprender:** Stewart con $m = n = \\frac a2$ da la fórmula de la mediana.",
+  "answerHash": "7f79849ed0b88fbb149836f418f7e42defa108b9950cbf68e47aa2be0a3f2c26"
+}

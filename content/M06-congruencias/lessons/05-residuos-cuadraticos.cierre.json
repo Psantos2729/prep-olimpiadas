@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuáles son los residuos cuadráticos no nulos módulo $5$?",
+    "options": [
+      "$1$, $2$, $3$, $4$",
+      "$1$ y $4$",
+      "$2$ y $3$",
+      "Solo $1$"
+    ],
+    "answer": 1,
+    "why": "$1^2 = 1$, $2^2 = 4$, $3^2 \\equiv 4$, $4^2 \\equiv 1$."
+  },
+  {
+    "section": "Las tres herramientas",
+    "q": "¿Cuántos residuos cuadráticos no nulos hay módulo $23$?",
+    "answer": "11",
+    "why": "Exactamente la mitad de $1, \\dots, 22$: $\\frac{23 - 1}{2} = 11$."
+  },
+  {
+    "section": "Las tres herramientas",
+    "q": "¿Para cuál de estos primos es $-1$ residuo cuadrático?",
+    "options": [
+      "$29$",
+      "$19$",
+      "$23$",
+      "$7$"
+    ],
+    "answer": 0,
+    "why": "$-1$ es residuo exactamente cuando $p \\equiv 1 \\pmod 4$; $29 = 4 \\cdot 7 + 1$."
+  },
+  {
+    "section": "Las tres herramientas",
+    "q": "$p$ y $q$ son primos impares distintos, los dos $\\equiv 3 \\pmod 4$. ¿Qué dice la reciprocidad?",
+    "options": [
+      "$\\left(\\frac pq\\right) = \\left(\\frac qp\\right)$",
+      "$\\left(\\frac pq\\right) = -\\left(\\frac qp\\right)$",
+      "Los dos valen $1$",
+      "Los dos valen $-1$"
+    ],
+    "answer": 1,
+    "why": "Solo cuando los dos son $3$ módulo $4$ los símbolos son opuestos."
+  },
+  {
+    "section": "La receta",
+    "q": "Quieres saber si algún primo $p \\equiv 3 \\pmod 4$ divide a $n^2 + 1$. ¿Qué concluyes?",
+    "options": [
+      "Todos",
+      "Ninguno, porque $-1$ no es residuo módulo esos primos",
+      "Depende de $n$",
+      "Solo el $3$"
+    ],
+    "answer": 1,
+    "why": "$p \\mid n^2 + 1$ significa $n^2 \\equiv -1$, y eso exige $p = 2$ o $p \\equiv 1 \\pmod 4$."
+  }
+]

@@ -26,7 +26,9 @@
 
 .stage__hud { position: absolute; left: 22px; top: 22px; display: flex; flex-direction: column; gap: 8px; }
 
-.stage__hero { grid-row: 2; align-self: end; justify-self: start; margin-left: 18%; filter: drop-shadow(4px 4px 0 #000); animation: bob 1.4s steps(2) infinite; }
+.stage__party { grid-row: 2; align-self: end; justify-self: start; margin-left: 18%; display: flex; align-items: flex-end; gap: 4px; }
+.stage__hero, .stage__pal { filter: drop-shadow(4px 4px 0 #000); animation: bob 1.4s steps(2) infinite; }
+.stage__pal { animation-delay: -0.7s; }
 @keyframes bob { 50% { transform: translateY(-4px); } }
 
 .stage__cards { grid-row: 3; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; width: min(1000px, calc(100% - 180px)); }
@@ -60,10 +62,11 @@
   /* En teléfono la imagen ya cubre el ancho: la copia borrosa no se ve y su blur(14px) a pantalla alta deja Safari en negro */
   .stage__blur { display: none; }
   .stage__img { -webkit-mask-image: none; mask-image: none; }
-  .stage__hero, .stage__cards { grid-row: auto; }
+  .stage__party, .stage__cards { grid-row: auto; }
   .stage { min-height: 0; padding: 26px 14px 24px; grid-template-rows: none; gap: 14px; }
   .stage__hud { position: static; flex-direction: row; flex-wrap: wrap; justify-content: center; }
-  .stage__hero { justify-self: start; margin: 40px 0 0 14%; width: 72px; height: auto; }
+  .stage__party { justify-self: start; margin: 40px 0 0 14%; }
+  .stage__hero { width: 72px; height: auto; } .stage__pal { width: 36px; height: auto; }
   .stage__cards { width: 100%; flex-direction: column; }
   .mcard { max-width: none; flex-basis: auto; }
   .tower { position: static; transform: none; flex-direction: row; gap: 6px; align-items: center; justify-content: center; }

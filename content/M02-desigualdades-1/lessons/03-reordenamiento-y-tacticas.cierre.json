@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué grado tiene el término $a^2 b c^3$?",
+    "answer": "6",
+    "why": "El grado es la suma de los exponentes: $2 + 1 + 3 = 6$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál de estas desigualdades es **homogénea**?",
+    "options": [
+      "$a^2 + b^2 \\ge \\frac13$",
+      "$a + b^2 \\ge 2ab$",
+      "$a^3 \\ge a$",
+      "$a^3 + b^3 \\ge a^2 b + a b^2$"
+    ],
+    "answer": 3,
+    "why": "Todos sus términos tienen grado $3$. En las otras se mezclan grados distintos."
+  },
+  {
+    "section": "El enunciado del reordenamiento",
+    "q": "Con $(1, 5, 9)$ y los números $2, 3, 7$ en el orden que quieras, ¿cuál es la mayor suma de productos posible?",
+    "answer": "80",
+    "why": "Grande con grande: $1 \\cdot 2 + 5 \\cdot 3 + 9 \\cdot 7 = 2 + 15 + 63 = 80$."
+  },
+  {
+    "section": "La receta",
+    "q": "Si $a + b + c = 1$, ¿cómo homogeneizas el término $\\frac13$ en una desigualdad de grado $2$?",
+    "options": [
+      "Cambiándolo por $\\frac{a + b + c}{3}$",
+      "Dejándolo igual",
+      "Cambiándolo por $\\frac{(a + b + c)^2}{3}$",
+      "Cambiándolo por $abc$"
+    ],
+    "answer": 2,
+    "why": "$\\frac{(a + b + c)^2}{3}$ vale lo mismo, $\\frac13$, gracias a la condición, y tiene grado $2$ como el resto."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Escribiste \"lado izquierdo $-$ lado derecho\" como una suma de cuadrados. ¿Cómo lo compruebas?",
+    "options": [
+      "Probando con $a = b = c$",
+      "Desarrollando los cuadrados y viendo que dan exactamente la diferencia",
+      "Viendo que cada cuadrado es positivo",
+      "No hace falta comprobar"
+    ],
+    "answer": 1,
+    "why": "Un error de signo al desarrollar arruina la prueba; probar un solo caso no basta."
+  }
+]

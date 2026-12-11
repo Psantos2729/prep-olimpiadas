@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál es la media geométrica de $2$ y $8$?",
+    "answer": "4",
+    "why": "Con dos números es $\\sqrt{2 \\cdot 8} = \\sqrt{16} = 4$. La media aritmética sería $5$, y efectivamente $5 \\ge 4$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Probaste que $E \\ge 6$ para todo $x > 0$. ¿Ya puedes decir que el mínimo de $E$ es $6$?",
+    "options": [
+      "Sí",
+      "Solo si $E$ es entero",
+      "No: falta mostrar un valor de $x$ donde $E = 6$",
+      "Sí, si usaste AM-GM"
+    ],
+    "answer": 2,
+    "why": "Para el mínimo hacen falta dos cosas: la cota $E \\ge 6$ siempre, y un caso donde se alcanza."
+  },
+  {
+    "section": "El enunciado",
+    "q": "¿Cuándo hay igualdad en AM-GM?",
+    "options": [
+      "Cuando alguno es $0$",
+      "Cuando todos los números son iguales",
+      "Cuando suman $1$",
+      "Nunca"
+    ],
+    "answer": 1,
+    "why": "Con dos números, la igualdad pasa cuando $(\\sqrt a - \\sqrt b)^2 = 0$, es decir $a = b$. En general, si y solo si todos son iguales."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "Si $x + y = 10$ con $x, y \\ge 0$, ¿qué da AM-GM sobre el producto $xy$?",
+    "options": [
+      "Una cota inferior: $xy \\ge 25$",
+      "Una cota superior: $xy \\le 25$",
+      "$xy = 10$",
+      "Nada, porque la suma no es constante"
+    ],
+    "answer": 1,
+    "why": "Suma constante da cota superior del producto: $\\frac{x + y}{2} \\ge \\sqrt{xy}$, o sea $5 \\ge \\sqrt{xy}$ y $xy \\le 25$, con igualdad en $x = y = 5$."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "¿Cuál es el valor mínimo de $x + \\frac{9}{x}$ para $x > 0$?",
+    "answer": "6",
+    "why": "El producto $x \\cdot \\frac9x = 9$ es constante, así que $x + \\frac9x \\ge 2\\sqrt{9} = 6$, y se alcanza en $x = 3$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Aplicaste AM-GM a términos que **no pueden ser iguales a la vez** con las condiciones del problema. ¿Qué pasa con tu cota?",
+    "options": [
+      "Es falsa",
+      "Es el mínimo igual",
+      "Es válida, pero no se alcanza: no es el mínimo",
+      "Hay que cambiar el signo"
+    ],
+    "answer": 2,
+    "why": "La desigualdad sigue siendo cierta, pero la igualdad nunca ocurre, así que el mínimo real es mayor."
+  }
+]

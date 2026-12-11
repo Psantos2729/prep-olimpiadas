@@ -17,6 +17,16 @@ export interface LessonDef {
   moduleId: string;
   title: string;
   body: string;
+  quiz?: QuizQuestion[]; // preguntas de cierre, de lessons/NN-nombre.cierre.json
+}
+
+/** Pregunta de cierre: con `options` es de opción (answer = índice); sin ellas, numérica (answer = expresión). */
+export interface QuizQuestion {
+  section: string; // título de la sección `## ...` que revisa, para mandar a repasarla
+  q: string;
+  options?: string[];
+  answer: number | string;
+  why: string; // se muestra al responder
 }
 
 export interface RubricItem {

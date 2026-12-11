@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "En un problema, ¿qué es la **hipótesis**?",
+    "options": [
+      "Lo que debes probar",
+      "Una suposición que quizá es falsa",
+      "Lo que el problema te da como cierto",
+      "El último renglón de la prueba"
+    ],
+    "answer": 2,
+    "why": "La hipótesis es tu material de trabajo; la conclusión es tu meta."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "\"Todo número primo es impar.\" ¿Qué basta para mostrar que es falsa?",
+    "options": [
+      "Probarla con $3$, $5$ y $7$",
+      "Una demostración larga",
+      "Nada: es verdadera",
+      "Un contraejemplo: el $2$ es primo y es par"
+    ],
+    "answer": 3,
+    "why": "Un \"para todo\" se cae con **un solo** caso donde falla. El $2$ es ese caso."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "Comprobaste que $n^2 + n$ es par para $n = 1, 2, 3, 4, 5$. ¿Ya está demostrado para todo $n$?",
+    "options": [
+      "Sí, cinco casos bastan",
+      "Sí, si los casos son seguidos",
+      "Solo falta probar $n = 6$",
+      "No: los casos dan ideas, hay que trabajar con un $n$ cualquiera"
+    ],
+    "answer": 3,
+    "why": "Un caso grande podría fallar. Una demostración usa un $n$ cualquiera; aquí, $n^2 + n = n(n+1)$ es producto de dos consecutivos y uno de ellos es par."
+  },
+  {
+    "section": "La receta",
+    "q": "Quieres probar algo sobre \"un número impar\". ¿Cuál es el paso de **traducir**?",
+    "options": [
+      "Probar con $n = 3$",
+      "Escribirlo como $2k$",
+      "Escribirlo como $2k + 1$ con $k$ entero",
+      "Dibujar una tabla"
+    ],
+    "answer": 2,
+    "why": "Traducir convierte la palabra en algo con qué hacer cuentas: \"impar\" → $2k+1$, \"múltiplo de $5$\" → $5m$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "El problema dice \"halla **todos** los $n$ tales que…\". Mostraste que $n = 3$ funciona. ¿Qué falta?",
+    "options": [
+      "Nada",
+      "Probar que $n = 3$ funciona dos veces",
+      "Probar que ningún otro $n$ funciona",
+      "Encontrar un contraejemplo"
+    ],
+    "answer": 2,
+    "why": "\"Hallar todos\" pide dos cosas: que tus valores funcionan **y** que ningún otro funciona."
+  }
+]

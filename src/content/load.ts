@@ -1,4 +1,4 @@
-import type { LessonDef, ModuleDef, ProblemDef } from './types';
+import type { LessonDef, ModuleDef, ProblemDef, QuizQuestion } from './types';
 
 // Vite incluye todo content/ en el paquete al compilar.
 const moduleFiles = import.meta.glob<ModuleDef>('../../content/*/module.json', { eager: true, import: 'default' });
@@ -7,6 +7,7 @@ const lessonFiles = import.meta.glob<string>('../../content/*/lessons/*.md', {
   query: '?raw',
   import: 'default',
 });
+const quizFiles = import.meta.glob<QuizQuestion[]>('../../content/*/lessons/*.cierre.json', { eager: true, import: 'default' });
 const problemFiles = import.meta.glob<ProblemDef>('../../content/*/problems/*.json', { eager: true, import: 'default' });
 
 /** 'content/M00-x/lessons/01-hola.md' → lección M00-L01, título de la primera línea `# `. */
@@ -20,7 +21,7 @@ export function parseLesson(path: string, raw: string): LessonDef {
 
 export const MODULES = Object.values(moduleFiles).sort((a, b) => a.position - b.position);
 export const LESSONS = Object.entries(lessonFiles)
-  .map(([path, raw]) => parseLesson(path, raw))
+  .map(([path, raw]) => ({ ...parseLesson(path, raw), quiz: quizFiles[path.replace(/\.md$/, '.cierre.json')] }))
   .sort((a, b) => a.id.localeCompare(b.id));
 export const PROBLEMS = Object.values(problemFiles).sort((a, b) => a.id.localeCompare(b.id));
 

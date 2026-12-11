@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Qué es un **invariante**?",
+    "options": [
+      "Una cantidad que siempre baja",
+      "La última posición del proceso",
+      "Una movida que no cambia nada",
+      "Una cantidad que no cambia con ninguna movida"
+    ],
+    "answer": 3,
+    "why": "Si cambia en una sola dirección es un monovariante; si no cambia nunca, es un invariante."
+  },
+  {
+    "section": "Para qué sirve cada uno",
+    "q": "Encontraste un entero no negativo que baja al menos $1$ con cada movida. ¿Qué puedes concluir?",
+    "options": [
+      "Que nunca se llega a la meta",
+      "Que el proceso es infinito",
+      "Que el proceso termina después de un número finito de movidas",
+      "Que la cantidad es un invariante"
+    ],
+    "answer": 2,
+    "why": "Un entero no negativo no puede bajar para siempre. Eso es un monovariante y sirve para probar que el proceso termina."
+  },
+  {
+    "section": "Para qué sirve cada uno",
+    "q": "En el pizarrón están $1, 2, 3, 4$. Cada paso borras dos números y escribes su suma. ¿Puede quedar solo el $9$?",
+    "options": [
+      "No: la suma total es invariante y vale $10$",
+      "Sí",
+      "Solo si empiezas por $1 + 2$",
+      "No se puede saber sin probar todo"
+    ],
+    "answer": 0,
+    "why": "Borras $a + b$ y escribes $a + b$: la suma no cambia. Empieza en $10$ y al final queda un número, que tiene que ser $10$."
+  },
+  {
+    "section": "La receta",
+    "q": "Al revisar si una cantidad cambia, ¿cómo debes calcular el cambio?",
+    "options": [
+      "Con letras, para una movida cualquiera",
+      "Con una movida concreta de ejemplo",
+      "Solo en la primera movida",
+      "Con la movida que más conviene"
+    ],
+    "answer": 0,
+    "why": "Una movida concreta no dice nada de las demás. Con letras ($a$, $b$) el cálculo vale para todas."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "La movida es \"borrar $a$ y $b$ y escribir $a + b$ **o** $a - b$\". Probaste que la paridad de la suma no cambia con $a + b$. ¿Qué falta?",
+    "options": [
+      "Nada",
+      "Revisar también la movida $a - b$",
+      "Revisar con números concretos",
+      "Probar que la suma baja"
+    ],
+    "answer": 1,
+    "why": "Hay que revisar **todas** las movidas posibles. (Con $a - b$ la suma baja en $2b$, que es par: la paridad tampoco cambia.)"
+  }
+]

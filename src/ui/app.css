@@ -73,7 +73,12 @@
 .timer { font: 600 22px var(--pixel); color: var(--zone); }
 .timer--low { color: var(--red); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.examples, .try { scroll-margin-top: 80px; }
+.examples, .try, .prose[id] { scroll-margin-top: 80px; }
+.quiz { border-color: var(--green); display: flex; flex-direction: column; gap: 18px; }
+.quiz h2 { font: 600 18px var(--pixel); color: var(--green); margin: 0; }
+.quiz__q { display: flex; flex-direction: column; gap: 8px; padding-top: 14px; border-top: 2px dashed var(--line); }
+.quiz__q > .row { flex-wrap: nowrap; align-items: baseline; }
+.quiz__n { font: 600 16px var(--pixel); color: var(--green); min-width: 1.5em; }
 .badge { display: inline-block; margin-left: 6px; padding: 0 6px; background: var(--amber); color: #120e14; font: 600 13px var(--pixel); }
 
 /* Compartido: chips de contadores y el clima de pixelfx (portada y módulo) */

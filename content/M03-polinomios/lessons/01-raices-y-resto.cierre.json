@@ -1,0 +1,50 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál es el grado de $P(x) = 5x^3 - x^7 + 2$?",
+    "answer": "7",
+    "why": "El grado es el mayor exponente con coeficiente distinto de $0$: $x^7$, aunque esté escrito en medio."
+  },
+  {
+    "section": "Los tres hechos",
+    "q": "¿Qué resto deja $P(x) = x^3 - 2x + 4$ al dividirlo entre $x - 2$?",
+    "answer": "8",
+    "why": "Por el teorema del resto, es $P(2) = 8 - 4 + 4 = 8$. No hace falta dividir."
+  },
+  {
+    "section": "Los tres hechos",
+    "q": "Si $P(3) = 0$, ¿qué puedes concluir?",
+    "options": [
+      "$(x - 3)$ divide a $P(x)$",
+      "$(x + 3)$ divide a $P(x)$",
+      "$P$ tiene grado $3$",
+      "$P(0) = 3$"
+    ],
+    "answer": 0,
+    "why": "$r$ es raíz si y solo si $(x - r)$ divide a $P(x)$: el resto es $P(r) = 0$."
+  },
+  {
+    "section": "Los tres hechos",
+    "q": "Dos polinomios de grado $\\le 4$ coinciden en $5$ puntos distintos. ¿Qué pasa?",
+    "options": [
+      "No se puede saber",
+      "Son el mismo polinomio",
+      "Difieren en una constante",
+      "Tienen $5$ raíces cada uno"
+    ],
+    "answer": 1,
+    "why": "Su resta tiene grado $\\le 4$ y $5$ raíces, más de las que puede tener un polinomio no nulo. Así que la resta es $0$."
+  },
+  {
+    "section": "La receta",
+    "q": "Divides $P(x)$ entre un polinomio $D(x)$ de grado $2$. ¿Qué forma tiene el resto?",
+    "options": [
+      "Un número solo",
+      "$ax^2 + bx + c$",
+      "$ax + b$",
+      "$ax^3$"
+    ],
+    "answer": 2,
+    "why": "El resto tiene grado menor que el divisor: a lo más $1$. Son dos incógnitas, y se hallan evaluando en las dos raíces de $D$."
+  }
+]

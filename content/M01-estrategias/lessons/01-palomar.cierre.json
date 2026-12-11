@@ -1,0 +1,56 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "Repartes $25$ palomas en $6$ casillas. Como mínimo, ¿cuántas palomas tiene la casilla más llena?",
+    "answer": "5",
+    "why": "Por la versión general, alguna casilla tiene al menos $\\lceil 25/6 \\rceil = \\lceil 4{,}1\\ldots \\rceil = 5$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuánto vale $\\lceil 7{,}01 \\rceil$?",
+    "options": [
+      "$7$",
+      "$7{,}01$",
+      "$8$",
+      "$6$"
+    ],
+    "answer": 2,
+    "why": "El techo es el menor entero mayor o igual que el número. $7$ es menor que $7{,}01$, así que el techo es $8$."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "Entre $8$ enteros cualesquiera hay dos cuya diferencia es múltiplo de $7$. ¿Qué conviene usar como casillas?",
+    "options": [
+      "Los $8$ números",
+      "Los pares y los impares",
+      "Los múltiplos de $8$",
+      "Los $7$ residuos posibles al dividir entre $7$"
+    ],
+    "answer": 3,
+    "why": "Hay $8$ palomas y $7$ residuos. Dos números con el mismo residuo cumplen $7 \\mid a - b$, que es justo lo pedido."
+  },
+  {
+    "section": "La receta",
+    "q": "Quieres asegurar que **tres** palomas caigan en la misma casilla, con $k$ casillas. ¿Cuántas palomas necesitas como mínimo?",
+    "options": [
+      "$k + 1$",
+      "$3k$",
+      "$2k$",
+      "$2k + 1$"
+    ],
+    "answer": 3,
+    "why": "Con $2k$ palomas podrían caer exactamente dos en cada casilla. Con una más, alguna casilla llega a tres."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Diseñaste casillas que se enciman: una misma paloma podría caer en dos de ellas. ¿Qué problema hay?",
+    "options": [
+      "Ninguno",
+      "El conteo deja de valer: cada paloma debe caer en una sola casilla",
+      "Hay que agregar más palomas",
+      "Hay que quitar una casilla"
+    ],
+    "answer": 1,
+    "why": "El argumento cuenta cada paloma una vez. Si las casillas se enciman o dejan huecos, \"más palomas que casillas\" ya no prueba nada."
+  }
+]

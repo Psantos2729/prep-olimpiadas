@@ -1,0 +1,62 @@
+[
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál es la **contrapositiva** de \"si $n^2$ es par, entonces $n$ es par\"?",
+    "options": [
+      "Si $n$ es par, entonces $n^2$ es par",
+      "Si $n^2$ es impar, entonces $n$ es impar",
+      "Si $n$ es impar, entonces $n^2$ es impar",
+      "$n$ es par y $n^2$ es impar"
+    ],
+    "answer": 2,
+    "why": "La contrapositiva de \"si $P$, entonces $Q$\" es \"si no $Q$, entonces no $P$\", y dice lo mismo. La opción \"si $n$ es par, entonces $n^2$ es par\" es la **recíproca**, que es otra afirmación."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "¿Cuál es la negación de \"$x > 3$ **o** $y$ es par\"?",
+    "options": [
+      "$x \\le 3$ **o** $y$ es impar",
+      "$x < 3$ **y** $y$ es impar",
+      "$x \\le 3$ **y** $y$ es impar",
+      "$x > 3$ **y** $y$ es par"
+    ],
+    "answer": 2,
+    "why": "Negar un \"o\" da un \"y\" con las dos partes negadas. Y la negación de $x > 3$ es $x \\le 3$, no $x < 3$."
+  },
+  {
+    "section": "Las palabras que vamos a usar",
+    "q": "La negación de \"todos los alumnos aprobaron\" es…",
+    "options": [
+      "Ningún alumno aprobó",
+      "Todos reprobaron",
+      "Existe al menos un alumno que no aprobó",
+      "Algunos aprobaron"
+    ],
+    "answer": 2,
+    "why": "\"No todos cumplen\" es \"existe uno que no cumple\". \"Ninguno aprobó\" es mucho más fuerte."
+  },
+  {
+    "section": "Para qué sirve y cuál es el objetivo",
+    "q": "Debes probar que \"no existen enteros $x, y$ con $x^2 - y^2 = 2$\". ¿Qué técnica encaja mejor?",
+    "options": [
+      "Dar un ejemplo concreto",
+      "Probar solo $x = 1$",
+      "Reducción al absurdo: suponer que sí existen y llegar a algo imposible",
+      "La recíproca"
+    ],
+    "answer": 2,
+    "why": "Cuando la conclusión dice que algo **no existe**, el absurdo te da con qué trabajar: los supuestos $x, y$."
+  },
+  {
+    "section": "Cómo saber si lo hiciste bien",
+    "q": "Escribiste \"supongamos, por contradicción, que…\" pero nunca usaste esa suposición y aun así llegaste a la conclusión. ¿Qué significa?",
+    "options": [
+      "Probablemente era una prueba directa y la suposición sobra",
+      "La prueba está mal",
+      "Hay que usar la recíproca",
+      "Falta un contraejemplo"
+    ],
+    "answer": 0,
+    "why": "Si la suposición no aparece en ningún paso, tu argumento ya probaba la conclusión de frente: quita el \"supongamos\"."
+  }
+]

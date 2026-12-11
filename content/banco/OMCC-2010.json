@@ -1,0 +1,16 @@
+[
+  {
+    "id": "OMCC-2010-P1",
+    "competition": "OMCC",
+    "year": 2010,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Sea $S(n)$ la suma de los dígitos de $n$. Encuentra todos los enteros positivos $n$ tales que $n\\,(S(n) - 1) = 2010$.",
+    "hints": [
+      "$n$ divide a $2010$. Factoriza $2010$ y piensa qué tan grande puede ser $S(n)$ comparado con $n$.",
+      "$2010 = 2 \\cdot 3 \\cdot 5 \\cdot 67$. Para cada divisor $n$, $S(n) - 1$ debe ser $\\frac{2010}{n}$. Como $S(n)$ es chico (a lo más $36$ para $n \\le 2010$), solo sirven divisores grandes: revísalos."
+    ],
+    "verified": false
+  }
+]

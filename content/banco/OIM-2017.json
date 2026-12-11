@@ -1,0 +1,16 @@
+[
+  {
+    "id": "OIM-2017-P1",
+    "competition": "OIM",
+    "year": 2017,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Para cada entero positivo $n$ sea $S(n)$ la suma de sus dígitos. Decimos que $n$ tiene la propiedad P si todos los términos de la sucesión $n, S(n), S(S(n)), \\dots$ son pares, y la propiedad I si todos son impares. Demuestra que entre $1$ y $2017$ hay más números con la propiedad I que con la P.",
+    "hints": [
+      "La sucesión termina en un número de una cifra. ¿Qué números de una cifra pueden ser el final de cada tipo?",
+      "$n$ tiene la propiedad P justo cuando $n$ es par y $S(n)$ tiene la propiedad P (igual con I e impar). Para $n \\le 2017$, $S(n) \\le 28$: clasifica primero los números del $1$ al $28$ y luego cuenta, para cada suma de dígitos buena, cuántos $n$ pares o impares la tienen."
+    ],
+    "verified": false
+  }
+]

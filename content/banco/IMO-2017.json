@@ -1,0 +1,16 @@
+[
+  {
+    "id": "IMO-2017-P1",
+    "competition": "IMO",
+    "year": 2017,
+    "number": 1,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Para cada entero $a_0 > 1$ se define la sucesión: $a_{n+1} = \\sqrt{a_n}$ si $\\sqrt{a_n}$ es entero, y $a_{n+1} = a_n + 3$ si no. Encuentra todos los $a_0$ para los que existe un número $A$ tal que $a_n = A$ para infinitos $n$.",
+    "hints": [
+      "Prueba con varios $a_0$ y mira los residuos entre $3$. ¿Qué residuos tienen los cuadrados módulo $3$?",
+      "Si $a_0 \\equiv 2 \\pmod 3$ nunca llegas a un cuadrado y crece sin fin. Si $a_0 \\equiv 0$, todos los términos son múltiplos de $3$ y puedes acotarlos (entre un cuadrado y el siguiente). Si $a_0 \\equiv 1$, prueba que terminas en residuo $2$."
+    ],
+    "verified": false
+  }
+]

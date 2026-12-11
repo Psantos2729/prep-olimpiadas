@@ -1,0 +1,16 @@
+[
+  {
+    "id": "IMO-2005-P4",
+    "competition": "IMO",
+    "year": 2005,
+    "number": 4,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Considera la sucesión $a_n = 2^n + 3^n + 6^n - 1$ para $n \\ge 1$. Encuentra todos los enteros positivos que son primos relativos con todos los términos de la sucesión.",
+    "hints": [
+      "Basta ver que cada primo $p$ divide a algún término. Prueba con $p = 2$ y $p = 3$ a mano y luego piensa en Fermat.",
+      "Para $p \\ge 5$, toma $n = p - 2$: multiplica $a_{p-2}$ por $6$ y usa $2^{p-1} \\equiv 3^{p-1} \\equiv 6^{p-1} \\equiv 1 \\pmod p$. Sale $6a_{p-2} \\equiv 0$."
+    ],
+    "verified": false
+  }
+]

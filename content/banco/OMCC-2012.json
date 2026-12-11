@@ -1,0 +1,16 @@
+[
+  {
+    "id": "OMCC-2012-P1",
+    "competition": "OMCC",
+    "year": 2012,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Encuentra todos los enteros positivos que son iguales a $700$ veces la suma de sus dígitos.",
+    "hints": [
+      "Acota: si $n$ tiene $k$ dígitos, $n \\ge 10^{k-1}$ y la suma de dígitos es a lo más $9k$.",
+      "De $10^{k-1} \\le 700 \\cdot 9k$ sale que $n$ tiene a lo más $5$ dígitos. Además $n$ es múltiplo de $700$, así que termina en $00$: escribe $n = 700m$ y compara $m$ con la suma de dígitos de $7m$."
+    ],
+    "verified": false
+  }
+]

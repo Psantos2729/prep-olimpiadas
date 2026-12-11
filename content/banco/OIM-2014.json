@@ -1,0 +1,16 @@
+[
+  {
+    "id": "OIM-2014-P1",
+    "competition": "OIM",
+    "year": 2014,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Para cada entero positivo $n$, sea $s(n)$ la suma de sus dígitos. Encuentra el menor entero positivo $k$ tal que $s(k) = s(2k) = s(3k) = \\dots = s(2014k)$.",
+    "hints": [
+      "La suma de dígitos deja el mismo residuo que el número al dividir entre $9$. ¿Qué dice eso de $k$ y $2k$?",
+      "De $s(k) = s(2k)$ sale $9 \\mid k$. Prueba que $k$ necesita al menos cuatro cifras (piensa en $s(1001k)$ o en multiplicar por un número que haga aparecer muchos ceros) y revisa qué pasa con $k = 9999$."
+    ],
+    "verified": false
+  }
+]

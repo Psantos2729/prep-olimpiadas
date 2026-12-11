@@ -1,0 +1,16 @@
+[
+  {
+    "id": "OMCC-2013-P1",
+    "competition": "OMCC",
+    "year": 2013,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Juan escribe en el pizarrón las parejas $(n, 3^n)$ para $n = 1, 2, 3, \\dots$ y subraya las parejas en que $n$ y $3^n$ tienen la misma cifra de las unidades. ¿Cuál es la pareja subrayada número $2013$?",
+    "hints": [
+      "La última cifra de $3^n$ se repite cada $4$. ¿Cada cuánto se repite el patrón completo de $n$ y $3^n$?",
+      "Basta mirar $n$ módulo $20$ (la cifra de $n$ se repite cada $10$ y la de $3^n$ cada $4$). Encuentra cuántos $n$ de cada bloque de $20$ sirven y ubica el $2013$-ésimo."
+    ],
+    "verified": false
+  }
+]

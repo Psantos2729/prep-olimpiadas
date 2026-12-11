@@ -1,0 +1,16 @@
+[
+  {
+    "id": "IMO-2011-P1",
+    "competition": "IMO",
+    "year": 2011,
+    "number": 1,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Para un conjunto $A = \\{a_1, a_2, a_3, a_4\\}$ de cuatro enteros positivos distintos, sea $s_A = a_1 + a_2 + a_3 + a_4$ y sea $n_A$ la cantidad de parejas $i < j$ tales que $a_i + a_j$ divide a $s_A$. Encuentra todos los conjuntos $A$ para los que $n_A$ es el mayor posible.",
+    "hints": [
+      "Ordena $a_1 < a_2 < a_3 < a_4$. ¿Puede $a_3 + a_4$ dividir a $s_A$? ¿Y $a_2 + a_4$?",
+      "$a_3 + a_4 > \\frac{s_A}{2}$ y lo mismo $a_2 + a_4$, así que $n_A \\le 4$. Para tener $4$, las parejas $(1,4)$ y $(2,3)$ suman $\\frac{s_A}{2}$, y $a_1 + a_2$, $a_1 + a_3$ dividen a $s_A$. Escribe todo en función de $a_1$ y resuelve."
+    ],
+    "verified": false
+  }
+]

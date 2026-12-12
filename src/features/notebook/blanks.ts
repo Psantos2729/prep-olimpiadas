@@ -29,7 +29,7 @@ export const problemNote = (p: ProblemDef, tried = ''): Note => ({
 export const bankNote = (p: BankProblem): Note => ({
   id: problemNoteId(p.id),
   kind: 'problem',
-  fields: { name: `${COMPETITIONS[p.competition] ?? p.competition} ${p.year}, problema ${p.number}`, statement: p.statement },
+  fields: { name: `${COMPETITIONS[p.competition] ?? p.competition} ${p.year}, problema ${p.number}`, statement: p.statement, ...(p.solution ? { solution: p.solution } : {}) },
   at: new Date().toISOString(),
 });
 

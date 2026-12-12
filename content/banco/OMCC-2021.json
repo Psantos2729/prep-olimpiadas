@@ -1,0 +1,86 @@
+[
+  {
+    "id": "OMCC-2021-P1",
+    "competition": "OMCC",
+    "year": 2021,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Una terna ordenada $(p, q, r)$ de números primos es parcera si $p$ divide a $q^2 - 4$, $q$ divide a $r^2 - 4$ y $r$ divide a $p^2 - 4$. Encuentra todas las ternas parceras.",
+    "hints": [
+      "Prueba qué pasa si alguno es $2$. Si todos son impares, $p \\mid (q - 2)(q + 2)$, así que $p$ divide a uno de los dos factores.",
+      "De ahí $p \\le q + 2$, $q \\le r + 2$ y $r \\le p + 2$: los tres primos están muy cerca. Separa casos según cuál factor divide cada uno y cuál es el mayor de los tres."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2021-P2",
+    "competition": "OMCC",
+    "year": 2021,
+    "number": 2,
+    "topic": "geometria",
+    "level": 2,
+    "statement": "Sea $ABC$ un triángulo y $\\Gamma$ su circunferencia circunscrita. Sea $D$ un punto de $AB$ tal que $CD$ es paralela a la tangente a $\\Gamma$ en $A$. Sea $E$ el segundo corte de $CD$ con $\\Gamma$, distinto de $C$, y $F$ el segundo corte de $BC$ con la circunferencia del triángulo $ADC$, distinto de $C$. Finalmente, sea $G$ el corte de la recta $AB$ con la bisectriz interior de $\\angle DCF$. Demuestra que $E$, $G$, $F$ y $C$ están en una misma circunferencia.",
+    "hints": [
+      "La tangente en $A$ forma con $AB$ un ángulo igual a $\\angle ACB$, y $CD$ es paralela a ella: ¿qué ángulo forma $CD$ con $AB$?",
+      "Persigue ángulos: quieres $\\angle GEC = \\angle GFC$ (o que sumen $180^\\circ$). Usa la circunferencia de $ADC$ para los ángulos en $F$, $\\Gamma$ para los de $E$, y la bisectriz para repartir $\\angle DCF$ en dos iguales."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2021-P3",
+    "competition": "OMCC",
+    "year": 2021,
+    "number": 3,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "En una tabla de $2021 \\times 2021$ casillas unitarias se pintan de negro algunas casillas de modo que, si ponemos un ratón en el centro de cualquier casilla, puede caminar en línea recta (arriba, abajo, izquierda o derecha, por una columna o fila) y salir de la tabla sin pisar ninguna casilla negra (salvo la inicial, si es negra). ¿Cuál es la mayor cantidad de casillas que se pueden pintar de negro?",
+    "hints": [
+      "Prueba con tableros de $3 \\times 3$ y $4 \\times 4$. Fíjate en las casillas que no son negras: cada una necesita una dirección libre de negras hasta el borde.",
+      "Mira una fila: si tiene casillas negras a ambos lados de una casilla, esa casilla debe salir por su columna. Busca cuántas casillas quedan 'atrapadas' en una configuración muy cargada y prueba una cota contando por filas y columnas."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2021-P4",
+    "competition": "OMCC",
+    "year": 2021,
+    "number": 4,
+    "topic": "combinatoria",
+    "level": 1,
+    "statement": "En una reunión hay $2021$ personas. Se sabe que una persona de la reunión no tiene amigos ahí y que otra tiene exactamente un amigo ahí. Además, entre cualesquiera $4$ personas, al menos $2$ son amigas. Demuestra que hay $2018$ personas en la reunión que son todas amigas entre sí. (Si $A$ es amigo de $B$, entonces $B$ es amigo de $A$.)",
+    "hints": [
+      "Llama $A$ a quien no tiene amigos y $B$ a quien tiene uno solo. Toma dos personas $X$, $Y$ y mira el grupo $\\{A, B, X, Y\\}$.",
+      "En ese grupo, ¿qué parejas pueden ser amigas? ¿A quiénes conviene dejar fuera para que, con cualesquiera $X$ y $Y$ que queden, $X$ y $Y$ tengan que ser amigos?"
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2021-P5",
+    "competition": "OMCC",
+    "year": 2021,
+    "number": 5,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Sea $n \\ge 3$ un entero y $a_1, a_2, \\dots, a_n$ reales positivos, con $m$ el menor y $M$ el mayor de ellos. Se sabe que para cualesquiera índices distintos $1 \\le i, j, k \\le n$, si $a_i \\le a_j \\le a_k$ entonces $a_ia_k \\le a_j^2$. Demuestra que $$a_1 a_2 \\cdots a_n \\ge m^2 M^{n-2}$$ y determina cuándo hay igualdad.",
+    "hints": [
+      "Ordena los números: $b_1 \\le b_2 \\le \\cdots \\le b_n$, con $b_1 = m$ y $b_n = M$. Prueba primero los casos $n = 3$ y $n = 4$.",
+      "Usa la condición con el máximo $M$ como $a_k$ y con números chicos como $a_i$: obtienes cotas inferiores de los intermedios. Combina varias de esas desigualdades y multiplícalas para que se cancelen los términos que sobran."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2021-P6",
+    "competition": "OMCC",
+    "year": 2021,
+    "number": 6,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo con $AB < AC$ y sea $M$ el punto medio de $AC$. Se elige un punto $P \\ne B$ en el segmento $BC$ tal que $AB = AP$. Sea $D$ el segundo corte de $AC$ con la circunferencia del triángulo $ABP$, y sea $E$ el segundo corte de $PM$ con esa circunferencia, distinto de $P$. Sea $K$ el corte de las rectas $AP$ y $DE$. Sea $F$ un punto de $BC$, distinto de $P$, tal que $KP = KF$. Demuestra que $C$, $D$, $E$ y $F$ están en una misma circunferencia.",
+    "hints": [
+      "$AB = AP$: el triángulo $ABP$ es isósceles y $A$ es punto medio del arco $BP$ de la circunferencia de $ABP$.",
+      "Como $KP = KF$, el triángulo $KPF$ es isósceles. Persigue ángulos con la circunferencia de $ABP$ y usa que $M$ es punto medio de $AC$ (por ejemplo, prolonga $PM$ al doble para formar un paralelogramo con $A$ y $C$)."
+    ],
+    "verified": true
+  }
+]

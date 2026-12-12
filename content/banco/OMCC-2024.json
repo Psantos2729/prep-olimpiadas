@@ -1,0 +1,86 @@
+[
+  {
+    "id": "OMCC-2024-P1",
+    "competition": "OMCC",
+    "year": 2024,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Sea $n$ un entero positivo de $k$ cifras. Un número $m$ es un alero de $n$ si existen dígitos $a_1, a_2, \\dots, a_k$, distintos entre sí y distintos de cero, tales que $m$ se obtiene sumando el dígito $a_i$ a la $i$-ésima cifra de $n$, sin que ninguna suma pase de $9$. Por ejemplo, si $n = 2024$ y elegimos $a_1 = 2$, $a_2 = 1$, $a_3 = 5$, $a_4 = 3$, entonces $m = 4177$ es un alero de $n$; pero con $a_1 = 2$, $a_2 = 1$, $a_3 = 5$, $a_4 = 6$ no se obtiene un alero, porque $4 + 6$ pasa de $9$. Encuentra el menor $n$ múltiplo de $2024$ que tiene un alero que también es múltiplo de $2024$.",
+    "hints": [
+      "Como no hay acarreos, $m - n$ es el número $\\overline{a_1a_2\\cdots a_k}$, de cifras distintas y no nulas. Si $n$ y $m$ son múltiplos de $2024$, también lo es $m - n$.",
+      "$2024 = 8 \\cdot 11 \\cdot 23$. Busca los múltiplos de $2024$ con cifras distintas y no nulas, y para cada uno el menor múltiplo $n$ de $2024$ con la misma cantidad de cifras al que se le pueda sumar cifra por cifra sin pasar de $9$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2024-P2",
+    "competition": "OMCC",
+    "year": 2024,
+    "number": 2,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Hay una fila de $2024$ casillas. Ana y Beto juegan por turnos, empezando Ana. En cada turno, el jugador elige una casilla vacía y escribe en ella un dígito. Cuando las $2024$ casillas están llenas, se lee el número de izquierda a derecha, ignorando los ceros iniciales. Beto gana si el número es múltiplo de $99$; si no, gana Ana. Determina cuál de los dos tiene estrategia ganadora y descríbela.",
+    "hints": [
+      "$10^j$ módulo $99$ vale $1$ si $j$ es par y $10$ si $j$ es impar. Así, el número módulo $99$ depende de la suma de las cifras en posiciones pares y en posiciones impares (contando desde la derecha).",
+      "Beto juega segundo y hay una cantidad par de casillas de cada tipo. Empareja las casillas de un mismo tipo y piensa en una respuesta a cada cifra de Ana que haga que cada pareja sume siempre lo mismo."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2024-P3",
+    "competition": "OMCC",
+    "year": 2024,
+    "number": 3,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo, $H$ su ortocentro y $\\Gamma$ su circunferencia circunscrita. Sea $J$ el punto diametralmente opuesto a $A$ en $\\Gamma$. Los puntos $D$, $E$ y $F$ son los pies de las alturas desde $A$, $B$ y $C$. La recta $AD$ corta de nuevo a $\\Gamma$ en $P$. La circunferencia de $EFP$ corta de nuevo a $\\Gamma$ en $Q$. Sea $K$ el segundo corte de $JH$ con $\\Gamma$. Demuestra que $K$, $D$ y $Q$ están alineados.",
+    "hints": [
+      "Como $AJ$ es diámetro, $\\angle AKJ = 90^\\circ$, así que $\\angle AKH = 90^\\circ$: $K$ está en la circunferencia de diámetro $AH$, que también pasa por $E$ y $F$.",
+      "$P$ es la reflexión de $H$ sobre $BC$ ($DH = DP$). Mira los ejes radicales de tres circunferencias: $\\Gamma$, la de diámetro $AH$ y la de $EFP$. Sus cuerdas comunes ($AK$, $EF$, $PQ$, …) deben concurrir; úsalo para ubicar $D$ en la recta $KQ$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2024-P4",
+    "competition": "OMCC",
+    "year": 2024,
+    "number": 4,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo, $I$ su incentro y $\\Gamma$ su circunferencia circunscrita. Sea $D$ el segundo corte de $AI$ con $\\Gamma$. La paralela a $BC$ por $I$ corta a $AB$ y $AC$ en $P$ y $Q$, respectivamente. Las rectas $PD$ y $QD$ cortan a $BC$ en $E$ y $F$, respectivamente. Demuestra que los triángulos $IEF$ y $ABC$ son semejantes.",
+    "hints": [
+      "$D$ es el punto medio del arco $BC$: $DB = DC = DI$.",
+      "Como $PQ \\parallel EF$, hay una homotecia con centro $D$ que lleva $P \\to E$ y $Q \\to F$. Calcula su razón con $DI$ y la distancia de $D$ a $BC$, y prueba que $\\angle IEF = \\angle B$ y $\\angle IFE = \\angle C$ (los triángulos $PBI$ y $QCI$ son isósceles)."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2024-P5",
+    "competition": "OMCC",
+    "year": 2024,
+    "number": 5,
+    "topic": "algebra",
+    "level": 2,
+    "statement": "Sean $x$ e $y$ reales positivos que cumplen el sistema $$\\sqrt x\\left(2 + \\frac{5}{x + y}\\right) = 3, \\qquad \\sqrt y\\left(2 - \\frac{5}{x + y}\\right) = 2.$$ Encuentra el mayor valor de $x + y$.",
+    "hints": [
+      "Despeja: $2 + \\frac{5}{x+y} = \\frac{3}{\\sqrt x}$ y $2 - \\frac{5}{x+y} = \\frac{2}{\\sqrt y}$. Suma y resta las dos ecuaciones.",
+      "Con $u = \\sqrt x$ y $v = \\sqrt y$, se tiene $x + y = u^2 + v^2$. Piensa en el número complejo $z = u + iv$: el sistema se puede juntar en una sola ecuación de la forma $2z + \\frac{5}{\\bar z} = $ algo, y se resuelve como una cuadrática."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2024-P6",
+    "competition": "OMCC",
+    "year": 2024,
+    "number": 6,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Sean $n \\ge 2$ y $k \\ge 2$ enteros. Un gato y un ratón juegan Wim, un juego de quitar piedras. Empiezan con $n$ piedras y por turnos quitan piedras, empezando el gato. En cada turno se pueden quitar $1, 2, \\dots$ o $k$ piedras, y pierde quien no puede quitar piedras en su turno. Un mapache encuentra Wim muy aburrido y crea Wim 2, que es igual pero con una regla más: no se puede quitar la misma cantidad de piedras que quitó el rival en el turno anterior. Encuentra todos los valores de $k$ tales que, para todo $n$, el gato tiene estrategia ganadora en Wim si y solo si la tiene en Wim 2.",
+    "hints": [
+      "En Wim, las posiciones perdedoras para quien mueve son los múltiplos de $k + 1$: la estrategia es completar $k + 1$ con la jugada del rival.",
+      "En Wim 2 esa estrategia falla cuando el rival quita justo $\\frac{k+1}{2}$, porque tendrías que repetir. Analiza $k = 2, 3, 4, 5$ con tablas de posiciones ganadoras y busca para qué paridad de $k$ las respuestas coinciden."
+    ],
+    "verified": true
+  }
+]

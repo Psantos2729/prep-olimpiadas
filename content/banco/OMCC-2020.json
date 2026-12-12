@@ -1,0 +1,86 @@
+[
+  {
+    "id": "OMCC-2020-P1",
+    "competition": "OMCC",
+    "year": 2020,
+    "number": 1,
+    "topic": "numeros",
+    "level": 1,
+    "statement": "Un entero positivo de cuatro cifras es virtual si tiene la forma $\\overline{abab}$, donde $a$ y $b$ son dígitos y $a \\ne 0$. Por ejemplo, $2020$, $2121$ y $2222$ son virtuales, mientras que $2002$ y $0202$ no lo son. Encuentra todos los números virtuales de la forma $n^2 + 1$ para algún entero positivo $n$.",
+    "hints": [
+      "$\\overline{abab} = 101 \\cdot \\overline{ab}$.",
+      "Así $101 \\mid n^2 + 1$, es decir, $n^2 \\equiv -1 \\pmod{101}$. Como $10^2 = 100 \\equiv -1$, eso pasa justo cuando $n \\equiv \\pm 10 \\pmod{101}$. Revisa esos $n$ con $n^2 + 1$ de cuatro cifras."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2020-P2",
+    "competition": "OMCC",
+    "year": 2020,
+    "number": 2,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Se tienen monedas idénticas repartidas en varios montones, con una o más monedas en cada montón. Una acción consiste en tomar dos montones que juntos tienen una cantidad par de monedas y repartir sus monedas en dos montones con la misma cantidad. Una distribución es nivelable si con $0$ o más acciones se puede lograr que todos los montones tengan la misma cantidad de monedas. Determina todos los enteros positivos $n$ tales que, para todo entero positivo $k$, cualquier distribución de $nk$ monedas en $n$ montones es nivelable.",
+    "hints": [
+      "Prueba con $n = 2, 3, 4$ y pocas monedas. ¿Qué pasa con la paridad de los montones después de una acción?",
+      "Si $n$ tiene un factor impar mayor que $1$, busca una distribución donde las paridades (o los residuos módulo una potencia de $2$) impidan llegar a montones iguales. Si $n$ es potencia de $2$, intenta nivelar por mitades, de forma recursiva."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2020-P3",
+    "competition": "OMCC",
+    "year": 2020,
+    "number": 3,
+    "topic": "algebra",
+    "level": 2,
+    "statement": "Encuentra todas las funciones $f: \\mathbb Z \\to \\mathbb Z$ con la siguiente propiedad: si $a$, $b$ y $c$ son enteros con $a + b + c = 0$, entonces $$f(a) + f(b) + f(c) = a^2 + b^2 + c^2.$$",
+    "hints": [
+      "Pon $a = b = c = 0$, y luego $c = 0$, $b = -a$.",
+      "Sale $f(0) = 0$ y $f(a) + f(-a) = 2a^2$. Con $(a, b, c) = (n, 1, -n - 1)$ obtienes una recurrencia para $f(n + 1)$. Prueba que $f(n) = n^2 + cn$ funciona para cualquier entero $c$ y que no hay más."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2020-P4",
+    "competition": "OMCC",
+    "year": 2020,
+    "number": 4,
+    "topic": "geometria",
+    "level": 2,
+    "statement": "Considera un triángulo $ABC$ con $BC > AC$. La circunferencia con centro $C$ y radio $AC$ corta al segmento $BC$ en $D$. Sea $I$ el incentro de $ABC$ y sea $\\Gamma$ la circunferencia que pasa por $I$ y es tangente a la recta $CA$ en $A$. La recta $AB$ corta a $\\Gamma$ en un punto $F \\ne A$. Demuestra que $BF = BD$.",
+    "hints": [
+      "$CD = CA$ y $CI$ es bisectriz: $D$ es la reflexión de $A$ respecto de $CI$, así que $ID = IA$.",
+      "Por la tangencia en $A$, $\\angle IFA = \\angle IAC = \\frac{\\angle A}{2} = \\angle IAF$: el triángulo $AIF$ es isósceles y $IF = IA = ID$. Compara ahora los triángulos $BFI$ y $BDI$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2020-P5",
+    "competition": "OMCC",
+    "year": 2020,
+    "number": 5,
+    "topic": "algebra",
+    "level": 2,
+    "statement": "Sea $P(x)$ un polinomio con coeficientes reales no negativos. Sea $k$ un entero positivo y $x_1, x_2, \\dots, x_k$ reales positivos con $x_1 x_2 \\cdots x_k = 1$. Demuestra que $$P(x_1) + P(x_2) + \\cdots + P(x_k) \\ge k\\,P(1).$$",
+    "hints": [
+      "Basta probarlo para cada potencia: $x_1^j + x_2^j + \\cdots + x_k^j \\ge k$.",
+      "Usa AM-GM: $\\frac{x_1^j + \\cdots + x_k^j}{k} \\ge \\sqrt[k]{(x_1 \\cdots x_k)^j} = 1$. Luego multiplica por cada coeficiente (no negativo) y suma."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2020-P6",
+    "competition": "OMCC",
+    "year": 2020,
+    "number": 6,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Un entero positivo $N$ es interoceánico si su factorización en primos $N = p_1^{x_1} p_2^{x_2} \\cdots p_k^{x_k}$ cumple $$x_1 + x_2 + \\cdots + x_k = p_1 + p_2 + \\cdots + p_k.$$ Encuentra todos los números interoceánicos menores que $2020$.",
+    "hints": [
+      "Como $2^{11} = 2048 > 2020$, la suma de los exponentes es a lo más $10$.",
+      "Así la suma de los primos distintos es a lo más $10$: hay pocas listas posibles. Para cada lista reparte los exponentes (que suman lo mismo que los primos) y revisa cuáles dan $N < 2020$."
+    ],
+    "verified": true
+  }
+]

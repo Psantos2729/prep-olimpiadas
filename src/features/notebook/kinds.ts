@@ -1,7 +1,18 @@
 import type { Note } from '@/state/progress';
 
-/** `long`: texto con fórmulas (área grande + botón Fórmula). `url`: enlace opcional. Lo demás, una línea. */
-export interface Field { key: string; label: string; hint: string; type?: 'long' | 'url' }
+/** `long`: texto con fórmulas (área grande + botón Fórmula). `url`: enlace opcional. `choice`: una de `options`. Lo demás, una línea. */
+export interface Field { key: string; label: string; hint: string; type?: 'long' | 'url' | 'choice'; options?: string[] }
+
+/** Tipos de error del cuaderno de errores: sirven para ver qué falla más seguido. */
+export const MISTAKE_TYPES = [
+  'Error de cuenta',
+  'No vi la idea clave',
+  'Leí mal el enunciado',
+  'Hueco en la demostración',
+  'Me faltó un caso',
+  'Se me acabó el tiempo',
+  'Otro',
+];
 
 export const KINDS: Record<Note['kind'], { label: string; one: string; fields: Field[] }> = {
   theorem: {
@@ -30,8 +41,9 @@ export const KINDS: Record<Note['kind'], { label: string; one: string; fields: F
       { key: 'statement', label: 'Enunciado', hint: 'El problema tal como venía', type: 'long' },
       { key: 'tried', label: 'Lo que intenté', hint: 'Mi solución o hasta dónde llegué', type: 'long' },
       { key: 'solution', label: 'Solución real', hint: 'La solución correcta', type: 'long' },
-      { key: 'mistakes', label: 'Errores que cometí', hint: '¿Qué errores cometí?', type: 'long' },
-      { key: 'better', label: 'Cómo lo hubiera resuelto', hint: '¿Cómo lo hubiera resuelto?', type: 'long' },
+      { key: 'mistakeType', label: 'Tipo de error', hint: 'Elige el que más se parezca', type: 'choice', options: MISTAKE_TYPES },
+      { key: 'mistakes', label: 'Por qué me equivoqué', hint: '¿En qué paso fallé y por qué?', type: 'long' },
+      { key: 'better', label: 'Cómo lo hubiera resuelto', hint: '¿Qué haré distinto la próxima vez?', type: 'long' },
     ],
   },
 };
@@ -48,3 +60,8 @@ export const safeUrl = (u = '') => (/^https?:\/\//i.test(u.trim()) ? u.trim() : 
 /** Busca en todos los campos, sin distinguir mayúsculas ni tildes. */
 const fold = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 export const matches = (n: Note, q: string) => !q.trim() || fold(Object.values(n.fields).join(' ')).includes(fold(q.trim()));
+
+/** Un problema entra al cuaderno de errores si lo fallaste (`failed`) o si ya anotaste un error. */
+export const isMistake = (n: Note) => n.kind === 'problem' && !!(n.fields.failed || n.fields.mistakes || n.fields.mistakeType);
+/** Fallado pero sin escribir por qué. */
+export const mistakePending = (n: Note) => isMistake(n) && !n.fields.mistakes?.trim();

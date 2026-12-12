@@ -4,7 +4,8 @@ import { useProgress, type Note } from '@/state/progress';
 import { Button } from '@/ui/primitives/Button';
 import { Markdown } from '@/ui/primitives/Markdown';
 import { BLANKS, blankNote } from './blanks';
-import { KINDS, matches } from './kinds';
+import { KINDS, matches, mistakePending } from './kinds';
+import { ErrorsView } from './ErrorsView';
 import { NoteCard } from './NoteCard';
 import { NoteForm } from './NoteForm';
 import './notebook.css';
@@ -17,6 +18,7 @@ export function NotebookPage() {
   const [params] = useSearchParams();
   const linked = notes.find((n) => n.id === params.get('editar')); // viene de "llenar en el cuaderno" al terminar un problema
   const [kind, setKind] = useState<Note['kind']>(linked?.kind ?? 'theorem');
+  const [errors, setErrors] = useState(!linked && params.get('ver') === 'errores'); // pestaña Errores: vista de los problemas fallados
   const [editing, setEditing] = useState<Note | null>(linked ?? null);
   const [q, setQ] = useState('');
   const mine = notes.filter((n) => n.kind === kind);
@@ -35,7 +37,7 @@ export function NotebookPage() {
     window.scrollTo(0, 0);
   }
   function remove(n: Note) {
-    const blank = blanks.some((b) => b.id === n.id);
+    const blank = BLANKS[n.kind].some((b) => b.id === n.id);
     if (window.confirm(blank ? `¿Vaciar «${n.fields.name}»? El título se queda en la lista.` : `¿Borrar «${n.fields.name}» del cuaderno?`))
       deleteNote(n.id);
   }
@@ -46,23 +48,30 @@ export function NotebookPage() {
       <Markdown className="muted" text="Lo que vas aprendiendo, con tus palabras. El botón Σ inserta una fórmula: escribe LaTeX entre los signos, como $a^2+b^2=c^2$." />
       <div className="tabs" role="tablist" aria-label="Sección del cuaderno">
         {TABS.map((k) => (
-          <button key={k} type="button" role="tab" aria-selected={k === kind} className={`tab ${k === kind ? 'tab--on' : ''}`}
-            onClick={() => { setKind(k); setEditing(null); }}>
+          <button key={k} type="button" role="tab" aria-selected={!errors && k === kind} className={`tab ${!errors && k === kind ? 'tab--on' : ''}`}
+            onClick={() => { setKind(k); setErrors(false); setEditing(null); }}>
             {KINDS[k].label} <span className="note-count">{notes.filter((n) => n.kind === k).length}</span>
           </button>
         ))}
+        <button type="button" role="tab" aria-selected={errors} className={`tab ${errors ? 'tab--on' : ''}`}
+          onClick={() => { setErrors(true); setEditing(null); }}>
+          Errores <span className="note-count">{notes.filter(mistakePending).length || ''}</span>
+        </button>
       </div>
 
       {editing ? (
         <NoteForm key={editing.id} note={editing} onSave={(n) => { saveNote(n); setEditing(null); }} onCancel={() => setEditing(null)} />
       ) : (
         <div className="row between">
-          <input className="input note-search" type="search" value={q} placeholder={`Buscar en ${label.toLowerCase()}`}
-            aria-label={`Buscar en ${label.toLowerCase()}`} onChange={(e) => setQ(e.target.value)} />
-          <Button onClick={() => open({ id: crypto.randomUUID(), kind, fields: {}, at: '' })}>+ Nuevo {one}</Button>
+          <input className="input note-search" type="search" value={q} placeholder={`Buscar en ${errors ? 'errores' : label.toLowerCase()}`}
+            aria-label={`Buscar en ${errors ? 'errores' : label.toLowerCase()}`} onChange={(e) => setQ(e.target.value)} />
+          {!errors && <Button onClick={() => open({ id: crypto.randomUUID(), kind, fields: {}, at: '' })}>+ Nuevo {one}</Button>}
         </div>
       )}
 
+      {errors ? (
+        !editing && <ErrorsView notes={notes} q={q} onEdit={open} onDelete={remove} />
+      ) : (<>
       {blanks.length > 0 && (
         <p className="muted small">Llenaste {filled} de {blanks.length} {label.toLowerCase()} de los módulos. Toca uno para llenarlo.</p>
       )}
@@ -83,6 +92,7 @@ export function NotebookPage() {
           ),
         )}
       </div>
+      </>)}
     </main>
   );
 }

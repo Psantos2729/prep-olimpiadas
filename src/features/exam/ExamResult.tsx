@@ -25,7 +25,7 @@ export function ExamResult({ mod, percent, scores }: { mod: ModuleDef; percent: 
               <summary className="small">Ver solución modelo</summary>
               <Markdown text={p.solution} />
             </details>
-            <Link className="small" to={`/cuaderno?editar=${encodeURIComponent(problemNoteId(id))}`}>Anotarlo en el cuaderno →</Link>
+            <Link className="small" to={`/cuaderno?editar=${encodeURIComponent(problemNoteId(id))}`}>{s < 7 ? 'Escribe por qué fallaste en tu cuaderno de errores →' : 'Anotarlo en el cuaderno →'}</Link>
           </Panel>
         ) : null;
       })}

@@ -8,7 +8,8 @@ import { Markdown } from '@/ui/primitives/Markdown';
 import { sceneOf } from '@/content/zones';
 import { Panel } from '@/ui/primitives/Panel';
 import { Scene } from '@/ui/Scene';
-import { logProblems, problemNoteId } from '@/features/notebook/blanks';
+import { logProblems, markFailed, problemNote, problemNoteId } from '@/features/notebook/blanks';
+import { MistakeBox } from '@/features/notebook/MistakeBox';
 import { AutoAnswer } from './AutoAnswer';
 import { Hints } from './Hints';
 import { PROOF_PASS, ProofAnswer } from './ProofAnswer';
@@ -19,6 +20,7 @@ export function ProblemPage() {
   const [hints, setHints] = useState(0);
   const [finished, setFinished] = useState(false);
   const [gaveUp, setGaveUp] = useState(false);
+  const [failed, setFailed] = useState(false); // fallaste al menos una vez: al terminar sale el cuaderno de errores
   const problem = getProblem(problemId);
   const mod = problem && getModule(problem.id.slice(0, 3));
 
@@ -33,7 +35,12 @@ export function ProblemPage() {
     setFinished(true);
     logProblems([problem.id]);
   };
+  const fail = () => {
+    setFailed(true);
+    markFailed(problemNote(problem));
+  };
   const finish = (solved: boolean, score?: number) => {
+    if (!solved) fail();
     saveProblem(problem.id, { solved, hintsUsed: hints, ...(score !== undefined ? { score } : {}) });
     if (solved || score !== undefined) end();
   };
@@ -60,7 +67,7 @@ export function ProblemPage() {
       {gaveUp ? null : problem.kind === 'proof' ? (
         <ProofAnswer problem={problem} onScore={(s) => finish(s >= PROOF_PASS, s)} />
       ) : (
-        !finished && <AutoAnswer problem={problem} onResult={(ok) => ok && finish(true)} />
+        !finished && <AutoAnswer problem={problem} onResult={(ok) => (ok ? finish(true) : fail())} />
       )}
 
       {finished ? (
@@ -80,6 +87,7 @@ export function ProblemPage() {
           </Link>
         </Panel>
       ) : null}
+      {finished && failed && <MistakeBox noteId={problemNoteId(problem.id)} />}
 
       <div className="row between">
         <Link to={`/modulo/${mod.id}`} className="btn btn--ghost">Volver al módulo</Link>

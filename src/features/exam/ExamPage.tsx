@@ -42,7 +42,7 @@ export function ExamPage() {
       const run = prev.run;
       addAttempt({ kind: 'exam', moduleId: mod.id, at, percent, passed, answers: run?.answers ?? {}, ...(run?.hints ? { hints: run.hints } : {}),
         scores: Object.fromEntries((run?.problemIds ?? Object.keys(scores)).map((id) => [id, scores[id] ?? 0])) });
-      logProblems(run?.problemIds ?? Object.keys(scores), run?.answers);
+      logProblems(run?.problemIds ?? Object.keys(scores), run?.answers, scores);
       setResult({ percent, scores });
     },
     [mod, setExam, addAttempt],

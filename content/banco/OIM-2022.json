@@ -1,0 +1,86 @@
+[
+  {
+    "id": "OIM-2022-P1",
+    "competition": "OIM",
+    "year": 2022,
+    "number": 1,
+    "topic": "geometria",
+    "level": 2,
+    "statement": "Sea $ABC$ un triángulo equilátero con circuncentro $O$. Sea $D$ un punto del arco menor $BC$ de su circunferencia circunscrita tal que $DB > DC$. La mediatriz de $OD$ corta a la circunferencia en $E$ y $F$, con $E$ en el arco menor $BC$. Las rectas $BE$ y $CF$ se cortan en $P$. Demuestra que $PD \\perp BC$.",
+    "hints": [
+      "$E$ está en la mediatriz de $OD$ y en la circunferencia: $EO = ED$ y $EO = OD$ (radios). ¿Qué tipo de triángulo es $OED$? ¿Y $OFD$?",
+      "Son equiláteros, así que los arcos $DE$ y $DF$ miden $60^\\circ$; los arcos $AB$, $BC$, $CA$ miden $120^\\circ$. Calcula con arcos los ángulos de las rectas $BE$, $CF$ y $PD$ respecto de $BC$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2022-P2",
+    "competition": "OIM",
+    "year": 2022,
+    "number": 2,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Sea $S = \\{13, 133, 1333, \\dots\\}$ el conjunto de enteros positivos de la forma $133\\cdots3$. Hay una fila horizontal de $2022$ casillas. Ana y Borja juegan así: por turnos escriben una cifra en la casilla vacía más a la izquierda, empezando Ana. Cuando la fila se llena, se leen las cifras de izquierda a derecha y se obtiene un número $N$ de $2022$ cifras. Borja gana si $N$ es divisible entre algún número de $S$; si no, gana Ana. Determina qué jugador tiene estrategia ganadora y descríbela.",
+    "hints": [
+      "El número $1$ seguido de $k$ treses es $\\frac{4 \\cdot 10^k - 1}{3}$. Borja escribe la última cifra: ¿qué tanto control le da eso sobre $N$ módulo un número de $S$?",
+      "Piensa en las cifras por parejas: Borja responde a cada cifra de Ana. Busca un elemento de $S$ y una regla de respuesta para que cada pareja aporte algo controlado módulo ese número; si crees que gana Ana, busca una regla para que nunca se forme un múltiplo."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2022-P3",
+    "competition": "OIM",
+    "year": 2022,
+    "number": 3,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Encuentra todas las funciones $f: \\mathbb R \\to \\mathbb R$ tales que $$f(y f(x)) + f(x - 1) = f(x) f(y)$$ para todos los reales $x, y$, y además $|f(x)| < 2022$ para todo $0 < x < 1$.",
+    "hints": [
+      "Pon $y = 0$: obtienes una relación entre $f(x - 1)$, $f(x)$ y $f(0)$.",
+      "Separa los casos $f(0) = 0$ y $f(0) \\ne 0$. En cada uno busca valores de $x$ con $f(x) = 0$ o $f(x) = 1$. La cota en $(0, 1)$ sirve para descartar soluciones que crecen sin control, como las que se repiten multiplicadas por una constante en cada intervalo."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2022-P4",
+    "competition": "OIM",
+    "year": 2022,
+    "number": 4,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Sea $n > 2$ un entero. Hay una fila horizontal de $n$ casillas, cada una pintada de azul o de rojo. Un bloque es una sucesión de casillas consecutivas del mismo color. El cangrejo Arepito empieza en la casilla de más a la izquierda. En cada turno cuenta el número $m$ de casillas del bloque más grande que contiene a su casilla, y hace lo siguiente: si su casilla es azul y hay al menos $m$ casillas a su derecha, avanza $m$ casillas a la derecha; si su casilla es roja y hay al menos $m$ casillas a su izquierda, retrocede $m$ casillas a la izquierda; en cualquier otro caso se queda donde está y ya no se mueve. Para cada $n$, determina el menor entero $k$ para el que existe una coloración inicial con $k$ casillas azules con la que Arepito llega a la casilla de más a la derecha.",
+    "hints": [
+      "Prueba $n = 3, 4, 5, 6, 7$ a mano y anota el mínimo de azules. ¿Ves un patrón?",
+      "Para avanzar necesita estar en azul; los bloques rojos solo le sirven para retroceder y caer en otro azul. Piensa en un patrón que se repita (azules sueltos y bloques rojos de tamaño creciente) y prueba la cota contando cuántas casillas avanza como mucho por cada azul."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2022-P5",
+    "competition": "OIM",
+    "year": 2022,
+    "number": 5,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo acutángulo con circunferencia circunscrita $\\Gamma$. Sean $P$ y $Q$ puntos en el semiplano determinado por $BC$ que contiene a $A$, tales que $BP$ y $CQ$ son tangentes a $\\Gamma$ y $PB = BC = CQ$. Sean $K$ y $L$ puntos de la bisectriz exterior del ángulo $\\angle CAB$ tales que $BK = BA$ y $CL = CA$. Sea $M$ el punto de corte de las rectas $PK$ y $QL$. Demuestra que $MK = ML$.",
+    "hints": [
+      "Como $BK = BA$ y $K$ está en la bisectriz exterior por $A$, el pie de la perpendicular desde $B$ a esa recta es el punto medio de $AK$. Lo mismo con $C$ y $AL$.",
+      "$MK = ML$ equivale a $\\angle MKL = \\angle MLK$. Calcula los ángulos que forman $PK$ y $QL$ con la bisectriz exterior usando los triángulos isósceles $PBC$, $QCB$, $ABK$, $ACL$ y el ángulo entre tangente y cuerda."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2022-P6",
+    "competition": "OIM",
+    "year": 2022,
+    "number": 6,
+    "topic": "numeros",
+    "level": 4,
+    "statement": "Encuentra todas las funciones $f: \\mathbb N \\to \\mathbb N$ tales que $f(a) f(a + b) - ab$ es un cuadrado perfecto para todos $a, b \\in \\mathbb N$.",
+    "hints": [
+      "Prueba $f(n) = n$: queda $a(a + b) - ab = a^2$. Busca si hay otras probando $a = 1$.",
+      "Fija $a$ y mira $f(a) f(a + b) - ab$ como función de $b$: un primo $p$ que divida a $f(a)$ pone condiciones módulo $p$ sobre $-ab$ (residuos cuadráticos) que son imposibles para todos los $b$. Con eso controla $f(a)$ y compara con cuadrados cercanos."
+    ],
+    "verified": true
+  }
+]

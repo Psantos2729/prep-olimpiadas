@@ -1,0 +1,16 @@
+[
+  {
+    "id": "IMO-1972-P1",
+    "competition": "IMO",
+    "year": 1972,
+    "number": 1,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "Demuestra que de cualquier conjunto de diez números distintos de dos cifras se pueden elegir dos subconjuntos disjuntos y no vacíos cuyos elementos tienen la misma suma.",
+    "hints": [
+      "Cuenta cuántos subconjuntos hay y cuántas sumas distintas son posibles.",
+      "Hay $2^{10} - 1 = 1023$ subconjuntos no vacíos y las sumas están entre $10$ y $10 \\cdot 99 = 990$. Por el palomar dos subconjuntos tienen la misma suma; quita sus elementos comunes para hacerlos disjuntos."
+    ],
+    "verified": false
+  }
+]

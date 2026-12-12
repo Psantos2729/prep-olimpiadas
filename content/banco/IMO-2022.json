@@ -1,0 +1,86 @@
+[
+  {
+    "id": "IMO-2022-P1",
+    "competition": "IMO",
+    "year": 2022,
+    "number": 1,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "El Banco de Oslo emite dos tipos de monedas: de aluminio (A) y de bronce (B). Mariana tiene $n$ monedas de aluminio y $n$ de bronce en fila, en algún orden inicial arbitrario. Una cadena es una sucesión de monedas consecutivas del mismo tipo. Dado un entero positivo fijo $k \\le 2n$, Gilberto repite la siguiente operación: identifica la cadena más larga que contiene a la moneda $k$-ésima desde la izquierda y mueve todas las monedas de esa cadena al extremo izquierdo de la fila. Por ejemplo, con $n = 4$ y $k = 4$, desde AABBBABA el proceso es AABBBABA $\\to$ BBBAAABA $\\to$ AAABBBBA $\\to$ BBBBAAAA $\\to \\cdots$. Encuentra todas las parejas $(n, k)$ con $1 \\le k \\le 2n$ tales que, para todo orden inicial, en algún momento las $n$ monedas de la izquierda son todas del mismo tipo.",
+    "hints": [
+      "Prueba con $n = 2$ y $n = 3$ y todos los $k$. ¿Qué pasa si $k$ es muy chico? ¿Y si es muy grande?",
+      "Cuenta las cadenas: nunca aumentan. Si $k$ es chico, una configuración como AAA…BBB…A… se puede quedar atascada sin tocar el final; si $k$ es grande, la última cadena puede no moverse nunca. Busca el rango intermedio de $k$ y prueba que ahí el número de cadenas baja hasta $2$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2022-P2",
+    "competition": "IMO",
+    "year": 2022,
+    "number": 2,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Sea $\\mathbb R^+$ el conjunto de los reales positivos. Encuentra todas las funciones $f: \\mathbb R^+ \\to \\mathbb R^+$ tales que para cada $x \\in \\mathbb R^+$ existe exactamente un $y \\in \\mathbb R^+$ con $$x f(y) + y f(x) \\le 2.$$",
+    "hints": [
+      "Prueba $f(x) = \\frac1x$: queda $\\frac xy + \\frac yx \\le 2$, que solo se cumple con $y = x$.",
+      "Para cada $x$ llama $y(x)$ al único $y$. Prueba primero que $y(x) = x$ (si $y(x) = z \\ne x$, mira la pareja desde el lado de $z$), de donde $x f(x) \\le 1$. Luego descarta $x f(x) < 1$ encontrando un segundo $y$ cercano."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2022-P3",
+    "competition": "IMO",
+    "year": 2022,
+    "number": 3,
+    "topic": "numeros",
+    "level": 4,
+    "statement": "Sea $k$ un entero positivo y $S$ un conjunto finito de primos impares. Demuestra que hay a lo más una forma (salvo rotación y reflexión) de colocar los elementos de $S$ alrededor de un círculo de modo que el producto de cualesquiera dos vecinos sea de la forma $x^2 + x + k$ para algún entero positivo $x$.",
+    "hints": [
+      "Para un primo $p$, la congruencia $x^2 + x + k \\equiv 0 \\pmod p$ tiene a lo más dos soluciones módulo $p$.",
+      "Haz inducción en el tamaño de $S$. Quita el primo más grande $p$: prueba que sus dos vecinos $q$, $r$ quedan determinados y que $qr$ también es de la forma $x^2 + x + k$, así que al quitar $p$ el círculo sigue siendo válido."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2022-P4",
+    "competition": "IMO",
+    "year": 2022,
+    "number": 4,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABCDE$ un pentágono convexo con $BC = DE$. Supón que hay un punto $T$ en su interior con $TB = TD$, $TC = TE$ y $\\angle ABT = \\angle TEA$. La recta $AB$ corta a las rectas $CD$ y $CT$ en $P$ y $Q$, respectivamente, y los puntos $P, B, A, Q$ aparecen en su recta en ese orden. La recta $AE$ corta a $CD$ y a $DT$ en $R$ y $S$, respectivamente, y los puntos $R, E, A, S$ aparecen en ese orden. Demuestra que $P, S, Q, R$ están en una misma circunferencia.",
+    "hints": [
+      "Los triángulos $TBC$ y $TDE$ son congruentes (tres lados iguales). ¿Qué ángulos iguales te da eso?",
+      "Como $A$ está entre $P$ y $Q$ y entre $R$ y $S$, lo que quieres equivale a $AP \\cdot AQ = AR \\cdot AS$ (o a una igualdad de ángulos como $\\angle SPR = \\angle SQR$). Usa la congruencia y $\\angle ABT = \\angle TEA$ para encontrar puntos concíclicos intermedios."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2022-P5",
+    "competition": "IMO",
+    "year": 2022,
+    "number": 5,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Encuentra todas las ternas $(a, b, p)$ de enteros positivos con $p$ primo tales que $$a^p = b! + p.$$",
+    "hints": [
+      "Prueba primos pequeños: $p = 2$ y $p = 3$.",
+      "Separa $b < p$ y $b \\ge p$. Si $b \\ge p$, entonces $p \\mid a^p$, así que $p \\mid a$ y $p^p \\mid a^p$; compara con la potencia de $p$ en $b! + p$. Si $b < p$, acota: $a^p$ crece mucho más rápido que $b! + p$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2022-P6",
+    "competition": "IMO",
+    "year": 2022,
+    "number": 6,
+    "topic": "combinatoria",
+    "level": 4,
+    "statement": "Sea $n$ un entero positivo. Un cuadrado nórdico es un tablero de $n \\times n$ que contiene todos los enteros de $1$ a $n^2$, un número en cada casilla. Dos casillas distintas son vecinas si comparten un lado. Una casilla cuyas vecinas tienen todas números mayores se llama valle. Un camino de subida es una sucesión de una o más casillas tal que: (i) la primera es un valle; (ii) cada casilla siguiente es vecina de la anterior; (iii) los números de las casillas van en orden creciente. Encuentra, en función de $n$, el menor número total posible de caminos de subida en un cuadrado nórdico.",
+    "hints": [
+      "Para una cota inferior: cada pareja de casillas vecinas da al menos un camino que termina pasando de la menor a la mayor. ¿Cuántas parejas vecinas hay?",
+      "Hay $2n(n - 1)$ parejas vecinas, más al menos un camino de una sola casilla (el valle del $1$). Para el ejemplo necesitas un solo valle y que cada casilla se alcance por pocos caminos: piensa en un 'árbol' de casillas que se ramifica desde el $1$."
+    ],
+    "verified": true
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "OMCC-2019-P1",
+    "competition": "OMCC",
+    "year": 2019,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Sea $N = \\overline{abcd}$ un entero positivo de cuatro cifras. Llamamos potencia plátano de $N$ al menor entero positivo $p(N) = \\overline{\\alpha_1\\alpha_2\\ldots\\alpha_k}$ que se puede insertar entre los números $\\overline{ab}$ y $\\overline{cd}$ de modo que el número nuevo $\\overline{ab\\alpha_1\\alpha_2\\ldots\\alpha_kcd}$ sea divisible entre $N$. Determina el valor de $p(2025)$.",
+    "hints": [
+      "Si $p$ tiene $k$ cifras, el número nuevo es $20 \\cdot 10^{k+2} + 100\\,p + 25$. Factoriza $2025 = 3^4 \\cdot 5^2$.",
+      "Ser múltiplo de $25$ es automático: termina en $25$. Queda una congruencia módulo $81$ para $p$; resuélvela para $k = 1, 2, 3, \\dots$ y quédate con el menor $p$ que tenga justo $k$ cifras."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2019-P2",
+    "competition": "OMCC",
+    "year": 2019,
+    "number": 2,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "Tenemos un polígono regular $P$ de $2019$ vértices, con una moneda en cada vértice. Dos jugadores, Azul y Rojo, juegan por turnos empezando por Azul: primero Azul elige un triángulo con vértices en $P$ y pinta su interior de azul; luego Rojo elige un triángulo con vértices en $P$ y pinta su interior de rojo, de modo que los triángulos de cada jugada no se cortan por dentro con los ya pintados. Siguen hasta que ya no se puede elegir otro triángulo. Entonces, un jugador gana la moneda de un vértice si pintó más triángulos que tienen ese vértice (si los azules y los rojos con ese vértice son la misma cantidad, nadie gana esa moneda y se elimina). Gana el juego quien tenga más monedas. Encuentra una estrategia ganadora para uno de los jugadores. (Dos triángulos pueden compartir vértices o lados.)",
+    "hints": [
+      "Prueba con polígonos de $5$ y $7$ vértices. Al final los triángulos forman una triangulación del polígono: ¿cuántos triángulos hay?",
+      "Azul juega primero: piensa en una estrategia de simetría. Empieza con un triángulo isósceles simétrico respecto de un eje del polígono y luego copia reflejada cada jugada de Rojo. Revisa que la copia siempre se pueda hacer y cuenta las monedas de cada lado del eje."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2019-P3",
+    "competition": "OMCC",
+    "year": 2019,
+    "number": 3,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo y $\\Gamma$ su circunferencia circunscrita. Sea $D$ el pie de la altura desde $A$ sobre el lado $BC$, sean $M$ y $N$ los puntos medios de $AB$ y $AC$, y sea $Q$ el punto de $\\Gamma$ diametralmente opuesto a $A$. Sea $E$ el punto medio de $DQ$. Demuestra que las perpendiculares a $EM$ por $M$ y a $EN$ por $N$ se cortan en $AD$.",
+    "hints": [
+      "Como $AQ$ es diámetro, $QB \\perp AB$ y $QC \\perp AC$. Proyecta $D$, $Q$ y $E$ sobre la recta $AB$: la proyección de $Q$ es $B$.",
+      "Llama $X$ al punto de $AD$ con $XM \\perp EM$. Prueba que también $XN \\perp EN$; por ejemplo, con coordenadas con $D$ en el origen y $BC$ como eje $x$, o viendo que $M$ y $N$ están en la circunferencia de diámetro $EX$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2019-P4",
+    "competition": "OMCC",
+    "year": 2019,
+    "number": 4,
+    "topic": "geometria",
+    "level": 2,
+    "statement": "Sea $ABC$ un triángulo, $\\Gamma$ su circunferencia circunscrita y $l$ la tangente a $\\Gamma$ por $A$. Las alturas desde $B$ y desde $C$ se prolongan y cortan a $l$ en $D$ y $E$, respectivamente. Las rectas $DC$ y $EB$ cortan de nuevo a $\\Gamma$ en $P$ y $Q$, respectivamente. Demuestra que el triángulo $APQ$ es isósceles.",
+    "hints": [
+      "El ángulo entre la tangente $l$ y la cuerda $AB$ es igual a $\\angle ACB$. Calcula los ángulos de los triángulos que forman $D$ y $E$ con $A$.",
+      "$AP = AQ$ equivale a que los arcos $AP$ y $AQ$ sean iguales, es decir, a $\\angle ACP = \\angle ABQ$. Busca cuadriláteros cíclicos con los pies de las alturas para comparar esos dos ángulos."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2019-P5",
+    "competition": "OMCC",
+    "year": 2019,
+    "number": 5,
+    "topic": "algebra",
+    "level": 2,
+    "statement": "Sean $a$, $b$ y $c$ reales positivos con $a + b + c = 1$. Demuestra que $$a\\sqrt{a^2 + 6bc} + b\\sqrt{b^2 + 6ac} + c\\sqrt{c^2 + 6ab} \\le \\frac{3\\sqrt 2}{4}.$$",
+    "hints": [
+      "Mira la suma como un promedio ponderado de raíces con pesos $a$, $b$, $c$, que suman $1$. Cauchy-Schwarz (o la concavidad de la raíz) permite meter todo bajo una sola raíz.",
+      "Queda $\\sum a\\sqrt{a^2 + 6bc} \\le \\sqrt{(a + b + c)(a^3 + b^3 + c^3 + 18abc)}$. Compara $a^3 + b^3 + c^3 + 18abc$ con $(a + b + c)^3$ desarrollando y usando AM-GM."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2019-P6",
+    "competition": "OMCC",
+    "year": 2019,
+    "number": 6,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "Un triminó es una ficha rectangular de $1 \\times 3$. ¿Es posible cubrir un tablero de ajedrez de $8 \\times 8$ con $21$ triminós de modo que quede sin cubrir exactamente una casilla de $1 \\times 1$? Si la respuesta es afirmativa, determina todas las posiciones posibles de esa casilla.",
+    "hints": [
+      "Colorea la casilla $(i, j)$ con el color $i + j \\bmod 3$. Cada triminó cubre una casilla de cada color.",
+      "Cuenta las casillas de cada color: la que sobra debe ser del color que tiene una casilla de más. Haz lo mismo con la coloración $i - j \\bmod 3$ e intersecta: quedan pocas casillas. Para esas, construye el recubrimiento."
+    ],
+    "verified": true
+  }
+]

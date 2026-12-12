@@ -1,0 +1,16 @@
+[
+  {
+    "id": "IMO-1995-P2",
+    "competition": "IMO",
+    "year": 1995,
+    "number": 2,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Sean $a, b, c$ reales positivos con $abc = 1$. Demuestra que $$\\frac{1}{a^3(b + c)} + \\frac{1}{b^3(c + a)} + \\frac{1}{c^3(a + b)} \\ge \\frac32.$$",
+    "hints": [
+      "Cambia de variables: $x = \\frac1a$, $y = \\frac1b$, $z = \\frac1c$, con $xyz = 1$.",
+      "El primer término queda $\\frac{x^2}{y + z}$. Usa la forma de fracciones de Cauchy-Schwarz para llegar a $\\frac{x + y + z}{2}$ y termina con AM-GM: $x + y + z \\ge 3$."
+    ],
+    "verified": false
+  }
+]

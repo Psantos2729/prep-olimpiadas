@@ -1,0 +1,16 @@
+[
+  {
+    "id": "OIM-2019-P1",
+    "competition": "OIM",
+    "year": 2019,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Para cada entero positivo $n$, sea $s(n)$ la suma de los cuadrados de sus dígitos. Por ejemplo, $s(15) = 1^2 + 5^2 = 26$. Encuentra todos los enteros $n \\ge 1$ tales que $s(n) = n$.",
+    "hints": [
+      "Acota: un número de $k$ dígitos es al menos $10^{k-1}$ y $s(n)$ es a lo más $81k$.",
+      "De la cota, $n$ tiene a lo más $3$ dígitos. Escribe $n = \\overline{abc}$ y compara $100a + 10b + c$ con $a^2 + b^2 + c^2$: cada cifra cumple $d^2 \\le 9d$."
+    ],
+    "verified": false
+  }
+]

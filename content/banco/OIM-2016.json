@@ -1,0 +1,16 @@
+[
+  {
+    "id": "OIM-2016-P1",
+    "competition": "OIM",
+    "year": 2016,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Encuentra todos los primos $p, q, r, k$ tales que $pq + qr + rp = 12k + 1$.",
+    "hints": [
+      "Mira la ecuación módulo $2$ y módulo $3$. ¿Pueden ser todos impares? ¿Pueden ser todos distintos de $3$?",
+      "El lado derecho es impar, así que exactamente uno de $p, q, r$ es $2$. Módulo $3$, el lado derecho deja residuo $1$: eso obliga a que alguno sea $3$. Con $2$ y $3$ fijos, despeja y busca el tercero."
+    ],
+    "verified": false
+  }
+]

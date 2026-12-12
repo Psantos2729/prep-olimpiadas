@@ -1,0 +1,86 @@
+[
+  {
+    "id": "IMO-2026-P1",
+    "competition": "IMO",
+    "year": 2026,
+    "number": 1,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "En un pizarrón hay $2026$ enteros mayores que $1$, no necesariamente distintos. En un movimiento, Confucio elige dos enteros $m > 1$ y $n > 1$ de lugares distintos del pizarrón y los cambia por $$\\gcd(m, n) \\quad \\text{y} \\quad \\frac{\\operatorname{mcm}(m, n)}{\\gcd(m, n)}.$$ Sigue haciendo movimientos mientras sea posible. (a) Demuestra que, sin importar cómo elija Confucio, después de una cantidad finita de movimientos queda exactamente un entero $M$ mayor que $1$ en el pizarrón. (b) Demuestra que el valor de $M$ no depende de las elecciones de Confucio.",
+    "hints": [
+      "Mira un primo $p$ fijo: si $m$ y $n$ tienen exponentes $u \\le v$ en $p$, los nuevos números tienen exponentes $u$ y $v - u$.",
+      "En cada primo los exponentes siguen el algoritmo de Euclides por restas: ¿qué cantidad no cambia? Para (a), busca algo que baje en cada movimiento, como el producto de todos los números junto con cuántos de ellos son mayores que $1$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2026-P2",
+    "competition": "IMO",
+    "year": 2026,
+    "number": 2,
+    "topic": "geometria",
+    "level": 4,
+    "statement": "Sea $ABC$ un triángulo y sean $M$ y $N$ los puntos medios de los lados $AB$ y $AC$. Se eligen puntos $K$ y $L$ dentro de los triángulos $BMC$ y $BNC$, respectivamente, de modo que $K$ está dentro del ángulo $LBA$, $L$ está dentro del ángulo $ACK$, y $$\\angle KBA = \\angle ACL, \\quad \\angle LBK = \\angle LNC, \\quad \\angle LCK = \\angle BMK.$$ Sea $O$ el circuncentro del triángulo $AKL$. Demuestra que $OM = ON$.",
+    "hints": [
+      "$MN \\parallel BC$, y $OM = ON$ equivale a que $O$ esté en la mediatriz de $MN$.",
+      "Traduce cada igualdad de ángulos en una circunferencia: $\\angle LBK = \\angle LNC$ y $\\angle LCK = \\angle BMK$ sugieren cuadriláteros cíclicos que pasan por $M$ o $N$. Busca triángulos semejantes que relacionen $K$ y $L$ con $A$ y con los puntos medios."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2026-P3",
+    "competition": "IMO",
+    "year": 2026,
+    "number": 3,
+    "topic": "combinatoria",
+    "level": 4,
+    "statement": "Sea $n$ un entero positivo. Liu Bang y Xiang Yu tienen un palo de longitud $1$ y quieren repartírselo. Liu Bang marca a lo más $n$ puntos en el palo y luego Xiang Yu marca a lo más $n$ puntos. Los puntos marcados son distintos. Después se corta el palo en todos los puntos marcados, y quedan varios pedazos. Luego, por turnos, cada uno toma un pedazo que nadie haya tomado, empezando Liu Bang. Cada jugador quiere que la longitud total de sus pedazos sea la mayor posible. Para cada $n$, determina el mayor valor $c$ tal que Liu Bang puede garantizar una longitud total de al menos $c$, sin importar cómo juegue Xiang Yu.",
+    "hints": [
+      "Resuelve $n = 1$: Liu marca un punto, Xiang otro; quedan tres pedazos y Liu elige primero. ¿Dónde le conviene marcar?",
+      "En la fase de elegir, cada uno toma siempre el pedazo más grande que queda. Piensa en cortar en pedazos iguales o en pedazos de tamaños escalonados, y en cuánto puede arruinar Xiang partiendo los pedazos grandes con sus $n$ cortes."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2026-P4",
+    "competition": "IMO",
+    "year": 2026,
+    "number": 4,
+    "topic": "geometria",
+    "level": 4,
+    "statement": "Shan-Yu y Mulán juegan. Sea $\\theta$ un ángulo con $0^\\circ < \\theta < 180^\\circ$, conocido por ambos. Primero, Shan-Yu hace un triángulo de papel $T$ con las medidas que quiera. Luego repiten estos pasos: si $T$ tiene al menos un ángulo que mide exactamente $\\theta$, el juego termina y gana Mulán; si no, Mulán elige un punto $P$ del perímetro de $T$, distinto de los tres vértices, y hace un corte recto de $P$ al vértice opuesto de $T$, partiéndolo en dos triángulos; Shan-Yu descarta uno de los dos triángulos y el otro pasa a ser el nuevo $T$. ¿Para qué valores reales de $\\theta$ puede Mulán garantizar su victoria en una cantidad finita de pasos, sin importar cómo juegue Shan-Yu?",
+    "hints": [
+      "Prueba $\\theta = 90^\\circ$: si Mulán corta por la altura sobre el lado más largo, aparecen dos ángulos rectos, uno en cada triángulo.",
+      "Al cortar, en $P$ aparecen dos ángulos que suman $180^\\circ$ y Mulán puede elegirlos dentro de cierto rango. Piensa qué ángulos puede fabricar en ambos pedazos a la vez (como $\\theta$ y $180^\\circ - \\theta$), y qué triángulos iniciales le impiden hacerlo."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2026-P5",
+    "competition": "IMO",
+    "year": 2026,
+    "number": 5,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Sea $\\mathbb R_{>0}$ el conjunto de los reales positivos. Determina todas las funciones $f: \\mathbb R_{>0} \\to \\mathbb R_{>0}$ tales que $$\\sqrt{\\frac{x^2 + f(y)^2}{2}} \\ge \\frac{f(x) + y}{2} \\ge \\sqrt{x f(y)}$$ para todos $x, y \\in \\mathbb R_{>0}$.",
+    "hints": [
+      "Prueba $f(x) = x$: queda $\\sqrt{\\frac{x^2 + y^2}{2}} \\ge \\frac{x + y}{2} \\ge \\sqrt{xy}$, las desigualdades entre medias.",
+      "Pon $x = y$ para comparar $f(x)$ con $x$ en los dos sentidos. Después usa cada desigualdad con valores bien elegidos (por ejemplo, $y$ muy chico o muy grande) para forzar que $f(x) = x$ o encontrar qué otras funciones pasan."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2026-P6",
+    "competition": "IMO",
+    "year": 2026,
+    "number": 6,
+    "topic": "numeros",
+    "level": 4,
+    "statement": "Sea $a_1, a_2, a_3, \\dots$ una sucesión infinita de enteros positivos mayores que $1$. Supón que para todo entero positivo $n$, el número $a_{n+1}$ es el menor entero positivo mayor que $a_n$ tal que $\\gcd(a_{n+1}, a_i) > 1$ para todo $i = 1, 2, \\dots, n$. Demuestra que existen enteros positivos $T$ y $L$ tales que $$a_{n+T} = a_n + L$$ para todo entero positivo $n$.",
+    "hints": [
+      "Calcula los primeros términos empezando con $a_1 = 2$, con $a_1 = 15$ y con $a_1 = 35$. ¿Qué primos aparecen?",
+      "Desde cierto momento, para compartir un factor con todos los anteriores, basta que el número sea múltiplo de alguno de un conjunto fijo de primos pequeños. Mira la sucesión módulo el producto de esos primos."
+    ],
+    "verified": true
+  }
+]

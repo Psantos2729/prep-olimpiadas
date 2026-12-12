@@ -1,0 +1,86 @@
+[
+  {
+    "id": "IMO-2020-P1",
+    "competition": "IMO",
+    "year": 2020,
+    "number": 1,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABCD$ un cuadrilátero convexo y $P$ un punto en su interior tal que $$\\angle PAD : \\angle PBA : \\angle DPA = 1 : 2 : 3 = \\angle CBP : \\angle BAP : \\angle BPC.$$ Demuestra que estas tres rectas concurren: la bisectriz interior de $\\angle ADP$, la bisectriz interior de $\\angle PCB$ y la mediatriz del segmento $AB$.",
+    "hints": [
+      "Llama $\\angle PAD = \\alpha$ y $\\angle CBP = \\beta$. Escribe todos los ángulos de los triángulos $PAD$, $PAB$ y $PBC$ en términos de $\\alpha$ y $\\beta$.",
+      "Sea $O$ el circuncentro de $ABP$; ya está en la mediatriz de $AB$. Prueba que $O$ está en la bisectriz de $\\angle ADP$ viendo que $D$ ve a $OA$ y $OP$ con ángulos iguales (por ejemplo, que $A, O, P, D$ son concíclicos y $OA = OP$). Igual con $C$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2020-P2",
+    "competition": "IMO",
+    "year": 2020,
+    "number": 2,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Los reales $a, b, c, d$ cumplen $a \\ge b \\ge c \\ge d > 0$ y $a + b + c + d = 1$. Demuestra que $$(a + 2b + 3c + 4d)\\, a^a b^b c^c d^d < 1.$$",
+    "hints": [
+      "$a^a b^b c^c d^d$ es una media geométrica ponderada de $a, b, c, d$ con pesos $a, b, c, d$, que suman $1$.",
+      "Por medias ponderadas, $a^a b^b c^c d^d \\le a \\cdot a + b \\cdot b + c \\cdot c + d \\cdot d$. Basta probar $(a + 2b + 3c + 4d)(a^2 + b^2 + c^2 + d^2) < (a + b + c + d)^3$; desarrolla y usa el orden $a \\ge b \\ge c \\ge d$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2020-P3",
+    "competition": "IMO",
+    "year": 2020,
+    "number": 3,
+    "topic": "combinatoria",
+    "level": 4,
+    "statement": "Hay $4n$ piedras de pesos $1, 2, 3, \\dots, 4n$. Cada piedra está pintada de uno de $n$ colores y hay cuatro piedras de cada color. Demuestra que se pueden repartir las piedras en dos montones de modo que se cumplan las dos condiciones: los dos montones pesan lo mismo, y cada montón tiene dos piedras de cada color.",
+    "hints": [
+      "Agrupa las piedras en parejas $\\{k, 4n + 1 - k\\}$: cada pareja pesa $4n + 1$. Si cada montón recibe $n$ parejas completas, los pesos son iguales.",
+      "Ahora solo importan los colores: haz un grafo cuyos vértices son los colores y cada pareja es una arista entre los colores de sus dos piedras. Cada color tiene grado $4$. Recorre cada componente por un ciclo que use todas sus aristas y reparte las aristas alternando entre los dos montones."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2020-P4",
+    "competition": "IMO",
+    "year": 2020,
+    "number": 4,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Sea $n > 1$ un entero. En la ladera de una montaña hay $n^2$ estaciones, todas a alturas distintas. Dos compañías de teleféricos, $A$ y $B$, operan cada una $k$ teleféricos; cada teleférico lleva de una estación a otra más alta (sin paradas intermedias). Los $k$ teleféricos de $A$ tienen $k$ puntos de partida distintos y $k$ puntos de llegada distintos, y un teleférico que parte más alto también llega más alto. Lo mismo vale para $B$. Dos estaciones están enlazadas por una compañía si se puede ir de la más baja a la más alta usando uno o más teleféricos de esa compañía (sin otros movimientos). Determina el menor entero positivo $k$ con el que se puede garantizar que hay dos estaciones enlazadas por ambas compañías.",
+    "hints": [
+      "Prueba con $n = 2$ (cuatro estaciones). Para cada compañía, las estaciones se agrupan en cadenas: dos estaciones están en la misma cadena si un teleférico va de una a la otra.",
+      "Con $k$ teleféricos cada compañía tiene exactamente $n^2 - k$ cadenas. Si dos estaciones están en la misma cadena de $A$ y en la misma de $B$, ya están enlazadas por ambas: usa el palomar con las $(n^2 - k)^2$ combinaciones de cadenas. Para el ejemplo con $k$ uno menos, arma cadenas de $A$ por bloques y de $B$ salteadas."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2020-P5",
+    "competition": "IMO",
+    "year": 2020,
+    "number": 5,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Se tiene un mazo de $n > 1$ cartas, con un entero positivo escrito en cada una. El mazo cumple que la media aritmética de los números de cualquier par de cartas es también la media geométrica de los números de alguna colección de una o más cartas. ¿Para qué $n$ se puede concluir que los números de todas las cartas son iguales?",
+    "hints": [
+      "Divide todos los números entre su máximo común divisor: la propiedad se conserva. Ahora no todos son múltiplos de un mismo primo.",
+      "Toma un primo $p$ que divida al mayor número $M$ (o la mayor potencia de un primo entre las cartas) y una carta $m$ que no sea múltiplo de $p$. La media geométrica de varias cartas solo tiene primos que aparecen en las cartas: estudia $\\frac{M + m}{2}$ y la potencia de $p$ en cada lado."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2020-P6",
+    "competition": "IMO",
+    "year": 2020,
+    "number": 6,
+    "topic": "geometria",
+    "level": 4,
+    "statement": "Demuestra que existe una constante positiva $c$ con la siguiente propiedad: para todo entero $n > 1$ y todo conjunto $S$ de $n$ puntos del plano en el que la distancia entre dos puntos distintos cualesquiera es al menos $1$, existe una recta $\\ell$ que separa a $S$ y tal que la distancia de cada punto de $S$ a $\\ell$ es al menos $c\\, n^{-1/3}$. (Una recta $\\ell$ separa a $S$ si algún segmento que une dos puntos de $S$ cruza a $\\ell$.)",
+    "hints": [
+      "Proyecta los puntos sobre una dirección: buscas una dirección en la que haya un hueco de longitud al menos $2c\\, n^{-1/3}$ entre dos proyecciones consecutivas.",
+      "Como los puntos están a distancia $\\ge 1$, un disco de radio $r$ contiene del orden de $r^2$ puntos como mucho. Separa en dos casos según el diámetro $D$ de $S$: si $D$ es grande, en la dirección del diámetro hay mucho espacio para pocos puntos; si es pequeño, los puntos están apretados y alguna dirección deja un hueco."
+    ],
+    "verified": true
+  }
+]

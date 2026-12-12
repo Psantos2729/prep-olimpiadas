@@ -1,0 +1,86 @@
+[
+  {
+    "id": "OIM-2023-P1",
+    "competition": "OIM",
+    "year": 2023,
+    "number": 1,
+    "topic": "numeros",
+    "level": 1,
+    "statement": "Sea $n$ un entero positivo. Se hacen las $35$ multiplicaciones $1 \\cdot n, 2 \\cdot n, \\dots, 35 \\cdot n$. Demuestra que en al menos uno de los resultados aparece la cifra $7$.",
+    "hints": [
+      "Si $n$ es coprimo con $10$, los productos $1 \\cdot n, \\dots, 10 \\cdot n$ terminan en las diez cifras distintas.",
+      "Si no, $n = 2^a 5^b m$ con $m$ coprimo con $10$. Quita los ceros finales multiplicando por la potencia de $2$ o de $5$ que falte (a lo más hasta $32$ o $25$) y mira la primera cifra no nula desde la derecha."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2023-P2",
+    "competition": "OIM",
+    "year": 2023,
+    "number": 2,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Encuentra todas las funciones $f: \\mathbb Z \\to \\mathbb Z$ tales que $$2023 f(f(x)) + 2022 x^2 = 2022 f(x) + 2023 [f(x)]^2 + 1$$ para todo entero $x$.",
+    "hints": [
+      "Reacomoda: $2023\\big(f(f(x)) - f(x)^2\\big) = 2022\\big(f(x) - x^2\\big) + 1$. Llama $g(x) = f(x) - x^2$.",
+      "Queda $2023\\, g(f(x)) = 2022\\, g(x) + 1$. Mírala módulo $2023$ y sigue la cadena $x, f(x), f(f(x)), \\dots$: ¿qué valores puede tomar $g$ sin que la cadena se salga de los enteros?"
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2023-P3",
+    "competition": "OIM",
+    "year": 2023,
+    "number": 3,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "Ana y Beto juegan con una balanza de dos platos. Tienen $2023$ pesas marcadas con sus pesos, que son $1, 2, \\dots, 2023$, sin repetir. Por turnos, cada jugador elige una pesa que aún no está en la balanza y la pone en el plato con menos peso en ese momento; si la balanza está equilibrada, la pone en cualquier plato. Empieza Ana y siguen alternando hasta colocar todas las pesas. Ana gana si al final la balanza está equilibrada; si no, gana Beto. Determina qué jugador tiene estrategia ganadora y descríbela.",
+    "hints": [
+      "Prueba con pocas pesas ($1$ a $3$, $1$ a $5$). ¿La suma total $1 + \\dots + 2023$ es par?",
+      "Piensa en una estrategia por parejas: responder a cada pesa del rival con otra que deje la diferencia entre los platos pequeña y bajo control, por ejemplo agrupando $\\{2k, 2k + 1\\}$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2023-P4",
+    "competition": "OIM",
+    "year": 2023,
+    "number": 4,
+    "topic": "geometria",
+    "level": 2,
+    "statement": "Sean $B$ y $C$ dos puntos fijos del plano. Para cada punto $A$ del plano fuera de la recta $BC$, sea $G$ el baricentro del triángulo $ABC$. Determina el lugar geométrico de los puntos $A$ tales que $\\angle BAC + \\angle BGC = 180^\\circ$. (El lugar geométrico es el conjunto de todos los puntos del plano que cumplen la propiedad.)",
+    "hints": [
+      "Sea $M$ el punto medio de $BC$; $G$ está sobre $AM$ con $MG = \\frac13 MA$. Refleja $G$ por $M$ y llama $G'$ al resultado.",
+      "$BGCG'$ es paralelogramo, así que $\\angle BG'C = \\angle BGC$ y la condición dice que $A, B, G', C$ son concíclicos. Usa la potencia de $M$: $MB \\cdot MC = MA \\cdot MG'$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2023-P5",
+    "competition": "OIM",
+    "year": 2023,
+    "number": 5,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Una sucesión $P_1, \\dots, P_n$ de puntos del plano (no necesariamente distintos) es carioca si existe una permutación $a_1, \\dots, a_n$ de $1, \\dots, n$ tal que los segmentos $P_{a_1}P_{a_2}, P_{a_2}P_{a_3}, \\dots, P_{a_n}P_{a_1}$ tienen todos la misma longitud. Determina el mayor $k$ tal que, para cualquier sucesión de $k$ puntos del plano, se pueden agregar $2023 - k$ puntos de modo que la sucesión de $2023$ puntos sea carioca.",
+    "hints": [
+      "Carioca significa que puedes recorrer todos los puntos en un ciclo con pasos de la misma longitud. ¿Con cuántos puntos libres puedes unir dos puntos dados con pasos de longitud fija $d$?",
+      "Dos puntos a distancia menor que $2d$ se unen con un punto intermedio; si están lejos, hacen falta más. Busca una configuración mala (muchos puntos amontonados y uno lejos, o una cantidad impar en una recta) que obligue a gastar muchos puntos, y una construcción que alcance esa cota."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2023-P6",
+    "competition": "OIM",
+    "year": 2023,
+    "number": 6,
+    "topic": "numeros",
+    "level": 4,
+    "statement": "Sea $P$ un polinomio de grado mayor o igual que $4$ con coeficientes enteros. Un entero $x$ es $P$-representable si existen enteros $a$ y $b$ tales que $x = P(a) - P(b)$. Demuestra que si para todo $N \\ge 0$ más de la mitad de los enteros del conjunto $\\{0, 1, \\dots, N\\}$ son $P$-representables, entonces todos los enteros pares son $P$-representables o todos los impares lo son.",
+    "hints": [
+      "Si $|a|$ y $|b|$ son grandes, $|P(a) - P(b)|$ suele ser enorme. ¿Para qué parejas $(a, b)$ puede ser pequeño?",
+      "Con $b = a + t$, $P(a) - P(b)$ tiene grado al menos $3$ en $a$ y aporta pocos valores hasta $N$. Con $b = -a + t$ puede bajar mucho de grado si se cancelan términos. Escribe $P(a) - P(-a + t)$ y estudia cuándo es lineal en $a$: esa progresión aritmética es la que da densidad."
+    ],
+    "verified": true
+  }
+]

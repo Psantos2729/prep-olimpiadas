@@ -1,0 +1,16 @@
+[
+  {
+    "id": "OMCC-2009-P1",
+    "competition": "OMCC",
+    "year": 2009,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Sea $P(n)$ el producto de los dígitos **no nulos** de $n$. Por ejemplo, $P(4) = 4$, $P(50) = 5$, $P(123) = 6$ y $P(2009) = 18$. Calcula $P(1) + P(2) + \\dots + P(2009)$.",
+    "hints": [
+      "Trata los números como si tuvieran cuatro cifras (con ceros adelante) y cambia cada $0$ por un $1$: el producto no cambia.",
+      "Para los números de $0000$ a $1999$, cada cifra que puede ser $0$–$9$ aporta un factor $1 + 1 + 2 + \\dots + 9 = 46$ al sumar. Cuenta aparte del $2000$ al $2009$ y cuida el $0000$, que no está en la suma."
+    ],
+    "verified": false
+  }
+]

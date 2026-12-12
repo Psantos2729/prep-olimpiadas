@@ -1,0 +1,86 @@
+[
+  {
+    "id": "OMCC-2022-P1",
+    "competition": "OMCC",
+    "year": 2022,
+    "number": 1,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "Hay un montón de $2022$ piedras. Ana y Beto juegan por turnos, empezando Ana: en cada turno, si hay $n$ piedras en el montón, el jugador puede quitar $S(n)$ piedras o $n - S(n)$ piedras, donde $S(n)$ es la suma de los dígitos de $n$. Gana quien quita la última piedra. Determina cuál de los dos jugadores tiene estrategia ganadora y descríbela.",
+    "hints": [
+      "$n - S(n)$ siempre es múltiplo de $9$. Si quitas $n - S(n)$ piedras quedan $S(n)$; si quitas $S(n)$ quedan $n - S(n)$.",
+      "Si quedan $n$ piedras con $n$ múltiplo de $9$, también $S(n)$ lo es, así que después de cualquier jugada sigue habiendo un múltiplo de $9$. Calcula quién gana para montones pequeños y sigue la jugada que deja al rival en una posición perdedora."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2022-P2",
+    "competition": "OMCC",
+    "year": 2022,
+    "number": 2,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Ana, Beto, Carlos, Diana, Elena y Fabián están en círculo, en ese orden. Cada uno tiene un papel con un número real escrito: $a, b, c, d, e, f$, respectivamente. Al final de cada minuto, todos a la vez cambian el número de su papel por la suma de tres números: el que tenían al inicio del minuto y los de sus dos vecinos. Al final del minuto $2022$ se han hecho $2022$ cambios y cada persona tiene en su papel su número inicial. Encuentra todos los valores posibles de $abc + def$. (Por ejemplo, si al inicio del minuto $N$ Ana, Beto y Carlos tienen $x, y, z$, al final del minuto $N$ Beto tendrá $x + y + z$.)",
+    "hints": [
+      "La suma total se multiplica por $3$ cada minuto. Si después de $2022$ minutos vuelve a ser la misma, ¿cuánto vale?",
+      "Busca otras combinaciones que se multipliquen por un factor fijo cada minuto: la suma alternada $a - b + c - d + e - f$, o $a - d$, $b - e$, $c - f$ y sus combinaciones. Las que tienen factor distinto de $\\pm 1$ deben ser $0$; con eso expresa todo con pocas variables."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2022-P3",
+    "competition": "OMCC",
+    "year": 2022,
+    "number": 3,
+    "topic": "geometria",
+    "level": 2,
+    "statement": "Sea $ABC$ un triángulo acutángulo con ortocentro $H$ y circuncentro $O$. Sea $D$ el corte de $AO$ con $BH$. Sea $P$ el punto de $AB$ tal que $PH = PD$. Demuestra que los puntos $B$, $D$, $O$ y $P$ están en una misma circunferencia.",
+    "hints": [
+      "$AO$ y $AH$ son isogonales: $\\angle BAO = \\angle HAC = 90^\\circ - \\angle C$.",
+      "Calcula los ángulos del triángulo $HAD$ y del isósceles $PHD$. Queremos $\\angle BPD = \\angle BOD$ (o que sumen $180^\\circ$); recuerda que $\\angle BOA = 2\\angle C$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2022-P4",
+    "competition": "OMCC",
+    "year": 2022,
+    "number": 4,
+    "topic": "geometria",
+    "level": 2,
+    "statement": "Sea $A_1A_2A_3A_4$ un rectángulo y $S_1, S_2, S_3, S_4$ cuatro circunferencias dentro del rectángulo tales que $S_k$ y $S_{k+1}$ son tangentes entre sí y tangentes al lado $A_kA_{k+1}$, para $k = 1, 2, 3, 4$, donde $A_5 = A_1$ y $S_5 = S_1$. Demuestra que $A_1A_2A_3A_4$ es un cuadrado.",
+    "hints": [
+      "Cada $S_k$ es tangente a $A_kA_{k+1}$ y también a $A_{k-1}A_k$: a los dos lados que llegan a $A_k$. Su centro está a distancia $r_k$ de ambos.",
+      "Pon coordenadas con lados $p$ y $q$ y ubica los cuatro centros en función de los radios. Escribe cada tangencia $S_kS_{k+1}$ como «distancia entre centros $= r_k + r_{k+1}$» y compara las cuatro ecuaciones para obtener $p = q$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2022-P5",
+    "competition": "OMCC",
+    "year": 2022,
+    "number": 5,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "El alquimista Esteban tiene $8088$ piezas de cobre, $6066$ de bronce, $4044$ de plata y $2022$ de oro. Puede tomar dos piezas de metales distintos y, con un martillo mágico, convertirlas en dos piezas de los otros dos metales (distintos entre sí y de los que tomó). Encuentra la mayor cantidad de piezas de oro que puede obtener Esteban después de usar el martillo una cantidad finita de veces. (Por ejemplo, si toma una pieza de cobre y una de bronce, las convierte en una de plata y una de oro.)",
+    "hints": [
+      "Cada martillazo baja dos cantidades en $1$ y sube las otras dos en $1$. ¿Qué pasa con la paridad de cada cantidad?",
+      "Las cuatro paridades cambian a la vez, así que siempre son iguales entre sí; la suma total tampoco cambia. Usa esto para acotar el oro y luego construye una secuencia que llegue a la cota, cuidando no quedarte sin piezas de dos metales distintos."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2022-P6",
+    "competition": "OMCC",
+    "year": 2022,
+    "number": 6,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Un entero positivo $n$ es inverosímil si existen $n$ enteros, no necesariamente distintos, cuya suma y cuyo producto son ambos iguales a $n$. ¿Cuántos enteros positivos menores o iguales que $2022$ son inverosímiles?",
+    "hints": [
+      "Usa muchos $1$ y $-1$: un par de $-1$ no cambia el producto y baja la suma en $2$ respecto de dos unos.",
+      "Estudia $n$ módulo $4$. Para $n \\equiv 1 \\pmod 4$ prueba con $n$, varios $1$ y pares de $-1$; para los pares, usa factores $2$ y $-2$. Un argumento de paridad descarta algunos residuos; revisa aparte los casos pequeños."
+    ],
+    "verified": true
+  }
+]

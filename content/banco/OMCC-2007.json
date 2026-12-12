@@ -1,0 +1,16 @@
+[
+  {
+    "id": "OMCC-2007-P1",
+    "competition": "OMCC",
+    "year": 2007,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "La OMCC se celebra una vez al año, y la novena edición fue en $2007$. ¿Para cuáles $n$ la edición número $n$ se celebra en un año divisible entre $n$?",
+    "hints": [
+      "Escribe el año de la edición $n$ en términos de $n$.",
+      "La edición $n$ es en el año $1998 + n$. Como $n \\mid n$, la condición $n \\mid 1998 + n$ equivale a $n \\mid 1998$. Factoriza $1998$ y lista sus divisores."
+    ],
+    "verified": false
+  }
+]

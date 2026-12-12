@@ -1,0 +1,86 @@
+[
+  {
+    "id": "OIM-2026-P1",
+    "competition": "OIM",
+    "year": 2026,
+    "number": 1,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "Sean $a_1, a_2, \\dots, a_{1000}$ los enteros del $1$ al $1000$ en algún orden. ¿Para qué valores de $a_1$ se puede garantizar que existe un entero positivo $k$, $1 \\le k \\le 1000$, tal que la suma de los $k$ primeros términos $a_1 + a_2 + \\cdots + a_k$ es múltiplo de $3$?",
+    "hints": [
+      "Solo importan los residuos módulo $3$: del $1$ al $1000$ hay $334$ con residuo $1$, $333$ con residuo $2$ y $333$ múltiplos de $3$.",
+      "Si $a_1$ es múltiplo de $3$, ya está. Si no, intenta construir un orden que evite el $0$ en las sumas parciales: los múltiplos de $3$ no cambian nada y los demás deben alternar de cierta forma. ¿Cuántos residuos $1$ y $2$ gasta cada patrón posible?"
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2026-P2",
+    "competition": "OIM",
+    "year": 2026,
+    "number": 2,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Sea $\\mathbb Z^+$ el conjunto de enteros positivos. Determina si existe una función biyectiva $f: \\mathbb Z^+ \\to \\mathbb Z^+$ que cumpla a la vez: (i) $n \\mid f(1) + f(2) + \\cdots + f(n)$ para todo entero positivo $n$; (ii) $f(1) + f(2) + \\cdots + f(n) \\le n^2$ para todo entero positivo $n$; (iii) $f(1) + f(2) + \\cdots + f(n) = n^2$ para infinitos enteros positivos $n$. (Biyectiva significa que cada entero positivo aparece exactamente una vez en la lista $f(1), f(2), f(3), \\dots$)",
+    "hints": [
+      "Llama $S_n = f(1) + \\dots + f(n)$. La condición (i) dice $S_n = n c_n$ con $c_n$ entero, y (ii) dice $c_n \\le n$.",
+      "Intenta construirla por pasos: en cada paso pon el menor número que falta si cabe, y cuando haga falta usa un número grande para volver a $S_n = n^2$. Revisa que la divisibilidad (i) se pueda arreglar y que ningún número se quede fuera."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2026-P3",
+    "competition": "OIM",
+    "year": 2026,
+    "number": 3,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Mafalda sueña que está en un viaje interestelar con sus amigos. En el viaje descubre una habitación con forma de cubo dentro de la cual flotan inmóviles $2026$ alfajores. Elige un vértice del cubo y pone ahí a todos los amigos que la acompañan. Cada amigo debe viajar al vértice opuesto del cubo moviéndose solo en direcciones paralelas a las aristas y alejándose siempre del vértice del que partieron. En el camino, cada amigo recoge los alfajores que estén en su recorrido. ¿Cuál es el menor número de amigos que necesita Mafalda para estar segura de que se recogen todos los alfajores? (Considera los alfajores y los amigos como puntos del espacio.)",
+    "hints": [
+      "Ponte en coordenadas: el cubo es $[0, 1]^3$, salen de $(0, 0, 0)$ y en cada camino las tres coordenadas nunca bajan.",
+      "Dos alfajores pueden ir en el mismo camino solo si uno es menor o igual que el otro en las tres coordenadas. Busca muchos alfajores sin ninguna pareja comparable (por ejemplo, en un plano $x + y + z = $ constante) y, al revés, piensa cuándo se pueden cubrir con pocos caminos."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2026-P4",
+    "competition": "OIM",
+    "year": 2026,
+    "number": 4,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Una sucesión $a_1, a_2, a_3, \\dots$ de enteros positivos es porteña si cumple: (i) $a_1 < a_2 < a_3 < \\cdots$; (ii) $2a_n - n$ es un cuadrado perfecto para todo entero $n \\ge 1$; (iii) $a_{n-1} + a_n \\le n^2$ para todo entero $n \\ge 2$. Determina todas las sucesiones porteñas.",
+    "hints": [
+      "Escribe $2a_n = n + s_n^2$. Calcula las posibilidades para $n = 1, 2, 3$: ¿qué paridad tiene $s_n$?",
+      "La condición (iii) da una cota superior para $s_n$ y (i) una inferior. Compáralas: $s_n$ queda casi determinado, del orden de $n$. Prueba por inducción cuál es."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2026-P5",
+    "competition": "OIM",
+    "year": 2026,
+    "number": 5,
+    "topic": "geometria",
+    "level": 4,
+    "statement": "Sea $ABC$ un triángulo acutángulo con $AB > AC$, inscrito en una circunferencia $\\Gamma$. Sea $X$ un punto variable del arco $AC$ de $\\Gamma$ que no contiene a $B$, distinto de $A$ y de $C$. La recta $AX$ corta a la recta $BC$ en $P$. La paralela a $AB$ por $P$ y la tangente a $\\Gamma$ en $B$ se cortan en $D$. La paralela a $AC$ por $P$ y la tangente a $\\Gamma$ en $C$ se cortan en $E$. Demuestra que el circuncentro del triángulo $XDE$ está sobre una recta fija cuando $X$ recorre el arco $AC$.",
+    "hints": [
+      "Persigue ángulos en el triángulo $DBP$: la tangente da $\\angle DBP$ en términos de $\\angle A$ y la paralela da $\\angle DPB$ en términos de $\\angle B$.",
+      "Comprueba que $X, B, D, P$ son concíclicos, y lo mismo $X, C, E, P$. Luego busca la recta fija: ubica el circuncentro de $XDE$ cuando $X$ se acerca a $A$ y cuando se acerca a $C$, y prueba que siempre está en la recta que une esas dos posiciones límite."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2026-P6",
+    "competition": "OIM",
+    "year": 2026,
+    "number": 6,
+    "topic": "numeros",
+    "level": 4,
+    "statement": "Determina todos los enteros $n > 1$ para los que existen una permutación $d_1, \\dots, d_k$ de todos los divisores positivos de $n$ y un polinomio $P(x)$ con coeficientes enteros tales que $P(d_j) = d_{j+1}$ para todo $1 \\le j \\le k - 1$.",
+    "hints": [
+      "Usa que $a - b$ divide a $P(a) - P(b)$ cuando $P$ tiene coeficientes enteros. Prueba con $n$ primo y con $n = p^2$.",
+      "Aplicado a pasos consecutivos: $d_{j+1} - d_j$ divide a $d_{j+2} - d_{j+1}$. Las diferencias forman una cadena de divisibilidad y sus valores absolutos no bajan. Cuenta: con muchos divisores las diferencias crecen demasiado."
+    ],
+    "verified": true
+  }
+]

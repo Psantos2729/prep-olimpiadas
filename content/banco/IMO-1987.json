@@ -1,0 +1,16 @@
+[
+  {
+    "id": "IMO-1987-P1",
+    "competition": "IMO",
+    "year": 1987,
+    "number": 1,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Sea $p_n(k)$ la cantidad de permutaciones de $\\{1, 2, \\dots, n\\}$ que tienen exactamente $k$ puntos fijos. Demuestra que $\\displaystyle\\sum_{k=0}^{n} k\\,p_n(k) = n!$.",
+    "hints": [
+      "El lado izquierdo cuenta parejas (permutación, punto fijo de esa permutación). Cuéntalas al revés.",
+      "Primero elige el número $i$ que queda fijo ($n$ formas) y luego permuta libremente los otros $n - 1$ números. Compara con $n!$."
+    ],
+    "verified": false
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "OMCC-2005-P1",
+    "competition": "OMCC",
+    "year": 2005,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Entre los enteros positivos que se pueden escribir como suma de $2005$ enteros consecutivos (no necesariamente positivos), ¿cuál ocupa el lugar $2005$ si se ordenan de menor a mayor?",
+    "hints": [
+      "Escribe la suma de $2005$ consecutivos que empiezan en $a$ y simplifícala. ¿Qué forma tiene siempre el resultado?",
+      "La suma es $2005a + \\frac{2004 \\cdot 2005}{2} = 2005(a + 1002)$: los múltiplos de $2005$, y $a$ puede ser negativo. ¿Cuáles de esos son positivos y cuál es el número $2005$ de la lista?"
+    ],
+    "verified": false
+  }
+]

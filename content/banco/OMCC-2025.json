@@ -1,0 +1,86 @@
+[
+  {
+    "id": "OMCC-2025-P1",
+    "competition": "OMCC",
+    "year": 2025,
+    "number": 1,
+    "topic": "geometria",
+    "level": 2,
+    "statement": "Sea $ABCD$ un cuadrado, $O$ su centro y $M$ el punto medio de $AB$. Sea $E \\ne O$ el segundo corte de la recta $OA$ con la circunferencia que pasa por $M$, $O$ y $D$. Sea $F$ el corte de la recta $EM$ con la recta por $O$ paralela a $AB$. Demuestra que $C$, $D$, $E$, $F$ son concíclicos.",
+    "hints": [
+      "Pon coordenadas: el cuadrado con centro $O$ en el origen y lados paralelos a los ejes.",
+      "Calcula la circunferencia por $M$, $O$, $D$, su segundo corte $E$ con la diagonal, luego $F$, y verifica que los cuatro puntos están en una circunferencia (o usa la potencia de un punto en la recta $EM$)."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2025-P2",
+    "competition": "OMCC",
+    "year": 2025,
+    "number": 2,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Determina la cantidad de enteros $k$ para los que existen enteros positivos $a_1, a_2, \\dots, a_{2025}$ (no necesariamente distintos) tales que $$\\frac{1}{a_1} + \\frac{2}{a_2} + \\cdots + \\frac{2025}{a_{2025}} = k.$$",
+    "hints": [
+      "El mayor valor posible se obtiene con todos los $a_i = 1$. ¿Puede $k$ valer $1$? Prueba $a_i = 2025\\,i$.",
+      "Intenta probar que se alcanzan todos los enteros entre el menor y el mayor: parte de una elección y cambia los $a_i$ de a poco (por ejemplo, de $a_i = 1$ a $a_i = i$, que cambia el término de $i$ a $1$) controlando la suma."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2025-P3",
+    "competition": "OMCC",
+    "year": 2025,
+    "number": 3,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Sea $n > 2$ un entero. Hay $n$ fichas en círculo; al principio hay $n - 1$ fichas negras y una blanca. Fernando hace varios movimientos, uno a la vez. Un movimiento consiste en elegir dos fichas negras consecutivas y una ficha blanca vecina de al menos una de esas dos negras, y cambiar el color de esas tres fichas. Los dos movimientos posibles son: negra, negra, blanca $\\to$ blanca, blanca, negra; y blanca, negra, negra $\\to$ negra, blanca, blanca. Fernando sigue hasta que no puede hacer más movimientos. Para cada $n$, determina la menor cantidad de fichas negras que Fernando puede dejar al final.",
+    "hints": [
+      "Cada movimiento baja en $1$ la cantidad de fichas negras: dejar pocas negras es lo mismo que hacer muchos movimientos. Prueba $n = 3, 4, 5, 6$ a mano.",
+      "Busca un invariante: numera las posiciones y mira, por ejemplo, la suma de las posiciones de las fichas negras módulo $3$ (o módulo $n$), o cómo se desplaza la ficha blanca. Úsalo para acotar y luego construye una secuencia que llegue a la cota."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2025-P4",
+    "competition": "OMCC",
+    "year": 2025,
+    "number": 4,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Ana y Betty visitan un parque nacional formado por $N$ estaciones en fila, numeradas de $1$ a $N$ ($N > 1$ entero), y senderos: entre cada dos estaciones consecutivas hay siempre dos senderos que las unen. Juegan así: Ana y Betty empiezan en extremos opuestos del parque. Cada hora, cada una elige uno de los dos o cuatro senderos que salen de la estación donde está y camina por él hasta una estación consecutiva; al llegar, le manda un mensaje a la otra diciendo a qué estación llegó y espera hasta la siguiente hora para moverse otra vez. Betty gana si logra llegar al extremo opuesto del parque. Ana gana si se encuentra con Betty en un sendero o en una estación antes de que Betty gane. Resulta que Betty conoce muy bien a Ana y siempre puede predecir perfectamente qué sendero va a tomar Ana. Para cada valor de $N$, determina quién tiene estrategia ganadora y descríbela.",
+    "hints": [
+      "Prueba $N = 2, 3, 4$. Ojo: Betty sabe qué sendero tomará Ana, pero las dos se mueven a la vez cada hora.",
+      "Las dos se mueven una estación cada hora, así que la paridad de la distancia entre ellas no cambia: depende de $N$. En un caso pueden coincidir en una estación; en el otro solo se encuentran dentro de un sendero, y ahí Betty puede usar el otro sendero."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2025-P5",
+    "competition": "OMCC",
+    "year": 2025,
+    "number": 5,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Determina todos los enteros positivos $n$ que cumplen: $n^2$ tiene al menos $4$ divisores positivos, y si $1 = d_1 < d_2 < d_3 < d_4$ son los cuatro primeros divisores positivos de $n^2$, entonces $$\\frac{1}{d_2} = \\frac{1}{d_3} + \\frac{1}{d_4} + \\frac1n.$$",
+    "hints": [
+      "$d_2$ es el menor primo $p$ que divide a $n$. Si $n$ es impar, todos los divisores son impares: mira la paridad al poner las fracciones con denominador común.",
+      "Prueba que $d_2 = 2$. Entonces $4 \\mid n^2$, y $d_3$ es $3$ o $4$. Separa casos: si $d_3 = 3$, ¿quién es $d_4$? Si $d_3 = 4$, $d_4$ es $8$ o un primo impar. Despeja $n$ en cada caso y verifica."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2025-P6",
+    "competition": "OMCC",
+    "year": 2025,
+    "number": 6,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo cuyo lado más largo es $BC$, y sea $D$ un punto del segmento $BC$. Sean $J$ y $K$ los incentros de los triángulos $ABD$ y $ACD$. Sea $X$ la reflexión de $A$ respecto de la recta $JK$. Sean $Y$ y $Z$ puntos del segmento $BC$ tales que $BY = AB$ y $CZ = AC$. Demuestra que la medida de $\\angle YXZ$ es constante, es decir, no depende de la elección de $D$.",
+    "hints": [
+      "$BJ$ es la bisectriz de $\\angle ABD = \\angle ABC$ y $BY = BA$: $Y$ es la reflexión de $A$ respecto de la recta $BJ$. Igual, $Z$ es la reflexión de $A$ respecto de $CK$.",
+      "Así $JA = JX = JY$ y $KA = KX = KZ$: $J$ es centro de una circunferencia por $A, X, Y$ y $K$ de una por $A, X, Z$. Calcula $\\angle AXY$ y $\\angle AXZ$ con ángulos centrales y súmalos."
+    ],
+    "verified": true
+  }
+]

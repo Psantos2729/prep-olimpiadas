@@ -1,0 +1,86 @@
+[
+  {
+    "id": "PERU-2016-P1",
+    "competition": "PERU",
+    "year": 2016,
+    "number": 1,
+    "topic": "numeros",
+    "level": 1,
+    "statement": "¿Cuántos múltiplos de $11$ de cuatro cifras, de la forma $\\overline{abcd}$, cumplen $a \\ne b$, $b \\ne c$ y $c \\ne a$?",
+    "hints": [
+      "Criterio del $11$: $\\overline{abcd}$ es múltiplo de $11$ si y solo si $a - b + c - d$ lo es.",
+      "Como $a + c$ y $b + d$ están entre $0$ y $18$, la diferencia $(a + c) - (b + d)$ solo puede valer $0$, $11$ o $-11$. Cuenta cada caso con cuidado y descuenta los que violan $a \\ne b$, $b \\ne c$, $c \\ne a$ (y $a \\ne 0$)."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2016-P2",
+    "competition": "PERU",
+    "year": 2016,
+    "number": 2,
+    "topic": "geometria",
+    "level": 2,
+    "statement": "Sea $\\omega$ una circunferencia. Para cada $n$, sea $A_n$ el área del polígono regular de $n$ lados circunscrito a $\\omega$ y $B_n$ el área del polígono regular de $n$ lados inscrito en $\\omega$. Demuestra que $3A_{2015} + B_{2015} > 4A_{4030}$.",
+    "hints": [
+      "Con radio $1$: $A_n = n \\tan\\frac{\\pi}{n}$ y $B_n = \\frac n2 \\sin\\frac{2\\pi}{n}$.",
+      "Con $t = \\tan\\frac{\\pi}{4030}$, escribe $\\tan\\frac{\\pi}{2015}$ y $\\sin\\frac{2\\pi}{2015}$ en términos de $t$ con las fórmulas del ángulo doble, y reduce todo a una desigualdad entre polinomios en $t$ (recuerda que $0 < t < 1$)."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2016-P3",
+    "competition": "PERU",
+    "year": 2016,
+    "number": 3,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "Diez estudiantes están sentados alrededor de una mesa circular. El profesor tiene una lista de quince problemas y le da seis problemas a cada estudiante, de modo que cada problema se entrega exactamente cuatro veces y dos estudiantes cualesquiera tienen a lo más tres problemas en común. Demuestra que, sin importar cómo reparta el profesor, siempre hay dos estudiantes sentados uno al lado del otro con al menos un problema en común.",
+    "hints": [
+      "Cuenta parejas (estudiante, problema): $10 \\cdot 6 = 60 = 15 \\cdot 4$. Cuenta también ternas (problema, pareja de estudiantes que lo tienen).",
+      "Cada problema lo tienen $4$ estudiantes, que forman $6$ parejas: en total hay $15 \\cdot 6 = 90$ coincidencias. Si los vecinos no comparten nada, esas coincidencias caen en las $45 - 10 = 35$ parejas no vecinas, cada una con a lo más $3$. Compara."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2016-P4",
+    "competition": "PERU",
+    "year": 2016,
+    "number": 4,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "Sea $n$ un entero positivo. Andrés tiene $n + 1$ tarjetas, cada una con un entero positivo escrito, de modo que la suma de los $n + 1$ números es $3n$. Demuestra que Andrés puede poner una o más tarjetas en una caja roja y una o más en una caja azul de modo que la suma de las tarjetas de la caja roja sea el doble de la suma de las de la caja azul. (Algunas tarjetas pueden quedar fuera de las cajas.)",
+    "hints": [
+      "Prueba casos chicos. Como hay $n + 1$ tarjetas que suman $3n$, muchas son pequeñas: ¿cuántas valen $1$ o $2$ como mínimo?",
+      "Haz inducción sobre $n$: quita tarjetas para bajar a un caso con suma $3(n - 1)$ y $n$ tarjetas, o junta dos tarjetas en una. Cuida los casos en que todas las tarjetas son grandes salvo pocas."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2016-P5",
+    "competition": "PERU",
+    "year": 2016,
+    "number": 5,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Encuentra todos los enteros positivos $n$ para los que $2^n + 2021n$ es un cuadrado perfecto.",
+    "hints": [
+      "Separa según la paridad de $n$ y mira la expresión módulo $3$, $4$ u $8$.",
+      "Si $n$ es par y grande, $2^n < 2^n + 2021n < (2^{n/2} + 1)^2 = 2^n + 2^{n/2 + 1} + 1$, así que no puede ser cuadrado: revisa a mano los pares chicos. Para $n$ impar usa congruencias."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2016-P6",
+    "competition": "PERU",
+    "year": 2016,
+    "number": 6,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Dos circunferencias $\\omega_1$ y $\\omega_2$, con centros $O_1$ y $O_2$, se cortan en $A$ y $B$. Una recta $\\ell$ que pasa por $B$ corta de nuevo a $\\omega_1$ en $C$ y a $\\omega_2$ en $D$, de modo que $C, B, D$ aparecen en ese orden. Las tangentes a $\\omega_1$ en $C$ y a $\\omega_2$ en $D$ se cortan en $E$. La recta $AE$ corta de nuevo a la circunferencia circunscrita al triángulo $AO_1O_2$ en $F$. Demuestra que la longitud del segmento $EF$ es constante, es decir, no depende de la elección de $\\ell$.",
+    "hints": [
+      "Por las tangentes, $\\angle ECB = \\angle CAB$ y $\\angle EDB = \\angle DAB$. Concluye que $A, C, E, D$ son concíclicos.",
+      "Calcula los ángulos que forma $AE$ con $AO_1$ y $AO_2$ y prueba que no dependen de $\\ell$; así $F$ queda fijo. Luego compara $EF$ con una longitud fija de la figura (por ejemplo, con semejanzas entre $ACD$ y $AO_1O_2$)."
+    ],
+    "verified": true
+  }
+]

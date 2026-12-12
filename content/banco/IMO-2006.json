@@ -1,0 +1,16 @@
+[
+  {
+    "id": "IMO-2006-P4",
+    "competition": "IMO",
+    "year": 2006,
+    "number": 4,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Encuentra todas las parejas de enteros $(x, y)$ tales que $1 + 2^x + 2^{2x+1} = y^2$.",
+    "hints": [
+      "Para $x \\ge 1$, pasa el $1$ al otro lado y factoriza $y^2 - 1$.",
+      "$2^x(1 + 2^{x+1}) = (y - 1)(y + 1)$. Los factores $y \\pm 1$ son pares y uno solo tiene muchos doses. Escribe $y = 2^{x-1}m \\pm 1$ con $m$ impar, sustituye y acota $m$. Revisa aparte $x \\le 0$."
+    ],
+    "verified": false
+  }
+]

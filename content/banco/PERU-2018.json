@@ -1,0 +1,142 @@
+[
+  {
+    "id": "PERU-2018-P1",
+    "competition": "PERU",
+    "year": 2018,
+    "number": 1,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "Hay $2016$ puntos distintos en una circunferencia. Se permite pasar de un punto a otro saltando $2$ o $3$ puntos hacia adelante, en sentido horario. ¿Cuál es la menor cantidad de saltos necesaria para visitar todos los puntos y volver al punto de partida?",
+    "hints": [
+      "Numera los puntos de $0$ a $2015$. Con $x$ saltos de $2$ e $y$ saltos de $3$ avanzas $2x + 3y$ posiciones, que debe ser múltiplo de $2016$, y necesitas $x + y \\ge 2016$.",
+      "Revisa si se puede dar una sola vuelta ($2x + 3y = 2016$) o dos. Luego busca el mínimo de $x + y$ con un recorrido real que no repita puntos de más, y constrúyelo."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2018-P2",
+    "competition": "PERU",
+    "year": 2018,
+    "number": 2,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Sea $x$ un real positivo tal que los números $x^{-1}$, $x$ y $x^{2018}$ tienen la misma parte fraccionaria: $\\{x^{-1}\\} = \\{x\\} = \\{x^{2018}\\}$. Demuestra que $x = 1$. (Si $x$ es real, su parte fraccionaria es $\\{x\\} = x - \\lfloor x \\rfloor$, donde $\\lfloor x \\rfloor$ es el mayor entero menor o igual que $x$.)",
+    "hints": [
+      "Si $\\{x^{-1}\\} = \\{x\\}$, entonces $x - \\frac1x$ es un entero $k$. ¿De qué ecuación es raíz $x$?",
+      "$x$ es raíz de $x^2 - kx - 1 = 0$. Además $x^{2018} - x$ es entero. Si $k \\ne 0$, $x$ es irracional: usa la otra raíz $-\\frac1x$ y que $x^{m} + (-1/x)^{m}$ es entero para todo $m$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2018-P3",
+    "competition": "PERU",
+    "year": 2018,
+    "number": 3,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $I$ el incentro de un triángulo $ABC$ con $AB \\ne AC$, y sea $M$ el punto medio del arco $BAC$ de la circunferencia circunscrita. La perpendicular a $AI$ por $I$ corta a la recta $BC$ en $D$. La recta $MI$ corta a la circunferencia circunscrita al triángulo $BIC$ en $N$. Demuestra que la recta $DN$ es tangente a la circunferencia circunscrita al triángulo $BIC$.",
+    "hints": [
+      "La circunferencia de $BIC$ tiene centro en el punto medio $L$ del arco $BC$ que no contiene a $A$, que está sobre la recta $AI$.",
+      "Como $L$ está en $AI$ y $DI \\perp AI$, la recta $DI$ es tangente en $I$ a esa circunferencia. Así basta probar $DN = DI$; usa que $M$ y $L$ son diametralmente opuestos y persigue ángulos en $N$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2018-P4",
+    "competition": "PERU",
+    "year": 2018,
+    "number": 4,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Considera los números $$S_1 = \\frac{1}{1 \\cdot 2} + \\frac{1}{1 \\cdot 3} + \\cdots + \\frac{1}{1 \\cdot 2018}, \\quad S_2 = \\frac{1}{2 \\cdot 3} + \\frac{1}{2 \\cdot 4} + \\cdots + \\frac{1}{2 \\cdot 2018},$$ $$S_3 = \\frac{1}{3 \\cdot 4} + \\frac{1}{3 \\cdot 5} + \\cdots + \\frac{1}{3 \\cdot 2018}, \\quad \\dots, \\quad S_{2017} = \\frac{1}{2017 \\cdot 2018}.$$ Demuestra que $S_1 + S_2 + \\cdots + S_{2017}$ no es entero.",
+    "hints": [
+      "La suma es $\\displaystyle\\sum_{1 \\le i < j \\le 2018} \\frac{1}{ij}$. Escríbela con $H = 1 + \\frac12 + \\cdots + \\frac{1}{2018}$ y $Q = 1 + \\frac{1}{2^2} + \\cdots + \\frac{1}{2018^2}$.",
+      "Queda $\\frac{H^2 - Q}{2}$. Estudia la mayor potencia de $2$ (o de un primo bien elegido) en los denominadores: hay un término que domina y los demás no lo cancelan."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2018-P5",
+    "competition": "PERU",
+    "year": 2018,
+    "number": 5,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Encuentra todos los enteros positivos $d$ que se pueden escribir como $$d = \\gcd(|x^2 - y|, |y^2 - z|, |z^2 - x|),$$ donde $x, y, z$ son enteros positivos coprimos dos a dos tales que $x^2 \\ne y$, $y^2 \\ne z$ y $z^2 \\ne x$.",
+    "hints": [
+      "Prueba con números pequeños, por ejemplo $x = 1$ o $x = 2$, y calcula $d$.",
+      "Si un primo $p$ divide a $d$, entonces $y \\equiv x^2$, $z \\equiv y^2 \\equiv x^4$ y $x \\equiv z^2 \\equiv x^8 \\pmod p$. Como $p \\nmid x$ (si no, dividiría también a $y$), queda $x^7 \\equiv 1 \\pmod p$. ¿Qué primos pueden ser? ¿Puede $p^2$ dividir a $d$?"
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2018-P6",
+    "competition": "PERU",
+    "year": 2018,
+    "number": 6,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Sea $n$ un entero positivo. En un tablero de $n \\times n$ se han pegado dos lados opuestos, formando un cilindro. Determina si es posible colocar $n$ reinas en el tablero de modo que ninguna amenace a otra cuando: a) $n = 14$; b) $n = 15$.",
+    "hints": [
+      "En el cilindro las diagonales que llegan al borde pegado continúan del otro lado: en esa dirección las coordenadas se toman módulo $n$.",
+      "Prueba colocaciones de la forma $(i, ai + b)$ con $a$ bien elegido. Para la imposibilidad, suma sobre las reinas las cantidades que deben ser todas distintas módulo $n$ (filas, columnas, $i + j$, $i - j$) y compara con $1 + 2 + \\cdots + n$ módulo $n$: la paridad de $n$ importa."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2018-P7",
+    "competition": "PERU",
+    "year": 2018,
+    "number": 7,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABCD$ un cuadrado fijo y $K$ un punto variable del segmento $AD$. Se construye el cuadrado $KLMN$ de modo que $B$ está en el segmento $LM$ y $C$ está en el segmento $MN$. Sea $T$ el punto de corte de las rectas $LA$ y $ND$. Encuentra el lugar geométrico de $T$ cuando $K$ recorre el segmento $AD$.",
+    "hints": [
+      "Dibuja varias posiciones de $K$ y adivina el lugar geométrico.",
+      "Pon coordenadas con $A = (0, 0)$, $B = (1, 0)$, $C = (1, 1)$, $D = (0, 1)$ y $K = (0, k)$. Usa los ángulos rectos: $M$ ve a $B$ y $C$ con ángulo recto. Calcula $L$, $N$ y luego $T$ en función de la dirección del cuadrado."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2018-P8",
+    "competition": "PERU",
+    "year": 2018,
+    "number": 8,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Para cada pareja de enteros positivos $m$ y $n$ se define $$f_m(n) = \\gcd(n, d_1) + \\gcd(n, d_2) + \\cdots + \\gcd(n, d_k),$$ donde $1 = d_1 < d_2 < \\cdots < d_k = m$ son todos los divisores positivos de $m$. Por ejemplo, $f_4(6) = \\gcd(6, 1) + \\gcd(6, 2) + \\gcd(6, 4) = 5$. a) Encuentra todos los enteros positivos $n$ tales que $f_{2017}(n) = f_n(2017)$. b) Encuentra todos los enteros positivos $n$ tales que $f_6(n) = f_n(6)$.",
+    "hints": [
+      "$2017$ es primo: sus divisores son $1$ y $2017$, así que $f_{2017}(n) = 1 + \\gcd(n, 2017)$.",
+      "Para (b), $f_6(n) = 1 + \\gcd(n, 2) + \\gcd(n, 3) + \\gcd(n, 6)$ toma pocos valores, mientras que $f_n(6) = \\sum_{d \\mid n} \\gcd(6, d)$ crece con la cantidad de divisores de $n$. Acota y revisa los casos."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2018-P9",
+    "competition": "PERU",
+    "year": 2018,
+    "number": 9,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Encuentra el mayor valor posible del entero positivo $N$ para el que existen enteros positivos $a_1, a_2, \\dots, a_N$ tales que $$a_n = \\sqrt{(a_{n-1})^2 + 2018\\, a_{n-2}} \\quad \\text{para } n = 3, 4, \\dots, N.$$",
+    "hints": [
+      "Eleva al cuadrado: $a_n^2 - a_{n-1}^2 = 2018\\, a_{n-2}$.",
+      "Así $(a_n - a_{n-1})(a_n + a_{n-1}) = 2018\\, a_{n-2}$ y la sucesión crece. Si es larga, $a_n + a_{n-1}$ es mucho mayor que $a_{n-2}$ y la diferencia $a_n - a_{n-1}$ se hace cada vez más chica, pero tiene que ser al menos $1$. Cuantifica esto."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2018-P10",
+    "competition": "PERU",
+    "year": 2018,
+    "number": 10,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Sea $n$ un entero positivo. Alex juega en una fila de $9$ casillas, al principio vacías. En cada turno debe hacer exactamente uno de estos movimientos: (i) elegir un número de la forma $2^j$, con $j$ entero no negativo, y ponerlo en una casilla vacía; (ii) elegir dos casillas (no necesariamente consecutivas) con el mismo número, digamos $2^j$, cambiar el número de una de ellas por $2^{j+1}$ y borrar el de la otra. Al final del juego una casilla tiene el número $2^n$ y las demás están vacías. Determina, en función de $n$, la mayor cantidad de turnos que puede hacer Alex.",
+    "hints": [
+      "Prueba con $n$ pequeño y menos casillas. La suma de los números en el tablero sube con (i) y no cambia con (ii).",
+      "Cada (ii) quita un número del tablero y cada (i) agrega uno, así que los turnos son $2 \\cdot (\\text{cantidad de veces que usas (i)}) - 1$. Maximiza cuántos números pones: con solo $9$ casillas, piensa en escribir $2^n$ como suma de potencias de $2$ usando pocas casillas a la vez."
+    ],
+    "verified": true
+  }
+]

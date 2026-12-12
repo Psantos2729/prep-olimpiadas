@@ -1,0 +1,16 @@
+[
+  {
+    "id": "IMO-2019-P1",
+    "competition": "IMO",
+    "year": 2019,
+    "number": 1,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Encuentra todas las funciones $f: \\mathbb Z \\to \\mathbb Z$ tales que, para todos los enteros $a$ y $b$, $$f(2a) + 2f(b) = f(f(a + b)).$$",
+    "hints": [
+      "Pon $a = 0$ y luego cambia los papeles para comparar dos expresiones de $f(f(\\cdot))$.",
+      "Con $a = 0$: $f(0) + 2f(b) = f(f(b))$. Con $(a, b) \\to (a + b, 0)$ y comparando sale $f(2a) = 2f(a) - f(0)$, y luego $f(b+1) - f(b)$ constante: $f$ es lineal. Sustituye $f(x) = mx + c$."
+    ],
+    "verified": false
+  }
+]

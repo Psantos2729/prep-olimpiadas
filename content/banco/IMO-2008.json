@@ -1,0 +1,16 @@
+[
+  {
+    "id": "IMO-2008-P1",
+    "competition": "IMO",
+    "year": 2008,
+    "number": 1,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo acutángulo con ortocentro $H$. La circunferencia que pasa por $H$ con centro en el punto medio de $BC$ corta a la recta $BC$ en $A_1$ y $A_2$. De igual forma se definen $B_1, B_2$ (centro en el punto medio de $CA$) y $C_1, C_2$ (centro en el punto medio de $AB$). Demuestra que los seis puntos están en una circunferencia.",
+    "hints": [
+      "El candidato natural a centro es el circuncentro $O$. ¿Qué tienes que probar sobre $OA_1$?",
+      "Con $M_a$ el punto medio de $BC$, Pitágoras da $OA_1^2 = OM_a^2 + M_aA_1^2 = OM_a^2 + M_aH^2$. Basta ver que esa cantidad es la misma para los tres lados: escríbela con vectores desde $O$, usando $\\vec H = \\vec A + \\vec B + \\vec C$, y debe quedar simétrica."
+    ],
+    "verified": false
+  }
+]

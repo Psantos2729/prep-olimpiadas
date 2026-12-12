@@ -1,0 +1,16 @@
+[
+  {
+    "id": "OMCC-2008-P1",
+    "competition": "OMCC",
+    "year": 2008,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Determina el menor entero positivo $N$ tal que la suma de sus dígitos es $100$ y la suma de los dígitos de $2N$ es $110$.",
+    "hints": [
+      "Al duplicar, cada dígito se duplica, pero un dígito $\\ge 5$ genera un acarreo. ¿Cuánto baja la suma de dígitos por cada acarreo?",
+      "Cada acarreo resta $9$: la suma de dígitos de $2N$ es $2 \\cdot 100 - 9 \\cdot (\\text{número de dígitos} \\ge 5)$. Así hay exactamente $10$ dígitos $\\ge 5$. Para que $N$ sea mínimo quieres pocos dígitos y los más chicos adelante."
+    ],
+    "verified": false
+  }
+]

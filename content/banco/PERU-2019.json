@@ -1,0 +1,86 @@
+[
+  {
+    "id": "PERU-2019-P1",
+    "competition": "PERU",
+    "year": 2019,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Encuentra todos los enteros positivos $a$ y $b$ tales que $$\\frac{a^b + b^a}{a^a - b^b}$$ es un entero.",
+    "hints": [
+      "Si $a = b$ el denominador es $0$. Supón $a \\ne b$ y compara tamaños: ¿quién es más grande, $|a^a - b^b|$ o $a^b + b^a$?",
+      "Si $a > b$, para $a$ grande $a^a - b^b$ supera a $a^b + b^a$ (y el cociente no puede ser $0$). Acota con cuidado, revisa a mano los casos chicos y haz lo mismo con $a < b$, donde el denominador es negativo."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2019-P2",
+    "competition": "PERU",
+    "year": 2019,
+    "number": 2,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $AB$ un diámetro de una circunferencia $\\Gamma$ con centro $O$. Sea $CD$ una cuerda perpendicular a $AB$, y sea $E$ el punto medio de $CO$. La recta $AE$ corta a $\\Gamma$ en el punto $F$, y el segmento $BC$ corta a $AF$ y a $DF$ en $M$ y $N$, respectivamente. La circunferencia de $DMN$ corta a $\\Gamma$ en el punto $K$. Demuestra que $KM = MB$.",
+    "hints": [
+      "Como $CD \\perp AB$ y $AB$ es diámetro, $AB$ es la mediatriz de $CD$: $AC = AD$ y $BC = BD$, y los arcos $AC$ y $AD$ son iguales.",
+      "Para $KM = MB$ basta probar $\\angle MKB = \\angle MBK$. Pasa esos ángulos a arcos de $\\Gamma$ y a ángulos de la circunferencia $DMN$; usa que $E$ es punto medio de $CO$ (quizá con coordenadas, poniendo $O$ en el origen)."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2019-P3",
+    "competition": "PERU",
+    "year": 2019,
+    "number": 3,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Sea $A$ la cantidad de formas de partir el conjunto $\\{1, 2, \\dots, n\\}$ en subconjuntos no vacíos. Sea $B$ la cantidad de formas de partir el conjunto $\\{1, 2, \\dots, n, n + 1\\}$ en subconjuntos no vacíos de modo que números consecutivos queden en subconjuntos distintos. Las particiones que solo difieren en el orden de los subconjuntos se consideran iguales. Demuestra que $A = B$.",
+    "hints": [
+      "Cuenta a mano para $n = 1, 2, 3$ y comprueba que coinciden.",
+      "Busca una biyección: a partir de una partición de $\\{1, \\dots, n\\}$ cualquiera, recorre cada bloque y 'separa' los consecutivos que están juntos usando el elemento nuevo $n + 1$ y corrimientos. O prueba que ambos números cumplen la misma recurrencia en $n$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2019-P4",
+    "competition": "PERU",
+    "year": 2019,
+    "number": 4,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "Los enteros del $1$ al $9$ están escritos en las casillas de una tabla de $3 \\times 3$. Una operación consiste en tomar cualquier fila o columna y cambiar sus números $a, b, c$ por los números no negativos $a - x, b - x, c + x$, o bien por $a + x, b - x, c - x$, donde $x$ es un número positivo que puede variar en cada operación. (1) ¿Existe una sucesión de operaciones con la que los $9$ números queden iguales, partiendo de cada una de estas tablas? $$a)\\ \\begin{matrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 7 & 8 & 9 \\end{matrix} \\qquad b)\\ \\begin{matrix} 2 & 8 & 5 \\\\ 9 & 3 & 4 \\\\ 6 & 7 & 1 \\end{matrix}$$ (2) Determina el mayor valor al que pueden quedar iguales los $9$ números después de algunas operaciones.",
+    "hints": [
+      "Colorea la tabla como un tablero de ajedrez, con las esquinas negras. En cada operación, ¿qué pasa con la suma de las casillas negras? ¿Y con la de las blancas?",
+      "La suma de las $5$ negras no cambia y la de las $4$ blancas baja $x$. Si al final todas valen $m$, entonces $5m$ es la suma negra inicial y $4m$ no supera la blanca. Revisa cada tabla y luego construye las operaciones."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2019-P5",
+    "competition": "PERU",
+    "year": 2019,
+    "number": 5,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Azambuja escribe un número racional $q$ en un pizarrón. Una operación consiste en borrar $q$ y cambiarlo por $q + 1$, por $q - 1$, o por $\\frac{q - 1}{2q - 1}$ si $q \\ne \\frac12$. La meta de Azambuja es escribir el número $\\frac{1}{2018}$ después de una cantidad finita de operaciones. a) Demuestra que si el número inicial es $0$, Azambuja no puede lograr su meta. b) Encuentra todos los números iniciales con los que Azambuja puede lograr su meta.",
+    "hints": [
+      "Aplica dos veces la operación $q \\mapsto \\frac{q - 1}{2q - 1}$: ¿qué obtienes? Así todas las operaciones se pueden deshacer.",
+      "Escribe $q = \\frac ab$ en forma reducida ($b > 0$) y mira cómo cambian $a$ y $b$ con cada operación. Busca algo que no cambie, como el residuo de $b$ (o de $a + b$) módulo un número pequeño, que separe $0$ de $\\frac{1}{2018}$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2019-P6",
+    "competition": "PERU",
+    "year": 2019,
+    "number": 6,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Dos polinomios del mismo grado $A(x) = a_n x^n + \\cdots + a_1 x + a_0$ y $B(x) = b_n x^n + \\cdots + b_1 x + b_0$ se llaman amigos si los coeficientes $b_0, b_1, \\dots, b_n$ son una permutación de los coeficientes $a_0, a_1, \\dots, a_n$. Sean $P(x)$ y $Q(x)$ dos polinomios amigos con coeficientes enteros. Si $P(16) = 3^{2020}$, encuentra el menor valor posible de $|Q(3^{2020})|$.",
+    "hints": [
+      "Los coeficientes son los mismos, así que $P(1) = Q(1)$. Recuerda que $a - b$ divide a $R(a) - R(b)$ para cualquier polinomio $R$ con coeficientes enteros.",
+      "Así $P(16) \\equiv P(1) \\pmod{15}$ y $Q(3^{2020}) \\equiv Q(1) = P(1) \\pmod{3^{2020} - 1}$. Combina ambas usando el divisor común de $15$ y $3^{2020} - 1$; luego construye $P$ y $Q$ que alcancen el valor."
+    ],
+    "verified": true
+  }
+]

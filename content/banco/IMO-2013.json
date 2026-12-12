@@ -1,0 +1,16 @@
+[
+  {
+    "id": "IMO-2013-P4",
+    "competition": "IMO",
+    "year": 2013,
+    "number": 4,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo acutángulo con ortocentro $H$ y sea $W$ un punto del lado $BC$, estrictamente entre $B$ y $C$. Sean $M$ y $N$ los pies de las alturas desde $B$ y $C$. Sea $\\omega_1$ la circunferencia de $BWN$ y $X$ el punto de $\\omega_1$ tal que $WX$ es diámetro. Sea $\\omega_2$ la de $CWM$ y $Y$ el punto de $\\omega_2$ tal que $WY$ es diámetro. Demuestra que $X$, $Y$ y $H$ están alineados.",
+    "hints": [
+      "Sea $Z$ el segundo punto común de $\\omega_1$ y $\\omega_2$. Como $WX$ y $WY$ son diámetros, ¿qué ángulos rectos ves en $Z$?",
+      "$\\angle WZX = \\angle WZY = 90^\\circ$, así que $X, Z, Y$ están alineados. Falta que $H$ esté en esa recta: prueba que $A$, $H$, $Z$ están alineados con el eje radical (potencia de $A$: $AN \\cdot AB = AM \\cdot AC$) y que $\\angle HZW = 90^\\circ$."
+    ],
+    "verified": false
+  }
+]

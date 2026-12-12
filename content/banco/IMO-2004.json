@@ -1,0 +1,16 @@
+[
+  {
+    "id": "IMO-2004-P1",
+    "competition": "IMO",
+    "year": 2004,
+    "number": 1,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo acutángulo con $AB \\ne AC$. La circunferencia de diámetro $BC$ corta a $AB$ y $AC$ en $M$ y $N$. Sea $O$ el punto medio de $BC$. Las bisectrices de $\\angle BAC$ y de $\\angle MON$ se cortan en $R$. Demuestra que las circunferencias circunscritas de $BMR$ y $CNR$ tienen un punto común sobre $BC$.",
+    "hints": [
+      "$OM = ON$, así que la bisectriz de $\\angle MON$ es la mediatriz de $MN$. ¿Dónde corta la bisectriz de $\\angle A$ a esa mediatriz?",
+      "$R$ está en la circunferencia de $AMN$ (punto medio del arco $MN$). Toma $L$, el pie de la bisectriz desde $A$ sobre $BC$, y prueba que $BMRL$ y $CNRL$ son cíclicos persiguiendo ángulos."
+    ],
+    "verified": false
+  }
+]

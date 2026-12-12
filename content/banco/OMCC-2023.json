@@ -1,0 +1,86 @@
+[
+  {
+    "id": "OMCC-2023-P1",
+    "competition": "OMCC",
+    "year": 2023,
+    "number": 1,
+    "topic": "numeros",
+    "level": 1,
+    "statement": "Hay que colorear los enteros mayores o iguales que $1$ con la siguiente regla: cada número se pinta de azul o de rojo de modo que la suma de dos números cualesquiera (no necesariamente distintos) del mismo color es azul. Determina todas las coloraciones posibles de los enteros mayores o iguales que $1$ que cumplen la regla.",
+    "hints": [
+      "Prueba coloraciones simples: todo azul; los impares rojos y los pares azules.",
+      "Si $a$ es rojo, $2a$ es azul; y dos azules suman azul. Toma el menor número rojo $r$ y estudia qué colores quedan obligados para $r + 1, r + 2, \\dots$ y para los menores que $r$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2023-P2",
+    "competition": "OMCC",
+    "year": 2023,
+    "number": 2,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Octavio escribe un entero $n \\ge 1$ en un pizarrón y empieza un proceso en el que, en cada paso, borra el entero $k$ escrito y lo cambia por uno de estos números: $$3k - 1, \\qquad 2k + 1, \\qquad \\frac k2,$$ siempre que el resultado sea entero. Demuestra que, para cualquier entero $n \\ge 1$, Octavio puede escribir el número $3^{2023}$ después de una cantidad finita de pasos.",
+    "hints": [
+      "Busca combinaciones que suban o bajen de a poco. Por ejemplo, si $k$ es impar, ¿a qué número llegas con $k \\to 3k - 1 \\to \\frac{3k - 1}{2}$?",
+      "Prueba que desde cualquier $n$ puedes bajar a un número pequeño (como $1$ o $2$) y que desde ahí puedes subir hasta $3^{2023}$. Encadena las dos partes."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2023-P3",
+    "competition": "OMCC",
+    "year": 2023,
+    "number": 3,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Sean $a$, $b$ y $c$ reales positivos con $ab + bc + ca = 1$. Demuestra que $$\\frac{a^3}{a^2 + 3b^2 + 3ab + 2bc} + \\frac{b^3}{b^2 + 3c^2 + 3bc + 2ca} + \\frac{c^3}{c^2 + 3a^2 + 3ca + 2ab} > \\frac{1}{6(a^2 + b^2 + c^2)^2}.$$",
+    "hints": [
+      "Escribe cada término como $\\frac{a^4}{a \\cdot (\\text{denominador})}$ y usa la forma de fracciones de Cauchy-Schwarz.",
+      "Queda $\\ge \\frac{(a^2 + b^2 + c^2)^2}{\\sum a(a^2 + 3b^2 + 3ab + 2bc)}$, y esa suma de abajo es exactamente $(a + b + c)^3$. Con $ab + bc + ca = 1$, $(a + b + c)^2 = s + 2$ donde $s = a^2 + b^2 + c^2 \\ge 1$; compara."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2023-P4",
+    "competition": "OMCC",
+    "year": 2023,
+    "number": 4,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Un número de cuatro cifras $n = \\overline{abcd}$, donde $a, b, c, d$ son dígitos y $a \\ne 0$, es guanaco si el producto $\\overline{ab} \\times \\overline{cd}$ es un divisor positivo de $n$. Encuentra todos los números guanacos.",
+    "hints": [
+      "Escribe $n = 100x + y$ con $x = \\overline{ab}$ e $y = \\overline{cd}$. La condición es $xy \\mid 100x + y$ (con $y \\ne 0$).",
+      "De ahí $x \\mid y$. Con $y = tx$ (y $t \\le 9$, porque $x \\ge 10$ e $y < 100$), la condición queda $tx \\mid 100 + t$. Revisa los pocos valores de $t$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2023-P5",
+    "competition": "OMCC",
+    "year": 2023,
+    "number": 5,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo acutángulo con $AB < AC$ y sea $\\Gamma$ la circunferencia que pasa por $A$, $B$ y $C$. Sea $D$ el punto diametralmente opuesto a $A$ en $\\Gamma$ y $\\ell$ la tangente a $\\Gamma$ por $D$. Sean $P$ el corte de $BC$ con $\\ell$, $Q \\ne A$ el corte de $AP$ con $\\Gamma$, y $R$ el corte de $QD$ con la altura desde $A$ del triángulo $ABC$. Sean $S$ el corte de $AB$ con $\\ell$ y $T$ el corte de $AC$ con $\\ell$. Demuestra que $S$ y $T$ están en la circunferencia que pasa por $A$, $Q$ y $R$.",
+    "hints": [
+      "$AD$ es diámetro y $\\ell$ es tangente en $D$, así que $\\ell \\perp AD$. También $\\angle AQD = 90^\\circ$.",
+      "La potencia de $P$ da $PD^2 = PQ \\cdot PA = PB \\cdot PC$. Persigue ángulos: $\\angle AST = 90^\\circ - \\angle SAD$; relaciónalo con $\\angle AQR$ usando que la altura desde $A$ y $AD$ son isogonales."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OMCC-2023-P6",
+    "competition": "OMCC",
+    "year": 2023,
+    "number": 6,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "En un estanque hay $n \\ge 3$ piedras en círculo. Una princesa quiere etiquetar las piedras con los números $1, 2, \\dots, n$ en algún orden y luego poner algunos sapos sobre las piedras. Una vez colocados todos, los sapos empiezan a saltar en sentido horario con esta regla: cuando un sapo llega a la piedra con la etiqueta $k$, espera $k$ minutos y luego salta a la piedra vecina. ¿Cuál es la mayor cantidad de sapos para la que la princesa puede etiquetar las piedras y colocar los sapos de modo que nunca haya dos sapos ocupando una piedra al mismo tiempo? (Una piedra está ocupada por dos sapos a la vez solo si hay dos sapos en ella durante al menos un minuto.)",
+    "hints": [
+      "Prueba con $n = 3$ y $n = 4$. Cada sapo da una vuelta completa en $1 + 2 + \\cdots + n = \\frac{n(n+1)}{2}$ minutos, el mismo tiempo para todos.",
+      "Mira la piedra con etiqueta $n$: en cada vuelta, cada sapo la ocupa $n$ minutos seguidos. Eso da una cota para la cantidad de sapos. Para el ejemplo, ordena las etiquetas para que los sapos lleguen a esa piedra justo cuando el anterior sale."
+    ],
+    "verified": true
+  }
+]

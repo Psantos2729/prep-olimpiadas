@@ -1,0 +1,16 @@
+[
+  {
+    "id": "IMO-2001-P2",
+    "competition": "IMO",
+    "year": 2001,
+    "number": 2,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Demuestra que para todos los reales positivos $a, b, c$: $$\\frac{a}{\\sqrt{a^2 + 8bc}} + \\frac{b}{\\sqrt{b^2 + 8ca}} + \\frac{c}{\\sqrt{c^2 + 8ab}} \\ge 1.$$",
+    "hints": [
+      "Busca una cota para cada término por separado de la forma $\\frac{a^r}{a^r + b^r + c^r}$, con un exponente $r$ bien elegido.",
+      "Con $r = \\frac43$ se cumple $\\frac{a}{\\sqrt{a^2 + 8bc}} \\ge \\frac{a^{4/3}}{a^{4/3} + b^{4/3} + c^{4/3}}$. Elevando al cuadrado se reduce a una desigualdad que sale con AM-GM. Suma las tres."
+    ],
+    "verified": false
+  }
+]

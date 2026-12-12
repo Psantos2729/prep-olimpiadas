@@ -1,0 +1,16 @@
+[
+  {
+    "id": "OMCC-2014-P1",
+    "competition": "OMCC",
+    "year": 2014,
+    "number": 1,
+    "topic": "numeros",
+    "level": 1,
+    "statement": "Un entero positivo es *tico* si es el producto de tres primos distintos cuya suma es $74$. Verifica que $2014$ es tico. ¿Cuál es el siguiente año tico? ¿Cuál será el último año tico de la historia?",
+    "hints": [
+      "Factoriza $2014$. Si $p + q + r = 74$ con tres primos distintos, ¿puede faltar el $2$?",
+      "Tres primos impares suman un impar, así que uno es $2$ y los otros dos suman $72$. Lista las parejas de primos que suman $72$, calcula $2pq$ para cada una y ordena."
+    ],
+    "verified": false
+  }
+]

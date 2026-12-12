@@ -1,0 +1,16 @@
+[
+  {
+    "id": "OIM-2015-P1",
+    "competition": "OIM",
+    "year": 2015,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "El número $125$ se puede escribir como suma de varios enteros mayores que $1$ que son primos entre sí dos a dos. ¿Cuál es la mayor cantidad de sumandos posible?",
+    "hints": [
+      "Si los sumandos son coprimos dos a dos, cada primo divide a lo más a uno. Para tener muchos sumandos conviene que sean pequeños.",
+      "Cada sumando tiene al menos un factor primo propio, así que con $k$ sumandos la suma es al menos la suma de los $k$ primeros primos. Suma $2 + 3 + 5 + 7 + \\dots$ hasta pasar $125$ y luego construye un ejemplo ajustando un sumando."
+    ],
+    "verified": false
+  }
+]

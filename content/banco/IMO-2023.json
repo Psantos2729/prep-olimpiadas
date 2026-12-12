@@ -1,0 +1,86 @@
+[
+  {
+    "id": "IMO-2023-P1",
+    "competition": "IMO",
+    "year": 2023,
+    "number": 1,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Determina todos los enteros compuestos $n > 1$ con la siguiente propiedad: si $d_1, d_2, \\dots, d_k$ son todos los divisores positivos de $n$ con $1 = d_1 < d_2 < \\cdots < d_k = n$, entonces $d_i$ divide a $d_{i+1} + d_{i+2}$ para todo $1 \\le i \\le k - 2$.",
+    "hints": [
+      "Prueba con potencias de un primo, $n = p^r$: los divisores son $1, p, p^2, \\dots$",
+      "Si $n$ tiene dos primos $p < q$, usa la simetría $d_i d_{k+1-i} = n$ para pasar la condición en los últimos divisores ($d_{k-2} \\mid d_{k-1} + d_k$) a una sobre los primeros, y mira qué dice sobre $p$ y el siguiente divisor."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2023-P2",
+    "competition": "IMO",
+    "year": 2023,
+    "number": 2,
+    "topic": "geometria",
+    "level": 4,
+    "statement": "Sea $ABC$ un triángulo acutángulo con $AB < AC$ y sea $\\Omega$ su circunferencia circunscrita. Sea $S$ el punto medio del arco $CB$ de $\\Omega$ que contiene a $A$. La perpendicular desde $A$ a $BC$ corta a $BS$ en $D$ y corta de nuevo a $\\Omega$ en $E \\ne A$. La recta por $D$ paralela a $BC$ corta a la recta $BE$ en $L$. Sea $\\omega$ la circunferencia de $BDL$ y sea $P \\ne B$ su otro punto común con $\\Omega$. Demuestra que la recta tangente a $\\omega$ en $P$ corta a la recta $BS$ en un punto de la bisectriz interior de $\\angle BAC$.",
+    "hints": [
+      "$S$ es el punto medio del arco que contiene a $A$, así que $AS$ es la bisectriz exterior de $\\angle BAC$ y la interior pasa por el punto $S'$ diametralmente opuesto a $S$.",
+      "Llama $X$ al corte de $AS'$ con $BS$. Quieres ver que $XP$ es tangente a $\\omega$; basta probar que $\\angle XPB$ es igual al ángulo inscrito correspondiente en $\\omega$, o que $XP^2$ es la potencia de $X$ respecto de $\\omega$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2023-P3",
+    "competition": "IMO",
+    "year": 2023,
+    "number": 3,
+    "topic": "algebra",
+    "level": 4,
+    "statement": "Para cada entero $k \\ge 2$, determina todas las sucesiones infinitas de enteros positivos $a_1, a_2, \\dots$ para las que existe un polinomio $P$ de la forma $$P(x) = x^k + c_{k-1} x^{k-1} + \\cdots + c_1 x + c_0,$$ con $c_0, c_1, \\dots, c_{k-1}$ enteros no negativos, tal que $$P(a_n) = a_{n+1} a_{n+2} \\cdots a_{n+k}$$ para todo entero $n \\ge 1$.",
+    "hints": [
+      "Prueba las progresiones aritméticas $a_n = a_1 + (n - 1)d$ con $d \\ge 0$ y $P(x) = (x + d)(x + 2d) \\cdots (x + kd)$.",
+      "Dividiendo dos igualdades consecutivas, $\\frac{P(a_{n+1})}{P(a_n)} = \\frac{a_{n+k+1}}{a_{n+1}}$. Prueba que la sucesión es no decreciente y luego que las diferencias $a_{n+1} - a_n$ son eventualmente constantes."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2023-P4",
+    "competition": "IMO",
+    "year": 2023,
+    "number": 4,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Sean $x_1, x_2, \\dots, x_{2023}$ reales positivos distintos dos a dos tales que $$a_n = \\sqrt{(x_1 + x_2 + \\cdots + x_n)\\left(\\frac{1}{x_1} + \\frac{1}{x_2} + \\cdots + \\frac{1}{x_n}\\right)}$$ es entero para todo $n = 1, 2, \\dots, 2023$. Demuestra que $a_{2023} \\ge 3034$.",
+    "hints": [
+      "$a_1 = 1$ y $a_n$ crece estrictamente; como son enteros, $a_{n+1} \\ge a_n + 1$.",
+      "Prueba que $a_{n+2} \\ge a_n + 3$: subir solo $1$ dos veces seguidas obligaría a que $x_{n+1} = x_{n+2}$ (usa Cauchy-Schwarz con cuidado). Con eso, $a_{2023} \\ge 1 + 3 \\cdot 1011$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2023-P5",
+    "competition": "IMO",
+    "year": 2023,
+    "number": 5,
+    "topic": "combinatoria",
+    "level": 4,
+    "statement": "Sea $n$ un entero positivo. Un triángulo japonés consiste en $1 + 2 + \\cdots + n$ círculos dispuestos en forma de triángulo equilátero de modo que, para cada $i = 1, 2, \\dots, n$, la fila $i$ tiene exactamente $i$ círculos, de los cuales exactamente uno está pintado de rojo. Un camino ninja en un triángulo japonés es una sucesión de $n$ círculos que empieza en la fila de arriba, pasa repetidamente de un círculo a uno de los dos que tiene inmediatamente abajo y termina en la fila de abajo. En términos de $n$, encuentra el mayor $k$ tal que en todo triángulo japonés hay un camino ninja con al menos $k$ círculos rojos.",
+    "hints": [
+      "Prueba con $n$ pequeño. La respuesta crece muy despacio, del orden de $\\log_2 n$.",
+      "Para cada círculo guarda el máximo de rojos de un camino que termina en él. Fila por fila, estudia cuántos círculos alcanzan cada valor y prueba que la cantidad de círculos con valor $\\ge j$ crece lo suficiente para que el valor máximo suba cada vez que la fila se duplica. Para el ejemplo, coloca los rojos para frenar ese crecimiento."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2023-P6",
+    "competition": "IMO",
+    "year": 2023,
+    "number": 6,
+    "topic": "geometria",
+    "level": 4,
+    "statement": "Sea $ABC$ un triángulo equilátero. Sean $A_1, B_1, C_1$ puntos interiores de $ABC$ tales que $BA_1 = A_1C$, $CB_1 = B_1A$, $AC_1 = C_1B$ y $$\\angle BA_1C + \\angle CB_1A + \\angle AC_1B = 480^\\circ.$$ Sean $A_2$ el corte de $BC_1$ y $CB_1$, $B_2$ el corte de $CA_1$ y $AC_1$, y $C_2$ el corte de $AB_1$ y $BA_1$. Demuestra que si el triángulo $A_1B_1C_1$ es escaleno, las circunferencias de $AA_1A_2$, $BB_1B_2$ y $CC_1C_2$ pasan por dos puntos comunes. (Un triángulo escaleno no tiene dos lados iguales.)",
+    "hints": [
+      "$A_1$ está en la mediatriz de $BC$, que pasa por $A$. Escribe los ángulos de la base de los triángulos isósceles $BA_1C$, $CB_1A$, $AC_1B$: ¿cuánto suman?",
+      "Que tres circunferencias pasen por dos puntos comunes equivale a que tengan el mismo eje radical: basta encontrar dos puntos con la misma potencia respecto de las tres. Busca primero puntos concíclicos (por ejemplo, $B_1$, $C_1$, $A_2$ con algún otro) que den igualdades de potencia."
+    ],
+    "verified": true
+  }
+]

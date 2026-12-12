@@ -1,0 +1,16 @@
+[
+  {
+    "id": "IMO-1988-P6",
+    "competition": "IMO",
+    "year": 1988,
+    "number": 6,
+    "topic": "numeros",
+    "level": 4,
+    "statement": "Sean $a$ y $b$ enteros positivos tales que $ab + 1$ divide a $a^2 + b^2$. Demuestra que $\\dfrac{a^2 + b^2}{ab + 1}$ es un cuadrado perfecto.",
+    "hints": [
+      "Llama $k$ al cociente y fíjalo. Piensa la igualdad $a^2 + b^2 = k(ab + 1)$ como una cuadrática en $a$.",
+      "Salto de Vieta: si $(a, b)$ es solución con $a + b$ mínima y $a \\ge b$, la otra raíz de $x^2 - kbx + b^2 - k = 0$ es $a' = kb - a = \\frac{b^2 - k}{a}$. Prueba que $a'$ es un entero $\\ge 0$ menor que $a$; si $a' > 0$ contradice la minimalidad, así que $a' = 0$ y $k = b^2$."
+    ],
+    "verified": false
+  }
+]

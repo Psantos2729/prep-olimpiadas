@@ -4,7 +4,10 @@
   "title": "Herón sin ángulo recto",
   "source": "Clásico",
   "statement": "Halla el área del triángulo de lados $9$, $10$ y $17$.",
-  "hints": [],
+  "hints": [
+    "No hay ángulo recto a la vista. Hay una fórmula para el área que solo usa los tres lados.",
+    "Herón: área $= \\sqrt{s(s-a)(s-b)(s-c)}$ con $s$ el semiperímetro. Para sacar la raíz, factoriza lo de adentro en primos."
+  ],
   "solution": "**Respuesta: $36$.**\n\n**Paso 1, semiperímetro.** $s = \\frac{9 + 10 + 17}{2} = 18$.\n\n**Paso 2, Herón.** $\\sqrt{18 \\cdot (18 - 9) \\cdot (18 - 10) \\cdot (18 - 17)} = \\sqrt{18 \\cdot 9 \\cdot 8 \\cdot 1} = \\sqrt{1296}$.\n\n**Paso 3, la raíz.** $1296 = 2^4 \\cdot 3^4$, así que la raíz es $2^2 \\cdot 3^2 = 36$.",
   "answerHash": "77dc793d7230f35f887539fe31363da3b157055f46410e57a02ed4b29621df8f"
 }

@@ -19,3 +19,7 @@ export function retryWaitMs(rec: ExamRecord | undefined, now = Date.now()): numb
 /** Cada problema del examen vale 7 puntos, como en olimpiada. */
 export const examPercent = (scores: number[]) =>
   scores.length ? Math.round((100 * scores.reduce((a, b) => a + b, 0)) / (7 * scores.length)) : 0;
+
+/** Tope de puntos de un problema de examen o repaso según el nivel de ayuda abierto (0 = ninguno, 3 = solución). */
+export const HINT_CAP = [7, 5, 3, 0];
+export const capScore = (score: number, level = 0) => Math.min(score, HINT_CAP[Math.min(level, 3)]);

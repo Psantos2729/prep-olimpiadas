@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Dos hojas",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Mira un camino que sea lo más largo posible. ¿Qué puedes decir de sus extremos?",
+    "Si el extremo $v_0$ tuviera otro vecino $w$, o $w$ está en el camino (y se forma un ciclo) o no está (y el camino se alarga). Las dos cosas son imposibles. Lo mismo para el otro extremo."
+  ],
   "statement": "Prueba que todo árbol con $n \\ge 2$ vértices tiene al menos dos hojas (vértices de grado $1$).",
   "rubric": [
     {

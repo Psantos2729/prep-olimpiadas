@@ -4,7 +4,10 @@
   "title": "Suma de cuadrados de raíces",
   "source": "Clásico",
   "statement": "Sean $r, s, t$ las raíces de $x^3 - 5x^2 + 2x + 8$. Calcula $r^2 + s^2 + t^2$.",
-  "hints": [],
+  "hints": [
+    "Escribe $r^2 + s^2 + t^2$ usando $(r + s + t)^2$.",
+    "$(r+s+t)^2 = r^2 + s^2 + t^2 + 2(rs + st + tr)$. Saca $r + s + t$ y $rs + st + tr$ de Vieta y despeja."
+  ],
   "solution": "**Respuesta: $21$.**\n\n**Paso 1, Vieta.** $r + s + t = 5$, $rs + st + tr = 2$.\n\n**Paso 2, cuadrados.** $r^2 + s^2 + t^2 = 5^2 - 2 \\cdot 2 = 21$.",
   "answerHash": "a432415c4432ac0f3d24a151ae3d893462fa420510da24af2d7d09fec5606126"
 }

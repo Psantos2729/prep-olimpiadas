@@ -4,7 +4,10 @@
   "title": "Raíz de la suma de cuadrados",
   "source": "Clásico",
   "statement": "En el pizarrón están $1, 2, \\dots, 24$. En cada paso se borran dos números $a, b$ y se escribe $\\sqrt{a^2 + b^2}$. Al final queda un solo número. ¿Cuál es?",
-  "hints": [],
+  "hints": [
+    "Busca una cantidad que no cambie en cada paso. Fíjate en $\\left(\\sqrt{a^2 + b^2}\\right)^2$.",
+    "La suma de los **cuadrados** de los números del pizarrón no cambia. Al inicio es $1^2 + \\dots + 24^2 = \\frac{24 \\cdot 25 \\cdot 49}{6}$. Al final hay un solo número $F$ y su cuadrado es esa suma."
+  ],
   "solution": "**Respuesta: $70$.**\n\n**Paso 1, el invariante.** Al cambiar $a, b$ por $\\sqrt{a^2 + b^2}$, la suma de los **cuadrados** de los números del pizarrón no cambia: $a^2 + b^2 = \\left(\\sqrt{a^2 + b^2}\\right)^2$.\n\n**Paso 2, al inicio.** Usamos la fórmula $1^2 + 2^2 + \\dots + n^2 = \\frac{n(n+1)(2n+1)}{6}$ (se prueba por inducción, igual que la suma de impares en la lección de inducción de M00). Con $n = 24$: $1^2 + \\dots + 24^2 = \\frac{24 \\cdot 25 \\cdot 49}{6} = 4900$.\n\n**Paso 3, al final.** Queda un número $F$ con $F^2 = 4900$, y es positivo: $F = 70$.",
   "answerHash": "e5d8388b07775fa6d1d632a2f6e61a38bd93c395a89309a50f957467b509b44b"
 }

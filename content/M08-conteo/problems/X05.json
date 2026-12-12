@@ -3,7 +3,10 @@
   "kind": "choice",
   "title": "¿Qué cuenta?",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Calcula $\\binom{10}{4}$ y revisa qué cuenta cada opción.",
+    "Para la opción de subconjuntos sin consecutivos, aplasta: $a < b < c < d$ pasa a $a, b-1, c-2, d-3$. ¿De qué conjunto salen esos cuatro números? Compara el resultado con $\\binom{10}{4} = 210$."
+  ],
   "statement": "¿Cuál de estas cantidades **no** es igual a $\\binom{10}{4}$?",
   "options": [
     "Las soluciones de $x_1 + \\cdots + x_5 = 6$ en enteros $\\ge 0$",

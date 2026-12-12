@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { ModuleDef } from '@/content/types';
-import { examPercent, moduleStatus, retryWaitMs, RETRY_WAIT_MS } from './mastery';
+import { capScore, examPercent, moduleStatus, retryWaitMs, RETRY_WAIT_MS } from './mastery';
 
 const mod = (id: string, prerequisites: string[] = []) => ({ id, prerequisites }) as ModuleDef;
 
@@ -29,4 +29,12 @@ describe('retryWaitMs', () => {
 it('examPercent: 7 puntos por problema', () => {
   expect(examPercent([7, 7, 5, 0])).toBe(68);
   expect(examPercent([])).toBe(0);
+});
+
+it('capScore: cada nivel de ayuda baja el tope del problema', () => {
+  expect(capScore(7)).toBe(7);
+  expect(capScore(7, 1)).toBe(5);
+  expect(capScore(4, 1)).toBe(4);
+  expect(capScore(7, 2)).toBe(3);
+  expect(capScore(7, 3)).toBe(0);
 });

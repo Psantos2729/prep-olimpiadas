@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Sean $x, y > 0$ con $x + y = 1$. Halla el mínimo de $\\left(x + \\frac1x\\right)^2 + \\left(y + \\frac1y\\right)^2$.",
   "hints": [
-    "$f(t) = \\left(t + \\frac1t\\right)^2 = t^2 + 2 + \\frac1{t^2}$. ¿Es convexa en $(0, \\infty)$?"
+    "$f(t) = \\left(t + \\frac1t\\right)^2 = t^2 + 2 + \\frac1{t^2}$. ¿Es convexa en $(0, \\infty)$?",
+    "$f''(t) = 2 + 6t^{-4} > 0$, así que $f$ es convexa. Por Jensen, $f(x) + f(y) \\ge 2f\\!\\left(\\frac{x+y}{2}\\right) = 2f\\!\\left(\\frac12\\right)$."
   ],
   "solution": "**Respuesta: $\\frac{25}{2}$.**\n\n**Paso 1, la función.** $f(t) = \\left(t + \\frac1t\\right)^2 = t^2 + 2 + t^{-2}$.\n\n**Paso 2, convexa.** Con la regla de potencias: $f'(t) = 2t - 2t^{-3}$, $f''(t) = 2 + 6t^{-4} > 0$. Es convexa en $(0, \\infty)$.\n\n**Paso 3, Jensen.** $\\frac{f(x) + f(y)}{2} \\ge f\\left(\\frac{x + y}{2}\\right) = f\\left(\\frac12\\right) = \\left(\\frac12 + 2\\right)^2 = \\frac{25}{4}$.\n\n**Paso 4, multiplicar por $2$.** $f(x) + f(y) \\ge \\frac{25}{2}$, con igualdad en $x = y = \\frac12$.",
   "answerHash": "a82fbea445593a9e9fe5ef03695a3b0a25a9ed1ef43a8d46b953689d461c627f"

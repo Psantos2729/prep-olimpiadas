@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Dos últimas cifras de una potencia de 3",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Las dos últimas cifras son el resto entre $100$. Busca una potencia de $3$ que deje resto $1$.",
+    "$3^5 = 243 \\equiv 43$, $3^{10} \\equiv 43^2 \\equiv 49$ y $3^{20} \\equiv 49^2 \\equiv 1 \\pmod{100}$. Divide $2025$ entre $20$ y quédate con el resto del exponente."
+  ],
   "statement": "¿Cuál es el número formado por las dos últimas cifras de $3^{2025}$?",
   "solution": "**Respuesta: $43$.**\n\n**Paso 1, buscar un $1$ módulo $100$.** $3^5 = 243 \\equiv 43$. $3^{10} \\equiv 43^2 = 1849 \\equiv 49$. $3^{20} \\equiv 49^2 = 2401 \\equiv 1$.\n\n**Paso 2, dividir el exponente.** $2025 = 20 \\cdot 101 + 5$: $3^{2025} \\equiv 3^5 \\equiv 43$.",
   "answerHash": "c8467a669f463653713213882bdee10d2780934dc5f7e082a99acc78c03e253e"

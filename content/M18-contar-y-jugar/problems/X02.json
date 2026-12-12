@@ -4,7 +4,10 @@
   "title": "Cifras impares distintas",
   "source": "Clásico",
   "statement": "¿Cuántos números de cuatro cifras tienen todas sus cifras impares y distintas?",
-  "hints": [],
+  "hints": [
+    "¿Cuáles son las cifras impares? ¿Alguna es $0$?",
+    "Son $1, 3, 5, 7, 9$. Llena las cuatro cifras de izquierda a derecha: cuántas opciones hay en cada lugar si no se pueden repetir. Multiplica."
+  ],
   "solution": "**Respuesta: $120$.**\n\n**Paso 1, opciones.** Cifras impares: $1, 3, 5, 7, 9$ (ninguna es $0$).\n\n**Paso 2, llenar.** $5$ para la primera, $4$ para la segunda, $3$ y $2$: $5 \\cdot 4 \\cdot 3 \\cdot 2 = 120$.",
   "answerHash": "7b217d75285080797657915ef999bba349f65c5547a4f0495f79c76d7e7111c6"
 }

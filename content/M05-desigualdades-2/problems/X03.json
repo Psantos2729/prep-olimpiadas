@@ -3,7 +3,10 @@
   "kind": "choice",
   "title": "¿Cuál es falsa?",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Antes de intentar probar nada, prueba un caso concreto como $a = b = c = 1$ en cada opción.",
+    "Con $a = b = c = 1$ queda $T = 6$ y $abc = 1$. La opción que en ese caso queda como algo imposible (un número menor mayor que uno más grande) es la falsa."
+  ],
   "statement": "¿Cuál de estas desigualdades es **falsa** para algunos $a, b, c \\ge 0$? (Aquí $T = ab(a+b) + bc(b+c) + ca(c+a)$.)",
   "options": [
     "$a^3 + b^3 + c^3 + 3abc \\ge T$",

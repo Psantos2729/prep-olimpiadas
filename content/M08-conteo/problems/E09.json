@@ -7,8 +7,7 @@
   "statement": "En una competencia hay $a$ concursantes y $b$ jueces, con $b \\ge 3$ impar. Cada juez califica a cada concursante como \"aprobado\" o \"reprobado\". Sea $k$ un entero tal que, para cualesquiera dos jueces, sus calificaciones coinciden en a lo más $k$ concursantes. Prueba que $$\\frac ka \\ge \\frac{b - 1}{2b}.$$",
   "hints": [
     "Cuenta las ternas (par de jueces, concursante) en las que los dos jueces coinciden.",
-    "Por pares de jueces: a lo más $k\\binom b2$.",
-    "Por concursante: si $x$ jueces lo aprueban, hay $\\binom x2 + \\binom{b - x}{2}$ pares que coinciden. Minimiza con $b$ impar."
+    "Por pares de jueces: a lo más $k\\binom b2$.\n\nPor concursante: si $x$ jueces lo aprueban, hay $\\binom x2 + \\binom{b - x}{2}$ pares que coinciden. Minimiza con $b$ impar."
   ],
   "rubric": [
     {

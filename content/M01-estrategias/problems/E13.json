@@ -7,8 +7,7 @@
   "statement": "Prueba que toda sucesión de $n^2 + 1$ números reales distintos tiene una subsucesión creciente de $n + 1$ términos o una decreciente de $n + 1$ términos.",
   "hints": [
     "A cada término $a_i$ asígnale $\\ell_i$: la longitud de la subsucesión creciente más larga que **empieza** en $a_i$.",
-    "Si algún $\\ell_i \\ge n+1$, listo. Si no, los $\\ell_i$ toman valores en $\\{1, \\dots, n\\}$.",
-    "Con $n^2 + 1$ términos y $n$ valores, hay $n+1$ términos con el mismo $\\ell$. ¿Cómo están ordenados entre sí?"
+    "Si algún $\\ell_i \\ge n+1$, listo. Si no, los $\\ell_i$ toman valores en $\\{1, \\dots, n\\}$.\n\nCon $n^2 + 1$ términos y $n$ valores, hay $n+1$ términos con el mismo $\\ell$. ¿Cómo están ordenados entre sí?"
   ],
   "rubric": [
     {

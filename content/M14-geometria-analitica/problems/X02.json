@@ -4,7 +4,10 @@
   "title": "Binomiales de 9 de tres en tres",
   "source": "Clásico",
   "statement": "Calcula $\\binom90 + \\binom93 + \\binom96 + \\binom99$.",
-  "hints": [],
+  "hints": [
+    "Los números son chicos: puedes calcular cada binomial directamente.",
+    "$\\binom90 = \\binom99 = 1$ y $\\binom93 = \\binom96$. Calcula $\\binom93 = \\frac{9 \\cdot 8 \\cdot 7}{3 \\cdot 2 \\cdot 1}$ y suma. (También sale con el filtro de raíces cúbicas de la unidad.)"
+  ],
   "answerHash": "8b1f075f52f51135153554c642ef065c18b7438438b183fdfc0b8b3a77ce3918",
   "solution": "**Respuesta: $170$.**\n\n**Paso 1, directo.** $\\binom90 = 1$, $\\binom93 = 84$, $\\binom96 = 84$, $\\binom99 = 1$.\n\n**Paso 2.** $1 + 84 + 84 + 1 = 170$.\n\n**Con el filtro.** $\\frac{2^9 + (-\\omega^2)^9 + (-\\omega)^9}{3} = \\frac{512 - 1 - 1}{3} = 170$. ✓"
 }

@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "¿Cuántos caminos de $(0, 0)$ a $(6, 6)$, con pasos a la derecha o arriba, no pasan ni por $(2, 2)$ ni por $(4, 4)$?",
   "hints": [
-    "Inclusión-exclusión: total, menos los que pasan por cada punto, más los que pasan por los dos."
+    "Inclusión-exclusión: total, menos los que pasan por cada punto, más los que pasan por los dos.",
+    "Un camino de $(0,0)$ a $(a,b)$ se cuenta con $\\binom{a+b}{a}$. Para los que pasan por un punto, multiplica los caminos hasta el punto por los caminos desde el punto. Luego: total $-$ por $(2,2)$ $-$ por $(4,4)$ $+$ por los dos."
   ],
   "solution": "**Respuesta: $300$.**\n\n**Paso 1, total.** $12$ pasos, $6$ a la derecha: $\\binom{12}{6} = 924$.\n\n**Paso 2, por $(2, 2)$.** Hasta ahí $\\binom42 = 6$ formas; de ahí a $(6, 6)$, $\\binom84 = 70$. Total $420$.\n\n**Paso 3, por $(4, 4)$.** Por simetría también $420$.\n\n**Paso 4, por los dos.** $(0,0) \\to (2,2) \\to (4,4) \\to (6,6)$: $6 \\cdot 6 \\cdot 6 = 216$.\n\n**Paso 5, inclusión-exclusión.** $924 - 420 - 420 + 216 = 300$.",
   "answerHash": "f75ce0053bdbbfe460e83aca02c88370570b944d0be5440e134fd172d7aeb971"

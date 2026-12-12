@@ -5,7 +5,8 @@
   "source": "Jóvenes Talento El Salvador 2015 (guía 1 de grafos)",
   "statement": "$G$ tiene vértices $1, 2, \\dots, 12$, y $u \\ne v$ son vecinos si $\\gcd(u, v) = 1$. ¿Cuántas aristas tiene $G$?",
   "hints": [
-    "Cuenta, para cada $v$, cuántos $u < v$ son coprimos con $v$: eso es $\\varphi(v)$ para $v \\ge 2$."
+    "Cuenta, para cada $v$, cuántos $u < v$ son coprimos con $v$: eso es $\\varphi(v)$ para $v \\ge 2$.",
+    "Cuenta cada arista desde su vértice mayor $v$: aporta $\\varphi(v)$ aristas. Haz la tabla de $\\varphi(2), \\dots, \\varphi(12)$ y súmala."
   ],
   "answerHash": "047ee67793382d0e58a30016d0ee7d0e0befaa9ab3ac5ba12f3ce0dbb24992cf",
   "solution": "**Respuesta: $45$.**\n\n**Paso 1, contar cada arista una vez.** Una arista es un par $\\{u, v\\}$ con $u < v$ y $\\gcd(u, v) = 1$. La contamos desde su vértice **mayor** $v$.\n\n**Paso 2, cuántas desde cada $v$.** Los $u < v$ con $\\gcd(u, v) = 1$ son exactamente los que cuenta $\\varphi(v)$ (función de Euler) cuando $v \\ge 2$. Para $v = 1$ no hay $u < 1$: $0$.\n\n**Paso 3, la tabla.**\n\n| $v$ | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| $\\varphi(v)$ | 1 | 2 | 2 | 4 | 2 | 6 | 4 | 6 | 4 | 10 | 4 |\n\n**Paso 4, sumar.** $1 + 2 + 2 + 4 + 2 + 6 + 4 + 6 + 4 + 10 + 4 = 45$.\n\n**Comprobación.** Para $v = 12$: los coprimos menores son $1, 5, 7, 11$, cuatro. ✓\n\n> **Qué aprender:** para contar aristas sin repetir, cuenta cada una desde un extremo elegido con una regla fija (el mayor)."

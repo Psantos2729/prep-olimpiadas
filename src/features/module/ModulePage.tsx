@@ -91,7 +91,7 @@ export function ModulePage() {
               <span className="step__title">{c.title}</span>
               {s.kind === 'exam' && (
                 <span className="step__meta">
-                  {mod.examMinutes} min · sin pistas · aprueba con {mod.passScore} %
+                  {mod.examMinutes} min · pistas con tope · aprueba con {mod.passScore} %
                   {s.state !== 'locked' && <span className="step__go">{status === 'mastered' ? 'Volver a presentarlo' : boss ? 'Enfrentarlo ▸' : 'Ir al examen ▸'}</span>}
                 </span>
               )}

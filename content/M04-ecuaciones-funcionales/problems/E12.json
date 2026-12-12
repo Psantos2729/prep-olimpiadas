@@ -7,8 +7,7 @@
   "statement": "Halla todas las $f: \\mathbb R \\to \\mathbb R$ tales que $$f(\\lfloor x \\rfloor\\, y) = f(x)\\,\\lfloor f(y) \\rfloor$$ para todos los reales $x, y$.",
   "hints": [
     "Con $x = y = 0$: $f(0) = f(0)\\lfloor f(0) \\rfloor$. Separa $f(0) \\ne 0$ y $f(0) = 0$.",
-    "Si $f(0) \\ne 0$: con $x = 0$ obtienes $\\lfloor f(y) \\rfloor = 1$; luego pon $y = 0$.",
-    "Si $f(0) = 0$: con $x \\in [0, 1)$ e $y = 1$; y luego $x = 2$, $y = \\frac12$."
+    "Si $f(0) \\ne 0$: con $x = 0$ obtienes $\\lfloor f(y) \\rfloor = 1$; luego pon $y = 0$.\n\nSi $f(0) = 0$: con $x \\in [0, 1)$ e $y = 1$; y luego $x = 2$, $y = \\frac12$."
   ],
   "rubric": [
     {

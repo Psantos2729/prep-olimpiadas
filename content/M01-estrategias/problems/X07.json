@@ -4,7 +4,10 @@
   "title": "Suma o diferencia",
   "source": "Clásico",
   "statement": "Prueba que entre cualesquiera $7$ enteros distintos hay dos cuya suma o cuya diferencia es múltiplo de $10$.",
-  "hints": [],
+  "hints": [
+    "Piensa en los residuos entre $10$. ¿Qué residuos tienen dos números cuya diferencia es múltiplo de $10$? ¿Y dos cuya suma lo es?",
+    "Forma $6$ casillas de residuos: $\\{0\\}, \\{5\\}, \\{1, 9\\}, \\{2, 8\\}, \\{3, 7\\}, \\{4, 6\\}$. Con $7$ enteros, el palomar mete dos en la misma casilla. Revisa los dos casos: mismo residuo, o residuos que suman $10$."
+  ],
   "rubric": [
     {
       "criterion": "Arma las casillas por residuo entre $10$: $\\{0\\}, \\{5\\}, \\{1,9\\}, \\{2,8\\}, \\{3,7\\}, \\{4,6\\}$.",

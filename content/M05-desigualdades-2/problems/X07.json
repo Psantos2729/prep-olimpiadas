@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Cauchy en el denominador",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Para acotar $\\frac{1}{a^2 + b + c}$ por arriba, busca una cota por abajo de $a^2 + b + c$ con Cauchy-Schwarz.",
+    "$(a^2 + b + c)(1 + b + c) \\ge (a + b + c)^2 = 9$. Así $\\frac1{a^2 + b + c} \\le \\frac{1 + b + c}{9}$. Suma las tres y usa $a + b + c = 3$."
+  ],
   "statement": "Sean $a, b, c > 0$ con $a + b + c = 3$. Prueba que $$\\frac{1}{a^2 + b + c} + \\frac{1}{b^2 + c + a} + \\frac{1}{c^2 + a + b} \\le 1.$$",
   "rubric": [
     {

@@ -3,7 +3,10 @@
   "kind": "choice",
   "title": "Siempre cíclico",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Recuerda el criterio: ¿qué deben sumar los ángulos opuestos de un cuadrilátero cíclico?",
+    "Deben sumar $180^\\circ$. Revisa cada opción: ¿siempre se cumple, o hay un ejemplo donde no (como un rombo con ángulos de $60^\\circ$)?"
+  ],
   "statement": "¿Cuál de estos cuadriláteros es **siempre** cíclico?",
   "options": [
     "Rectángulo",

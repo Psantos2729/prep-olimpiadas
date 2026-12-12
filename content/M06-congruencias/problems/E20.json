@@ -12,7 +12,8 @@
   ],
   "answer": 1,
   "hints": [
-    "Usa reciprocidad para pasar a módulo $3$."
+    "Usa reciprocidad para pasar a módulo $3$.",
+    "Para $p \\equiv 3 \\pmod 4$ (como $3$), reciprocidad da $\\left(\\frac3p\\right) = -\\left(\\frac p3\\right)$; si $p \\equiv 1 \\pmod 4$, va sin el signo. Calcula $\\left(\\frac p3\\right)$ con el residuo de $p$ entre $3$. Para primos chicos también puedes listar los cuadrados módulo $p$."
   ],
   "solution": "**Paso 1, reciprocidad.** Para $p = 11$: los dos ($3$ y $11$) son $\\equiv 3 \\pmod 4$, así que $\\left(\\frac{3}{11}\\right) = -\\left(\\frac{11}{3}\\right) = -\\left(\\frac{2}{3}\\right) = -(-1) = 1$. Sí: $5^2 = 25 \\equiv 3$.\n\n**Paso 2, los otros.** $p = 5$: residuos $\\{1, 4\\}$, no. $p = 7$: residuos $\\{1, 2, 4\\}$, no. $p = 17$: $\\left(\\frac{3}{17}\\right) = \\left(\\frac{17}{3}\\right) = \\left(\\frac23\\right) = -1$, no.\n\n> **Qué aprender:** reciprocidad cambia el módulo grande por el $3$."
 }

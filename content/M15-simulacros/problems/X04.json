@@ -4,7 +4,10 @@
   "title": "Simulacro: reflejos del ortocentro",
   "source": "Clásico",
   "statement": "Sea $H$ el ortocentro del triángulo acutángulo $ABC$. Prueba que el reflejo de $H$ respecto a la recta $BC$ está en la circunferencia circunscrita.",
-  "hints": [],
+  "hints": [
+    "Calcula el ángulo $\\angle BHC$ en términos de $\\angle A$.",
+    "$\\angle BHC = 180^\\circ - \\angle A$ (usa el cuadrilátero con los pies de las alturas). Reflejar sobre $BC$ no cambia ese ángulo. Luego usa el criterio de cuadrilátero cíclico con $ABH'C$."
+  ],
   "rubric": [
     {
       "criterion": "Llama $H^\\prime$ al reflejo y nota $\\angle BH^\\prime C = \\angle BHC$.",

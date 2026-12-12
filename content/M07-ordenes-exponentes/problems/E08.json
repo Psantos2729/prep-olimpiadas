@@ -6,8 +6,7 @@
   "statement": "Prueba que la ecuación $x^2 = y^3 + 7$ no tiene soluciones enteras.",
   "hints": [
     "Si $y$ es par, mira módulo $8$.",
-    "Si $y$ es impar, suma $1$: $x^2 + 1 = y^3 + 8 = (y + 2)(y^2 - 2y + 4)$.",
-    "$y^2 - 2y + 4 = (y - 1)^2 + 3 \\equiv 3 \\pmod 4$ tiene un primo $p \\equiv 3 \\pmod 4$. ¿Puede $p$ dividir a $x^2 + 1$?"
+    "Si $y$ es impar, suma $1$: $x^2 + 1 = y^3 + 8 = (y + 2)(y^2 - 2y + 4)$.\n\n$y^2 - 2y + 4 = (y - 1)^2 + 3 \\equiv 3 \\pmod 4$ tiene un primo $p \\equiv 3 \\pmod 4$. ¿Puede $p$ dividir a $x^2 + 1$?"
   ],
   "rubric": [
     {
@@ -27,5 +26,5 @@
       "points": 2
     }
   ],
-  "solution": "**Paso 1, $y$ par.** $y^3 \\equiv 0 \\pmod 8$ y $x^2 \\equiv 7 \\pmod 8$. Pero los cuadrados módulo $8$ son $0, 1, 4$. Imposible.\n\n**Paso 2, $y$ impar: sumar $1$.** $x^2 + 1 = y^3 + 8 = (y + 2)(y^2 - 2y + 4)$.\n\n**Paso 3, el segundo factor.** $y^2 - 2y + 4 = (y - 1)^2 + 3$, con $y - 1$ par: $\\equiv 0 + 3 = 3 \\pmod 4$. Y es positivo.\n\n**Paso 4, un primo malo.** Un número positivo $\\equiv 3 \\pmod 4$ tiene un factor primo $q \\equiv 3 \\pmod 4$ (si todos fueran $\\equiv 1$, el producto sería $\\equiv 1$).\n\n**Paso 5, contradicción.** $q \\mid x^2 + 1$. Usamos lo que se probó en el problema M06-E10: si un primo $q \\equiv 3 \\pmod 4$ divide a $a^2 + b^2$, entonces divide a $a$ y a $b$. (La idea: si no, $c = ab^{-1}$ cumpliría $c^2 \\equiv -1$, y elevando a $\\frac{q-1}{2}$, que es impar, Fermat daría $1 \\equiv -1$.) Con $a = x$ y $b = 1$, $q$ dividiría a $1$. Imposible. $\\blacksquare$"
+  "solution": "**Paso 1, $y$ par.** $y^3 \\equiv 0 \\pmod 8$ y $x^2 \\equiv 7 \\pmod 8$. Pero los cuadrados módulo $8$ son $0, 1, 4$. Imposible.\n\n**Paso 2, $y$ impar: sumar $1$.** $x^2 + 1 = y^3 + 8 = (y + 2)(y^2 - 2y + 4)$.\n\n**Paso 3, el segundo factor.** $y^2 - 2y + 4 = (y - 1)^2 + 3$, con $y - 1$ par: $\\equiv 0 + 3 = 3 \\pmod 4$. Y es positivo.\n\n**Paso 4, un primo malo.** Un número positivo $\\equiv 3 \\pmod 4$ tiene un factor primo $q \\equiv 3 \\pmod 4$ (si todos fueran $\\equiv 1$, el producto sería $\\equiv 1$).\n\n**Paso 5, contradicción.** $q \\mid x^2 + 1$. Usamos un hecho de congruencias (M06): si un primo $q \\equiv 3 \\pmod 4$ divide a $a^2 + b^2$, entonces divide a $a$ y a $b$. (La idea: si no, $c = ab^{-1}$ cumpliría $c^2 \\equiv -1$, y elevando a $\\frac{q-1}{2}$, que es impar, Fermat daría $1 \\equiv -1$.) Con $a = x$ y $b = 1$, $q$ dividiría a $1$. Imposible. $\\blacksquare$"
 }

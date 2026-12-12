@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Nueve conocidos",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Cuenta los pares (persona, conocido) de dos maneras.",
+    "Por personas son $9 \\cdot 5 = 45$. Por amistades, cada amistad se cuenta dos veces, así que el total es par. Compara."
+  ],
   "statement": "En un grupo de $9$ personas, ¿es posible que cada una conozca exactamente a $5$ de las otras? (Conocerse es mutuo.) Justifica.",
   "rubric": [
     {

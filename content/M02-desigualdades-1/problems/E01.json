@@ -6,8 +6,7 @@
   "statement": "Sea $n \\ge 1$. Se tienen $n$ reales positivos $a_1, \\dots, a_n$ con suma $1$ y otros $n$ reales positivos $b_1, \\dots, b_n$ con suma $1$. Halla el menor valor posible de\n$$\\frac{a_1^2}{a_1+b_1} + \\frac{a_2^2}{a_2+b_2} + \\cdots + \\frac{a_n^2}{a_n+b_n}.$$",
   "hints": [
     "Los numeradores son cuadrados y los denominadores positivos: ¿qué forma de Cauchy-Schwarz conoces?",
-    "Por la forma de fracciones, la suma es al menos $\\frac{(a_1 + \\cdots + a_n)^2}{(a_1 + b_1) + \\cdots + (a_n + b_n)}$.",
-    "¿Se alcanza? Prueba con $a_i = b_i$."
+    "Por la forma de fracciones, la suma es al menos $\\frac{(a_1 + \\cdots + a_n)^2}{(a_1 + b_1) + \\cdots + (a_n + b_n)}$.\n\n¿Se alcanza? Prueba con $a_i = b_i$."
   ],
   "solution": "**Respuesta: $\\frac12$.**\n\n**Paso 1, reconocer la forma.** Cada término es $\\frac{(\\text{algo})^2}{(\\text{algo positivo})}$: es la forma de fracciones de Cauchy-Schwarz,\n$$\\frac{x_1^2}{y_1} + \\dots + \\frac{x_n^2}{y_n} \\ge \\frac{(x_1 + \\dots + x_n)^2}{y_1 + \\dots + y_n}.$$\n\n**Paso 2, aplicarla.** Con $x_i = a_i$ y $y_i = a_i + b_i$:\n$$\\sum \\frac{a_i^2}{a_i + b_i} \\ge \\frac{(a_1 + \\dots + a_n)^2}{(a_1 + \\dots + a_n) + (b_1 + \\dots + b_n)} = \\frac{1^2}{1 + 1} = \\frac12.$$\n\n**Paso 3, se alcanza.** Con $a_i = b_i = \\frac1n$, cada término es $\\frac{a_i^2}{2a_i} = \\frac{a_i}{2}$, y la suma es $\\frac12(a_1 + \\dots + a_n) = \\frac12$.\n\n> **Qué aprender:** un mínimo pide dos cosas: la desigualdad (cota) y un ejemplo donde se alcanza.",
   "links": [

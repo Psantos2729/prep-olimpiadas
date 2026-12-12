@@ -7,8 +7,7 @@
   "statement": "Una familia $\\mathcal F$ de subconjuntos de $\\{1, \\dots, n\\}$ cumple que ningún conjunto de $\\mathcal F$ está contenido en otro. Prueba que $$\\sum_{A \\in \\mathcal F}\\frac{1}{\\binom{n}{|A|}} \\le 1$$ y deduce que $|\\mathcal F| \\le \\binom{n}{\\lfloor n/2 \\rfloor}$.",
   "hints": [
     "Cuenta los pares (permutación $\\sigma$ de $\\{1, \\dots, n\\}$, conjunto $A \\in \\mathcal F$) tales que $A$ es un **prefijo** de $\\sigma$: $A = \\{\\sigma(1), \\dots, \\sigma(|A|)\\}$.",
-    "Cada $A$ es prefijo de $|A|!\\,(n - |A|)!$ permutaciones.",
-    "Cada permutación tiene a lo más un prefijo en $\\mathcal F$, porque dos prefijos siempre se contienen uno al otro."
+    "Cada $A$ es prefijo de $|A|!\\,(n - |A|)!$ permutaciones.\n\nCada permutación tiene a lo más un prefijo en $\\mathcal F$, porque dos prefijos siempre se contienen uno al otro."
   ],
   "rubric": [
     {

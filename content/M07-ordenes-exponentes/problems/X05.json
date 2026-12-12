@@ -3,7 +3,10 @@
   "kind": "choice",
   "title": "Dos exponentes",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Piensa en el orden de $a$ módulo $p$. ¿Qué relación tiene con $12$ y con $8$?",
+    "El orden divide a $12$ y a $8$, así que divide a $\\gcd(12, 8) = 4$. Antes de elegir, prueba con $a = -1$: ¿su orden es $1$?"
+  ],
   "statement": "Sea $p$ primo y $a$ un entero con $a^{12} \\equiv 1$ y $a^{8} \\equiv 1 \\pmod p$. ¿Qué se puede asegurar?",
   "options": [
     "$a \\equiv 1 \\pmod p$",

@@ -12,7 +12,8 @@
   ],
   "answer": 2,
   "hints": [
-    "El primo debe dividir exactamente una vez al término independiente."
+    "El primo debe dividir exactamente una vez al término independiente.",
+    "Revisa en cada opción las tres condiciones con un mismo primo $p$: divide a todos los coeficientes menos al principal, no divide al principal, y $p^2$ **no** divide al término independiente. Busca dónde falla la de $p^2$."
   ],
   "solution": "**Paso 1, revisar cada uno.** $x^3 + 6x + 3$: con $p = 3$, divide a $6$, a $3$ y al $0$; no al $1$; $9 \\nmid 3$. ✓\n\n**Paso 2, los otros.** $x^2 + 6x + 9$: el único primo de $9$ es $3$ y $9 \\mid 9$, falla. $x^3 + 2x + 3$: $2$ y $3$ no tienen un primo común. $x^2 + 4$: $p = 2$ falla porque $4 \\mid 4$.\n\n> **Qué aprender:** revisa las tres condiciones, sobre todo la de $p^2$."
 }

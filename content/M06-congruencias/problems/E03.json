@@ -6,8 +6,7 @@
   "statement": "Halla el resto de $2^{2025}$ al dividir entre $1000$.",
   "hints": [
     "$1000 = 8 \\cdot 125$. Módulo $8$ es fácil.",
-    "Módulo $125$: $\\varphi(125) = 100$, así que $2^{2025} \\equiv 2^{25}$.",
-    "Junta con el teorema chino."
+    "Módulo $125$: $\\varphi(125) = 100$, así que $2^{2025} \\equiv 2^{25}$.\n\nJunta con el teorema chino."
   ],
   "solution": "**Respuesta: $432$.**\n\n**Paso 1, partir $1000$.** $1000 = 8 \\cdot 125$, sin factores comunes. Calculamos el resto entre $8$ y entre $125$ y los juntamos con el teorema chino.\n\n**Paso 2, entre $8$.** $2^{2025}$ es múltiplo de $2^3$: resto $0$.\n\n**Paso 3, entre $125$ con Euler.** $\\varphi(125) = 125 - 25 = 100$ y $\\gcd(2, 125) = 1$, así $2^{100} \\equiv 1$. $2025 = 100 \\cdot 20 + 25$: $2^{2025} \\equiv 2^{25}$.\n\n**Paso 4, calcular $2^{25}$.** $2^{10} = 1024 \\equiv 24$. $2^{20} \\equiv 24^2 = 576 \\equiv 576 - 500 = 76$. $2^{25} = 2^{20} \\cdot 2^5 \\equiv 76 \\cdot 32 = 2432 \\equiv 2432 - 2375 = 57$.\n\n**Paso 5, juntar.** Buscamos $x \\equiv 57 \\pmod{125}$ y $x \\equiv 0 \\pmod 8$. $x = 57 + 125t$. Entre $8$: $57 \\equiv 1$ y $125 \\equiv 5$, así $1 + 5t \\equiv 0$, $5t \\equiv 7$; probando, $t = 3$ ($15 \\equiv 7$). $x = 57 + 375 = 432$.\n\n**Comprobación.** $432 = 8 \\cdot 54$ ✓ y $432 - 57 = 375 = 3 \\cdot 125$ ✓.",
   "answerHash": "c8a0e539a39bc10cbfb0e4a8a053d5f13182e1dadabd51be982453f32c69ffbb"

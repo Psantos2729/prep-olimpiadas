@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Números de Fermat",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Calcula $F_0 F_1$ y $F_0 F_1 F_2$ y compáralos con $F_2$ y $F_3$.",
+    "Se cumple $F_0 F_1 \\cdots F_{n-1} = F_n - 2$ (pruébalo por inducción con diferencia de cuadrados). Un divisor común de $F_m$ y $F_n$ divide entonces a $2$. ¿Los $F_k$ son pares o impares?"
+  ],
   "statement": "Sea $F_k = 2^{2^k} + 1$. Prueba que $\\gcd(F_m, F_n) = 1$ si $m \\ne n$.",
   "rubric": [
     {

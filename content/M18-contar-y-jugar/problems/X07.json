@@ -4,7 +4,10 @@
   "title": "Fichas de 1 a 6",
   "source": "Clásico",
   "statement": "Hay $2026$ fichas. Por turnos, cada jugador quita entre $1$ y $6$ fichas. Gana quien quita la última. Si empiezas, ¿cuántas debes quitar en la primera jugada para asegurar el triunfo?",
-  "hints": [],
+  "hints": [
+    "Busca las posiciones donde quien mueve pierde. Empieza con pocas fichas: ¿qué pasa con $7$?",
+    "Con un múltiplo de $7$ pierdes: si quitas $k$, el rival quita $7 - k$. Divide $2026$ entre $7$; tu primera jugada debe dejar un múltiplo de $7$."
+  ],
   "solution": "**Respuesta: $3$.**\n\n**Paso 1, perdedoras.** Con $7$ fichas, quites lo que quites ($1$ a $6$) el rival se lleva el resto: perdedora. Igual con todo múltiplo de $7$: respondes $7 - k$.\n\n**Paso 2, la jugada.** $2026 = 7 \\cdot 289 + 3$. Quita $3$ y deja $2023$, múltiplo de $7$.",
   "answerHash": "5f16348c27d782cda333b6c2e32a00ecf629964c76022b3c370ded773750deac"
 }

@@ -11,6 +11,9 @@
     "Depende de cómo juegue el segundo"
   ],
   "answer": 0,
-  "hints": [],
+  "hints": [
+    "Empieza por el final: con $1$ fósforo, quien mueve pierde. Clasifica $1, 2, 3, \\dots$ como posiciones ganadoras o perdedoras.",
+    "Las posiciones perdedoras para quien mueve son $1, 7, 13, \\dots$ (residuo $1$ entre $6$): si el rival quita $x$, tú quitas $6 - x$. Calcula el residuo de $2026$ entre $6$ y cuánto hay que quitar para llegar a residuo $1$."
+  ],
   "solution": "**Respuesta: gana el primero (quitando $3$).**\n\n**Paso 1, el final.** Pierde quien quita el último. Con $1$ fósforo, quien mueve tiene que quitarlo y pierde: P.\n\n**Paso 2, el patrón.** Con $2$ a $6$ fósforos, quitas lo necesario para dejar $1$: N. Con $7$, cualquier jugada (quitar $1$ a $5$) deja de $2$ a $6$, todas N: P. Patrón: P son $1, 7, 13, \\dots$ (residuo $1$ entre $6$).\n\n**Paso 3, por qué.** Desde residuo $1$, quitar de $1$ a $5$ deja otro residuo. Desde otro residuo, siempre hay una jugada de $1$ a $5$ que vuelve a residuo $1$. Y la respuesta \"completar $6$\" (si el rival quita $x$, tú quitas $6 - x$) mantiene el residuo $1$.\n\n**Paso 4, aplicar.** $2026 = 6 \\cdot 337 + 4$: residuo $4$, posición N. El primero quita $3$ (deja $2023$, residuo $1$) y después completa $6$."
 }

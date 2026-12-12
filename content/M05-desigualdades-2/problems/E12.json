@@ -7,8 +7,7 @@
   "statement": "Sean $a, b, c > 0$. Prueba que $$\\frac{a}{\\sqrt{a^2 + 8bc}} + \\frac{b}{\\sqrt{b^2 + 8ca}} + \\frac{c}{\\sqrt{c^2 + 8ab}} \\ge 1.$$",
   "hints": [
     "Hölder con dos copias de la suma $S$ y $\\sum a(a^2 + 8bc)$.",
-    "Queda $S^2 \\ge \\frac{(a + b + c)^3}{a^3 + b^3 + c^3 + 24abc}$.",
-    "Prueba $(a + b + c)^3 \\ge a^3 + b^3 + c^3 + 24abc$."
+    "Queda $S^2 \\ge \\frac{(a + b + c)^3}{a^3 + b^3 + c^3 + 24abc}$.\n\nPrueba $(a + b + c)^3 \\ge a^3 + b^3 + c^3 + 24abc$."
   ],
   "rubric": [
     {

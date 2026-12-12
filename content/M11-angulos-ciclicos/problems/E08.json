@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Desde un punto $P$ exterior a una circunferencia salen dos secantes. Los arcos comprendidos entre ellas miden $100^\\circ$ (el lejano) y $30^\\circ$ (el cercano). ¿Cuántos grados mide el ángulo en $P$?",
   "hints": [
-    "Semidiferencia de los arcos; reconstrúyela con un ángulo exterior."
+    "Semidiferencia de los arcos; reconstrúyela con un ángulo exterior.",
+    "Nombra los cortes: $P, C, A$ en una secante y $P, D, B$ en la otra. $\\angle ADB$ es inscrito sobre el arco grande y $\\angle PAD$ es inscrito sobre el chico. En el triángulo $PAD$, $\\angle ADB$ es exterior en $D$."
   ],
   "solution": "**Respuesta: $35$.**\n\n**Paso 1, nombrar.** La primera secante corta la circunferencia en $C$ (cerca) y $A$ (lejos): $P, C, A$ en ese orden. La segunda en $D$ (cerca) y $B$ (lejos): $P, D, B$. El arco lejano $AB$ mide $100^\\circ$ y el cercano $CD$ mide $30^\\circ$.\n\n**Paso 2, un inscrito grande.** $\\angle ADB$ es inscrito y abarca el arco $AB$: vale $\\frac{100^\\circ}{2} = 50^\\circ$.\n\n**Paso 3, un inscrito chico.** $\\angle PAD = \\angle CAD$ (porque $C$ está en el segmento $PA$). Abarca el arco $CD$: vale $\\frac{30^\\circ}{2} = 15^\\circ$.\n\n**Paso 4, ángulo exterior.** En el triángulo $PAD$, el ángulo $\\angle ADB$ es exterior en $D$ (pues $P, D, B$ están alineados). Un ángulo exterior es la suma de los dos interiores no vecinos:\n$$\\angle ADB = \\angle P + \\angle PAD \\;\\Rightarrow\\; 50^\\circ = \\angle P + 15^\\circ \\;\\Rightarrow\\; \\angle P = 35^\\circ.$$\n\n**Comprobación.** Es la \"semidiferencia\": $\\frac{100^\\circ - 30^\\circ}{2} = 35^\\circ$. ✓\n\n> **Qué aprender:** ángulos fuera de la circunferencia se sacan con un ángulo exterior y dos inscritos.",
   "answerHash": "d2d7ee79646ff4648e8c2ce9b17ffd84481aea05916887b8f02a26ac09d48680"

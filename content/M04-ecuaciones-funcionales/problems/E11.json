@@ -7,8 +7,7 @@
   "statement": "$f: \\mathbb N \\to \\mathbb N$ cumple $f(n + 1) > f(f(n))$ para todo $n \\ge 1$. Prueba que $f(n) = n$ para todo $n$.",
   "hints": [
     "Prueba por inducción en $k$: \"para todo $n \\ge k$, $f(n) \\ge k$\".",
-    "Con eso $f(n) \\ge n$, y entonces $f(n+1) > f(f(n)) \\ge f(n)$: $f$ es estrictamente creciente.",
-    "De $f(f(n)) < f(n + 1)$ y creciente: $f(n) < n + 1$."
+    "Con eso $f(n) \\ge n$, y entonces $f(n+1) > f(f(n)) \\ge f(n)$: $f$ es estrictamente creciente.\n\nDe $f(f(n)) < f(n + 1)$ y creciente: $f(n) < n + 1$."
   ],
   "rubric": [
     {

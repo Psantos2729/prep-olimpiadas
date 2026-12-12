@@ -6,8 +6,7 @@
   "statement": "Sean $a, b, c \\ge 0$. Prueba que $a^2 + b^2 + c^2 + 2abc + 1 \\ge 2(ab + bc + ca)$.",
   "hints": [
     "La igualdad está en $a = b = c = 1$. Mira los signos de $a - 1$, $b - 1$, $c - 1$.",
-    "Por palomar, dos tienen el mismo signo, digamos $(a - 1)(b - 1) \\ge 0$. Multiplica por $2c$.",
-    "Queda una suma de dos cuadrados."
+    "Por palomar, dos tienen el mismo signo, digamos $(a - 1)(b - 1) \\ge 0$. Multiplica por $2c$.\n\nQueda una suma de dos cuadrados."
   ],
   "rubric": [
     {

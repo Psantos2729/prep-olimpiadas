@@ -6,8 +6,7 @@
   "statement": "En cada casilla de un tablero de $10 \\times 10$ hay un número real. Cada casilla que **no** está en el borde tiene un número igual al promedio de los números de sus cuatro vecinas (arriba, abajo, izquierda, derecha). Prueba que el mayor número del tablero está en el borde.",
   "hints": [
     "Toma la casilla con el número mayor. Si no está en el borde, ¿qué dicen sus vecinas?",
-    "Si el promedio de cuatro números es igual al máximo, los cuatro son iguales al máximo.",
-    "Repite el argumento moviéndote hacia el borde."
+    "Si el promedio de cuatro números es igual al máximo, los cuatro son iguales al máximo.\n\nRepite el argumento moviéndote hacia el borde."
   ],
   "rubric": [
     {

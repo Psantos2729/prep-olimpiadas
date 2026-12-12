@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Dos soluciones afines",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Con $x = y = 0$ sacas los valores posibles de $f(0)$. Descarta el que no funciona.",
+    "Con $f(0) = 1$, prueba $x = -1$, $y = 1$: sale $f(-1)f(1) = 0$. Haz dos casos, $f(1) = 0$ y $f(-1) = 0$, y en cada uno pon $y = 1$ o $y = -1$ para despejar $f$."
+  ],
   "statement": "Halla todas las $f: \\mathbb R \\to \\mathbb R$ tales que $f(x)\\,f(y) = f(x + y) + xy$ para todos los reales $x, y$.",
   "rubric": [
     {

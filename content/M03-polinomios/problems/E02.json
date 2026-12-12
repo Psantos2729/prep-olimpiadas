@@ -6,8 +6,7 @@
   "statement": "Sea $n$ un entero con $1 < n < 2018$. Para cada $i = 1, 2, \\dots, n$ se define $S_i(x) = x^2 - 2018x + l_i$, donde $l_1, l_2, \\dots, l_n$ son enteros positivos **distintos**. Si el polinomio $S_1(x) + S_2(x) + \\cdots + S_n(x)$ tiene al menos una raíz entera, demuestra que al menos uno de los $l_i$ es mayor o igual que $2018$.",
   "hints": [
     "La suma es $n x^2 - 2018 n x + L$ con $L = l_1 + \\cdots + l_n$. Si $r$ es raíz entera, ¿cuánto vale $L$?",
-    "$L = n\\,r(2018 - r)$, y $L > 0$ obliga a $1 \\le r \\le 2017$.",
-    "¿Cuánto vale como mínimo $r(2018 - r)$ en ese rango? Compáralo con la suma máxima de $n$ enteros distintos menores que $2018$."
+    "$L = n\\,r(2018 - r)$, y $L > 0$ obliga a $1 \\le r \\le 2017$.\n\n¿Cuánto vale como mínimo $r(2018 - r)$ en ese rango? Compáralo con la suma máxima de $n$ enteros distintos menores que $2018$."
   ],
   "rubric": [
     {

@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "¿De cuántas formas se pueden pagar $20$ pesos con monedas de $1$, $5$ y $10$?",
   "hints": [
-    "Separa por cuántas monedas de $10$ usas."
+    "Separa por cuántas monedas de $10$ usas.",
+    "Con cero monedas de $10$ pagas $20$ con monedas de $1$ y $5$: ¿cuántas de $5$ puedes usar? Haz lo mismo con una y con dos monedas de $10$, y suma los casos."
   ],
   "solution": "**Respuesta: $9$.**\n\n**Paso 1, por las de 10.** Cero, una o dos monedas de $10$.\n\n**Paso 2, cada caso.** Con cero: pagar $20$ con $1$ y $5$, de $0$ a $4$ monedas de $5$: $5$ formas. Con una: pagar $10$, de $0$ a $2$ de $5$: $3$ formas. Con dos: $1$ forma.\n\n**Paso 3, sumar.** $5 + 3 + 1 = 9$.\n\n> **Qué aprender:** el coeficiente de $x^{20}$ en el producto de las tres series se lee factor por factor.",
   "answerHash": "7cfaa0b0b6e579541984e836fb6473cf98b2f76f9d7c1e82eeb54353f4374bc1"

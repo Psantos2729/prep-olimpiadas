@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Lineal por sobreyectividad",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Prueba $x = 1$. ¿Qué te dice sobre los valores que toma $f$?",
+    "Con $x = 1$ el lado derecho $y + f(1)$ toma todos los reales, así que existe $a$ con $f(a) = -1$. Pon $y = a$: el lado izquierdo queda $f(0)$ y despejas $f(x) = c - ax$. Sustituye $f(x) = kx + c$ y compara coeficientes."
+  ],
   "statement": "Halla todas las $f: \\mathbb R \\to \\mathbb R$ tales que $f(x f(y) + x) = xy + f(x)$ para todos los reales $x, y$.",
   "rubric": [
     {

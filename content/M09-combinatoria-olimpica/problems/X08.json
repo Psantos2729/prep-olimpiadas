@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Emparejar sin cruces",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Entre todos los emparejamientos posibles, elige uno extremo. ¿Qué cantidad conviene minimizar?",
+    "Toma el de menor suma de longitudes. Si $R_1A_1$ y $R_2A_2$ se cruzan en $O$, cambia a $R_1A_2$ y $R_2A_1$ y usa la desigualdad triangular en los triángulos con vértice $O$: la suma bajaría."
+  ],
   "statement": "En el plano hay $n$ puntos rojos y $n$ azules, sin tres alineados. Prueba que se pueden unir en $n$ parejas rojo-azul mediante segmentos que no se cruzan.",
   "rubric": [
     {

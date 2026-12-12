@@ -4,7 +4,10 @@
   "title": "Contagio en el tablero",
   "source": "Clásico",
   "statement": "En un tablero de $8 \\times 8$ algunas casillas están infectadas. Cada minuto, toda casilla sana con **al menos dos** vecinas infectadas (que compartan un lado) se infecta, y las infectadas siguen infectadas. ¿Cuál es la menor cantidad de casillas infectadas al inicio que permite que se infecte todo el tablero?",
-  "hints": [],
+  "hints": [
+    "Busca una cantidad que nunca aumente cuando se infecta una casilla. Piensa en el borde de la zona infectada.",
+    "El perímetro de la zona infectada no sube: la casilla nueva tiene al menos $2$ lados pegados a la zona y a lo más $2$ libres. Al final el perímetro es $32$ y al inicio es a lo más $4k$. Para ver que $k = 8$ alcanza, prueba con la diagonal."
+  ],
   "solution": "**Respuesta: $8$.**\n\n**Paso 1, el perímetro.** El perímetro de la zona infectada es el número de lados de casilla que separan una infectada de una sana o del exterior.\n\n**Paso 2, no aumenta.** Una casilla que se infecta tiene al menos $2$ lados pegados a la zona. Esos lados dejan de ser perímetro, y los otros (a lo más $2$) pasan a serlo. El cambio es a lo más $2 - 2 = 0$.\n\n**Paso 3, al final y al inicio.** Con todo infectado, el perímetro es el borde del tablero: $4 \\cdot 8 = 32$. Con $k$ casillas al inicio, el perímetro es a lo más $4k$. Como nunca sube: $4k \\ge 32$, $k \\ge 8$.\n\n**Paso 4, $8$ alcanza.** Infecta la diagonal: las casillas $(1,1), (2,2), \\dots, (8,8)$ (fila, columna). En el primer minuto, la casilla $(i, i+1)$ tiene como vecinas a $(i, i)$ y a $(i+1, i+1)$, las dos infectadas: se infecta. Lo mismo $(i+1, i)$. Ya está infectada la franja de casillas con $|\\text{fila} - \\text{columna}| \\le 1$. En el minuto siguiente, $(i, i+2)$ tiene vecinas $(i, i+1)$ y $(i+1, i+2)$, ya infectadas. Cada minuto la franja crece un paso hacia cada lado, y en $7$ minutos cubre todo el tablero.",
   "answerHash": "0c4ee2ce31d7e7e3de55b152c59677265c3ba7d7406e0ab6d1dbfae4e778882e"
 }

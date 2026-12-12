@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "En el triángulo con $BC = 14$, $CA = 15$ y $AB = 13$, la circunferencia inscrita toca $BC$ en $D$. Calcula $BD$.",
   "hints": [
-    "$BD = s - b$, con $b = CA$."
+    "$BD = s - b$, con $b = CA$.",
+    "$s = \\frac{14 + 15 + 13}{2}$. Desde $B$, la tangente mide $s$ menos el lado opuesto a $B$, que es $CA = 15$."
   ],
   "solution": "**Respuesta: $6$.**\n\n**Paso 1, la fórmula.** Con $a = BC$, $b = CA$, $c = AB$: el punto de tangencia en $BC$ cumple $BD = s - b$ (tangentes iguales, ejemplo 1).\n\n**Paso 2, sustituir.** $s = \\frac{14 + 15 + 13}{2} = 21$ y $BD = 21 - 15 = 6$.\n\n**Comprobación.** $CD = s - c = 21 - 13 = 8$, y $6 + 8 = 14 = BC$. ✓\n\n> **Qué aprender:** desde $B$, la tangente mide $s$ menos el lado **opuesto** a $B$.",
   "answerHash": "509459ba41b1148670d7d64f325259b4057629aebde3f18cd363f2529c9d7677"

@@ -5,7 +5,8 @@
   "source": "Jóvenes Talento El Salvador 2015 (examen de polinomios)",
   "statement": "Sea $p(x) = 1 + x + x^2 + \\dots + x^{1999}$. Halla el resto de dividir $p(x^5)$ entre $q(x) = 1 + x + x^2 + x^3 + x^4$. (El resto es una constante.)",
   "hints": [
-    "$x^5 - 1 = (x - 1)q(x)$. ¿Qué es $x^5$ módulo $q(x)$?"
+    "$x^5 - 1 = (x - 1)q(x)$. ¿Qué es $x^5$ módulo $q(x)$?",
+    "Como $q(x)$ divide a $x^5 - 1$, también divide a $(x^5)^j - 1$. Así cada término $x^{5j}$ de $p(x^5)$ deja resto $1$. ¿Cuántos términos tiene $p(x^5)$?"
   ],
   "answerHash": "74b6aba88a9f5f73c12161a976b1fe3114c024c5b900c5645d9d039ed016b83e",
   "solution": "**Respuesta: $2000$.**\n\n**Paso 1, relación útil.** $x^5 - 1 = (x - 1)(1 + x + x^2 + x^3 + x^4) = (x - 1)q(x)$. Así $q(x)$ divide a $x^5 - 1$, y también a $x^{5j} - 1 = (x^5)^j - 1$ (porque $y - 1$ divide a $y^j - 1$).\n\n**Paso 2, cada término.** $p(x^5) = 1 + x^5 + x^{10} + \\dots + x^{5 \\cdot 1999}$. Cada $x^{5j}$ deja resto $1$ al dividir entre $q(x)$.\n\n**Paso 3, sumar.** $2000$ términos, cada uno con resto $1$: el resto es $2000$, que tiene grado $0 < 4$, así que es el resto final."

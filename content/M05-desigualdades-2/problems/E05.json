@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Prueba que $(1 + a^3)(1 + b^3)(1 + c^3) \\ge (1 + abc)^3$ para $a, b, c > 0$.",
   "hints": [
-    "Es Hölder directo con tres sumas de dos términos."
+    "Es Hölder directo con tres sumas de dos términos.",
+    "Hölder con tres factores dice $(x_1+y_1)(x_2+y_2)(x_3+y_3) \\ge \\left(\\sqrt[3]{x_1x_2x_3} + \\sqrt[3]{y_1y_2y_3}\\right)^3$. Pon $x_i = 1$ y $y_i = a^3, b^3, c^3$."
   ],
   "rubric": [
     {

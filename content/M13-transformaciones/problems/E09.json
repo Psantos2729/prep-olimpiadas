@@ -7,8 +7,7 @@
   "statement": "Una circunferencia de centro $O$ pasa por los vértices $A$ y $C$ del triángulo $ABC$ y corta otra vez a los segmentos $AB$ y $BC$ en $K$ y $N$ (distintos). Las circunferencias circunscritas de $ABC$ y $KBN$ se cortan en $B$ y en otro punto $M$. Prueba que $\\angle OMB = 90^\\circ$.",
   "hints": [
     "Los ejes radicales de las tres circunferencias ($ABC$, $KBN$ y la de centro $O$) concurren en un punto $P$: ¿qué rectas son?",
-    "Prueba que $A$, $K$, $M$, $P$ están en una circunferencia, para obtener $BM \\cdot BP = BK \\cdot BA$.",
-    "Expresa $PM \\cdot PB$ y $BM \\cdot BP$ como potencias respecto a la circunferencia de centro $O$ y resta."
+    "Prueba que $A$, $K$, $M$, $P$ están en una circunferencia, para obtener $BM \\cdot BP = BK \\cdot BA$.\n\nExpresa $PM \\cdot PB$ y $BM \\cdot BP$ como potencias respecto a la circunferencia de centro $O$ y resta."
   ],
   "rubric": [
     {

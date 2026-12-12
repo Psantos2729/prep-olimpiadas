@@ -4,7 +4,10 @@
   "title": "La desigualdad de Ptolomeo",
   "source": "Clásico (Ptolomeo)",
   "statement": "Prueba que para cuatro puntos cualesquiera $A$, $B$, $C$, $D$ del plano, $AB \\cdot CD + BC \\cdot DA \\ge AC \\cdot BD$.",
-  "hints": [],
+  "hints": [
+    "Busca una transformación que convierta la desigualdad en la desigualdad triangular. Prueba invertir con centro en uno de los cuatro puntos.",
+    "Invierte con centro $D$ y radio $1$: $A'B' = \\frac{AB}{DA \\cdot DB}$, y lo mismo con los otros pares. Escribe $A'B' + B'C' \\ge A'C'$ y multiplica por $DA \\cdot DB \\cdot DC$."
+  ],
   "rubric": [
     {
       "criterion": "Elige una inversión de centro $D$ (o argumento equivalente).",
@@ -19,5 +22,5 @@
       "points": 3
     }
   ],
-  "solution": "**Paso 1, invertir en $D$ con radio $1$.**\n$$A'B' = \\frac{AB}{DA \\cdot DB}, \\quad B'C' = \\frac{BC}{DB \\cdot DC}, \\quad A'C' = \\frac{AC}{DA \\cdot DC}.$$\n\n**Paso 2, desigualdad triangular.** Para tres puntos cualesquiera, $A'B' + B'C' \\ge A'C'$:\n$$\\frac{AB}{DA \\cdot DB} + \\frac{BC}{DB \\cdot DC} \\ge \\frac{AC}{DA \\cdot DC}.$$\n\n**Paso 3, multiplicar** por $DA \\cdot DB \\cdot DC > 0$:\n$$AB \\cdot CD + BC \\cdot DA \\ge AC \\cdot BD. \\quad \\blacksquare$$\n\n(La igualdad vale cuando $B'$ está en el segmento $A'C'$, es decir, cuando $ABCD$ es cíclico: es el E04.)"
+  "solution": "**Paso 1, invertir en $D$ con radio $1$.**\n$$A'B' = \\frac{AB}{DA \\cdot DB}, \\quad B'C' = \\frac{BC}{DB \\cdot DC}, \\quad A'C' = \\frac{AC}{DA \\cdot DC}.$$\n\n**Paso 2, desigualdad triangular.** Para tres puntos cualesquiera, $A'B' + B'C' \\ge A'C'$:\n$$\\frac{AB}{DA \\cdot DB} + \\frac{BC}{DB \\cdot DC} \\ge \\frac{AC}{DA \\cdot DC}.$$\n\n**Paso 3, multiplicar** por $DA \\cdot DB \\cdot DC > 0$:\n$$AB \\cdot CD + BC \\cdot DA \\ge AC \\cdot BD. \\quad \\blacksquare$$\n\n(La igualdad vale cuando $B'$ está en el segmento $A'C'$, es decir, cuando $ABCD$ es cíclico: es el teorema de Ptolomeo.)"
 }

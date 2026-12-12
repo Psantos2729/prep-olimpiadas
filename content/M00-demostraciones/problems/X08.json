@@ -4,7 +4,10 @@
   "title": "Divisibilidad por inducción",
   "source": "Clásico",
   "statement": "Prueba que $4^n + 15n - 1$ es múltiplo de $9$ para todo entero $n \\ge 1$.",
-  "hints": [],
+  "hints": [
+    "Por inducción. Revisa la base $n = 1$ y escribe con claridad qué supones y qué quieres probar.",
+    "Llama $A = 4^n + 15n - 1$, que por hipótesis es múltiplo de $9$. Escribe $4^{n+1} = 4 \\cdot 4^n$ y cambia $4^n$ por $A - 15n + 1$. Lo que queda debería ser $4A$ más términos que se vean múltiplos de $9$."
+  ],
   "rubric": [
     {
       "criterion": "Caso base $n = 1$: $18$.",

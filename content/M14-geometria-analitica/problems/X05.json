@@ -4,7 +4,10 @@
   "title": "El conjugado en la circunferencia unitaria",
   "source": "Clásico",
   "statement": "Si $|z| = 1$, ¿a qué es igual $\\bar z$?",
-  "hints": [],
+  "hints": [
+    "Relaciona $z \\bar z$ con $|z|$.",
+    "Siempre $z\\bar z = |z|^2$. Si $|z| = 1$, despeja $\\bar z$."
+  ],
   "options": [
     "$z$",
     "$-z$",

@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Reyes en 9 × 9",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Parte el tablero en regiones donde dos reyes se atacarían seguro. El $9$ es impar: ¿qué pasa en los bordes?",
+    "$16$ bloques de $2 \\times 2$, $8$ rectángulos de $1 \\times 2$ en los bordes y $1$ esquina: $25$ regiones. Para el ejemplo, reyes en fila y columna impares."
+  ],
   "statement": "¿Cuántos reyes se pueden poner como máximo en un tablero de $9 \\times 9$ sin que dos se ataquen?",
   "solution": "**Respuesta: $25$.**\n\n**Paso 1, cota.** Parte el $9 \\times 9$ en $16$ bloques de $2 \\times 2$, $8$ rectángulos de $1 \\times 2$ en los bordes y la esquina de $1 \\times 1$: $25$ regiones, cada una con a lo más un rey.\n\n**Paso 2, construcción.** Reyes en fila y columna impares: $5 \\cdot 5 = 25$.",
   "answerHash": "a856953e44f02d8e3ae43d5f621203ab28927f2502a1d75bfdc5468b7b5d8efe"

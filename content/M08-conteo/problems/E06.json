@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Prueba que $\\displaystyle\\sum_{k=m}^{n}\\binom nk\\binom km = \\binom nm 2^{n-m}$.",
   "hints": [
-    "Cuenta los pares $(B, A)$ con $A \\subseteq B \\subseteq \\{1, \\dots, n\\}$ y $|A| = m$."
+    "Cuenta los pares $(B, A)$ con $A \\subseteq B \\subseteq \\{1, \\dots, n\\}$ y $|A| = m$.",
+    "Contando primero $B$ (con $|B| = k$) y luego $A$ dentro de $B$ sale el lado izquierdo. Contando primero $A$, cada uno de los otros $n - m$ elementos decide si entra o no a $B$."
   ],
   "rubric": [
     {

@@ -3,7 +3,10 @@
   "kind": "choice",
   "title": "¿Cuál es convexa?",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Jensen con \\\"$\\ge$\\\" en esa dirección pide un tipo de función. ¿Convexa o cóncava?",
+    "Pide convexa: segunda derivada $\\ge 0$ en $(0, \\infty)$. Calcula la segunda derivada de cada opción con la regla de potencias."
+  ],
   "statement": "Para aplicar Jensen y obtener que $f(a) + f(b) + f(c) \\ge 3f\\!\\left(\\frac{a + b + c}{3}\\right)$ para todos $a, b, c > 0$, ¿cuál función sirve?",
   "options": [
     "$f(x) = \\sqrt x$",

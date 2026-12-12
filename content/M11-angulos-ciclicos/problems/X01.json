@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Ángulo central",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "$\\angle BOC$ es un ángulo central. ¿Qué ángulo inscrito abarca el mismo arco?",
+    "El inscrito $\\angle A$ abarca el arco $BC$, igual que el central $\\angle BOC$. El central vale el doble del inscrito."
+  ],
   "statement": "En el triángulo acutángulo $ABC$ con circuncentro $O$, $\\angle A = 70^\\circ$. ¿Cuántos grados mide $\\angle BOC$?",
   "solution": "**Respuesta: $140$.**\n\n**Paso 1.** $\\angle BOC$ es central y abarca el arco $BC$, el mismo que el inscrito $\\angle A$.\n\n**Paso 2.** El central es el doble: $2 \\cdot 70^\\circ = 140^\\circ$.",
   "answerHash": "d4051362a733bcfa9eef106aaf751b1ec56103c0b5d6f417bed6d619eadbefee"

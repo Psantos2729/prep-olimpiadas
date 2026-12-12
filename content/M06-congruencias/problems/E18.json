@@ -6,8 +6,7 @@
   "statement": "Sea $d$ un entero positivo distinto de $2$, $5$ y $13$. Prueba que hay dos números distintos $a$, $b$ en $\\{2, 5, 13, d\\}$ tales que $ab - 1$ no es un cuadrado perfecto.",
   "hints": [
     "$2\\cdot 5 - 1$, $2 \\cdot 13 - 1$ y $5 \\cdot 13 - 1$ son cuadrados. Supón que $2d-1$, $5d-1$, $13d-1$ también.",
-    "$2d - 1$ es un cuadrado impar: ¿qué dice eso de $d$ módulo $4$?",
-    "Resta $13d - 1$ y $5d - 1$ y mira módulo $4$."
+    "$2d - 1$ es un cuadrado impar: ¿qué dice eso de $d$ módulo $4$?\n\nResta $13d - 1$ y $5d - 1$ y mira módulo $4$."
   ],
   "rubric": [
     {

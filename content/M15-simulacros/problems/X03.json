@@ -4,7 +4,10 @@
   "title": "Simulacro: sin vecinos",
   "source": "Clásico",
   "statement": "¿Cuántos subconjuntos de $\\{1, 2, \\dots, 10\\}$ (contando el vacío) no tienen dos números consecutivos?",
-  "hints": [],
+  "hints": [
+    "Llama $a_n$ al número de subconjuntos buenos de $\\{1, \\dots, n\\}$ y fíjate si $n$ está o no.",
+    "Si $n$ no está, quedan $a_{n-1}$. Si está, $n - 1$ no puede estar y quedan $a_{n-2}$. Así $a_n = a_{n-1} + a_{n-2}$ con $a_1 = 2$, $a_2 = 3$."
+  ],
   "answerHash": "ac59753a0992f35058f295e066921652a8e40945fe8834882b4286bac6e16964",
   "solution": "**Respuesta: $144$.**\n\n**Paso 1, la recursión.** Sea $a_n$ el número de subconjuntos buenos de $\\{1, \\dots, n\\}$.\n- Si $n$ **no** está: queda un subconjunto bueno de $\\{1, \\dots, n - 1\\}$: $a_{n-1}$.\n- Si $n$ **sí** está: $n - 1$ no puede estar, y el resto es bueno en $\\{1, \\dots, n - 2\\}$: $a_{n-2}$.\n\nAsí $a_n = a_{n-1} + a_{n-2}$.\n\n**Paso 2, inicio.** $a_1 = 2$ ($\\varnothing$, $\\{1\\}$) y $a_2 = 3$ ($\\varnothing$, $\\{1\\}$, $\\{2\\}$).\n\n**Paso 3, calcular.** $2, 3, 5, 8, 13, 21, 34, 55, 89, 144$. Así $a_{10} = 144$."
 }

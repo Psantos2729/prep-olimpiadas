@@ -39,7 +39,7 @@ interface ProblemBase {
   title: string;
   source: string; // 'OMA 2019 Nacional N1 P2' o 'Clásico'
   statement: string; // markdown con $fórmulas$
-  hints: string[]; // de la más vaga a la más concreta
+  hints: string[]; // exactamente 2: idea pequeña e idea más grande; el nivel 3 es `solution`
   solution: string; // solución modelo, se ve solo al terminar el intento
   links?: { label: string; url: string }[];
   challenge?: boolean; // reto opcional: no cuenta para el avance

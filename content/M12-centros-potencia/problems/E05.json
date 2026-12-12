@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Dos circunferencias se cortan en $A$ y $B$. Sea $P$ un punto de la recta $AB$ fuera del segmento $AB$, y sean $PC$ y $PD$ tangentes a la primera y a la segunda circunferencia. Prueba que $PC = PD$.",
   "hints": [
-    "Calcula $PC^2$ y $PD^2$ con la secante $PAB$."
+    "Calcula $PC^2$ y $PD^2$ con la secante $PAB$.",
+    "Por potencia de un punto en la primera circunferencia, $PC^2 = PA \\cdot PB$. La recta $PAB$ también corta a la segunda en $A$ y $B$: ¿cuánto vale $PD^2$?"
   ],
   "rubric": [
     {

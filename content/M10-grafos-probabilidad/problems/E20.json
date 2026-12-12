@@ -6,8 +6,7 @@
   "statement": "A una cena van $2n$ embajadores ($n \\ge 2$) y cada uno tiene a lo más $n - 1$ enemigos en el grupo (la enemistad es mutua). Prueba que se pueden sentar en una mesa redonda sin que haya dos enemigos juntos.",
   "hints": [
     "En el grafo de \"no enemigos\", cada vértice tiene grado al menos $n$. Busca un ciclo que pase por todos (teorema de Dirac).",
-    "Toma un camino de longitud máxima $v_1 v_2 \\dots v_k$. Todos los vecinos de $v_1$ y de $v_k$ están en el camino.",
-    "Si $v_1 \\sim v_{i+1}$ y $v_k \\sim v_i$ para algún $i$, se forma un ciclo con los mismos vértices."
+    "Toma un camino de longitud máxima $v_1 v_2 \\dots v_k$. Todos los vecinos de $v_1$ y de $v_k$ están en el camino.\n\nSi $v_1 \\sim v_{i+1}$ y $v_k \\sim v_i$ para algún $i$, se forma un ciclo con los mismos vértices."
   ],
   "rubric": [
     {

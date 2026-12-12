@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Un grafo conexo tiene exactamente dos vértices de grado impar, $u$ y $v$. Prueba que hay un camino que empieza en $u$, termina en $v$ y usa cada arista exactamente una vez. (Puedes usar el teorema de Euler para circuitos.)",
   "hints": [
-    "Agrega una arista nueva entre $u$ y $v$."
+    "Agrega una arista nueva entre $u$ y $v$.",
+    "Para no crear aristas repetidas, agrega un vértice nuevo $w$ unido a $u$ y a $v$. Ahora todos los grados son pares: aplica Euler y luego abre el circuito justo en $w$."
   ],
   "rubric": [
     {

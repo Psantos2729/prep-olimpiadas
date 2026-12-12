@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Valores distintos en cuatro dados",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Usa una pieza por cada valor del $1$ al $6$: vale $1$ si ese valor aparece.",
+    "Es más fácil la probabilidad de que un valor **no** aparezca: los $4$ dados lo evitan, $\\left(\\frac56\\right)^4$. Réstala de $1$ y multiplica por $6$."
+  ],
   "statement": "Se lanzan $4$ dados. ¿Cuál es el número esperado de valores **distintos** que aparecen?",
   "solution": "**Respuesta: $\\frac{671}{216}$.**\n\n**Paso 1, piezas.** Para cada valor $1, \\dots, 6$, una variable vale $1$ si ese valor aparece en algún dado.\n\n**Paso 2, cada una.** El valor **no** aparece si los $4$ dados lo evitan: $(\\frac56)^4 = \\frac{625}{1296}$. Aparece con probabilidad $1 - \\frac{625}{1296} = \\frac{671}{1296}$.\n\n**Paso 3, linealidad.** $6 \\cdot \\frac{671}{1296} = \\frac{671}{216}$.",
   "answerHash": "176a17bbb7859dfec2f30460ec43fbeeccb842ebf9ce3187939914a6e675fc3e"

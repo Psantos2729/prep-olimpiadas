@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Divisores de los números de Fermat",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Eleva al cuadrado la congruencia $2^{2^n} \\equiv -1 \\pmod p$.",
+    "Sale $2^{2^{n+1}} \\equiv 1$, así que el orden de $2$ es una potencia de $2$ que divide a $2^{n+1}$. Si fuera más chico, dividiría a $2^n$ y daría $2^{2^n} \\equiv 1$, no $-1$. Termina con: el orden divide a $p - 1$."
+  ],
   "statement": "Sea $p$ un primo que divide a $2^{2^n} + 1$, con $n \\ge 1$. Prueba que $p \\equiv 1 \\pmod{2^{n+1}}$.",
   "rubric": [
     {

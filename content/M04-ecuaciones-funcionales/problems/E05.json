@@ -6,8 +6,7 @@
   "statement": "Halla todas las funciones $f: \\mathbb Z \\to \\mathbb Z$ tales que, para todos los enteros $a$ y $b$, $$f(2a) + 2f(b) = f(f(a + b)).$$",
   "hints": [
     "Con $a = 0$ obtienes $f(f(b))$ en términos de $f(b)$. Úsalo para reescribir el lado derecho.",
-    "Queda $f(2a) + 2f(b) = f(0) + 2f(a + b)$. Pon $a = 1$.",
-    "$f(b + 1) - f(b)$ es constante: $f$ es lineal. Sustituye $f(n) = mn + c$."
+    "Queda $f(2a) + 2f(b) = f(0) + 2f(a + b)$. Pon $a = 1$.\n\n$f(b + 1) - f(b)$ es constante: $f$ es lineal. Sustituye $f(n) = mn + c$."
   ],
   "rubric": [
     {

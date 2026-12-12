@@ -6,8 +6,7 @@
   "statement": "Un tablero de $8 \\times 8$ se cubre con $21$ fichas rectas de $1 \\times 3$ y una ficha de $1 \\times 1$. Numerando filas y columnas de $1$ a $8$, prueba que la ficha de $1 \\times 1$ está en una de las casillas $(3, 3)$, $(3, 6)$, $(6, 3)$ o $(6, 6)$.",
   "hints": [
     "Pinta la casilla $(i, j)$ con el color $i + j \\bmod 3$. ¿Cuántas casillas tiene cada color? ¿Cuántas de cada color cubre una ficha de $1 \\times 3$?",
-    "El monominó tiene que estar en el color que sobra. Repite con $i - j \\bmod 3$.",
-    "Intersecta las dos condiciones."
+    "El monominó tiene que estar en el color que sobra. Repite con $i - j \\bmod 3$.\n\nIntersecta las dos condiciones."
   ],
   "rubric": [
     {

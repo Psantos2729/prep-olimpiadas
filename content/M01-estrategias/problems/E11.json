@@ -6,8 +6,7 @@
   "statement": "Hay una pila de $n$ piedras. Dos jugadores, por turnos, quitan una cantidad de piedras que sea una potencia de $2$ ($1, 2, 4, 8, \\dots$). Gana quien quita la última piedra. ¿Para cuántos valores de $n$ con $1 \\le n \\le 2026$ tiene estrategia ganadora el **segundo** jugador?",
   "hints": [
     "Calcula a mano las posiciones perdedoras (P) para $n = 0, 1, \\dots, 10$.",
-    "Las P parecen ser los múltiplos de $3$. ¿Qué residuos entre $3$ tienen las potencias de $2$?",
-    "Ninguna potencia de $2$ es múltiplo de $3$, y $1$ o $2$ siempre están disponibles."
+    "Las P parecen ser los múltiplos de $3$. ¿Qué residuos entre $3$ tienen las potencias de $2$?\n\nNinguna potencia de $2$ es múltiplo de $3$, y $1$ o $2$ siempre están disponibles."
   ],
   "solution": "**Respuesta: $675$.**\n\n**Paso 1, posiciones.** Una posición es **perdedora** (P) si quien mueve pierde con buen juego del rival, y **ganadora** (N) si quien mueve puede ganar. Con $0$ piedras quien mueve ya perdió: P.\n\n**Paso 2, casos pequeños.** $1$: quita $1$ y gana, N. $2$: quita $2$, N. $3$: quitar $1$ o $2$ deja $2$ o $1$ (N para el rival), P. $4$: quita $1$ y deja $3$, N. $5$: quita $2$, deja $3$, N. $6$: deja $5, 4, 2$, todas N: P. Conjetura: P son los múltiplos de $3$.\n\n**Paso 3, desde un múltiplo de $3$.** Las potencias de $2$ nunca son múltiplos de $3$, así que cualquier jugada deja un no múltiplo.\n\n**Paso 4, desde un no múltiplo.** Si deja residuo $1$ entre $3$, quita $1$; si deja residuo $2$, quita $2$. Llegas a un múltiplo de $3$.\n\n**Paso 5, conclusión.** El segundo gana justo cuando $n$ es múltiplo de $3$. Entre $1$ y $2026$: $\\lfloor 2026/3 \\rfloor = 675$.\n\n> **Qué aprender:** en juegos, calcula P y N en casos pequeños, adivina el patrón y pruébalo con las dos reglas (desde P solo se va a N; desde N se puede ir a P).",
   "answerHash": "b385740e716e2cadc0376713a87feaaae6d884888cb7ca0c49be59a211a9cd40"

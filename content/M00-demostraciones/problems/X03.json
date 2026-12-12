@@ -4,7 +4,10 @@
   "title": "Tres cuadrados que no alcanzan",
   "source": "Clásico",
   "statement": "Prueba que no existen enteros $x, y, z$ con $x^2 + y^2 + z^2 = 2023$.",
-  "hints": [],
+  "hints": [
+    "Mira los residuos al dividir entre un número pequeño. Con $8$ los cuadrados dejan muy pocos residuos distintos.",
+    "Un cuadrado deja residuo $0$, $1$ o $4$ entre $8$ (revisa par e impar por separado). $2023$ deja residuo $7$. Haz la lista de todas las sumas de tres valores de $\\{0, 1, 4\\}$ y mira sus residuos."
+  ],
   "rubric": [
     {
       "criterion": "Elige trabajar módulo $8$ y calcula que $2023 \\equiv 7$.",

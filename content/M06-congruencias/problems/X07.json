@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Quinta potencia",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Parte $30$ en primos y prueba la divisibilidad entre cada uno.",
+    "$30 = 2 \\cdot 3 \\cdot 5$. Módulo $5$ es Fermat directo. Módulo $3$, usa $n^3 \\equiv n$ dos veces. Módulo $2$, compara la paridad de $n^5$ y $n$."
+  ],
   "statement": "Prueba que $n^5 - n$ es múltiplo de $30$ para todo entero $n$.",
   "rubric": [
     {

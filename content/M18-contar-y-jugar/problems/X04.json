@@ -11,6 +11,9 @@
     "No, porque tiene cuatro vértices de grado impar"
   ],
   "answer": 3,
-  "hints": [],
+  "hints": [
+    "Cuenta cuántos vértices tienen grado impar.",
+    "En un recorrido así, solo el vértice donde empiezas y el donde terminas pueden tener grado impar: a lo más dos. Compara con lo que contaste."
+  ],
   "solution": "**Paso 1, contar impares.** Grados impares: $3$, $3$, $5$, $1$. Son cuatro.\n\n**Paso 2, la regla.** Solo el vértice donde empiezas y el donde terminas pueden tener grado impar: a lo más dos.\n\n**Paso 3, conclusión.** Con cuatro, no se puede."
 }

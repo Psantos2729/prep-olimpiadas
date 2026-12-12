@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Sobre los lados $BC$, $CA$, $AB$ de $ABC$ se toman $D$, $E$, $F$ con $\\frac{BD}{BC} = \\frac{CE}{CA} = \\frac{AF}{AB} = t$. Prueba que $DEF$ y $ABC$ tienen el mismo baricentro.",
   "hints": [
-    "Escribe $D = (1 - t)B + tC$ y lo mismo con $E$, $F$, y suma."
+    "Escribe $D = (1 - t)B + tC$ y lo mismo con $E$, $F$, y suma.",
+    "$D = (1-t)B + tC$, $E = (1-t)C + tA$, $F = (1-t)A + tB$. Al sumar, junta los coeficientes de $A$, $B$ y $C$. Recuerda que el baricentro es el promedio de los tres vértices."
   ],
   "rubric": [
     {

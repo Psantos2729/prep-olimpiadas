@@ -4,7 +4,10 @@
   "title": "El centro de los nueve puntos",
   "source": "Clásico",
   "statement": "Con la circunscrita de $ABC$ como circunferencia unitaria, sea $n = \\frac{a + b + c}{2}$. Prueba que $n$ está a distancia $\\frac12$ del punto medio de $BC$, del punto medio de $AH$ y del pie de la altura desde $A$ (y así es el centro de la circunferencia de los nueve puntos, de radio $\\frac R2$).",
-  "hints": [],
+  "hints": [
+    "Calcula $n$ menos cada uno de los tres puntos y mide el módulo de la resta.",
+    "El punto medio de $BC$ es $\\frac{b+c}{2}$ y el de $AH$ es $\\frac{2a + b + c}{2}$ (con $h = a + b + c$). Para el pie de la altura usa $d = \\frac12\\left(a + b + c - \\frac{bc}{a}\\right)$. Recuerda que $|a| = |b| = |c| = 1$."
+  ],
   "rubric": [
     {
       "criterion": "Distancia al punto medio de $BC$: $\\left|n - \\frac{b+c}2\\right| = \\frac{|a|}2 = \\frac12$.",

@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Descensos esperados",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Escribe el número de descensos como suma de piezas que valen $0$ o $1$, una por cada $i$ de $1$ a $9$.",
+    "Para cada $i$, intercambiar $p_i$ y $p_{i+1}$ cambia bajada por subida, así que la probabilidad de bajada es $\\frac12$. Suma las $9$ esperanzas."
+  ],
   "statement": "Se elige al azar una permutación $(p_1, \\dots, p_{10})$ de $\\{1, \\dots, 10\\}$. ¿Cuál es el número esperado de índices $i$ con $p_i > p_{i+1}$?",
   "solution": "**Respuesta: $\\frac92$.**\n\n**Paso 1, piezas.** Para cada $i$ de $1$ a $9$, una variable vale $1$ si $p_i > p_{i+1}$.\n\n**Paso 2, cada una.** Intercambiar $p_i$ y $p_{i+1}$ da otra permutación igual de probable y cambia \"baja\" por \"sube\": probabilidad $\\frac12$.\n\n**Paso 3, linealidad.** $9 \\cdot \\frac12 = \\frac92$.",
   "answerHash": "f9e8345e5cf04dac6189c2651b6b40fc529c9268bde98ff8ef5a11204e66e6f0"

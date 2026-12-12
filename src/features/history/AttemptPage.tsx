@@ -5,6 +5,7 @@ import { useProgress } from '@/state/progress';
 import { Markdown } from '@/ui/primitives/Markdown';
 import { Panel } from '@/ui/primitives/Panel';
 import { ReviewBadge } from '@/features/exam/Rewards';
+import { HINT_LEVELS } from '@/features/problem/Hints';
 import { KIND, when } from './HistoryPage';
 
 /** Lo que respondiste, como texto legible. */
@@ -39,6 +40,7 @@ export function AttemptPage() {
       {Object.entries(attempt.scores).map(([id, s], k) => {
         const p = getProblem(id);
         if (!p) return null;
+        const level = attempt.hints?.[id] ?? 0;
         return (
           <Panel key={id}>
             <div className="row between">
@@ -46,6 +48,7 @@ export function AttemptPage() {
               <span className={s === 7 ? 'ok' : s === 0 ? 'warn' : ''}>{s === 7 ? '✓' : s === 0 ? '×' : ''} {s}/7</span>
             </div>
             <Markdown text={p.statement} />
+            {level > 0 && <p className="warn small">Con ayuda: abriste hasta «{HINT_LEVELS[level - 1]}».</p>}
             <Answer p={p} value={attempt.answers[id]} />
             <details>
               <summary className="small">Ver solución modelo</summary>

@@ -7,8 +7,7 @@
   "statement": "Halla todas las $f: \\mathbb R \\to \\mathbb R$ tales que $$f(x^2 + f(y)) = y + f(x)^2$$ para todos los reales $x, y$.",
   "hints": [
     "Con $x = 0$: $f(f(y)) = y + f(0)^2$, así que $f$ es biyectiva. Sea $a$ con $f(a) = 0$.",
-    "Con $y = a$: $f(x^2) = a + f(x)^2$. Calcula $f(f(a^2))$ de dos maneras para obtener $a = f(0) = 0$.",
-    "Con $f(f(y)) = y$ y $f(x^2) = f(x)^2$, prueba $f(t + y) = f(t) + f(y)$ para $t \\ge 0$ y que $f \\ge 0$ en $[0, \\infty)$."
+    "Con $y = a$: $f(x^2) = a + f(x)^2$. Calcula $f(f(a^2))$ de dos maneras para obtener $a = f(0) = 0$.\n\nCon $f(f(y)) = y$ y $f(x^2) = f(x)^2$, prueba $f(t + y) = f(t) + f(y)$ para $t \\ge 0$ y que $f \\ge 0$ en $[0, \\infty)$."
   ],
   "rubric": [
     {

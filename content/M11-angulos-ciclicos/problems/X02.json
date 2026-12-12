@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Ángulo del ortocentro",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Usa los pies de las alturas desde $B$ y $C$ y mira el cuadrilátero que forman con $A$ y $H$.",
+    "En $AFHE$ hay dos ángulos rectos, así que $\\angle FHE = 180^\\circ - \\angle A$. Luego $\\angle BHC$ es opuesto por el vértice a $\\angle FHE$."
+  ],
   "statement": "En el triángulo acutángulo $ABC$, $\\angle A = 50^\\circ$ y $\\angle B = 60^\\circ$. Sea $H$ el ortocentro. ¿Cuántos grados mide $\\angle BHC$?",
   "solution": "**Respuesta: $130$.**\n\n**Paso 1.** Sean $E$, $F$ los pies de las alturas desde $B$ y $C$. En $AFHE$, los ángulos en $E$ y $F$ son rectos, así que $\\angle FHE = 360^\\circ - 90^\\circ - 90^\\circ - \\angle A = 180^\\circ - \\angle A$.\n\n**Paso 2.** $\\angle BHC$ es opuesto por el vértice a $\\angle FHE$: $\\angle BHC = 180^\\circ - 50^\\circ = 130^\\circ$.",
   "answerHash": "c8093f92c5f4460b9b64001649bf4331fde9be4a9e21c6193bd8f56f42ea17c8"

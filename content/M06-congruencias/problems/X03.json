@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Sistema de restos",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Resuelve una congruencia a la vez, empezando por la de módulo más grande.",
+    "$x = 3 + 7t$. Módulo $5$ sale $2t \\equiv 4$, o sea $t \\equiv 2$, y $x = 17 + 35s$. Luego impón la de módulo $4$."
+  ],
   "statement": "Halla el menor entero positivo $x$ con $x \\equiv 1 \\pmod 4$, $x \\equiv 2 \\pmod 5$ y $x \\equiv 3 \\pmod 7$.",
   "solution": "**Respuesta: $17$.**\n\n**Paso 1.** $x = 3 + 7t$.\n\n**Paso 2, módulo $5$.** $3 + 2t \\equiv 2$, $2t \\equiv 4$, $t \\equiv 2$: $x = 17 + 35s$.\n\n**Paso 3, módulo $4$.** $17 + 35s \\equiv 1 + 3s \\equiv 1$, $s \\equiv 0$: $x = 17$.",
   "answerHash": "b2052afb7768cf2c429d089e474f722a3d03f4d734a4788ce82fcdf8577d11e5"

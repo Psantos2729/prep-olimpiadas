@@ -4,7 +4,10 @@
   "title": "Dos bisectrices",
   "source": "Clásico",
   "statement": "En el triángulo $ABC$, $\\angle A = 80^\\circ$. Las bisectrices de $\\angle B$ y $\\angle C$ se cortan en $I$. ¿Cuánto mide $\\angle BIC$ en grados?",
-  "hints": [],
+  "hints": [
+    "Los ángulos de un triángulo suman $180^\\circ$. ¿Cuánto suman $\\angle B$ y $\\angle C$?",
+    "$\\angle B + \\angle C = 100^\\circ$. En el triángulo $BIC$ los ángulos en $B$ y en $C$ son las mitades. Resta su suma de $180^\\circ$."
+  ],
   "solution": "**Respuesta: $130$.**\n\n**Paso 1, lo que suman $B$ y $C$.** $\\angle B + \\angle C = 180 - 80 = 100$.\n\n**Paso 2, las mitades.** En el triángulo $BIC$, los ángulos en $B$ y $C$ son $\\frac{\\angle B}{2}$ y $\\frac{\\angle C}{2}$, que suman $50$.\n\n**Paso 3, el que falta.** $\\angle BIC = 180 - 50 = 130$.",
   "answerHash": "812889f0d4865f80ef2d16277dfd5c3f31b521cfeb5bc95f770b362c5e2d32ae"
 }

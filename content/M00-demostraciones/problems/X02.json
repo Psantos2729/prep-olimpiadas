@@ -4,7 +4,10 @@
   "title": "Fracciones unitarias",
   "source": "Clásico",
   "statement": "¿Cuántos pares **ordenados** $(a, b)$ de enteros positivos cumplen $\\dfrac1a + \\dfrac1b = \\dfrac1{12}$?",
-  "hints": [],
+  "hints": [
+    "Quita las fracciones multiplicando todo por $12ab$ y pasa todo a un lado.",
+    "De $ab - 12a - 12b = 0$, suma $144$ a los dos lados: queda $(a-12)(b-12) = 144$. Explica por qué $a > 12$ y $b > 12$, y luego cuenta los divisores positivos de $144 = 2^4 \\cdot 3^2$."
+  ],
   "solution": "**Respuesta: $15$.**\n\n**Paso 1, quitar fracciones.** Multiplica $\\frac1a + \\frac1b = \\frac1{12}$ por $12ab$: $12b + 12a = ab$.\n\n**Paso 2, factorizar (truco de completar).** Pasa todo a un lado: $ab - 12a - 12b = 0$. Suma $144$ a los dos lados: $ab - 12a - 12b + 144 = 144$, y lo de la izquierda es $(a - 12)(b - 12)$. Compruébalo multiplicando.\n\n**Paso 3, signos.** Cada fracción $\\frac1a$, $\\frac1b$ es positiva y suman $\\frac1{12}$, así que cada una es menor que $\\frac1{12}$: $a > 12$ y $b > 12$. Los dos factores son enteros positivos.\n\n**Paso 4, contar.** Cada divisor positivo $d$ de $144$ da un par: $a - 12 = d$, $b - 12 = \\frac{144}{d}$. Como $144 = 2^4 \\cdot 3^2$, sus divisores son $2^i 3^j$ con $i = 0..4$ y $j = 0..2$: $5 \\cdot 3 = 15$.\n\n**Comprobación.** $d = 12$ da $a = b = 24$: $\\frac1{24} + \\frac1{24} = \\frac1{12}$. ✓",
   "answerHash": "fa6b0f97af6db408a228b5dd696b543de1f1e80744286cc3a6219bca7e07dcd3"
 }

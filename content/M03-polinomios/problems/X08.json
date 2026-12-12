@@ -4,7 +4,10 @@
   "title": "Sin término cuadrático",
   "source": "Clásico",
   "statement": "Las tres raíces de $x^3 + px + q$ son reales. Prueba que $p \\le 0$.",
-  "hints": [],
+  "hints": [
+    "Escribe Vieta para $x^3 + 0x^2 + px + q$. ¿Cuánto vale $r + s + t$?",
+    "$r + s + t = 0$ y $rs + st + tr = p$. Calcula $r^2 + s^2 + t^2$ con $(r+s+t)^2$: da $-2p$. Una suma de cuadrados de reales no puede ser negativa."
+  ],
   "rubric": [
     {
       "criterion": "Aplica Vieta: $r + s + t = 0$ y $rs + st + tr = p$.",

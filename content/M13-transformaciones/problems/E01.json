@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Dos circunferencias de radios $4$ y $9$ tienen sus centros a distancia $26$. ¿A qué distancia del centro de la circunferencia **pequeña** está su centro de homotecia exterior?",
   "hints": [
-    "El centro exterior $X$ está en la recta de los centros, del lado de la pequeña, y $\\frac{XO_1}{XO_2} = \\frac{4}{9}$."
+    "El centro exterior $X$ está en la recta de los centros, del lado de la pequeña, y $\\frac{XO_1}{XO_2} = \\frac{4}{9}$.",
+    "Llama $x = XO_1$. Como $X$ queda del lado de la pequeña, $XO_2 = x + 26$. Resuelve $\\frac{x}{x + 26} = \\frac49$."
   ],
   "answerHash": "5b71efd8b1a730bc70387f15e2a762b32aada9ecca8754f65d3d149b3f15bf80",
   "solution": "**Respuesta: $\\frac{104}{5}$.**\n\n**Paso 1, qué es.** El centro de homotecia exterior $X$ es el punto, **fuera** del segmento entre los centros, desde el que una homotecia de razón positiva manda la circunferencia pequeña a la grande. Está del lado de la pequeña.\n\n**Paso 2, la razón.** La homotecia manda el centro $O_1$ (pequeña) al centro $O_2$ (grande) y multiplica las distancias desde $X$ por $\\frac94$ (razón de los radios). Así\n$$\\frac{XO_1}{XO_2} = \\frac49.$$\n\n**Paso 3, la ecuación.** Sea $x = XO_1$. Como $X$ está del lado de la pequeña, $XO_2 = x + 26$:\n$$\\frac{x}{x + 26} = \\frac49 \\;\\Rightarrow\\; 9x = 4x + 104 \\;\\Rightarrow\\; x = \\frac{104}{5}.$$\n\n**Comprobación.** $XO_2 = \\frac{104}{5} + 26 = \\frac{234}{5}$, y $\\frac{104}{234} = \\frac49$. ✓\n\n> **Qué aprender:** el centro de homotecia divide (por fuera o por dentro) la recta de los centros en la razón de los radios."

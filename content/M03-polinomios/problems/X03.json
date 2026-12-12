@@ -4,7 +4,10 @@
   "title": "Cubos de dos raíces",
   "source": "Clásico",
   "statement": "Sean $r, s$ las raíces de $x^2 - 7x + 3$. Calcula $r^3 + s^3$.",
-  "hints": [],
+  "hints": [
+    "No hace falta hallar las raíces: Vieta te da $r + s$ y $rs$.",
+    "Usa $(r+s)^3 = r^3 + s^3 + 3rs(r+s)$ y despeja $r^3 + s^3$ con $r + s = 7$ y $rs = 3$."
+  ],
   "solution": "**Respuesta: $280$.**\n\n**Paso 1, Vieta.** $r + s = 7$, $rs = 3$.\n\n**Paso 2, identidad.** $(r + s)^3 = r^3 + s^3 + 3rs(r + s)$, así $r^3 + s^3 = 343 - 3 \\cdot 3 \\cdot 7 = 343 - 63 = 280$.",
   "answerHash": "7906eeb2b50de6ab4d23f59f8a6f585b2a0fbd595d29810953b03b49645a6fe8"
 }

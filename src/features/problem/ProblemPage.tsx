@@ -4,7 +4,6 @@ import { getModule, getProblem, problemsOf } from '@/content/load';
 import { isExamOnly } from '@/content/types';
 import { moduleStatus } from '@/state/mastery';
 import { useProgress } from '@/state/progress';
-import { Button } from '@/ui/primitives/Button';
 import { Markdown } from '@/ui/primitives/Markdown';
 import { sceneOf } from '@/content/zones';
 import { Panel } from '@/ui/primitives/Panel';
@@ -19,6 +18,7 @@ export function ProblemPage() {
   const { exams, saveProblem } = useProgress();
   const [hints, setHints] = useState(0);
   const [finished, setFinished] = useState(false);
+  const [gaveUp, setGaveUp] = useState(false);
   const problem = getProblem(problemId);
   const mod = problem && getModule(problem.id.slice(0, 3));
 
@@ -37,6 +37,11 @@ export function ProblemPage() {
     saveProblem(problem.id, { solved, hintsUsed: hints, ...(score !== undefined ? { score } : {}) });
     if (solved || score !== undefined) end();
   };
+  const giveUp = () => {
+    setGaveUp(true);
+    finish(false);
+    end();
+  };
 
   return (
     <main className="col">
@@ -50,9 +55,9 @@ export function ProblemPage() {
         <Markdown text={problem.statement} />
       </Panel>
 
-      {!finished && <Hints hints={problem.hints} shown={hints} onShow={() => setHints(hints + 1)} />}
+      {!finished && <Hints hints={problem.hints} shown={hints} onShow={() => setHints(hints + 1)} onSolution={giveUp} />}
 
-      {problem.kind === 'proof' ? (
+      {gaveUp ? null : problem.kind === 'proof' ? (
         <ProofAnswer problem={problem} onScore={(s) => finish(s >= PROOF_PASS, s)} />
       ) : (
         !finished && <AutoAnswer problem={problem} onResult={(ok) => ok && finish(true)} />
@@ -74,13 +79,7 @@ export function ProblemPage() {
             Guardado en tu cuaderno: anota qué intentaste y en qué fallaste →
           </Link>
         </Panel>
-      ) : (
-        problem.kind !== 'proof' && (
-          <Button variant="ghost" onClick={() => { finish(false); end(); }}>
-            Me rindo: ver la solución
-          </Button>
-        )
-      )}
+      ) : null}
 
       <div className="row between">
         <Link to={`/modulo/${mod.id}`} className="btn btn--ghost">Volver al módulo</Link>

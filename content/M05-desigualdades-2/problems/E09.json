@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Sean $a, b, c$ reales con $a + b + c = 1$. Halla el mínimo de $a^2 + 2b^2 + 3c^2$.",
   "hints": [
-    "Cauchy-Schwarz con los vectores $(a, \\sqrt2\\, b, \\sqrt3\\, c)$ y $(1, \\frac1{\\sqrt2}, \\frac1{\\sqrt3})$."
+    "Cauchy-Schwarz con los vectores $(a, \\sqrt2\\, b, \\sqrt3\\, c)$ y $(1, \\frac1{\\sqrt2}, \\frac1{\\sqrt3})$.",
+    "Queda $(a+b+c)^2 \\le \\left(1 + \\frac12 + \\frac13\\right)(a^2 + 2b^2 + 3c^2)$. Sustituye $a + b + c = 1$ y busca la igualdad con $a = 2b = 3c$."
   ],
   "solution": "**Respuesta: $\\frac{6}{11}$.**\n\n**Paso 1, Cauchy-Schwarz con pesos.** $a = \\sqrt1 \\cdot a$, $b = \\frac{1}{\\sqrt2}\\cdot\\sqrt2 b$, $c = \\frac1{\\sqrt3}\\cdot\\sqrt3 c$. Así\n$$(a + b + c)^2 \\le \\left(1 + \\tfrac12 + \\tfrac13\\right)\\left(a^2 + 2b^2 + 3c^2\\right).$$\n\n**Paso 2, sustituir.** $1 \\le \\frac{11}{6}(a^2 + 2b^2 + 3c^2)$, así $a^2 + 2b^2 + 3c^2 \\ge \\frac6{11}$.\n\n**Paso 3, igualdad.** Cuando $a = 2b = 3c$: $(a, b, c) = (6t, 3t, 2t)$ con $11t = 1$. Comprobación: $\\frac{36 + 18 + 12}{121} = \\frac{66}{121} = \\frac6{11}$. ✓",
   "answerHash": "85abdfeaa99597aae360bcda98623383964962f477cbbea1583c045d77751ccf"

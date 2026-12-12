@@ -10,7 +10,7 @@ import { Button } from '@/ui/primitives/Button';
 import { Panel } from '@/ui/primitives/Panel';
 import { Scene } from '@/ui/Scene';
 import { ExamGrade } from '@/features/exam/ExamGrade';
-import { ExamRun } from '@/features/exam/ExamRun';
+import { ExamRun, nextHint } from '@/features/exam/ExamRun';
 
 /** Repaso espaciado de un módulo: 1 demostración y 3 problemas, 20 minutos. Si fallas, el módulo se reabre. */
 export function ReviewPage() {
@@ -28,7 +28,7 @@ export function ReviewPage() {
       const percent = examPercent(Object.values(scores));
       const passed = percent >= mod.passScore;
       const at = new Date().toISOString();
-      addAttempt({ kind: 'review', moduleId: mod.id, at, percent, passed, answers: run.answers,
+      addAttempt({ kind: 'review', moduleId: mod.id, at, percent, passed, answers: run.answers, ...(run.hints ? { hints: run.hints } : {}),
         scores: Object.fromEntries(run.problemIds.map((id) => [id, scores[id] ?? 0])) });
       logProblems(run.problemIds, run.answers);
       if (!passed) setExam(mod.id, { ...useProgress.getState().exams[mod.id], reopened: true });
@@ -50,7 +50,8 @@ export function ReviewPage() {
       {run && grading && <ExamGrade run={run} problems={problems} onDone={done} />}
       {run && !grading && (
         <ExamRun run={run} problems={problems} minutes={REVIEW_MINUTES} onSubmit={submit}
-          onAnswer={(id, v) => setReview(mod.id, { ...run, answers: { ...run.answers, [id]: v } })} />
+          onAnswer={(id, v) => setReview(mod.id, { ...run, answers: { ...run.answers, [id]: v } })}
+          onHint={(id) => setReview(mod.id, nextHint(run, id))} />
       )}
       {!run && (
         <Panel>
@@ -64,8 +65,9 @@ export function ReviewPage() {
             <>
               <p>
                 Repaso {state.stage + 1} de {REVIEW_DAYS.length}: 3 problemas y 1 demostración al azar del módulo,{' '}
-                {REVIEW_MINUTES} minutos, sin pistas, apruebas con {mod.passScore} %. Si no llegas, el módulo se reabre y
-                hay que volver a presentar su examen (los módulos siguientes siguen abiertos).
+                {REVIEW_MINUTES} minutos, apruebas con {mod.passScore} %. Si no llegas, el módulo se reabre y
+                hay que volver a presentar su examen (los módulos siguientes siguen abiertos). Las pistas bajan el tope del
+                problema, igual que en el examen.
               </p>
               <Button onClick={() => setReview(mod.id, { startedAt: new Date().toISOString(), problemIds: pickReview(problemsOf(mod.id)), answers: {} })}>
                 Empezar repaso

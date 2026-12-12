@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Cuartas contra producto",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Recuerda $x^2 + y^2 + z^2 \\ge xy + yz + zx$. ¿Y si la usas más de una vez?",
+    "Úsala primero con $(a^2, b^2, c^2)$ y luego con $(ab, bc, ca)$. Encadena las dos desigualdades."
+  ],
   "statement": "Prueba que $a^4 + b^4 + c^4 \\ge abc(a + b + c)$ para todos los reales $a, b, c$.",
   "rubric": [
     {

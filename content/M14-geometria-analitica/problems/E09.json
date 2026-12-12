@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "Un triángulo equilátero tiene vértices $0$ y $4$ en el plano complejo, y el tercero en el semiplano superior. Si el tercer vértice es $z$, calcula $(\\operatorname{Im} z)^2$.",
   "hints": [
-    "$z = 4e^{i\\pi/3}$: girar $4$ en $60^\\circ$ alrededor de $0$."
+    "$z = 4e^{i\\pi/3}$: girar $4$ en $60^\\circ$ alrededor de $0$.",
+    "Girar $60^\\circ$ es multiplicar por $\\frac12 + \\frac{\\sqrt3}{2}i$. Calcula $4\\left(\\frac12 + \\frac{\\sqrt3}{2}i\\right)$ y eleva al cuadrado su parte imaginaria."
   ],
   "answerHash": "888503344b6cb5faed26e59e40f4422560a3123e3d967879f9776150175a4780",
   "solution": "**Respuesta: $12$.**\n\n**Paso 1, girar.** El vértice $z$ se obtiene girando el vector de $0$ a $4$ un ángulo de $60^\\circ$ en sentido antihorario (para quedar arriba). Girar $60^\\circ$ = multiplicar por $\\cos 60^\\circ + i\\sin 60^\\circ = \\frac12 + \\frac{\\sqrt3}{2}i$.\n\n**Paso 2, calcular.** $z = 4\\left(\\frac12 + \\frac{\\sqrt3}2 i\\right) = 2 + 2\\sqrt3\\,i$.\n\n**Paso 3, la parte imaginaria.** $\\operatorname{Im} z = 2\\sqrt3$ y $(2\\sqrt3)^2 = 12$.\n\n**Comprobación.** Es la altura de un equilátero de lado $4$: $\\frac{\\sqrt3}{2}\\cdot 4 = 2\\sqrt3$. ✓"

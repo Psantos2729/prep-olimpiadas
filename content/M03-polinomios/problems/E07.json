@@ -6,8 +6,7 @@
   "statement": "$P$ tiene coeficientes enteros y $a, b, c$ son enteros tales que $P(a) = b$, $P(b) = c$ y $P(c) = a$. Prueba que $a = b = c$.",
   "hints": [
     "Usa $x - y \\mid P(x) - P(y)$ con las tres parejas.",
-    "Obtienes $a - b \\mid b - c$, $b - c \\mid c - a$, $c - a \\mid a - b$. ¿Qué dicen sobre sus valores absolutos?",
-    "Tres números $\\pm d$ no pueden sumar $0$."
+    "Obtienes $a - b \\mid b - c$, $b - c \\mid c - a$, $c - a \\mid a - b$. ¿Qué dicen sobre sus valores absolutos?\n\nTres números $\\pm d$ no pueden sumar $0$."
   ],
   "rubric": [
     {

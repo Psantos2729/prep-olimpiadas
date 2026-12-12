@@ -5,7 +5,8 @@
   "source": "Clásico",
   "statement": "¿Cuántos subconjuntos de $4$ elementos de $\\{1, 2, \\dots, 20\\}$ no contienen dos números consecutivos?",
   "hints": [
-    "Aplasta los huecos: $a < b - 1 < c - 2 < d - 3$."
+    "Aplasta los huecos: $a < b - 1 < c - 2 < d - 3$.",
+    "Si $a < b < c < d$ no tiene consecutivos, los números $a, b-1, c-2, d-3$ siguen siendo distintos y en orden, y el mayor es a lo más $17$. Explica por qué eso es una biyección con los subconjuntos de $4$ elementos de $\\{1, \\dots, 17\\}$ y cuéntalos."
   ],
   "solution": "**Respuesta: $2380$.**\n\n**Paso 1, la biyección.** Un subconjunto $a < b < c < d$ sin consecutivos cumple $b \\ge a + 2$, $c \\ge b + 2$, $d \\ge c + 2$. Mándalo a $(a, b - 1, c - 2, d - 3)$.\n\n**Paso 2, qué sale.** Los nuevos números cumplen $a < b - 1 < c - 2 < d - 3$ (cada uno al menos uno más que el anterior) y $d - 3 \\le 17$: es un subconjunto **cualquiera** de $4$ elementos de $\\{1, \\dots, 17\\}$.\n\n**Paso 3, ida y vuelta.** Al revés, de un subconjunto $p < q < r < s$ de $\\{1, \\dots, 17\\}$, $(p, q + 1, r + 2, s + 3)$ no tiene consecutivos. Es una biyección.\n\n**Paso 4, contar.** $\\binom{17}{4} = 2380$.\n\n> **Qué aprender:** \"sin consecutivos\" se quita restando $0, 1, 2, \\dots$ a los elementos ordenados.",
   "answerHash": "128944d6ad084200d07d3841e48fd0e316cb663a036ac597db678015ee2cf14d"

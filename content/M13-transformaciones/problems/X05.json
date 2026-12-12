@@ -4,7 +4,10 @@
   "title": "La imagen de una recta",
   "source": "Clásico",
   "statement": "Con una inversión de centro $O$, ¿cuál es la imagen de una recta que **no** pasa por $O$?",
-  "hints": [],
+  "hints": [
+    "Piensa qué les pasa a los puntos de la recta que están muy lejos de $O$.",
+    "Los puntos muy lejanos van a parar muy cerca de $O$. Recuerda también que una circunferencia que pasa por $O$ se invierte en una recta, y que invertir dos veces regresa al inicio."
+  ],
   "options": [
     "Otra recta que no pasa por $O$",
     "Una circunferencia que pasa por $O$",

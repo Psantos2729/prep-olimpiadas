@@ -3,7 +3,10 @@
   "kind": "proof",
   "title": "Tangentes desde un vértice",
   "source": "Clásico",
-  "hints": [],
+  "hints": [
+    "Ponle nombre a los tres puntos de tangencia y usa que las dos tangentes desde un vértice son iguales.",
+    "Llama $x, y, z$ a las tangentes desde $A, B, C$. Entonces $AB = x + y$, $BC = y + z$, $CA = z + x$. Calcula $AB + BC - CA$."
+  ],
   "statement": "La circunferencia inscrita del triángulo $ABC$ toca $BC$ en $D$. Prueba que $BD = \\frac{AB + BC - CA}{2}$.",
   "rubric": [
     {

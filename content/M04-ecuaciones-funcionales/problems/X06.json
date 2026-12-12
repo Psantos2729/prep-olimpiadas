@@ -3,7 +3,10 @@
   "kind": "numeric",
   "title": "Una cuadrática escondida",
   "source": "IMO 1999 P6",
-  "hints": [],
+  "hints": [
+    "Llama $t = f(y)$ y prueba con $x = t$: así el lado izquierdo queda $f(0)$.",
+    "Sale $f(t) = \\frac{1 + f(0)}{2} - \\frac{t^2}{2}$ para los valores que toma $f$. Eso sugiere $f(x) = 1 - \\frac{x^2}{2}$. Compruébalo en la ecuación original (la solución es única) y evalúa en $4$."
+  ],
   "statement": "$f: \\mathbb R \\to \\mathbb R$ cumple $$f(x - f(y)) = f(f(y)) + x f(y) + f(x) - 1$$ para todos los reales $x, y$. Se sabe que hay una única solución. Calcula $f(4)$.",
   "solution": "**Respuesta: $-7$.**\n\n**Paso 1, una idea de la forma.** Con $t = f(y)$ y $x = t$: $f(0) = f(t) + t^2 + f(t) - 1$, así $f(t) = \\frac{1 + f(0)}{2} - \\frac{t^2}{2}$ para los valores $t$ que toma $f$. Sugiere $f(x) = 1 - \\frac{x^2}{2}$ (con $f(0) = 1$). Probar que vale para todos los reales es la parte difícil del problema; el enunciado dice que la solución es única, así que basta comprobar esta.\n\n**Paso 2, verificar.** Con $t = f(y)$: izquierda $1 - \\frac{(x - t)^2}{2}$. Derecha: $\\left(1 - \\frac{t^2}{2}\\right) + xt + \\left(1 - \\frac{x^2}{2}\\right) - 1 = 1 - \\frac{x^2 - 2xt + t^2}{2} = 1 - \\frac{(x - t)^2}{2}$. ✓\n\n**Paso 3, evaluar.** $f(4) = 1 - 8 = -7$.",
   "answerHash": "a187e9fc25ae5cd00998fd20069b26539a80d49c3b8061f0527796b54de5f848"

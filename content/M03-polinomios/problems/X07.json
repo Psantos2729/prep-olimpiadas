@@ -4,7 +4,10 @@
   "title": "Nunca cero en 4",
   "source": "Clásico",
   "statement": "$P$ tiene coeficientes enteros y $P(1) = P(2) = P(3) = 1$. Prueba que $P(4) \\ne 0$.",
-  "hints": [],
+  "hints": [
+    "Mira el polinomio $P(x) - 1$. ¿Dónde se anula?",
+    "$P(x) - 1 = (x-1)(x-2)(x-3)Q(x)$ con $Q$ de coeficientes enteros. Evalúa en $4$: $P(4) = 1 + 6Q(4)$. ¿Qué residuo deja entre $6$?"
+  ],
   "rubric": [
     {
       "criterion": "Escribe $P(x) - 1 = (x-1)(x-2)(x-3)Q(x)$ con $Q$ de coeficientes enteros.",

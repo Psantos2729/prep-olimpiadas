@@ -12,7 +12,8 @@
   ],
   "answer": 1,
   "hints": [
-    "Escribe el paso con $n + 1 = 2$ caballos, uno por uno."
+    "Escribe el paso con $n + 1 = 2$ caballos, uno por uno.",
+    "Con dos caballos $A$ y $B$: al quitar el primero queda $\\{B\\}$ y al quitar el último queda $\\{A\\}$. ¿Qué caballo tienen en común esos dos grupos? Sin uno en común, ¿se puede pasar el color de uno al otro?"
   ],
   "solution": "**Paso 1, revisar la base.** Con $n = 1$ hay un solo caballo: \"todos del mismo color\" es cierto. La base está bien.\n\n**Paso 2, revisar el paso con un caso grande.** Con $n + 1 = 3$ caballos $A, B, C$: quitar el primero deja $\\{B, C\\}$; quitar el último deja $\\{A, B\\}$. Los dos grupos comparten a $B$, así que $A$ tiene el color de $B$ y $C$ también. Aquí el argumento funciona.\n\n**Paso 3, revisar el paso con el caso más chico.** El paso tiene que servir para pasar de $n = 1$ a $n + 1 = 2$. Con dos caballos $A, B$: quitar el primero deja $\\{B\\}$; quitar el último deja $\\{A\\}$. **No comparten ningún caballo**, así que no se puede concluir que $A$ y $B$ tienen el mismo color.\n\n**Paso 4, conclusión.** El error está en el paso inductivo: no vale para $n = 1$. La cadena de dominós se rompe en el primer eslabón, y entonces no cae ninguno de los siguientes.\n\n> **Qué aprender:** prueba siempre el paso inductivo con el $n$ más chico (el de la base). Ahí se esconden los errores."
 }

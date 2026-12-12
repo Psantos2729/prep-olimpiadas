@@ -16,6 +16,7 @@ export interface ExamRun {
   problemIds: string[];
   answers: Record<string, string>; // numérico/opción: lo escrito; demostración: el texto
   scores?: Record<string, number>; // puntos (0–7) al calificar, al terminar el tiempo
+  hints?: Record<string, number>; // nivel de ayuda abierto por problema (1–3); baja el tope, ver capScore
 }
 
 export interface ExamRecord {
@@ -35,6 +36,7 @@ export interface Attempt {
   passed: boolean;
   answers: Record<string, string>;
   scores: Record<string, number>; // en el orden en que salieron los problemas
+  hints?: Record<string, number>; // nivel de ayuda que se abrió en cada problema
 }
 
 /** Entrada del cuaderno: un teorema, concepto o problema anotado por el alumno. Los campos dependen del tipo. */

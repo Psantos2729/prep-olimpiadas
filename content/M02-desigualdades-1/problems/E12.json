@@ -7,8 +7,7 @@
   "statement": "Sean $a, b, c > 0$ con $abc = 1$. Prueba que\n$$\\frac{1}{a^3(b+c)} + \\frac{1}{b^3(c+a)} + \\frac{1}{c^3(a+b)} \\ge \\frac32.$$",
   "hints": [
     "Cambia de variables: $x = \\frac1a$, $y = \\frac1b$, $z = \\frac1c$, con $xyz = 1$.",
-    "El primer término queda $\\frac{x^2}{y+z}$.",
-    "Forma de fracciones y luego AM-GM con $xyz = 1$."
+    "El primer término queda $\\frac{x^2}{y+z}$.\n\nForma de fracciones y luego AM-GM con $xyz = 1$."
   ],
   "rubric": [
     {

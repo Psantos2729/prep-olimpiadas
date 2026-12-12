@@ -6,8 +6,7 @@
   "statement": "El incírculo de $ABC$ (centro $I$) toca $BC$ en $D$, y el excírculo opuesto a $A$ toca $BC$ en $E$. Sea $M$ el punto medio de $BC$. Prueba que $MI \\parallel AE$.",
   "hints": [
     "$BD = s - b$ y $CE = s - b$: ¿qué es $M$ para el segmento $DE$?",
-    "Sea $DD'$ el diámetro del incírculo. Por la lección, $A$, $D'$, $E$ están alineados.",
-    "En el triángulo $DD\\'E$, $I$ y $M$ son puntos medios."
+    "Sea $DD'$ el diámetro del incírculo. Por la lección, $A$, $D'$, $E$ están alineados.\n\nEn el triángulo $DD\\'E$, $I$ y $M$ son puntos medios."
   ],
   "rubric": [
     {

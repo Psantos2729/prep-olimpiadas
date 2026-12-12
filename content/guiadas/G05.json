@@ -1,0 +1,44 @@
+{
+  "id": "G05",
+  "title": "Una suma que se cancela sola",
+  "topic": "Sumas telescópicas",
+  "source": "Clásico",
+  "statement": "Calcula $$\\frac{1}{1 \\cdot 2} + \\frac{1}{2 \\cdot 3} + \\frac{1}{3 \\cdot 4} + \\cdots + \\frac{1}{99 \\cdot 100}.$$",
+  "steps": [
+    {
+      "q": "Mira un término cualquiera. ¿Cuánto vale $\\frac12 - \\frac13$?",
+      "answer": "1/6",
+      "hint": "Pon las dos fracciones con denominador $6$.",
+      "why": "$\\frac36 - \\frac26 = \\frac16 = \\frac{1}{2 \\cdot 3}$: ¡es justo el segundo término!"
+    },
+    {
+      "q": "¿Qué igualdad general sugiere eso?",
+      "options": [
+        "$\\frac{1}{k(k+1)} = \\frac1k - \\frac{1}{k+1}$",
+        "$\\frac{1}{k(k+1)} = \\frac1k + \\frac{1}{k+1}$",
+        "$\\frac{1}{k(k+1)} = \\frac{1}{k^2}$"
+      ],
+      "answer": 0,
+      "hint": "Calcula $\\frac1k - \\frac1{k+1}$ con denominador común $k(k+1)$.",
+      "why": "$\\frac1k - \\frac1{k+1} = \\frac{(k+1) - k}{k(k+1)} = \\frac{1}{k(k+1)}$. Vale para todo $k$."
+    },
+    {
+      "q": "Reescribe la suma: $\\left(1 - \\frac12\\right) + \\left(\\frac12 - \\frac13\\right) + \\cdots + \\left(\\frac1{99} - \\frac1{100}\\right)$. Casi todo se cancela. ¿Qué queda?",
+      "options": [
+        "$1 - \\frac{1}{100}$",
+        "$\\frac12 - \\frac{1}{100}$",
+        "$1 + \\frac{1}{100}$"
+      ],
+      "answer": 0,
+      "hint": "Cada $-\\frac1k$ de un paréntesis se cancela con el $+\\frac1k$ del siguiente. ¿Cuáles no tienen pareja?",
+      "why": "Solo sobreviven el primer número, $1$, y el último, $-\\frac1{100}$. A esto se le llama suma *telescópica*."
+    },
+    {
+      "q": "¿Cuánto vale la suma?",
+      "answer": "99/100",
+      "hint": "$1 - \\frac{1}{100}$ con denominador $100$.",
+      "why": "$1 - \\frac{1}{100} = \\frac{99}{100}$."
+    }
+  ],
+  "lesson": "> **Qué aprender:** si cada término se puede escribir como una diferencia $g(k) - g(k+1)$, la suma se cancela en cadena y solo quedan los extremos. Prueba un término concreto para adivinar la forma."
+}

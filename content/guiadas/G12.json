@@ -1,0 +1,39 @@
+{
+  "id": "G12",
+  "title": "Fracciones unitarias",
+  "topic": "Ecuaciones con enteros",
+  "source": "Clásico",
+  "statement": "¿Cuántas parejas ordenadas $(x, y)$ de enteros positivos cumplen $\\dfrac1x + \\dfrac1y = \\dfrac16$?",
+  "steps": [
+    {
+      "q": "Quita denominadores multiplicando por $6xy$: queda $6y + 6x = xy$. Pásalo todo a un lado: $xy - 6x - 6y = 0$. ¿Qué número hay que sumar a ambos lados para factorizar como $(x - 6)(y - 6)$?",
+      "answer": "36",
+      "hint": "Desarrolla $(x - 6)(y - 6) = xy - 6x - 6y + \\ ?$",
+      "why": "$(x - 6)(y - 6) = xy - 6x - 6y + 36$, así que la ecuación es $(x - 6)(y - 6) = 36$."
+    },
+    {
+      "q": "¿Pueden ser negativos los dos factores $x - 6$ y $y - 6$?",
+      "options": [
+        "No: serían a lo más $5$ en tamaño, y $5 \\cdot 5 < 36$",
+        "Sí, por ejemplo $-6$ y $-6$",
+        "Sí, cualquier pareja de divisores negativos"
+      ],
+      "answer": 0,
+      "hint": "Si $x - 6 < 0$, como $x \\ge 1$, ¿qué tan negativo puede ser $x - 6$?",
+      "why": "Si $x < 6$, entonces $x - 6$ está entre $-5$ y $-1$. Dos de esos multiplican a lo más $25 < 36$. Así ambos son positivos (si uno fuera negativo y otro positivo, el producto sería negativo)."
+    },
+    {
+      "q": "Entonces $x - 6$ es un divisor positivo de $36$ y $y - 6 = \\frac{36}{x - 6}$. ¿Cuántos divisores positivos tiene $36$?",
+      "answer": "9",
+      "hint": "$1, 2, 3, 4, 6, \\dots$ o usa $36 = 2^2 \\cdot 3^2$.",
+      "why": "$1, 2, 3, 4, 6, 9, 12, 18, 36$: nueve. Con $36 = 2^2 \\cdot 3^2$ son $(2+1)(2+1) = 9$."
+    },
+    {
+      "q": "¿Cuántas parejas $(x, y)$ hay?",
+      "answer": "9",
+      "hint": "Cada divisor $d$ de $36$ da la pareja $(6 + d,\\ 6 + \\frac{36}{d})$.",
+      "why": "Nueve, por ejemplo $(7, 42)$, $(12, 12)$ y $(42, 7)$. Comprueba una: $\\frac17 + \\frac1{42} = \\frac{6 + 1}{42} = \\frac16$. ✓"
+    }
+  ],
+  "lesson": "> **Qué aprender:** en ecuaciones como $xy - ax - by = 0$, suma una constante para factorizar (truco del rectángulo). Después todo se reduce a contar divisores, cuidando los signos."
+}

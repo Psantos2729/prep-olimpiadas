@@ -1,0 +1,34 @@
+{
+  "id": "G04",
+  "title": "El último dígito de una potencia enorme",
+  "topic": "Congruencias",
+  "source": "Clásico",
+  "statement": "¿Cuál es el último dígito de $7^{2026}$?",
+  "steps": [
+    {
+      "q": "El último dígito de un número es su residuo al dividir entre $10$, y para el último dígito de un producto basta multiplicar los últimos dígitos. $7$, $49$ y $343$ terminan en $7, 9, 3$. ¿En qué dígito termina $7^4$?",
+      "answer": "1",
+      "hint": "$7^4 = 7^3 \\cdot 7$; multiplica solo el último dígito: $3 \\cdot 7 = 21$.",
+      "why": "Los últimos dígitos son $7, 9, 3, 1$. Con $7^4$ volvemos a $1$."
+    },
+    {
+      "q": "Como $7^4$ termina en $1$, multiplicar por $7^4$ no cambia el último dígito. ¿Cada cuántas potencias se repiten los últimos dígitos?",
+      "answer": "4",
+      "hint": "Mira la lista $7, 9, 3, 1, \\dots$ y qué sigue después del $1$.",
+      "why": "Después de $1$ viene $1 \\cdot 7 = 7$ otra vez: el ciclo $7, 9, 3, 1$ tiene largo $4$."
+    },
+    {
+      "q": "Entonces importa el residuo de $2026$ al dividir entre $4$. ¿Cuál es?",
+      "answer": "2",
+      "hint": "$2024 = 4 \\cdot 506$.",
+      "why": "$2026 = 4 \\cdot 506 + 2$, residuo $2$. Así $7^{2026} = (7^4)^{506} \\cdot 7^2$."
+    },
+    {
+      "q": "¿Cuál es el último dígito de $7^{2026}$?",
+      "answer": "9",
+      "hint": "Es el mismo que el de $7^2$, porque $(7^4)^{506}$ termina en $1$.",
+      "why": "$(7^4)^{506}$ termina en $1$ y $7^2 = 49$ termina en $9$: el producto termina en $9$."
+    }
+  ],
+  "lesson": "> **Qué aprender:** para potencias enormes, busca el ciclo de los residuos. Cuando una potencia da residuo $1$, el exponente solo importa por su residuo entre el largo del ciclo."
+}

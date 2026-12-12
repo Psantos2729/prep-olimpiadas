@@ -17,6 +17,7 @@ const HistoryPage = page(() => import('@/features/history/HistoryPage'), 'Histor
 const AttemptPage = page(() => import('@/features/history/AttemptPage'), 'AttemptPage');
 const PracticePage = page(() => import('@/features/practice/PracticePage'), 'PracticePage');
 const BankPage = page(() => import('@/features/bank/BankPage'), 'BankPage');
+const GuidedPage = page(() => import('@/features/guided/GuidedPage'), 'GuidedPage');
 const NotebookPage = page(() => import('@/features/notebook/NotebookPage'), 'NotebookPage');
 const BackupPage = page(() => import('@/features/backup/BackupPage'), 'BackupPage');
 
@@ -36,6 +37,8 @@ export function App() {
           <Route path="historial/:at" element={<AttemptPage />} />
           <Route path="practica" element={<PracticePage />} />
           <Route path="banco" element={<BankPage />} />
+          <Route path="guiadas" element={<GuidedPage />} />
+          <Route path="guiadas/:id" element={<GuidedPage />} />
           <Route path="cuaderno" element={<NotebookPage />} />
           <Route path="respaldo" element={<BackupPage />} />
           <Route path="*" element={<p className="center muted">404 · esa ruta no existe</p>} />

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "OIM-2024-P1",
+    "competition": "OIM",
+    "year": 2024,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Para cada entero positivo $n$, sea $d(n)$ la cantidad de divisores positivos de $n$. Demuestra que para toda pareja de enteros positivos $(a, b)$ se cumple $$d(a) + d(b) \\le d(\\gcd(a, b)) + d(\\operatorname{mcm}(a, b))$$ y determina todas las parejas para las que hay igualdad.",
+    "hints": [
+      "Para cada primo $p$, si $a$ tiene exponente $x$ y $b$ exponente $y$, el mcd tiene exponente $\\min(x, y)$ y el mcm $\\max(x, y)$. Recuerda $d(n) = \\prod (e_p + 1)$.",
+      "Prueba primero el caso de dos primos: con $u = \\min$, $v = \\max$ en cada primo, la desigualdad es del tipo $AD + CB \\le AB + CD$ cuando $A \\le C$ y $B \\le D$, que equivale a $(C - A)(D - B) \\ge 0$. Generaliza juntando primos y mira cuándo un factor se anula."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2024-P2",
+    "competition": "OIM",
+    "year": 2024,
+    "number": 2,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo acutángulo y sean $M$, $N$ los puntos medios de $AB$ y $AC$. Dado un punto $D$ en el interior del segmento $BC$ con $DB < DC$, sean $P$ y $Q$ los cortes de $DM$ con $AC$ y de $DN$ con $AB$, respectivamente. Sea $R \\ne A$ el segundo punto común de las circunferencias de $PAQ$ y $AMN$. Si $K$ es el punto medio de $AR$, demuestra que $\\angle MKN = 2\\angle BAC$.",
+    "hints": [
+      "$R$ es el segundo punto común de dos circunferencias que pasan por $A$, con $M, Q$ en la recta $AB$ y $N, P$ en la recta $AC$: es el centro de una semejanza en espiral que lleva $M \\to Q$ y $N \\to P$.",
+      "Esa semejanza lleva el triángulo $RMN$ al $RQP$. Usa Menelao con las rectas $DMP$ y $DNQ$ para calcular las razones $\\frac{AQ}{AM}$ y $\\frac{AP}{AN}$, y luego ubica $K$ comparando los triángulos $KAM$ y $KAN$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2024-P3",
+    "competition": "OIM",
+    "year": 2024,
+    "number": 3,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Sea $O$ un punto fijo del plano. Hay $2024$ puntos rojos, $2024$ amarillos y $2024$ verdes, sin tres alineados y todos distintos de $O$. Se sabe que, para cualesquiera dos colores, la envolvente convexa de los puntos de esos dos colores contiene a $O$ (en su interior o en un lado). Un punto rojo, uno amarillo y uno verde forman un triángulo boliviano si ese triángulo contiene a $O$ en su interior o en uno de sus lados. Determina el mayor entero positivo $k$ tal que, sin importar cómo estén los puntos, siempre hay al menos $k$ triángulos bolivianos.",
+    "hints": [
+      "Prueba con un punto de cada color y luego con dos. Un triángulo contiene a $O$ justo cuando sus tres vértices no caben en un semiplano abierto cuyo borde pasa por $O$.",
+      "Ordena los puntos por su ángulo alrededor de $O$. La hipótesis sobre cada par de colores impide que un par entero quede en un semiplano abierto. Para la cota, por cada punto rojo cuenta las parejas amarilla-verde que lo 'rodean'; para el ejemplo, amontona los colores en tres sectores casi opuestos."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2024-P4",
+    "competition": "OIM",
+    "year": 2024,
+    "number": 4,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Se colorean de rojo algunos puntos del plano de modo que, si $P$ y $Q$ son rojos y $X$ es un punto tal que el triángulo $PQX$ tiene ángulos de $30^\\circ$, $60^\\circ$ y $90^\\circ$ en algún orden, entonces $X$ también es rojo. Si los vértices $A$, $B$, $C$ de un triángulo son rojos, demuestra que su baricentro también es rojo.",
+    "hints": [
+      "Con dos puntos rojos $P$, $Q$ salen muchos: todos los terceros vértices de triángulos $30$-$60$-$90$ sobre el segmento $PQ$ (como hipotenusa o como cateto). Dibújalos.",
+      "Intenta obtener primero el punto medio de $PQ$ y luego los puntos que dividen un segmento en razón $1 : 2$. El baricentro está sobre la mediana, a $\\frac23$ del vértice."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2024-P5",
+    "competition": "OIM",
+    "year": 2024,
+    "number": 5,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Sea $n \\ge 2$ un entero y sean $a_1, a_2, \\dots, a_n$ enteros positivos fijos (no necesariamente distintos) con $\\gcd(a_1, a_2, \\dots, a_n) = 1$. En un pizarrón están escritos $a_1, a_2, \\dots, a_n$ y además un entero positivo $x$. Un movimiento consiste en elegir dos números $a > b$ de los $n + 1$ del pizarrón y cambiarlos por $a - b$ y $2b$. Encuentra, en función de $a_1, \\dots, a_n$, todos los valores de $x$ para los que es posible, con una cantidad finita de movimientos (quizá ninguno), lograr que todos los números del pizarrón sean iguales.",
+    "hints": [
+      "La suma se conserva: $(a - b) + 2b = a + b$. Si al final todos valen $m$, entonces $(n + 1) m = a_1 + \\dots + a_n + x$.",
+      "Mira cómo cambia el máximo común divisor de todos los números con un movimiento: solo puede quedarse igual o multiplicarse por $2$. Con eso y la suma, decide qué $m$ son posibles y construye los movimientos."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2024-P6",
+    "competition": "OIM",
+    "year": 2024,
+    "number": 6,
+    "topic": "numeros",
+    "level": 4,
+    "statement": "Determina todos los conjuntos infinitos $A$ de enteros positivos con la siguiente propiedad: si $a, b \\in A$ y $a \\ge b$, entonces $a^b \\in A$.",
+    "hints": [
+      "Prueba ejemplos: ¿sirven todos los enteros positivos? ¿Las potencias de un número fijo? ¿Qué pasa si $1 \\in A$?",
+      "Toma un elemento $a \\ge 2$ de $A$: $a^a \\in A$, luego $(a^a)^a$, y también $(a^a)^b$ para $b \\in A$ más chico. Estudia qué números se ven obligados a estar y qué forma tienen los elementos (potencias de una misma base)."
+    ],
+    "verified": true
+  }
+]

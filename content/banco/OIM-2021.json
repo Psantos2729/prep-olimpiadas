@@ -1,0 +1,86 @@
+[
+  {
+    "id": "OIM-2021-P1",
+    "competition": "OIM",
+    "year": 2021,
+    "number": 1,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Sea $P = \\{p_1, p_2, \\dots, p_{10}\\}$ un conjunto de $10$ primos distintos y sea $A$ el conjunto de todos los enteros mayores que $1$ cuya factorización en primos solo usa primos de $P$. Los elementos de $A$ se colorean de modo que: (1) cada elemento de $P$ tiene un color distinto; (2) si $m, n \\in A$, entonces $mn$ tiene el color de $m$ o el de $n$; (3) para cualquier par de colores distintos $R$ y $S$, no existen $j, k, m, n \\in A$ (no necesariamente distintos) con $j, k$ de color $R$ y $m, n$ de color $S$ tales que, a la vez, $j$ divide a $m$ y $n$ divide a $k$. Demuestra que existe un primo de $P$ cuyos múltiplos en $A$ tienen todos el mismo color.",
+    "hints": [
+      "Mira el color de los productos de dos primos $p_ip_j$: por (2) tiene el color de $p_i$ o el de $p_j$. Dibuja un torneo: flecha de $p_i$ a $p_j$ si $p_ip_j$ tiene el color de $p_i$.",
+      "Usa (3) con $j = p_i$, $k = p_ip_j$ y colores bien elegidos para ver que los colores se 'ordenan' sin ciclos. El primo que buscas es el que está en un extremo de ese orden: prueba que todos sus múltiplos heredan su color."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2021-P2",
+    "competition": "OIM",
+    "year": 2021,
+    "number": 2,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo acutángulo con $AC > AB$ y sea $\\Gamma$ su circunferencia circunscrita. Sean $E$ y $F$ los puntos medios de $AC$ y $AB$. La circunferencia de $CEF$ corta a $\\Gamma$ en $C$ y en $X \\ne C$. La recta $BX$ y la tangente a $\\Gamma$ por $A$ se cortan en $Y$. Sea $P$ el punto del segmento $AB$ tal que $YP = YA$, con $P \\ne A$, y sea $Q$ el punto donde $AB$ corta a la paralela a $BC$ por $Y$. Demuestra que $F$ es el punto medio de $PQ$.",
+    "hints": [
+      "Como $YP = YA$, el pie de la perpendicular desde $Y$ a $AB$ es el punto medio de $AP$. Traduce «$F$ es punto medio de $PQ$» a una igualdad de longitudes sobre la recta $AB$.",
+      "Por la tangente, $\\angle YAB = \\angle ACB$, y como $YQ \\parallel BC$, $\\angle YQA = \\angle ABC$: el triángulo $AYQ$ es semejante a $ABC$. Usa $X$ (en la circunferencia de $CEF$ y en $\\Gamma$) para relacionar $Y$ con los puntos medios."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2021-P3",
+    "competition": "OIM",
+    "year": 2021,
+    "number": 3,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Sea $a_1, a_2, a_3, \\dots$ una sucesión de enteros positivos y sea $b_1, b_2, b_3, \\dots$ la sucesión de reales dada por $$b_n = \\frac{a_1 a_2 \\cdots a_n}{a_1 + a_2 + \\cdots + a_n}, \\quad n \\ge 1.$$ Demuestra que si entre cada millón de términos consecutivos de $b_1, b_2, \\dots$ hay al menos uno entero, entonces existe $k$ tal que $b_k > 2021^{2021}$.",
+    "hints": [
+      "Si desde cierto punto todos los $a_i$ valen $1$, el producto se queda quieto y la suma crece: $b_n$ se va a $0$ y deja de ser entero. ¿Qué dice eso de cuántos $a_i$ son al menos $2$?",
+      "Hay infinitos $a_i \\ge 2$, así que el producto crece como una potencia de $2$ y la suma, como mucho, como $n$ veces el mayor término. Cuidado: un $a_i$ enorme sube la suma; compara $b_n$ entero con el siguiente término entero dentro del millón."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2021-P4",
+    "competition": "OIM",
+    "year": 2021,
+    "number": 4,
+    "topic": "algebra",
+    "level": 2,
+    "statement": "Sean $a, b, c, x, y, z$ reales tales que $$a^2 + x^2 = b^2 + y^2 = c^2 + z^2 = (a + b)^2 + (x + y)^2 = (b + c)^2 + (y + z)^2 = (c + a)^2 + (z + x)^2.$$ Demuestra que $a^2 + b^2 + c^2 = x^2 + y^2 + z^2$.",
+    "hints": [
+      "Llama $k$ al valor común y desarrolla $(a + b)^2 + (x + y)^2$. ¿Cuánto vale $ab + xy$?",
+      "Sale $ab + xy = bc + yz = ca + zx = -\\frac k2$. Piensa en los vectores $(a, x)$, $(b, y)$, $(c, z)$: tienen la misma longitud y cada dos forman un ángulo de $120^\\circ$. ¿Cómo quedan repartidos en el plano?"
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2021-P5",
+    "competition": "OIM",
+    "year": 2021,
+    "number": 5,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Para un conjunto finito $C$ de enteros, sea $S(C)$ la suma de sus elementos. Encuentra dos conjuntos no vacíos $A$ y $B$, disjuntos, cuya unión es $\\{1, 2, \\dots, 2021\\}$ y tales que el producto $S(A)\\,S(B)$ es un cuadrado perfecto.",
+    "hints": [
+      "La suma total es $\\frac{2021 \\cdot 2022}{2} = 2021 \\cdot 1011$. Si $S(A) = s$, el producto es $s\\,(2021 \\cdot 1011 - s)$. Además cualquier $s$ entre $1$ y la suma total se puede lograr con algún $A$.",
+      "Busca $s = d\\,u^2$ y $2021\\cdot 1011 - s = d\\,v^2$ con el mismo $d$: entonces $d\\,(u^2 + v^2) = 2021 \\cdot 1011$. Prueba con $d$ un divisor de $2021 \\cdot 1011$ y escribe el cociente como suma de dos cuadrados."
+    ],
+    "verified": true
+  },
+  {
+    "id": "OIM-2021-P6",
+    "competition": "OIM",
+    "year": 2021,
+    "number": 6,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Considera un polígono regular de $n$ lados, $n \\ge 4$, y sea $V$ un subconjunto de $r$ vértices del polígono. Demuestra que si $r(r - 3) \\ge n$, entonces existen al menos dos triángulos congruentes cuyos vértices están en $V$.",
+    "hints": [
+      "Un triángulo con vértices en el polígono queda determinado, salvo congruencia, por los tres arcos (en número de lados) que deja; suman $n$.",
+      "Supón que todos son distintos. Cuenta parejas de vértices de $V$ según la longitud de la cuerda: hay $\\frac{r(r-1)}{2}$ cuerdas y pocas longitudes, así que muchas cuerdas se repiten. Dos cuerdas iguales con un tercer vértice de $V$ colocado igual dan triángulos congruentes; cuenta con cuidado para llegar a $r(r-3) < n$."
+    ],
+    "verified": true
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "IMO-2021-P1",
+    "competition": "IMO",
+    "year": 2021,
+    "number": 1,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Sea $n \\ge 100$ un entero. Iván escribe los números $n, n + 1, \\dots, 2n$, cada uno en una tarjeta distinta. Revuelve las $n + 1$ tarjetas y las divide en dos montones. Demuestra que al menos uno de los montones contiene dos tarjetas cuya suma es un cuadrado perfecto.",
+    "hints": [
+      "Busca tres números $a < b < c$ en $[n, 2n]$ tales que $a + b$, $a + c$ y $b + c$ son cuadrados: dos de ellos caen en el mismo montón.",
+      "Prueba con $a + b = (2k - 1)^2$, $a + c = (2k)^2$, $b + c = (2k + 1)^2$ y despeja $a$, $b$, $c$ en términos de $k$. Luego elige $k$ para que los tres queden entre $n$ y $2n$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2021-P2",
+    "competition": "IMO",
+    "year": 2021,
+    "number": 2,
+    "topic": "algebra",
+    "level": 4,
+    "statement": "Demuestra que la desigualdad $$\\sum_{i=1}^{n} \\sum_{j=1}^{n} \\sqrt{|x_i - x_j|} \\le \\sum_{i=1}^{n} \\sum_{j=1}^{n} \\sqrt{|x_i + x_j|}$$ se cumple para todos los números reales $x_1, \\dots, x_n$.",
+    "hints": [
+      "Prueba casos pequeños: $n = 1$ y $n = 2$. ¿Qué pasa si cambias el signo de un $x_i$ o si alguno es $0$?",
+      "Un camino es mover los $x_i$: suma una misma $t$ a algunos y estudia cómo cambia la diferencia de los dos lados. Otro camino, con cálculo: $\\sqrt{|y|}$ es proporcional a $\\int_0^\\infty \\frac{1 - \\cos(ty)}{t^{3/2}}\\,dt$, y entonces la diferencia queda proporcional a $\\int_0^\\infty \\frac{(\\sum_i \\sin(t x_i))^2}{t^{3/2}}\\,dt \\ge 0$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2021-P3",
+    "competition": "IMO",
+    "year": 2021,
+    "number": 3,
+    "topic": "geometria",
+    "level": 4,
+    "statement": "Sea $D$ un punto interior del triángulo acutángulo $ABC$, con $AB > AC$, tal que $\\angle DAB = \\angle CAD$. El punto $E$ del segmento $AC$ cumple $\\angle ADE = \\angle BCD$, el punto $F$ del segmento $AB$ cumple $\\angle FDA = \\angle DBC$, y el punto $X$ de la recta $AC$ cumple $CX = BX$. Sean $O_1$ y $O_2$ los circuncentros de los triángulos $ADC$ y $EXD$. Demuestra que las rectas $BC$, $EF$ y $O_1O_2$ concurren.",
+    "hints": [
+      "Dibuja con cuidado. Como $AD$ es bisectriz, refleja respecto de ella: la reflexión de la recta $AC$ es la recta $AB$. Traduce las igualdades de ángulos en triángulos semejantes con un vértice en $A$.",
+      "$O_1O_2$ es la mediatriz de la cuerda común de las dos circunferencias, que pasa por $D$. Llama $Q$ al corte de $BC$ con $EF$ y trata de probar que $Q$ está a la misma 'distancia de potencia' de ambas circunferencias de un modo que obligue a estar en $O_1O_2$; busca primero circunferencias que pasen por $B$, $C$, $E$, $F$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2021-P4",
+    "competition": "IMO",
+    "year": 2021,
+    "number": 4,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $\\Gamma$ una circunferencia con centro $I$ y sea $ABCD$ un cuadrilátero convexo tal que los segmentos $AB$, $BC$, $CD$ y $DA$ son tangentes a $\\Gamma$. Sea $\\Omega$ la circunferencia circunscrita al triángulo $AIC$. La prolongación de $BA$ más allá de $A$ corta a $\\Omega$ en $X$, y la prolongación de $BC$ más allá de $C$ corta a $\\Omega$ en $Z$. Las prolongaciones de $AD$ y de $CD$ más allá de $D$ cortan a $\\Omega$ en $Y$ y en $T$, respectivamente. Demuestra que $$AD + DT + TX + XA = CD + DY + YZ + ZC.$$",
+    "hints": [
+      "$AI$ es la bisectriz de $\\angle DAB$, así que es bisectriz exterior del ángulo entre $AX$ y $AY$. Como $A$ está en $\\Omega$, eso dice que $I$ es punto medio de un arco $XY$: $IX = IY$. Igual $IZ = IT$.",
+      "Con esas igualdades, encuentra triángulos congruentes que reparten los segmentos (por ejemplo, proyecta $I$ sobre las rectas) y usa que las tangentes desde un punto a $\\Gamma$ son iguales. Reescribe ambos lados como sumas de tangentes y compara."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2021-P5",
+    "competition": "IMO",
+    "year": 2021,
+    "number": 5,
+    "topic": "combinatoria",
+    "level": 4,
+    "statement": "Dos ardillas, Peluda y Saltarina, juntaron $2021$ nueces para el invierno. Saltarina numera las nueces del $1$ al $2021$ y cava $2021$ hoyitos en círculo alrededor de su árbol favorito. A la mañana siguiente, Saltarina ve que Peluda puso una nuez en cada hoyo, sin fijarse en la numeración. Disgustada, Saltarina decide reordenarlas con una sucesión de $2021$ movimientos: en el movimiento $k$, intercambia las posiciones de las dos nueces vecinas de la nuez $k$. Demuestra que existe un $k$ tal que, en el movimiento $k$, Saltarina intercambia dos nueces $a$ y $b$ con $a < k < b$.",
+    "hints": [
+      "Supón que nunca pasa: en cada movimiento $k$, los dos vecinos de la nuez $k$ son ambos menores o ambos mayores que $k$.",
+      "Fíjate en las nueces 'chicas' (menores que $k$) antes del movimiento $k$ y en cómo se agrupan en bloques consecutivos del círculo. Estudia cómo cambia la cantidad de bloques (o su paridad) en cada movimiento bajo la suposición, y llega a una contradicción al final."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2021-P6",
+    "competition": "IMO",
+    "year": 2021,
+    "number": 6,
+    "topic": "numeros",
+    "level": 4,
+    "statement": "Sea $m \\ge 2$ un entero, $A$ un conjunto finito de enteros (no necesariamente positivos) y $B_1, B_2, \\dots, B_m$ subconjuntos de $A$. Supón que, para cada $k = 1, 2, \\dots, m$, la suma de los elementos de $B_k$ es $m^k$. Demuestra que $A$ tiene al menos $\\frac m2$ elementos.",
+    "hints": [
+      "Combina las sumas: con coeficientes $0 \\le c_k \\le m - 1$, los números $\\sum_k c_k m^k$ son todos distintos (piensa en base $m$). ¿Cuántos hay?",
+      "Hay $m^m$. Cada uno se escribe como $\\sum_{a \\in A} t_a\\, a$, donde $t_a$ es la suma de los $c_k$ con $a \\in B_k$, así que $0 \\le t_a \\le m(m - 1)$. Compara cuántas combinaciones distintas pueden salir con $|A|$ elementos."
+    ],
+    "verified": true
+  }
+]

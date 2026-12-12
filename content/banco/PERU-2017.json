@@ -1,0 +1,142 @@
+[
+  {
+    "id": "PERU-2017-P1",
+    "competition": "PERU",
+    "year": 2017,
+    "number": 1,
+    "topic": "geometria",
+    "level": 2,
+    "statement": "Una diagonal de un pentágono convexo es buena si lo divide en un triángulo y un cuadrilátero circunscribible. ¿Cuál es la mayor cantidad de diagonales buenas que puede tener un pentágono convexo? (Un polígono es circunscribible si existe una circunferencia tangente a todos sus lados.)",
+    "hints": [
+      "Un cuadrilátero convexo es circunscribible si y solo si las sumas de sus lados opuestos son iguales (teorema de Pitot).",
+      "Escribe la condición de cada diagonal buena como una igualdad entre lados y esa diagonal. Estudia qué pasa con dos diagonales que salen de un mismo vértice y con dos que se cruzan: ¿pueden ser buenas a la vez? Usa la desigualdad del triángulo y luego construye un ejemplo."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2017-P2",
+    "competition": "PERU",
+    "year": 2017,
+    "number": 2,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Determina si existe un entero positivo $n$ tal que $10^n - 1$ divide a $11^n - 1$.",
+    "hints": [
+      "$10^n - 1$ siempre es múltiplo de $9$. Mira $11^n - 1$ módulo $9$: ¿qué dice eso de $n$?",
+      "De ahí sale que $n$ es par. Busca un primo pequeño que entonces divida a $10^n - 1$ y mira $11^n - 1$ módulo ese primo."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2017-P3",
+    "competition": "PERU",
+    "year": 2017,
+    "number": 3,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "Un L-trominó es una figura de tres casillas que se obtiene quitando una casilla de un tablero de $2 \\times 2$. Tenemos un tablero de $7 \\times 7$, formado por $112$ segmentos unitarios. Una configuración de L-trominós es óptima si los trominós no se superponen, cada uno cubre exactamente tres casillas del tablero y ningún segmento unitario del tablero pertenece a dos L-trominós. Determina el mayor $n$ para el que existe una configuración óptima de $n$ L-trominós en el tablero de $7 \\times 7$.",
+    "hints": [
+      "Cuenta cuántos de los $112$ segmentos unitarios usa cada L-trominó (los de su borde y los de adentro).",
+      "Cada trominó usa $10$ segmentos, lo que da una primera cota. Mejórala mirando los segmentos del borde del tablero y de las esquinas, que no se pueden aprovechar bien, y luego construye una configuración que alcance tu cota."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2017-P4",
+    "competition": "PERU",
+    "year": 2017,
+    "number": 4,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Sea $n$ un entero positivo fijo. Encuentra la mayor constante real $C_n$ con la siguiente propiedad: cualesquiera $2n$ números reales (no necesariamente distintos) del intervalo $[100, 101]$ se pueden repartir en dos grupos con sumas $S_1$ y $S_2$ tales que $$1 \\ge \\frac{S_2}{S_1} \\ge C_n.$$",
+    "hints": [
+      "Prueba ejemplos extremos: todos iguales a $100$ o a $101$, o casi todos en $100$ y unos pocos en $101$.",
+      "Ordena los números y repártelos alternando (el $1.^\\circ$, $3.^\\circ$, … en un grupo): acota la diferencia $S_1 - S_2$. Luego busca la configuración en que ninguna partición lo hace mejor, por ejemplo con una cantidad impar de números en $101$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2017-P5",
+    "competition": "PERU",
+    "year": 2017,
+    "number": 5,
+    "topic": "geometria",
+    "level": 2,
+    "statement": "Sea $ABC$ un triángulo acutángulo con circuncentro $O$. Se traza la altura $BQ$, con $Q$ en el lado $AC$. La paralela a $OC$ por $Q$ corta a la recta $BO$ en $X$. Demuestra que $X$ y los puntos medios de $AB$ y $AC$ están alineados.",
+    "hints": [
+      "Los puntos medios de $AB$ y $AC$ están en la paralela media, que es el conjunto de puntos a distancia $\\frac h2$ de $BC$, del lado de $A$, donde $h$ es la altura desde $A$.",
+      "Usa $\\angle OBC = \\angle OCB = 90^\\circ - \\angle A$ y $QX \\parallel OC$ para conocer los ángulos del triángulo $XBQ$. Calcula la distancia de $X$ a $BC$ y prueba que es $\\frac h2$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2017-P6",
+    "competition": "PERU",
+    "year": 2017,
+    "number": 6,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "Sean $n$ y $\\ell$ enteros positivos con $\\ell > 7$. Hay $n$ fichas colocadas al inicio en la casilla de más a la izquierda de una fila horizontal de $\\ell$ casillas. Un movimiento consiste en correr cualquier ficha $1, 2, 3, 4, 5$ o $6$ posiciones a la derecha. Andrés y Beto juegan por turnos, empezando Andrés. Gana quien mueve una ficha a la casilla de más a la derecha. Determina quién tiene estrategia ganadora en términos de $n$ y $\\ell$.",
+    "hints": [
+      "Con una sola ficha, ¿desde qué casillas gana quien mueve? Mira la distancia a la última casilla módulo $7$.",
+      "Con varias fichas, nadie quiere dejar una ficha a distancia $\\le 6$ de la meta, porque el rival la mete. Cuenta cuántos movimientos 'seguros' hay en total antes de que eso sea obligatorio y mira de quién es el turno: depende de la paridad."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2017-P7",
+    "competition": "PERU",
+    "year": 2017,
+    "number": 7,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Para cada entero positivo $n$ se definen $$P_n = (n + 1)(n + 2)(n + 3) \\cdots (n + 2016)$$ y $Q_n = \\operatorname{mcm}(n + 1, n + 2, n + 3, \\dots, n + 2016)$, el mínimo común múltiplo de esos números. Determina si existe una constante $C$ tal que $\\frac{P_n}{Q_n} < C$ para todo entero positivo $n$.",
+    "hints": [
+      "Compara $P_n$ y $Q_n$ primo por primo. Un primo $p > 2016$ divide a lo más a uno de los factores: ¿qué aporta al cociente?",
+      "Para $p \\le 2016$, la diferencia entre la potencia de $p$ en $P_n$ y en $Q_n$ cuenta cuántas veces se repiten múltiplos de $p, p^2, \\dots$ entre $2016$ consecutivos. Acótala con algo que dependa de $2016$ y $p$ pero no de $n$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2017-P8",
+    "competition": "PERU",
+    "year": 2017,
+    "number": 8,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Determina el menor entero positivo $n$ para el que la siguiente afirmación es verdadera: si $a$ y $b$ son enteros positivos tales que $a + b$ es múltiplo de $100$ y $ab$ es múltiplo de $n$, entonces $a$ y $b$ son ambos múltiplos de $100$.",
+    "hints": [
+      "Prueba $a = 1$, $b = 99$ y parecidos. ¿Qué factores debe tener $n$ para descartarlos?",
+      "Escribe $100 = 2^2 \\cdot 5^2$ y estudia por separado las potencias de $2$ y de $5$. Por ejemplo, si $25 \\mid a + b$ pero $25 \\nmid a$, ¿cuánto puede valer como máximo la potencia de $5$ en $ab$?"
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2017-P9",
+    "competition": "PERU",
+    "year": 2017,
+    "number": 9,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $BXC$ un triángulo y sean $A_1, A_2, A_3$ puntos del mismo plano tales que $X$ es el ortocentro del triángulo $A_1BC$, $X$ es el incentro del triángulo $A_2BC$ y $X$ es el baricentro del triángulo $A_3BC$. Si la recta $A_1A_3$ es paralela a $BC$, demuestra que $A_2$ es el punto medio del segmento $A_1A_3$.",
+    "hints": [
+      "Pon coordenadas: $B = (-1, 0)$, $C = (1, 0)$, $X = (p, q)$. Como $X$ es baricentro de $A_3BC$, $A_3 = (3p, 3q)$.",
+      "Calcula $A_1$ (está en la perpendicular a $BC$ por $X$ y cumple que $BX \\perp CA_1$) y $A_2$ (reflejando $BC$ respecto de $BX$ y $CX$). La condición $A_1A_3 \\parallel BC$ da una ecuación en $p, q$; úsala para comparar."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2017-P10",
+    "competition": "PERU",
+    "year": 2017,
+    "number": 10,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Miguel tiene una lista de varios subconjuntos de $10$ elementos de $\\{1, 2, \\dots, 100\\}$. Le dice a Cecilia: «Si eliges cualquier subconjunto de $10$ elementos de $\\{1, 2, \\dots, 100\\}$, será disjunto con al menos un subconjunto de mi lista». ¿Cuál es la menor cantidad posible de subconjuntos en la lista de Miguel si lo que dice es verdad?",
+    "hints": [
+      "Cecilia le gana a Miguel si encuentra $10$ elementos que tocan a todos los conjuntos de la lista. Con pocos conjuntos eso es fácil.",
+      "Si la lista tiene a lo más $10$ conjuntos, Cecilia toma un elemento de cada uno; así hacen falta al menos $11$. Piensa si con $11$ (o algunos más) se puede: busca conjuntos que se crucen lo menos posible y cuenta cuántos puede tocar cada elemento de Cecilia."
+    ],
+    "verified": true
+  }
+]

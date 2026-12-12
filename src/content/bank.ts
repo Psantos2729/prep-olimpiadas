@@ -12,7 +12,7 @@ export interface BankProblem {
   level: 1 | 2 | 3 | 4; // escala de la ruta: 1 entrada, 2 regional, 3 IMO fácil-medio, 4 IMO difícil
   statement: string; // redactado en español, con $fórmulas$
   hints: string[]; // 2: idea pequeña e idea más grande; el nivel 3 es buscar la discusión de la fuente
-  verified: boolean; // false: redactado sin el texto oficial a la vista; falta cotejarlo
+  verified: boolean; // true: traducido del enunciado oficial; false: redactado de memoria, falta cotejarlo
 }
 
 export const COMPETITIONS: Record<string, string> = {
@@ -21,6 +21,7 @@ export const COMPETITIONS: Record<string, string> = {
   IMO: 'Internacional (IMO)',
   EGMO: 'Europea femenil (EGMO)',
   CONO: 'Cono Sur',
+  PERU: 'Selectivo de Perú (Cono Sur)',
 };
 
 export const TOPICS: Record<Topic, string> = {

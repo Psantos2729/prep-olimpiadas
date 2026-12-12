@@ -1,0 +1,100 @@
+[
+  {
+    "id": "PERU-2020-P1",
+    "competition": "PERU",
+    "year": 2020,
+    "number": 1,
+    "topic": "combinatoria",
+    "level": 2,
+    "statement": "En un salón hay $m$ estudiantes. Durante el mes de julio cada uno visitó la biblioteca al menos una vez, pero ninguno la visitó dos veces el mismo día. Resultó que durante julio cada estudiante la visitó una cantidad distinta de veces; además, para cualesquiera dos estudiantes $A$ y $B$ hubo un día en que $A$ visitó la biblioteca y $B$ no, y también un día en que $B$ la visitó y $A$ no. Determina el mayor valor posible de $m$.",
+    "hints": [
+      "Cada estudiante corresponde a un subconjunto de los $31$ días de julio. La condición dice que los subconjuntos tienen tamaños distintos y ninguno contiene a otro.",
+      "Un conjunto de tamaño $31$ contendría a todos, así que los tamaños son menores. Con tamaños distintos y sin contenciones, piensa cuántos caben: prueba a construir con tamaños consecutivos y quitando o poniendo días con cuidado, y busca una cota."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2020-P2",
+    "competition": "PERU",
+    "year": 2020,
+    "number": 2,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Encuentra todas las funciones $f: \\mathbb Z \\to \\mathbb Z$ que cumplen: i) $f(f(x)) = x f(x) - x^2 + 2$ para todo $x \\in \\mathbb Z$; ii) $f$ toma todos los valores enteros.",
+    "hints": [
+      "Si $f(x) = y$, la ecuación dice $f(y) = xy - x^2 + 2$. Como $f$ toma todos los valores, eso da información sobre $f$ en todos los enteros.",
+      "Toma $x_0$ con $f(x_0) = 0$: sale $f(0) = 2 - x_0^2$. Sigue la cadena $x_0 \\to 0 \\to f(0) \\to \\cdots$ con la misma relación y prueba con funciones lineales $f(x) = x + c$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2020-P3",
+    "competition": "PERU",
+    "year": 2020,
+    "number": 3,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo acutángulo con $AB > AC$. Sea $D$ el pie de la altura desde $A$ sobre $BC$, sea $K$ el corte de $AD$ con la bisectriz interior del ángulo $B$, sea $M$ el pie de la perpendicular desde $B$ a $CK$ (puede estar en la prolongación del segmento $CK$) y sea $N$ el corte de $BM$ con $AK$ (puede estar en las prolongaciones). Sea $T$ el corte de $AC$ con la recta que pasa por $N$ y es paralela a $DM$. Demuestra que $BM$ es la bisectriz interior del ángulo $\\angle TBC$.",
+    "hints": [
+      "$\\angle BDK = \\angle BMK = 90^\\circ$, así que $B, D, M, K$ están en la circunferencia de diámetro $BK$.",
+      "Usa esa circunferencia para pasar $\\angle KBD$ a $\\angle KMD$, y la paralela $NT \\parallel DM$ para llevar ese ángulo a $N$. Busca otro cuadrilátero cíclico que contenga a $T$ y a $B$ para concluir $\\angle TBM = \\angle MBC$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2020-P4",
+    "competition": "PERU",
+    "year": 2020,
+    "number": 4,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Encuentra todos los enteros impares $n$ para los que $\\dfrac{2^{\\varphi(n)} - 1}{n}$ es un cuadrado perfecto.",
+    "hints": [
+      "Por el teorema de Euler, $n \\mid 2^{\\varphi(n)} - 1$ cuando $n$ es impar. Prueba $n = 1, 3, 5, 7, 9$.",
+      "Para $n > 2$, $\\varphi(n) = 2m$ es par y $2^{2m} - 1 = (2^m - 1)(2^m + 1)$, con dos factores coprimos. Reparte los primos de $n$ entre los dos factores y mira congruencias módulo $3$ o $4$ para ver qué cocientes pueden ser cuadrados."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2020-P5",
+    "competition": "PERU",
+    "year": 2020,
+    "number": 5,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Encuentra el menor entero positivo $n$ tal que, para cualesquiera $n$ números reales distintos $b_1, b_2, \\dots, b_n$ del intervalo $[1, 1000]$, siempre existen $b_i$ y $b_j$ tales que $$0 < b_i - b_j < 1 + 3\\sqrt[3]{b_i b_j}.$$",
+    "hints": [
+      "Cambia a raíces cúbicas: $u = \\sqrt[3]{b_i}$ y $v = \\sqrt[3]{b_j}$, que viven en $[1, 10]$.",
+      "Con $u^3 - v^3 = (u - v)^3 + 3uv(u - v)$, la condición equivale a $0 < u - v < 1$. Ahora es un problema de palomar en el intervalo $[1, 10]$; busca también la configuración que muestra que con uno menos no basta."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2020-P6",
+    "competition": "PERU",
+    "year": 2020,
+    "number": 6,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Sea $a_1, a_2, a_3, \\dots$ una sucesión de enteros positivos que cumple $$a_1 = 1, \\qquad a_{n+1} = a_n + a_{\\lfloor \\sqrt n \\rfloor} \\quad \\text{para todo } n \\ge 1.$$ Demuestra que para todo entero positivo $k$ existe un término $a_i$ divisible entre $k$.",
+    "hints": [
+      "Calcula los primeros términos. La cantidad que se suma solo cambia cuando $\\lfloor \\sqrt n \\rfloor$ cambia.",
+      "Para $n$ entre $m^2$ y $(m + 1)^2 - 1$ siempre se suma $a_m$: en ese tramo la sucesión es una progresión aritmética de $2m + 1$ pasos con diferencia $a_m$. Si $a_m$ es coprimo con $k$ y $2m + 1 \\ge k$, el tramo recorre todos los residuos módulo $k$. Prueba que hay tramos así."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2020-P8",
+    "competition": "PERU",
+    "year": 2020,
+    "number": 8,
+    "topic": "algebra",
+    "level": 3,
+    "statement": "Sea $n \\ge 2$. Ana y Beto juegan así: Ana elige $2n$ números reales no negativos $x_1, x_2, \\dots, x_{2n}$ (no necesariamente distintos) que suman $1$ y se los muestra a Beto. Luego Beto los acomoda en un círculo como quiera, calcula el producto de cada pareja de números vecinos y escribe el mayor de esos productos. Ana quiere que el número escrito sea lo más grande posible y Beto, lo más pequeño posible. ¿Qué número se escribe si ambos juegan de forma óptima?",
+    "hints": [
+      "Prueba $n = 2$ (cuatro números). ¿Qué hace Beto con los números más grandes?",
+      "Ordena $x_1 \\ge x_2 \\ge \\cdots \\ge x_{2n}$. Beto separa los grandes poniendo pequeños entre ellos; el producto que no puede evitar involucra a los números intermedios. Para Ana, prueba repartos con un número grande y varios iguales, y optimiza."
+    ],
+    "verified": true
+  }
+]

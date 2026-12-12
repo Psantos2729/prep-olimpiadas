@@ -1,0 +1,100 @@
+[
+  {
+    "id": "PERU-2021-P1",
+    "competition": "PERU",
+    "year": 2021,
+    "number": 1,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Encuentra el conjunto de todos los valores posibles de la expresión $\\lfloor m^2 + \\sqrt{2n} \\rfloor$, donde $m$ y $n$ son enteros positivos. ($\\lfloor x \\rfloor$ es el mayor entero menor o igual que $x$.)",
+    "hints": [
+      "Como $m^2$ es entero, $\\lfloor m^2 + \\sqrt{2n} \\rfloor = m^2 + \\lfloor \\sqrt{2n} \\rfloor$.",
+      "¿Qué valores toma $\\lfloor \\sqrt{2n} \\rfloor$ cuando $n$ recorre los enteros positivos? ¿Se salta alguno? Después mira qué enteros se pueden escribir como $m^2 + k$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2021-P2",
+    "competition": "PERU",
+    "year": 2021,
+    "number": 2,
+    "topic": "numeros",
+    "level": 2,
+    "statement": "Para cada entero positivo $k$, sea $S(k)$ la suma de sus dígitos; por ejemplo, $S(132) = 6$ y $S(1000) = 1$. Un entero positivo $n$ es fascinante si $n = \\frac{k}{S(k)}$ para algún entero positivo $k$. Por ejemplo, $11$ es fascinante porque $11 = \\frac{198}{S(198)} = \\frac{198}{18}$. Demuestra que existe un entero positivo menor que $2021$ que no es fascinante.",
+    "hints": [
+      "Si $n = \\frac{k}{S(k)}$, entonces $k = n\\,S(k)$, y $S(k)$ deja el mismo residuo que $k$ módulo $9$.",
+      "Así $9 \\mid S(k)(n - 1)$. Si $n - 1$ no es múltiplo de $3$, entonces $9 \\mid S(k)$. Combina con el tamaño: si $k$ tiene $d$ cifras, $S(k) \\le 9d$ y $k \\ge 10^{d-1}$. Busca un $n$ concreto para el que todo choque."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2021-P3",
+    "competition": "PERU",
+    "year": 2021,
+    "number": 3,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo y $D$ un punto del lado $BC$. La recta $DA$ corta a la circunferencia circunscrita de $ABC$ en $E$. Sean $M$ y $N$ los puntos medios de $AB$ y $CD$. Sea $F$ el corte de $MN$ con $AD$, y sea $G \\ne F$ el segundo punto común de las circunferencias de $DNF$ y $ECF$. Demuestra que $B$, $F$ y $G$ están alineados.",
+    "hints": [
+      "Los puntos $A, B, E, C$ son concíclicos: la potencia de $D$ da $DB \\cdot DC = DA \\cdot DE$.",
+      "Para ver que $B, F, G$ están alineados, prueba que el segundo corte de $BF$ con una de las circunferencias está en la otra. Persigue ángulos en $G$ usando las dos circunferencias, y usa los puntos medios (por ejemplo, con la recta $MN$ y Menelao) para relacionar $F$ con $B$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2021-P4",
+    "competition": "PERU",
+    "year": 2021,
+    "number": 4,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Sea $n \\ge 5$ un entero. Se tienen $2n - 1$ subconjuntos $A_1, A_2, \\dots, A_{2n-1}$ del conjunto $\\{1, 2, 3, \\dots, n\\}$, cada uno con exactamente $2$ elementos. Demuestra que siempre se pueden elegir $n$ de estos subconjuntos de modo que su unión tenga a lo más $\\frac23 n + 1$ elementos.",
+    "hints": [
+      "Piensa en los subconjuntos como aristas de un grafo con $n$ vértices y $2n - 1$ aristas.",
+      "Quieres $n$ aristas que toquen pocos vértices. Un grupo de $v$ vértices con muchas aristas 'ahorra' vértices: con $2n - 1$ aristas hay ciclos y vértices de grado alto. Elige aristas por partes (estrellas, triángulos, ciclos) y cuenta cuántos vértices nuevos agrega cada una."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2021-P5",
+    "competition": "PERU",
+    "year": 2021,
+    "number": 5,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $n \\ge 2$ un entero. Se dan $n + 1$ puntos rojos en el plano. Demuestra que existen $2n$ circunferencias $C_1, C_2, \\dots, C_n, D_1, D_2, \\dots, D_n$ tales que: las $C_1, \\dots, C_n$ son concéntricas; las $D_1, \\dots, D_n$ son concéntricas; para cada $k = 1, 2, \\dots, n$, las circunferencias $C_k$ y $D_k$ son disjuntas; y para cada $k$, $C_k$ tiene exactamente $k$ puntos rojos en su interior y $D_k$ tiene exactamente $n + 1 - k$ puntos rojos en su interior.",
+    "hints": [
+      "Si el centro está muy lejos, las circunferencias concéntricas parecen rectas paralelas. Para el interior de $C_k$, ordena los puntos por su distancia al centro.",
+      "Elige una recta en la que las proyecciones de los puntos sean todas distintas y pon los centros $P$ y $Q$ muy lejos sobre esa recta, en lados opuestos. Así $C_k$ encierra los $k$ puntos más cercanos a $P$ y $D_k$ los $n + 1 - k$ más cercanos a $Q$; ajusta los radios para que no se toquen."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2021-P6",
+    "competition": "PERU",
+    "year": 2021,
+    "number": 6,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Demuestra que no existen enteros positivos $a_1, a_2, \\dots, a_{2021}$ (no necesariamente distintos) tales que, para cada $k = 1, 2, 3, \\dots, 2021$, la cantidad de elementos del conjunto $$A_k = \\{\\, j \\in \\mathbb N : 1 \\le j \\le 2021 \\ \\text{y} \\ a_j \\mid k \\,\\}$$ sea exactamente $a_k$.",
+    "hints": [
+      "$A_1$ son los $j$ con $a_j \\mid 1$, es decir, con $a_j = 1$: así $a_1$ es la cantidad de unos en la lista.",
+      "Cuenta las parejas $(j, k)$ con $a_j \\mid k$ de dos maneras: agrupando por $k$ da $\\sum_k a_k$; agrupando por $j$ da $\\sum_j \\left\\lfloor \\frac{2021}{a_j} \\right\\rfloor$. Compara las dos sumas término a término."
+    ],
+    "verified": true
+  },
+  {
+    "id": "PERU-2021-P7",
+    "competition": "PERU",
+    "year": 2021,
+    "number": 7,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "Sea $n$ un entero positivo. Se tiene un subconjunto $A$ de $\\{0, 1, \\dots, 5^n\\}$ con $4n + 2$ elementos. Demuestra que existen tres elementos $a < b < c$ de $A$ tales que $c + 2a > 3b$.",
+    "hints": [
+      "La condición $c + 2a > 3b$ equivale a $c - b > 2(b - a)$. Supón que falla para todas las ternas.",
+      "Toma $c$ igual al mayor elemento $M$ y $a < b$ consecutivos en $A$: sale $M - a \\ge \\frac32 (M - b)$. Itera desde arriba: las distancias a $M$ crecen al menos por un factor $\\frac32$ y con $4n + 2$ elementos superan $5^n$."
+    ],
+    "verified": true
+  }
+]

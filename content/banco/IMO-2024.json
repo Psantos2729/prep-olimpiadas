@@ -1,0 +1,86 @@
+[
+  {
+    "id": "IMO-2024-P1",
+    "competition": "IMO",
+    "year": 2024,
+    "number": 1,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Determina todos los números reales $\\alpha$ tales que, para todo entero positivo $n$, el entero $$\\lfloor \\alpha \\rfloor + \\lfloor 2\\alpha \\rfloor + \\cdots + \\lfloor n\\alpha \\rfloor$$ es múltiplo de $n$. (Aquí $\\lfloor z \\rfloor$ es el mayor entero menor o igual que $z$; por ejemplo, $\\lfloor -\\pi \\rfloor = -4$ y $\\lfloor 2 \\rfloor = \\lfloor 2.9 \\rfloor = 2$.)",
+    "hints": [
+      "Prueba con $\\alpha$ entero: la suma es $\\alpha \\frac{n(n+1)}{2}$. ¿Para qué enteros siempre es múltiplo de $n$?",
+      "Escribe $\\alpha = m + \\beta$ con $m$ entero y $0 \\le \\beta < 1$; la suma es $m\\frac{n(n+1)}{2} + \\sum_{j \\le n} \\lfloor j\\beta \\rfloor$. Usa $n = 1, 2, 3$ para descartar casos y luego inducción sobre $n$ para obligar a $\\lfloor j\\beta \\rfloor$ a tomar valores fijos."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2024-P2",
+    "competition": "IMO",
+    "year": 2024,
+    "number": 2,
+    "topic": "numeros",
+    "level": 3,
+    "statement": "Determina todas las parejas $(a, b)$ de enteros positivos para las que existen enteros positivos $g$ y $N$ tales que $$\\gcd(a^n + b, b^n + a) = g$$ para todo entero $n \\ge N$.",
+    "hints": [
+      "Prueba $a = b = 1$, y luego $a = b$ en general: $\\gcd(a^n + a, a^n + a)$ crece.",
+      "Mira el primo o el número $ab + 1$: con $n \\equiv -1$ módulo $\\varphi(ab + 1)$, el teorema de Euler da $a^n \\equiv a^{-1}$ y $b^n \\equiv b^{-1}$, y entonces $ab + 1$ divide a $a^n + b$ y a $b^n + a$. Así $ab + 1$ divide a $g$ para infinitos $n$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2024-P3",
+    "competition": "IMO",
+    "year": 2024,
+    "number": 3,
+    "topic": "combinatoria",
+    "level": 4,
+    "statement": "Sea $a_1, a_2, a_3, \\dots$ una sucesión infinita de enteros positivos y sea $N$ un entero positivo. Supón que, para cada $n > N$, $a_n$ es igual al número de veces que $a_{n-1}$ aparece en la lista $a_1, a_2, \\dots, a_{n-1}$. Demuestra que al menos una de las sucesiones $a_1, a_3, a_5, \\dots$ y $a_2, a_4, a_6, \\dots$ es eventualmente periódica. (Una sucesión infinita $b_1, b_2, b_3, \\dots$ es eventualmente periódica si existen enteros positivos $p$ y $M$ tales que $b_{m+p} = b_m$ para todo $m \\ge M$.)",
+    "hints": [
+      "Calcula muchos términos para un comienzo concreto y observa: unos valores aparecen muchísimas veces y otros muy pocas.",
+      "Prueba que los valores se dividen en 'chicos' (que aparecen infinitas veces) y 'grandes' (que aparecen pocas veces), que hay finitos chicos y que, desde cierto momento, chicos y grandes se alternan. Luego estudia la subsucesión de los chicos."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2024-P4",
+    "competition": "IMO",
+    "year": 2024,
+    "number": 4,
+    "topic": "geometria",
+    "level": 3,
+    "statement": "Sea $ABC$ un triángulo con $AB < AC < BC$. Sean $I$ y $\\omega$ su incentro e incírculo. Sea $X$ el punto de la recta $BC$, distinto de $C$, tal que la recta por $X$ paralela a $AC$ es tangente a $\\omega$. Análogamente, sea $Y$ el punto de la recta $BC$, distinto de $B$, tal que la recta por $Y$ paralela a $AB$ es tangente a $\\omega$. Sea $P \\ne A$ el punto donde $AI$ corta a la circunferencia circunscrita de $ABC$. Sean $K$ y $L$ los puntos medios de $AC$ y $AB$. Demuestra que $\\angle KIL + \\angle YPX = 180^\\circ$.",
+    "hints": [
+      "La recta por $X$ paralela a $AC$ y tangente a $\\omega$ es la reflexión de la recta $AC$ respecto de $I$. Lo mismo para la de $Y$ con $AB$.",
+      "Refleja $A$ por $I$: el punto $A'$ está en las dos rectas tangentes. Relaciona $\\angle KIL$ con un ángulo en $A'$ (los puntos medios y la reflexión dan paralelas), y usa que $PB = PI = PC$ para comparar con $\\angle YPX$."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2024-P5",
+    "competition": "IMO",
+    "year": 2024,
+    "number": 5,
+    "topic": "combinatoria",
+    "level": 3,
+    "statement": "El caracol Turbo juega en un tablero de $2024$ filas y $2023$ columnas. Hay monstruos escondidos en $2022$ casillas. Al principio Turbo no sabe dónde están, pero sabe que hay exactamente un monstruo en cada fila, salvo la primera y la última, y que cada columna tiene a lo más un monstruo. Turbo hace una serie de intentos para ir de la primera fila a la última. En cada intento elige una casilla de la primera fila para empezar y luego se mueve repetidamente a una casilla vecina que comparte un lado (puede volver a casillas ya visitadas). Si llega a una casilla con monstruo, su intento termina y vuelve a la primera fila para empezar otro. Los monstruos no se mueven, y Turbo recuerda si cada casilla que visitó tiene monstruo o no. Si llega a cualquier casilla de la última fila, el intento termina y el juego se acaba. Determina el menor $n$ para el que Turbo tiene una estrategia que le garantiza llegar a la última fila en el intento $n$ o antes, sin importar dónde estén los monstruos.",
+    "hints": [
+      "¿Le basta un intento? ¿Dos? Piensa qué aprende Turbo con el primer monstruo que encuentra en la segunda fila.",
+      "En el primer intento recorre la segunda fila hasta encontrar su monstruo. Si no está en un borde, hay una forma de rodearlo usando las columnas vecinas; si está en un borde, avanza en escalera diagonal, de modo que cualquier monstruo que lo detenga le revele un camino seguro."
+    ],
+    "verified": true
+  },
+  {
+    "id": "IMO-2024-P6",
+    "competition": "IMO",
+    "year": 2024,
+    "number": 6,
+    "topic": "algebra",
+    "level": 4,
+    "statement": "Sea $\\mathbb Q$ el conjunto de los números racionales. Una función $f: \\mathbb Q \\to \\mathbb Q$ se llama aquaesuliana si para todos $x, y \\in \\mathbb Q$ se cumple $$f(x + f(y)) = f(x) + y \\quad \\text{o} \\quad f(f(x) + y) = x + f(y).$$ Demuestra que existe un entero $c$ tal que, para toda función aquaesuliana $f$, hay a lo más $c$ racionales distintos de la forma $f(r) + f(-r)$ con $r$ racional, y encuentra el menor valor posible de $c$.",
+    "hints": [
+      "Prueba $f(x) = x$ y $f(x) = -x + a$: calcula $f(r) + f(-r)$ en cada caso. ¿Se te ocurren funciones definidas por partes que cumplan?",
+      "Pon $x = y$ para obtener información de $f(x + f(x))$. Prueba que $f$ es inyectiva y estudia la cantidad $g(r) = f(r) + f(-r)$: muestra que dos valores distintos de $g$ quedan muy relacionados, y busca un ejemplo por partes que alcance la cota."
+    ],
+    "verified": true
+  }
+]

@@ -76,10 +76,10 @@
     "number": 6,
     "topic": "numeros",
     "level": 4,
-    "statement": "Determina todos los conjuntos infinitos $A$ de enteros positivos con la siguiente propiedad: si $a, b \\in A$ y $a \\ge b$, entonces $a^b \\in A$.",
+    "statement": "Determina todos los conjuntos infinitos $A$ de enteros positivos con la siguiente propiedad: si $a, b \\in A$ y $a \\ge b$, entonces $\\left\\lfloor \\frac ab \\right\\rfloor \\in A$. (Aquí $\\lfloor x \\rfloor$ es la parte entera de $x$: el mayor entero que no pasa de $x$.)",
     "hints": [
-      "Prueba ejemplos: ¿sirven todos los enteros positivos? ¿Las potencias de un número fijo? ¿Qué pasa si $1 \\in A$?",
-      "Toma un elemento $a \\ge 2$ de $A$: $a^a \\in A$, luego $(a^a)^a$, y también $(a^a)^b$ para $b \\in A$ más chico. Estudia qué números se ven obligados a estar y qué forma tienen los elementos (potencias de una misma base)."
+      "Prueba ejemplos: ¿sirven todos los enteros positivos? ¿Y las potencias de un número fijo, $\\{1, c, c^2, \\dots\\}$? Fíjate que $1$ siempre está en $A$ (toma $a = b$).",
+      "Sea $c$ el menor elemento de $A$ mayor que $1$. Muestra que $\\lfloor a/c \\rfloor \\in A$ para todo $a \\in A$: así todos los «prefijos» de $a$ escrito en base $c$ están en $A$. ¿Qué cifra puede ser la primera?"
     ],
     "verified": true
   }

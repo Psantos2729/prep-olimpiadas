@@ -29,6 +29,14 @@ export function NoteForm({ note, onSave, onCancel }: {
       {fields.map((f, i) =>
         f.type === 'long' ? (
           <LongField key={f.key} field={f} value={values[f.key] ?? ''} onChange={(v) => set(f.key, v)} />
+        ) : f.type === 'choice' ? (
+          <label key={f.key} className="note-field">
+            <span className="label">{f.label}</span>
+            <select className="input" value={values[f.key] ?? ''} onChange={(e) => set(f.key, e.target.value)}>
+              <option value="">{f.hint}</option>
+              {f.options?.map((o) => <option key={o}>{o}</option>)}
+            </select>
+          </label>
         ) : (
           <label key={f.key} className="note-field">
             <span className="label">{f.label}</span>

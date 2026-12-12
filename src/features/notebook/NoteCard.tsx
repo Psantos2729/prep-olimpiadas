@@ -3,13 +3,13 @@ import { Markdown } from '@/ui/primitives/Markdown';
 import { KINDS, safeUrl } from './kinds';
 
 /** Una entrada guardada: se despliega para leerla con sus fórmulas ya dibujadas. */
-export function NoteCard({ note, module, onEdit, onDelete }: { note: Note; module?: string; onEdit: () => void; onDelete: () => void }) {
+export function NoteCard({ note, module, tag = module, onEdit, onDelete }: { note: Note; module?: string; tag?: string; onEdit: () => void; onDelete: () => void }) {
   const date = new Date(note.at).toLocaleDateString('es', { day: 'numeric', month: 'short', year: 'numeric' });
   return (
     <details className="note">
       <summary>
         <span className="note__name">{note.fields.name}</span>
-        {module && <span className="tag">{module}</span>}
+        {tag && <span className="tag">{tag}</span>}
         <span className="muted small">{date}</span>
       </summary>
       <div className="note__body">

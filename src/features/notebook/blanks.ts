@@ -1,4 +1,5 @@
 import type { ProblemDef } from '@/content/types';
+import { COMPETITIONS, type BankProblem } from '@/content/bank';
 import { getProblem } from '@/content/load';
 import { useProgress, type Note } from '@/state/progress';
 import LIST from '../../../content/cuaderno.json';
@@ -24,13 +25,34 @@ export const problemNote = (p: ProblemDef, tried = ''): Note => ({
   at: new Date().toISOString(),
 });
 
-/** Al terminar práctica, examen o repaso, cada problema entra solo al cuaderno. Si ya estaba, no se pisa lo anotado. */
-export function logProblems(ids: string[], answers: Record<string, string> = {}) {
+/** Entrada del cuaderno para un problema del banco (su solución, si la tiene). */
+export const bankNote = (p: BankProblem): Note => ({
+  id: problemNoteId(p.id),
+  kind: 'problem',
+  fields: { name: `${COMPETITIONS[p.competition] ?? p.competition} ${p.year}, problema ${p.number}`, statement: p.statement },
+  at: new Date().toISOString(),
+});
+
+/** Marca el problema como fallado (entra al cuaderno de errores). Crea la entrada con `fresh` si no existe; no pisa lo anotado. */
+export function markFailed(fresh: Note) {
   const { notes, saveNote } = useProgress.getState();
+  const old = notes.find((n) => n.id === fresh.id);
+  if (old?.fields.failed) return;
+  saveNote(old ? { ...old, fields: { ...old.fields, failed: 'sí' } } : { ...fresh, fields: { ...fresh.fields, failed: 'sí' } });
+}
+
+/**
+ * Al terminar práctica, examen o repaso, cada problema entra solo al cuaderno. Si ya estaba, no se pisa lo anotado.
+ * Con `scores`, los que no sacaron 7 quedan marcados como fallados.
+ */
+export function logProblems(ids: string[], answers: Record<string, string> = {}, scores?: Record<string, number>) {
   for (const id of ids) {
     const p = getProblem(id);
-    if (!p || notes.some((n) => n.id === problemNoteId(id))) continue;
+    if (!p) continue;
     const a = answers[id] ?? ''; // en opción múltiple se guarda el índice
-    saveNote(problemNote(p, p.kind === 'choice' && a ? `Elegí: ${p.options[Number(a)] ?? a}` : a));
+    const note = problemNote(p, p.kind === 'choice' && a ? `Elegí: ${p.options[Number(a)] ?? a}` : a);
+    const { notes, saveNote } = useProgress.getState();
+    if (scores && (scores[id] ?? 0) < 7) markFailed(note);
+    else if (!notes.some((n) => n.id === note.id)) saveNote(note);
   }
 }

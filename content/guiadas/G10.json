@@ -1,0 +1,39 @@
+{
+  "id": "G10",
+  "title": "Dos tangentes y un ángulo inscrito",
+  "topic": "Geometría: ángulos en la circunferencia",
+  "source": "Clásico",
+  "statement": "Desde un punto $P$ fuera de una circunferencia de centro $O$ se trazan las tangentes $PA$ y $PB$ ($A$ y $B$ en la circunferencia), con $\\angle APB = 50^\\circ$. Sea $C$ un punto del arco mayor $AB$. ¿Cuánto mide $\\angle ACB$?",
+  "steps": [
+    {
+      "q": "Una **tangente** toca a la circunferencia en un solo punto y es perpendicular al radio en ese punto. ¿Cuánto mide $\\angle OAP$?",
+      "answer": "90",
+      "hint": "$OA$ es radio y $PA$ es tangente en $A$.",
+      "why": "$90^\\circ$, y lo mismo $\\angle OBP$."
+    },
+    {
+      "q": "En el cuadrilátero $OAPB$ los ángulos suman $360^\\circ$. ¿Cuánto mide $\\angle AOB$?",
+      "answer": "130",
+      "hint": "$360 - 90 - 90 - 50$.",
+      "why": "$360^\\circ - 90^\\circ - 90^\\circ - 50^\\circ = 130^\\circ$."
+    },
+    {
+      "q": "$\\angle AOB$ es un **ángulo central** (vértice en el centro) y $\\angle ACB$ es un **ángulo inscrito** (vértice en la circunferencia) que abre el mismo arco $AB$. ¿Qué relación hay?",
+      "options": [
+        "El inscrito mide la mitad del central",
+        "Son iguales",
+        "Suman $180^\\circ$"
+      ],
+      "answer": 0,
+      "hint": "Es el teorema del ángulo inscrito.",
+      "why": "El ángulo inscrito mide la mitad del central que abre el mismo arco."
+    },
+    {
+      "q": "¿Cuánto mide $\\angle ACB$?",
+      "answer": "65",
+      "hint": "La mitad de $130^\\circ$.",
+      "why": "$130^\\circ / 2 = 65^\\circ$."
+    }
+  ],
+  "lesson": "> **Qué aprender:** tangente con radio da $90^\\circ$; con eso, la suma de ángulos de un polígono y el teorema del ángulo inscrito resuelven muchos problemas de ángulos."
+}

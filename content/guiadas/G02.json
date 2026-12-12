@@ -1,0 +1,45 @@
+{
+  "id": "G02",
+  "title": "El tablero sin dos esquinas",
+  "topic": "Coloreos e invariantes",
+  "source": "Clásico",
+  "statement": "A un tablero de ajedrez de $8 \\times 8$ se le quitan dos esquinas opuestas. ¿Se pueden cubrir las casillas que quedan con fichas de dominó de $1 \\times 2$, sin encimarlas ni salirse?",
+  "steps": [
+    {
+      "q": "¿Cuántas casillas quedan?",
+      "answer": "62",
+      "hint": "El tablero tiene $8 \\cdot 8$ casillas y quitamos $2$.",
+      "why": "$64 - 2 = 62$."
+    },
+    {
+      "q": "Cada dominó cubre $2$ casillas. Si se pudiera, ¿cuántos dominós harían falta?",
+      "answer": "31",
+      "hint": "Divide las casillas que quedan entre las que cubre cada ficha.",
+      "why": "$62 / 2 = 31$. Contar no da ninguna contradicción: hay que mirar algo más fino."
+    },
+    {
+      "q": "Piensa en los colores del tablero (blanco y negro alternados). Un dominó, en cualquier posición, ¿cuántas casillas **negras** cubre?",
+      "answer": "1",
+      "hint": "Las dos casillas de un dominó son vecinas. ¿Dos casillas vecinas pueden ser del mismo color?",
+      "why": "Dos casillas vecinas siempre tienen colores distintos, así que cada dominó cubre exactamente $1$ negra y $1$ blanca."
+    },
+    {
+      "q": "Dos esquinas opuestas son del mismo color; digamos que son negras. Después de quitarlas, ¿cuántas casillas negras quedan?",
+      "answer": "30",
+      "hint": "Al inicio hay $32$ negras y $32$ blancas.",
+      "why": "$32 - 2 = 30$ negras y siguen $32$ blancas."
+    },
+    {
+      "q": "$31$ dominós cubrirían $31$ negras (un dominó, una negra). ¿Se puede cubrir el tablero?",
+      "options": [
+        "No: harían falta $31$ negras y solo hay $30$",
+        "Sí, con cuidado",
+        "Depende de cómo se acomoden"
+      ],
+      "answer": 0,
+      "hint": "Compara las negras que cubrirían los dominós con las negras que hay.",
+      "why": "Cualquier acomodo cubre $31$ negras, pero solo hay $30$. Es imposible, sin importar cómo se intente."
+    }
+  ],
+  "lesson": "> **Qué aprender:** cuando contar no basta, colorea. Busca algo que cada pieza cubra siempre igual (aquí, una negra y una blanca) y compáralo con lo que hay."
+}

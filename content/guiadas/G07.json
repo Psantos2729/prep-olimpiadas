@@ -1,0 +1,45 @@
+{
+  "id": "G07",
+  "title": "El mínimo con medias",
+  "topic": "Desigualdad MA-MG",
+  "source": "Clásico",
+  "statement": "Encuentra el menor valor de $x^2 + \\dfrac{16}{x}$ para $x > 0$.",
+  "steps": [
+    {
+      "q": "Explora primero. ¿Cuánto vale la expresión con $x = 2$? (Con $x = 1$ vale $17$.)",
+      "answer": "12",
+      "hint": "$2^2 + \\frac{16}{2}$.",
+      "why": "$4 + 8 = 12$. Parece que el mínimo anda cerca; hay que demostrarlo."
+    },
+    {
+      "q": "La desigualdad **MA-MG** para tres números positivos dice $\\frac{a + b + c}{3} \\ge \\sqrt[3]{abc}$, con igualdad cuando $a = b = c$. Sirve si el producto $abc$ no depende de $x$. ¿Cómo partir la expresión en tres sumandos?",
+      "options": [
+        "$x^2 + \\frac8x + \\frac8x$",
+        "$x^2 + \\frac{16}{x} + 0$",
+        "$\\frac{x^2}{2} + \\frac{x^2}{2} + \\frac{16}{x}$"
+      ],
+      "answer": 0,
+      "hint": "Para que se cancele la $x$ del producto, $x^2$ necesita dos factores con $\\frac1x$.",
+      "why": "$x^2 \\cdot \\frac8x \\cdot \\frac8x = 64$: la $x$ se cancela. Con la tercera opción el producto sería $4x^3$, que sí depende de $x$ (y MA-MG no admite el $0$ de la segunda)."
+    },
+    {
+      "q": "Aplica MA-MG a $x^2, \\frac8x, \\frac8x$. ¿Cuánto vale $\\sqrt[3]{64}$?",
+      "answer": "4",
+      "hint": "¿Qué número multiplicado tres veces por sí mismo da $64$?",
+      "why": "$4^3 = 64$. Así $\\frac{x^2 + \\frac8x + \\frac8x}{3} \\ge 4$, o sea $x^2 + \\frac{16}x \\ge 12$."
+    },
+    {
+      "q": "La igualdad pasa cuando los tres sumandos son iguales: $x^2 = \\frac8x$. ¿Qué $x$ la cumple?",
+      "answer": "2",
+      "hint": "Multiplica por $x$: $x^3 = 8$.",
+      "why": "$x = 2$, y ahí la expresión vale $12$ (paso 1). Así $12$ sí se alcanza."
+    },
+    {
+      "q": "¿Cuál es el menor valor?",
+      "answer": "12",
+      "hint": "Junta los pasos 3 y 4: nunca baja de cierto número y lo alcanza.",
+      "why": "Nunca es menor que $12$ (paso 3) y vale $12$ en $x = 2$ (paso 4): el mínimo es $12$."
+    }
+  ],
+  "lesson": "> **Qué aprender:** para minimizar con MA-MG, parte la expresión en sumandos cuyo producto sea constante, y usa el caso de igualdad para comprobar que la cota se alcanza."
+}

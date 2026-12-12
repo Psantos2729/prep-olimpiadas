@@ -1,0 +1,50 @@
+{
+  "id": "G11",
+  "title": "Lo que no cambia en el pizarrón",
+  "topic": "Invariantes",
+  "source": "Clásico",
+  "statement": "En un pizarrón están los números $1, 2, 3, \\dots, 10$. En cada movimiento se borran dos números $a$ y $b$ y se escribe $ab + a + b$. Después de $9$ movimientos queda un solo número. ¿Cuál es?",
+  "steps": [
+    {
+      "q": "Prueba con pocos números. Con $a = 1$ y $b = 2$, ¿qué número se escribe?",
+      "answer": "5",
+      "hint": "$1 \\cdot 2 + 1 + 2$.",
+      "why": "$2 + 1 + 2 = 5$."
+    },
+    {
+      "q": "Fíjate: $5 + 1 = 6 = 2 \\cdot 3 = (1 + 1)(2 + 1)$. ¿Qué igualdad general sugiere?",
+      "options": [
+        "$ab + a + b + 1 = (a + 1)(b + 1)$",
+        "$ab + a + b = (a + 1)(b + 1)$",
+        "$ab + a + b = a + b + 1$"
+      ],
+      "answer": 0,
+      "hint": "Desarrolla $(a + 1)(b + 1)$.",
+      "why": "$(a+1)(b+1) = ab + a + b + 1$. Es decir: el nuevo número más $1$ es el producto de los viejos más $1$."
+    },
+    {
+      "q": "Mira el producto de todos los (número $+ 1$) del pizarrón. Cuando cambias $a, b$ por $ab + a + b$, ¿qué le pasa?",
+      "options": [
+        "No cambia",
+        "Aumenta en $1$",
+        "Se duplica"
+      ],
+      "answer": 0,
+      "hint": "Los factores $(a+1)(b+1)$ se cambian por $(ab + a + b) + 1$. Usa el paso 2.",
+      "why": "Por el paso 2 el factor nuevo es igual al producto de los dos viejos: el producto total no cambia. Es un *invariante*."
+    },
+    {
+      "q": "Al inicio ese producto es $(1+1)(2+1)\\cdots(10+1) = 2 \\cdot 3 \\cdots 11$. ¿Cuánto vale $11!$? ($11! = 1 \\cdot 2 \\cdots 11$; puedes escribir `11*10*9*8*7*6*5*4*3*2`.)",
+      "answer": "39916800",
+      "hint": "$10! = 3628800$; multiplícalo por $11$.",
+      "why": "$11! = 39916800$, y es igual a $2 \\cdot 3 \\cdots 11$ (el $1$ no cambia el producto)."
+    },
+    {
+      "q": "Al final queda un solo número $N$, y el producto es $N + 1$. ¿Cuánto vale $N$?",
+      "answer": "39916799",
+      "hint": "$N + 1 = 11!$",
+      "why": "$N = 11! - 1 = 39916799$, sin importar en qué orden se hagan los movimientos."
+    }
+  ],
+  "lesson": "> **Qué aprender:** cuando un proceso puede hacerse en muchos órdenes y la respuesta parece única, busca un invariante. Probar casos chicos y factorizar (sumar $1$ aquí) suele revelarlo."
+}

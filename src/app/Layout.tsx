@@ -31,6 +31,7 @@ export function Layout() {
           <NavLink to="/repasos">repasos{due > 0 && <span className="badge">{due}</span>}</NavLink>
           <NavLink to="/practica">práctica</NavLink>
           <NavLink to="/banco">banco</NavLink>
+          <NavLink to="/guiadas">guiadas</NavLink>
           <NavLink to="/historial">historial</NavLink>
           <NavLink to="/cuaderno">cuaderno</NavLink>
           <NavLink to="/respaldo">respaldo</NavLink>

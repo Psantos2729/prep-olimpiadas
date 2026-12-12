@@ -1,0 +1,44 @@
+{
+  "id": "G03",
+  "title": "Cinco puntos en un cuadrado",
+  "topic": "Principio del palomar",
+  "source": "Clásico",
+  "statement": "Dentro de un cuadrado de lado $2$ se ponen $5$ puntos (pueden estar en el borde). Demuestra que hay dos a distancia menor o igual que $\\sqrt 2$.",
+  "steps": [
+    {
+      "q": "**El principio del palomar** dice: si metes más objetos que cajas, alguna caja recibe al menos dos. Aquí los objetos son los $5$ puntos. Partiendo el cuadrado con una línea vertical y una horizontal por el centro, ¿en cuántos cuadraditos queda dividido?",
+      "answer": "4",
+      "hint": "Una línea lo parte en dos; la otra parte cada mitad en dos.",
+      "why": "Quedan $4$ cuadraditos de lado $1$: esas son las cajas."
+    },
+    {
+      "q": "Con $5$ puntos y $4$ cuadraditos, ¿cuántos puntos hay, como mínimo, en el cuadradito más lleno?",
+      "answer": "2",
+      "hint": "Si cada cuadradito tuviera a lo más uno, ¿cuántos puntos habría en total?",
+      "why": "Con a lo más uno por cuadradito habría a lo más $4$ puntos. Como hay $5$, algún cuadradito tiene al menos $2$."
+    },
+    {
+      "q": "En un cuadradito de lado $1$, ¿cuál es la mayor distancia posible entre dos de sus puntos?",
+      "options": [
+        "$\\sqrt 2$, la diagonal",
+        "$1$, el lado",
+        "$2$"
+      ],
+      "answer": 0,
+      "hint": "Los dos puntos más alejados de un cuadrado son dos esquinas opuestas. Usa Pitágoras.",
+      "why": "La diagonal mide $\\sqrt{1^2 + 1^2} = \\sqrt 2$, y ninguna pareja de puntos del cuadradito está más lejos."
+    },
+    {
+      "q": "¿Por qué no se puede usar cuadraditos más grandes, por ejemplo partiendo en $2$ rectángulos de $1 \\times 2$?",
+      "options": [
+        "Con $2$ cajas también hay dos puntos juntos, pero la diagonal de $1 \\times 2$ mide $\\sqrt 5 > \\sqrt 2$",
+        "Porque $5$ no es par",
+        "Sí se puede, da lo mismo"
+      ],
+      "answer": 0,
+      "hint": "Calcula la diagonal de un rectángulo de $1 \\times 2$.",
+      "why": "La diagonal sería $\\sqrt{1 + 4} = \\sqrt 5$: la cota sale peor que $\\sqrt 2$. Las cajas deben ser chicas y en número una menos que los objetos."
+    }
+  ],
+  "lesson": "> **Qué aprender:** en el palomar, el trabajo está en escoger las cajas: tantas como objetos menos uno, y tan chicas que dos objetos en la misma caja ya cumplan lo que pides."
+}

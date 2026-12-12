@@ -9,11 +9,11 @@ export const sectionId = (title: string) =>
   `sec-${title.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-')}`;
 
 /** Lanza Error si una respuesta numérica no se entiende. */
-export function isRight(q: QuizQuestion, given: string) {
+export function isRight(q: Pick<QuizQuestion, 'options' | 'answer'>, given: string) {
   return q.options ? Number(given) === q.answer : canonical(given) === canonical(String(q.answer));
 }
 
-const shuffled = (n: number) => {
+export const shuffled = (n: number) => {
   const a = [...Array(n).keys()];
   for (let i = n - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));

@@ -1,0 +1,50 @@
+{
+  "id": "G01",
+  "title": "Una potencia que le gana a un cuadrado",
+  "topic": "Inducción",
+  "source": "Clásico",
+  "statement": "Demuestra que $2^n > n^2$ para todo entero $n \\ge 5$.",
+  "steps": [
+    {
+      "q": "Antes de demostrar, mira los casos chicos. ¿Cuánto vale $2^4$? (Compáralo con $4^2 = 16$.)",
+      "answer": "16",
+      "hint": "$2^4 = 2 \\cdot 2 \\cdot 2 \\cdot 2$.",
+      "why": "$2^4 = 16 = 4^2$: con $n = 4$ son **iguales**, no se cumple \"$>$\". Por eso el enunciado empieza en $5$."
+    },
+    {
+      "q": "**La base.** La inducción necesita un primer caso cierto. Con $n = 5$, ¿cuánto vale $2^5 - 5^2$?",
+      "answer": "7",
+      "hint": "$2^5 = 32$ y $5^2 = 25$.",
+      "why": "$32 - 25 = 7 > 0$, así que $2^5 > 5^2$. La base está lista."
+    },
+    {
+      "q": "**El puente.** Suponemos que $2^n > n^2$ para un $n \\ge 5$ (la hipótesis) y queremos $2^{n+1} > (n+1)^2$ (la meta). ¿Qué es lo primero que conviene escribir?",
+      "options": [
+        "$2^{n+1} = 2 \\cdot 2^n > 2n^2$",
+        "$2^{n+1} = 2^n + 1$",
+        "$(n+1)^2 = n^2 + 1$"
+      ],
+      "answer": 0,
+      "hint": "Busca cómo aparece $2^n$ dentro de $2^{n+1}$, para poder usar la hipótesis.",
+      "why": "$2^{n+1}$ es el doble de $2^n$, y por la hipótesis eso es mayor que $2n^2$. Las otras dos igualdades son falsas."
+    },
+    {
+      "q": "Ahora basta ver que $2n^2 \\ge (n+1)^2$. Desarrollando, eso es $n^2 \\ge 2n + 1$. ¿Desde qué entero positivo $n$ vale $n^2 \\ge 2n + 1$? (Prueba $n = 1, 2, 3$.)",
+      "answer": "3",
+      "hint": "Con $n = 2$: $4$ contra $5$. Con $n = 3$: $9$ contra $7$.",
+      "why": "Con $n = 3$ ya vale ($9 \\ge 7$) y de ahí en adelante $n^2$ crece más rápido que $2n + 1$. Como nosotros usamos $n \\ge 5$, vale de sobra."
+    },
+    {
+      "q": "Junta todo: $2^{n+1} > 2n^2 \\ge (n+1)^2$. ¿Qué principio te deja concluir que vale para todo $n \\ge 5$?",
+      "options": [
+        "Inducción: base en $5$ y el puente de $n$ a $n+1$",
+        "El principio del palomar",
+        "Basta haber probado $n = 5$ y $n = 6$"
+      ],
+      "answer": 0,
+      "hint": "Tienes un primer caso y una regla que pasa de cada caso al siguiente.",
+      "why": "Con la base ($n = 5$) y el puente ($n \\to n + 1$), la inducción cubre $5, 6, 7, \\dots$ sin excepción."
+    }
+  ],
+  "lesson": "> **Qué aprender:** en una inducción con desigualdades, usa la hipótesis para acotar una parte y deja lo que sobra como una desigualdad más fácil ($n^2 \\ge 2n + 1$). Mira siempre los casos chicos: te dicen dónde debe empezar la base."
+}

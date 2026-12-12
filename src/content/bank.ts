@@ -13,6 +13,7 @@ export interface BankProblem {
   statement: string; // redactado en español, con $fórmulas$
   hints: string[]; // 2: idea pequeña e idea más grande; el nivel 3 es buscar la discusión de la fuente
   verified: boolean; // true: traducido del enunciado oficial; false: redactado de memoria, falta cotejarlo
+  solution?: string; // solución propia paso a paso, de content/banco/soluciones/<id>.md
 }
 
 export const COMPETITIONS: Record<string, string> = {
@@ -35,8 +36,13 @@ export const LEVELS = ['', 'Entrada', 'Regional', 'IMO fácil-medio', 'IMO difí
 
 const files = import.meta.glob<BankProblem[]>('../../content/banco/*.json', { eager: true, import: 'default' });
 
+// Las soluciones van aparte para que el generador de los JSON no las pise.
+const solutions = import.meta.glob<string>('../../content/banco/soluciones/*.md', { eager: true, query: '?raw', import: 'default' });
+export const SOLUTION_IDS = Object.keys(solutions).map((path) => path.split('/').pop()!.replace('.md', ''));
+
 export const BANK: BankProblem[] = Object.values(files)
   .flat()
+  .map((p) => ({ ...p, solution: solutions[`../../content/banco/soluciones/${p.id}.md`] }))
   .sort((a, b) => b.year - a.year || a.competition.localeCompare(b.competition) || a.number - b.number);
 
 export interface BankFilter {

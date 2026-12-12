@@ -13,9 +13,11 @@ export function BankItem({ p }: { p: BankProblem }) {
   const { problems, notes, saveProblem, saveNote } = useProgress();
   const [hints, setHints] = useState(0);
   const [failed, setFailed] = useState(false);
+  const [showSolution, setShowSolution] = useState(false);
   const done = problems[p.id];
+  const openSolution = () => setShowSolution(true);
   const mark = (solved: boolean) => {
-    saveProblem(p.id, { solved, hintsUsed: hints });
+    saveProblem(p.id, { solved, hintsUsed: showSolution ? 3 : hints }); // ver la solución cuenta como ayuda nivel 3
     if (!solved) {
       markFailed(bankNote(p));
       setFailed(true);
@@ -35,8 +37,23 @@ export function BankItem({ p }: { p: BankProblem }) {
       {!p.verified && (
         <p className="muted small">Redacción propia; falta cotejarla con el enunciado oficial.</p>
       )}
-      <Hints hints={p.hints} shown={hints} onShow={() => setHints(hints + 1)}
-        onSolution={() => window.open(sourceSearch(p), '_blank', 'noopener')} solutionLabel="Buscar soluciones en AoPS ↗" />
+      {p.solution ? (
+        <>
+          {!showSolution && <Hints hints={p.hints} shown={hints} onShow={() => setHints(hints + 1)} onSolution={openSolution} solutionLabel="Solución paso a paso" />}
+          {showSolution ? (
+            <div className="hint enter">
+              <strong className="warn small">Solución paso a paso</strong>
+              <Markdown text={p.solution} />
+              <a className="small" href={sourceSearch(p)} target="_blank" rel="noreferrer">Otras soluciones en AoPS ↗</a>
+            </div>
+          ) : (
+            hints < 2 && <Button variant="ghost" onClick={openSolution}>Ver la solución paso a paso ya</Button>
+          )}
+        </>
+      ) : (
+        <Hints hints={p.hints} shown={hints} onShow={() => setHints(hints + 1)}
+          onSolution={() => window.open(sourceSearch(p), '_blank', 'noopener')} solutionLabel="Buscar soluciones en AoPS ↗" />
+      )}
       <div className="row">
         <Button onClick={() => mark(true)}>Lo resolví</Button>
         <Button variant="ghost" onClick={() => mark(false)}>Lo intenté, sin resolver</Button>

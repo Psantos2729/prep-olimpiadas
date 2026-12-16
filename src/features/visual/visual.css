@@ -1,0 +1,22 @@
+/* Visor de figuras: trazos gruesos y cuadrados, como pixel art. */
+.viz-open { align-self: flex-start; }
+.viz-geo { width: 100%; max-width: 640px; aspect-ratio: 10 / 7; background: #0e0c12; border: 2px solid var(--line); touch-action: none; user-select: none; }
+.viz-geo line, .viz-geo circle { fill: none; stroke-width: 0.5; vector-effect: non-scaling-stroke; stroke-width: 2.5px; shape-rendering: crispEdges; }
+.viz-geo .viz-thin { stroke-dasharray: 6 4; stroke-width: 1.5px; }
+.viz-geo text { font: 3px var(--pixel); paint-order: stroke; stroke: #000; stroke-width: 0.6px; }
+.viz-zone { stroke: var(--zone); fill: var(--zone); } .viz-amber { stroke: var(--amber); fill: var(--amber); }
+.viz-green { stroke: var(--green); fill: var(--green); } .viz-red { stroke: var(--red); fill: var(--red); }
+.viz-muted { stroke: var(--line-strong); fill: var(--muted); }
+.viz-dot rect { stroke: none; }
+.viz-handle { cursor: grab; fill: var(--text); }
+.viz-handle rect:first-child { stroke: #000; stroke-width: 0.4; }
+.viz-hit { fill: transparent; }
+.viz-measures { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font: 15px var(--pixel); }
+.viz-measures strong { color: var(--amber); }
+.viz-table { overflow-x: auto; max-height: 360px; overflow-y: auto; }
+.viz-table table { border-collapse: collapse; font: 15px var(--mono); }
+.viz-table th, .viz-table td { border: 2px solid var(--line); padding: 4px 10px; text-align: right; }
+.viz-table th { font: 14px var(--pixel); color: var(--zone); background: #0e0c12; position: sticky; top: 0; }
+.viz-grid { display: grid; gap: 2px; width: min(100%, 420px); }
+.viz-cell { aspect-ratio: 1; border: 2px solid var(--line); background: #0e0c12; padding: 0; cursor: pointer; }
+.viz-cell--1 { background: var(--amber); } .viz-cell--2 { background: var(--green); } .viz-cell--3 { background: var(--red); }

@@ -4,6 +4,7 @@ import type { ExamRun as Run } from '@/state/progress';
 import { HINT_CAP } from '@/state/mastery';
 import { Hints } from '@/features/problem/Hints';
 import { Button } from '@/ui/primitives/Button';
+import { Visual } from '@/features/visual/Visual';
 import { Markdown } from '@/ui/primitives/Markdown';
 import { Panel } from '@/ui/primitives/Panel';
 
@@ -61,6 +62,7 @@ export function ExamRun({ run, problems, minutes, onAnswer, onHint, onSubmit }: 
               <span className="tag">{p.source}</span>
             </div>
             <Markdown text={p.statement} />
+            <Visual problemId={p.id} />
             {level < 3 && (
               <Hints hints={p.hints} shown={Math.min(level, 2)} onShow={() => onHint(p.id)} onSolution={() => onHint(p.id)}
                 cost={(n) => `(máx. ${HINT_CAP[n]}/7)`} />

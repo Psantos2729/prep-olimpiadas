@@ -9,6 +9,7 @@ import { sceneOf } from '@/content/zones';
 import { Panel } from '@/ui/primitives/Panel';
 import { Scene } from '@/ui/Scene';
 import { logProblems, markFailed, problemNote, problemNoteId } from '@/features/notebook/blanks';
+import { Visual } from '@/features/visual/Visual';
 import { MistakeBox } from '@/features/notebook/MistakeBox';
 import { AutoAnswer } from './AutoAnswer';
 import { Hints } from './Hints';
@@ -61,6 +62,7 @@ export function ProblemPage() {
       <Panel>
         <Markdown text={problem.statement} />
       </Panel>
+      <Visual problemId={problem.id} />
 
       {!finished && <Hints hints={problem.hints} shown={hints} onShow={() => setHints(hints + 1)} onSolution={giveUp} />}
 

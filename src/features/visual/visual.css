@@ -23,3 +23,7 @@
 .viz-geo .viz-head { stroke: none; }
 .viz-steps { display: flex; flex-direction: column; gap: 10px; }
 .viz-steps .viz-grid { pointer-events: none; }
+.viz-geo .viz-curve { fill: none; stroke-width: 2.5px; vector-effect: non-scaling-stroke; }
+.viz-geo .viz-axis { fill: var(--muted); font: 2.6px var(--pixel); stroke: none; }
+.viz-key { stroke: none; }
+.viz-key.viz-amber { color: var(--amber); } .viz-key.viz-green { color: var(--green); } .viz-key.viz-red { color: var(--red); } .viz-key.viz-zone { color: var(--zone); }

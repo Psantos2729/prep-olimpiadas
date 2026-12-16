@@ -1,5 +1,5 @@
 import {
-  angle, circum, cut, deg, dist, excenterA, fmt, foot, incenter, inradius, mid, ortho, reflect, secondCut, sub, add,
+  angle, between, circum, cut, deg, dist, excenterA, fmt, foot, incenter, inradius, mid, ortho, reflect, secondCut, sub,
   tangentLen, tangentPoint, type P,
 } from '@/features/visual/geo';
 import type { GeoVisual, Shape } from '@/features/visual/types';
@@ -7,8 +7,6 @@ import type { GeoVisual, Shape } from '@/features/visual/types';
 const TRI: Record<string, P> = { A: [45, 10], B: [15, 60], C: [85, 60] };
 const SMALL: Record<string, P> = { A: [48, 28], B: [38, 44], C: [62, 44] };
 const tri = (A: P, B: P, C: P): Shape[] => [{ seg: [A, B], tone: 'zone' }, { seg: [B, C], tone: 'zone' }, { seg: [C, A], tone: 'zone' }];
-/** Ángulo entre las rectas PQ y RS, entre 0° y 90°. */
-const between = (p: P, q: P, r: P, s: P) => { const t = angle(add(p, sub(q, p)), p, add(p, sub(s, r))); return Math.min(t, 180 - t); };
 
 /** Dos circunferencias que se cortan en P y Q, y una recta por P que gira con el punto D. */
 function twoCircles(note: string, measures: (q: P, a: P, b: P) => [string, string][]): GeoVisual {

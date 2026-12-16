@@ -35,7 +35,18 @@ export interface GridVisual {
   check?: (cells: number[][]) => string;
 }
 
-export type Visual = GeoVisual | CasesVisual | GridVisual;
+/** Gráfica de funciones de x con deslizadores para los parámetros (las demás variables de una desigualdad). */
+export interface PlotVisual {
+  kind: 'plot';
+  note: string;
+  x: [number, number];
+  y: [number, number];
+  params: { name: string; min: number; max: number; value: number }[];
+  fns: { label: string; f: (x: number, p: Record<string, number>) => number; tone?: Shape['tone'] }[];
+  measures?: (p: Record<string, number>) => [string, string][];
+}
+
+export type Visual = GeoVisual | CasesVisual | GridVisual | PlotVisual;
 
 /** La idea paso a paso: cuadros fijos con figura (`shapes`) o tablero (`cells`, colores como en GridVisual). Cuenta como pista. */
 export interface Steps {

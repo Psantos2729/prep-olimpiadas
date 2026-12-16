@@ -3,6 +3,7 @@ import { COMPETITIONS, LEVELS, TOPICS, sourceSearch, type BankProblem } from '@/
 import { bankNote, markFailed, problemNoteId } from '@/features/notebook/blanks';
 import { MistakeBox } from '@/features/notebook/MistakeBox';
 import { Hints } from '@/features/problem/Hints';
+import { Visual } from '@/features/visual/Visual';
 import { useProgress } from '@/state/progress';
 import { Button } from '@/ui/primitives/Button';
 import { Markdown } from '@/ui/primitives/Markdown';
@@ -34,6 +35,7 @@ export function BankItem({ p }: { p: BankProblem }) {
         </span>
       </div>
       <Markdown text={p.statement} />
+      <Visual problemId={p.id} />
       {!p.verified && (
         <p className="muted small">Redacción propia; falta cotejarla con el enunciado oficial.</p>
       )}

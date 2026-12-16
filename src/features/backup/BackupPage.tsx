@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { backupFileName, daysSinceBackup, parseBackup } from '@/state/backup';
 import { snapshot, useProgress } from '@/state/progress';
+import { allBoards, parseBoards, restoreBoards } from '@/features/board/store';
 import { Button } from '@/ui/primitives/Button';
 import { Panel } from '@/ui/primitives/Panel';
 
@@ -12,7 +13,7 @@ export function BackupPage() {
 
   function exportFile() {
     state.markBackup();
-    const data = snapshot({ ...useProgress.getState() });
+    const data = { ...snapshot({ ...useProgress.getState() }), boards: allBoards() };
     const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
     const a = Object.assign(document.createElement('a'), { href: url, download: backupFileName() });
     a.click();
@@ -22,10 +23,13 @@ export function BackupPage() {
   async function importFile(file: File | undefined) {
     if (!file) return;
     try {
-      const data = parseBackup(await file.text());
+      const text = await file.text();
+      const data = parseBackup(text);
       if (!window.confirm('Esto reemplaza todo tu avance actual con el del respaldo. ¿Seguir?')) return;
       state.replaceAll(data);
-      setMsg({ ok: true, text: `Respaldo cargado: ${data.lessonsRead.length} lecciones y ${Object.keys(data.problems).length} problemas y ${data.notes.length} entradas del cuaderno.` });
+      const raw = JSON.parse(text);
+      const boards = 'boards' in raw ? restoreBoards(parseBoards(raw)) : 0; // respaldo viejo: deja las pizarras de aquí
+      setMsg({ ok: true, text: `Respaldo cargado: ${data.lessonsRead.length} lecciones, ${Object.keys(data.problems).length} problemas, ${data.notes.length} entradas del cuaderno y ${boards} pizarras.` });
     } catch (e) {
       setMsg({ ok: false, text: (e as Error).message });
     }

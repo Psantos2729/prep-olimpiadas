@@ -1,4 +1,18 @@
 .board-open { align-self: flex-start; }
-.board { width: 100%; aspect-ratio: 5 / 3; background: #0e0c12; border: 2px solid var(--line); touch-action: none; cursor: crosshair; }
+.board { width: 100%; aspect-ratio: 5 / 3; background-color: #0e0c12; border: 2px solid var(--line); touch-action: none; cursor: crosshair; }
+/* 1200 px de ancho = 24 cuadros de 50: la cuadrícula sigue al dibujo al escalar */
+.board--cuadricula, .board--ejes {
+  background-image: linear-gradient(#2a2532 1px, transparent 1px), linear-gradient(90deg, #2a2532 1px, transparent 1px);
+  background-size: calc(100% / 24) calc(100% / 14.4);
+}
+.board--ejes {
+  background-image: linear-gradient(#6b6275, #6b6275), linear-gradient(#6b6275, #6b6275),
+    linear-gradient(#2a2532 1px, transparent 1px), linear-gradient(90deg, #2a2532 1px, transparent 1px);
+  background-size: 100% 2px, 2px 100%, calc(100% / 24) calc(100% / 14.4), calc(100% / 24) calc(100% / 14.4);
+  background-position: 0 50%, 50% 0, 0 0, 0 0;
+  background-repeat: no-repeat, no-repeat, repeat, repeat;
+}
 .board-color { width: 32px; height: 32px; border: 3px solid #000; cursor: pointer; box-shadow: 3px 3px 0 #000; }
 .board-color--on { outline: 3px solid var(--zone); outline-offset: 2px; }
+.tools > .panel { flex: 1 1 100%; }
+.tool-list { display: flex; flex-direction: column; gap: 6px; }

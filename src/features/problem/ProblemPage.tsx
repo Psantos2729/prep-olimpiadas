@@ -11,9 +11,12 @@ import { Scene } from '@/ui/Scene';
 import { logProblems, markFailed, problemNote, problemNoteId } from '@/features/notebook/blanks';
 import { Visual } from '@/features/visual/Visual';
 import { Board } from '@/features/board/Board';
+import { Patterns } from '@/features/patterns/Patterns';
+import { topicOfModule } from '@/content/stuck';
 import { MistakeBox } from '@/features/notebook/MistakeBox';
 import { AutoAnswer } from './AutoAnswer';
 import { Hints } from './Hints';
+import { Stuck } from './Stuck';
 import { Timer } from './Timer';
 import { PROOF_PASS, ProofAnswer } from './ProofAnswer';
 
@@ -69,7 +72,11 @@ export function ProblemPage() {
       <Panel>
         <Markdown text={problem.statement} />
       </Panel>
-      <Board problemId={problem.id} />
+      <div className="row tools">
+        <Board problemId={problem.id} />
+        <Patterns />
+        {!finished && <Stuck topic={topicOfModule(mod.id)} />}
+      </div>
       <Visual problemId={problem.id} onIdea={!finished && hints < 2 ? () => setHints(hints + 1) : undefined} />
 
       {!finished && <Hints hints={problem.hints} shown={hints} onShow={() => setHints(hints + 1)} onSolution={giveUp} />}

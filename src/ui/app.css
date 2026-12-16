@@ -63,7 +63,12 @@
 .proof-input { width: 100%; min-height: 220px; resize: vertical; font: 15px/1.6 var(--mono); }
 .preview { padding: 12px 14px; border: 2px dashed var(--line-strong); }
 .rubric { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
-.rubric label { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
+.rubric > li { display: flex; flex-direction: column; gap: 6px; padding-bottom: 8px; border-bottom: 2px dashed var(--line); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg label { padding: 4px 10px; border: 2px solid var(--line); background: #0e0c12; cursor: pointer; font: 14px var(--pixel); }
+.seg label:has(input:checked) { border-color: var(--zone); color: var(--zone); }
+.seg label:has(input:focus-visible) { outline: 2px solid var(--zone); }
+.seg input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .hint { border-left: 4px solid var(--amber); padding-left: 12px; }
 .verdict { font: 600 18px var(--pixel); }
 .verdict--ok { color: var(--green); }

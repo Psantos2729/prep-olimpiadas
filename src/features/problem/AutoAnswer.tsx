@@ -3,6 +3,9 @@ import type { ChoiceProblem, NumericProblem } from '@/content/types';
 import { answerHash } from '@/lib/answer';
 import { Button } from '@/ui/primitives/Button';
 import { Markdown } from '@/ui/primitives/Markdown';
+import { Seg } from '@/ui/primitives/Seg';
+
+type Sure = 'sure' | 'doubt' | 'guess';
 
 type Verdict = { ok: boolean; msg: string } | null;
 
@@ -12,16 +15,19 @@ export async function isCorrect(p: NumericProblem | ChoiceProblem, value: string
   return (await answerHash(p.id, value)) === p.answerHash;
 }
 
-/** Respuesta numérica u opción múltiple, calificada al momento. */
-export function AutoAnswer({ problem, onResult }: { problem: NumericProblem | ChoiceProblem; onResult: (ok: boolean) => void }) {
+/** Respuesta numérica u opción múltiple, calificada al momento. Si aciertas adivinando, `guessed` va en true. */
+export function AutoAnswer({ problem, onResult }: {
+  problem: NumericProblem | ChoiceProblem; onResult: (ok: boolean, guessed: boolean) => void;
+}) {
   const [value, setValue] = useState('');
+  const [sure, setSure] = useState<Sure | null>(null);
   const [verdict, setVerdict] = useState<Verdict>(null);
 
   async function check() {
     try {
       const ok = await isCorrect(problem, value);
       setVerdict(ok ? { ok, msg: '¡Correcto!' } : { ok, msg: 'No es correcto. Revisa y vuelve a intentar.' });
-      onResult(ok);
+      onResult(ok, ok && sure === 'guess');
     } catch (e) {
       setVerdict({ ok: false, msg: `No entiendo la respuesta: ${(e as Error).message}.` });
     }
@@ -33,7 +39,6 @@ export function AutoAnswer({ problem, onResult }: { problem: NumericProblem | Ch
         <div className="answer">
           <input className="input" value={value} onChange={(e) => setValue(e.target.value)}
             aria-label="Tu respuesta" placeholder="Ej. 720, 7/2 o 2^10" inputMode="text" autoComplete="off" />
-          <Button type="submit" disabled={!value.trim()}>Comprobar</Button>
         </div>
       ) : (
         <fieldset className="choices" style={{ border: 0, padding: 0, margin: 0 }}>
@@ -44,9 +49,14 @@ export function AutoAnswer({ problem, onResult }: { problem: NumericProblem | Ch
               <Markdown text={o} className="" />
             </label>
           ))}
-          <Button type="submit" disabled={value === ''}>Comprobar</Button>
         </fieldset>
       )}
+      <div className="row">
+        <span className="small muted">¿Qué tan seguro estás?</span>
+        <Seg name={`${problem.id}-sure`} value={sure} onChange={setSure}
+          options={[['sure', 'Seguro'], ['doubt', 'Dudoso'], ['guess', 'Adiviné']]} />
+        <Button type="submit" disabled={!value.trim() || !sure}>Comprobar</Button>
+      </div>
       {verdict && (
         <p role="status" className={`verdict verdict--${verdict.ok ? 'ok' : 'bad'} enter`}>{verdict.msg}</p>
       )}

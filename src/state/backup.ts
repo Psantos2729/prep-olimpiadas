@@ -11,7 +11,7 @@ export function parseBackup(text: string): ProgressData {
     throw new Error('El archivo no es un JSON válido.');
   }
   if (!isObj(data) || ![1, 2, 3, 4].includes(data.version as number)) throw new Error('No es un respaldo de esta app.');
-  const { lessonsRead, quizzesPassed = [], problems, exams, history = [], reviews = {}, notes = [], lastBackupAt } = data;
+  const { lessonsRead, quizzesPassed = [], problems, exams, history = [], reviews = {}, notes = [], calibration = [], lastBackupAt } = data;
   if (!Array.isArray(lessonsRead) || !lessonsRead.every((x) => typeof x === 'string'))
     throw new Error('El respaldo tiene las lecciones dañadas.');
   if (!Array.isArray(quizzesPassed) || !quizzesPassed.every((x) => typeof x === 'string'))
@@ -26,7 +26,10 @@ export function parseBackup(text: string): ProgressData {
   if (!Array.isArray(notes) || !notes.every((n) => isObj(n) && typeof n.id === 'string' && isObj(n.fields)
     && Object.values(n.fields).every((v) => typeof v === 'string')))
     throw new Error('El respaldo tiene el cuaderno dañado.');
-  return migrate({ lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, ...(typeof lastBackupAt === 'string' ? { lastBackupAt } : {}) });
+  if (!Array.isArray(calibration) || !calibration.every((c) => isObj(c) && typeof c.problemId === 'string'
+    && typeof c.guess === 'number' && typeof c.score === 'number'))
+    throw new Error('El respaldo tiene la calibración dañada.');
+  return migrate({ lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, ...(typeof lastBackupAt === 'string' ? { lastBackupAt } : {}) });
 }
 
 export const backupFileName = (d = new Date()) => `prep-olimpiadas-${d.toISOString().slice(0, 10)}.json`;

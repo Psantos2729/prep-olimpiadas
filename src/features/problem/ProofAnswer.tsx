@@ -24,7 +24,7 @@ export function ProofAnswer({ problem, onScore }: { problem: ProofProblem; onSco
     return (
       <>
         {text.trim() && <Markdown text={text} user className="prose preview" />}
-        <RubricCheck rubric={problem.rubric} onScore={(s) => { setScore(s); onScore(s); }} />
+        <RubricCheck rubric={problem.rubric} problemId={problem.id} onScore={(s) => { setScore(s); onScore(s); }} />
       </>
     );
 

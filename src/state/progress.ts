@@ -47,6 +47,14 @@ export interface Note {
   at: string; // ISO, última edición
 }
 
+/** Nota que creías haber sacado en una demostración contra la que salió con la rúbrica. */
+export interface Calibration {
+  problemId: string;
+  guess: number;
+  score: number;
+  at: string; // ISO
+}
+
 export interface ProgressData {
   version: 4;
   lessonsRead: string[]; // lecciones completadas (las que tienen cierre, al aprobarlo)
@@ -56,10 +64,11 @@ export interface ProgressData {
   history: Attempt[];
   reviews: Record<string, ExamRun>; // repaso en curso por módulo
   notes: Note[];
+  calibration: Calibration[]; // se agregó sin subir version: un respaldo viejo entra con la lista vacía
   lastBackupAt?: string;
 }
 
-export const EMPTY: ProgressData = { version: 4, lessonsRead: [], quizzesPassed: [], problems: {}, exams: {}, history: [], reviews: {}, notes: [] };
+export const EMPTY: ProgressData = { version: 4, lessonsRead: [], quizzesPassed: [], problems: {}, exams: {}, history: [], reviews: {}, notes: [], calibration: [] };
 
 /** Versión 1 → 2: historial y repasos vacíos. 2 → 3: cuaderno vacío. 3 → 4: ningún cierre aprobado. */
 export const migrate = (old: Record<string, unknown>): ProgressData => ({
@@ -68,6 +77,7 @@ export const migrate = (old: Record<string, unknown>): ProgressData => ({
   history: (old.history as Attempt[]) ?? [],
   reviews: (old.reviews as ProgressData['reviews']) ?? {},
   notes: (old.notes as Note[]) ?? [],
+  calibration: (old.calibration as Calibration[]) ?? [],
 });
 
 interface Actions {
@@ -79,6 +89,7 @@ interface Actions {
   addAttempt: (a: Attempt) => void;
   saveNote: (n: Note) => void; // crea o reemplaza por id
   deleteNote: (id: string) => void;
+  addCalibration: (c: Omit<Calibration, 'at'>) => void;
   markBackup: () => void;
   replaceAll: (data: ProgressData) => void;
 }
@@ -117,6 +128,7 @@ export const useProgress = create<ProgressData & Actions>()(
       addAttempt: (a) => set((s) => ({ history: [...s.history, a] })),
       saveNote: (n) => set((s) => ({ notes: [n, ...s.notes.filter((x) => x.id !== n.id)] })),
       deleteNote: (id) => set((s) => ({ notes: s.notes.filter((x) => x.id !== id) })),
+      addCalibration: (c) => set((s) => ({ calibration: [...s.calibration, { ...c, at: now() }] })),
       markBackup: () => set({ lastBackupAt: now() }),
       replaceAll: (data) => set(data),
     }),
@@ -126,6 +138,6 @@ export const useProgress = create<ProgressData & Actions>()(
 
 /** Solo los datos (sin las funciones), para el respaldo. */
 export function snapshot(s: ProgressData): ProgressData {
-  const { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, lastBackupAt } = s;
-  return { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, ...(lastBackupAt ? { lastBackupAt } : {}) };
+  const { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, lastBackupAt } = s;
+  return { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, ...(lastBackupAt ? { lastBackupAt } : {}) };
 }

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { getProblem } from '@/content/load';
-import { visuals } from '.';
+import { ideas, visuals } from '.';
 
 describe('figuras', () => {
   it.each(Object.keys(visuals))('%s existe y se calcula', (id) => {
@@ -12,6 +12,14 @@ describe('figuras', () => {
       expect(shown).not.toMatch(/null|NaN/); // JSON pone NaN e Infinity como null
     }
     if (v.kind === 'grid') expect(() => v.check?.(Array.from({ length: v.rows }, () => Array(v.cols).fill(1)))).not.toThrow();
+  });
+
+  it.each(Object.keys(ideas))('idea de %s: el problema existe y los cuadros se dibujan', (id) => {
+    expect(getProblem(id)).toBeTruthy();
+    for (const f of ideas[id].frames) {
+      expect(f.shapes || f.cells).toBeTruthy();
+      expect(JSON.stringify(f.shapes ?? [])).not.toMatch(/null/);
+    }
   });
 
   it('las cuentas conocidas salen bien', () => {

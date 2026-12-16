@@ -1,8 +1,8 @@
 import type { Circle, P } from './geo';
 
 type Tone = { tone?: 'zone' | 'amber' | 'green' | 'red' | 'muted' };
-/** Lo que dibuja una figura: segmento, recta extendida, circunferencia o punto con nombre. */
-export type Shape = Tone & ({ seg: [P, P] } | { line: [P, P] } | { circle: Circle } | { dot: P; label: string });
+/** Lo que dibuja una figura: segmento, flecha (de un grafo dirigido), recta extendida, circunferencia o punto con nombre. */
+export type Shape = Tone & ({ seg: [P, P] } | { arrow: [P, P] } | { line: [P, P] } | { circle: Circle } | { dot: P; label: string });
 type Pts = Record<string, P>;
 
 /** Figura de geometría: `points` se arrastran; `draw` y `measures` se recalculan al moverlos. */
@@ -36,3 +36,8 @@ export interface GridVisual {
 }
 
 export type Visual = GeoVisual | CasesVisual | GridVisual;
+
+/** La idea paso a paso: cuadros fijos con figura (`shapes`) o tablero (`cells`, colores como en GridVisual). Cuenta como pista. */
+export interface Steps {
+  frames: { caption: string; shapes?: Shape[]; cells?: number[][] }[];
+}

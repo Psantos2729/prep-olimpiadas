@@ -62,7 +62,7 @@ export function ExamRun({ run, problems, minutes, onAnswer, onHint, onSubmit }: 
               <span className="tag">{p.source}</span>
             </div>
             <Markdown text={p.statement} />
-            <Visual problemId={p.id} />
+            <Visual problemId={p.id} onIdea={level < 2 ? () => onHint(p.id) : undefined} />
             {level < 3 && (
               <Hints hints={p.hints} shown={Math.min(level, 2)} onShow={() => onHint(p.id)} onSolution={() => onHint(p.id)}
                 cost={(n) => `(máx. ${HINT_CAP[n]}/7)`} />

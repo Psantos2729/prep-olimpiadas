@@ -66,3 +66,7 @@ body.has-dock .footer { margin-right: 46vw; }
 .board-page details { max-width: 900px; }
 .board-thumb { width: 180px; background: #0e0c12; border: 2px solid var(--line); object-fit: contain; object-position: top; aspect-ratio: 5 / 3; }
 .board-row { padding: 8px 12px; background: var(--panel); border: 2px solid var(--line); gap: 14px; }
+.board-scroll { overflow: auto; }
+.bt--label { min-width: 52px; font-size: 13px; cursor: default; border-color: transparent; }
+.bt:disabled { opacity: 0.4; cursor: default; }
+.board-hint { margin: 0; }

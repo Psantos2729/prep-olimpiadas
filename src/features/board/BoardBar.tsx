@@ -20,9 +20,9 @@ export function Menu({ label, children, className = '' }: { label: ReactNode; ch
 }
 
 /** Barra compacta de la pizarra: herramientas, colores, fondo y más opciones en una sola fila. */
-export function BoardBar({ tool, setTool, color, setColor, grid, setGrid, clear }: {
+export function BoardBar({ tool, setTool, color, setColor, grid, setGrid, clear, zoom, step }: {
   tool: Tool; setTool: (t: Tool) => void; color: string; setColor: (c: string) => void;
-  grid: Grid; setGrid: (g: Grid) => void; clear: () => void;
+  grid: Grid; setGrid: (g: Grid) => void; clear: () => void; zoom: number; step: (d: 1 | -1) => void;
 }) {
   return (
     <div className="board-bar" role="toolbar" aria-label="Herramientas de la pizarra">
@@ -43,6 +43,11 @@ export function BoardBar({ tool, setTool, color, setColor, grid, setGrid, clear 
         <option value="cuadricula">Cuadrícula</option>
         <option value="ejes">Ejes</option>
       </select>
+      <span className="board-bar__group" title="Zoom (Ctrl + rueda). Arrastra con clic derecho para moverte.">
+        <button type="button" className="bt" aria-label="Alejar" onClick={() => step(-1)} disabled={zoom === 1}>−</button>
+        <span className="bt bt--label">{Math.round(zoom * 100)}%</span>
+        <button type="button" className="bt" aria-label="Acercar" onClick={() => step(1)} disabled={zoom === 3}>＋</button>
+      </span>
       <button type="button" className="bt" title="Borrar todo" aria-label="Borrar todo"
         onClick={() => window.confirm('¿Borrar todo lo de esta pizarra?') && clear()}>🗑</button>
     </div>

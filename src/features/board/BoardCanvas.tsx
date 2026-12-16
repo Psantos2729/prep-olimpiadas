@@ -3,8 +3,19 @@ import { BoardBar, COLORS, type Grid, type Tool } from './BoardBar';
 import { boardKey } from './store';
 import './board.css';
 
-const W = 1200, SHEET = 720, MAX_SHEETS = 6; // ancho fijo: se escala con CSS y el dibujo no se deforma
+const W = 1200, SHEET = 720, MAX_SHEETS = 20; // ancho fijo: se escala con CSS y el dibujo no se deforma
 type Pt = [number, number];
+
+/** Guarda el dibujo; false si el navegador ya no tiene espacio (unos 5 MB para toda la app). */
+function persist(id: string, c: HTMLCanvasElement | null): boolean {
+  if (!c) return true;
+  try {
+    localStorage.setItem(boardKey(id), c.toDataURL('image/png'));
+    return true;
+  } catch {
+    return false;
+  }
+}
 
 function paintOn(c: HTMLCanvasElement | null, img: HTMLImageElement | null) {
   const ctx = c?.getContext('2d');
@@ -23,6 +34,7 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
   const [tool, setTool] = useState<Tool>('lapiz');
   const [grid, setGrid] = useState<Grid>('nada');
   const [h, setH] = useState(SHEET);
+  const [full, setFull] = useState(false);
   const [text, setText] = useState<{ p: Pt; value: string } | null>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const last = useRef<Pt | null>(null);
@@ -38,11 +50,7 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
     restore.current = null;
     if (saveAfter.current) {
       saveAfter.current = false;
-      try {
-        localStorage.setItem(boardKey(id), canvas.current!.toDataURL('image/png'));
-      } catch {
-        /* sin espacio */
-      }
+      setFull(!persist(id, canvas.current));
     }
   }, [h, id]);
   const load = useCallback((png: string | null) => {
@@ -65,11 +73,7 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
 
   const save = () => {
     last.current = from.current = null;
-    try {
-      localStorage.setItem(boardKey(id), canvas.current!.toDataURL('image/png'));
-    } catch {
-      /* sin espacio: el dibujo sigue en pantalla, solo no se guarda */
-    }
+    setFull(!persist(id, canvas.current)); // sin espacio: el dibujo sigue en pantalla y se avisa
   };
   const addSheet = () => {
     const img = new Image();
@@ -161,6 +165,11 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
     <div className={`board-box ${fit ? 'board-box--fit' : ''}`}>
       <BoardBar tool={tool} setTool={(t) => { writeText(); setTool(t); }} color={color} setColor={setColor}
         grid={grid} setGrid={setGrid} clear={clear} />
+      {full && (
+        <p role="alert" className="verdict verdict--bad small">
+          No se pudo guardar: el navegador se quedó sin espacio. Borra en «pizarras» las que ya no uses.
+        </p>
+      )}
       <div className="board-scroll">
         <div className={`board-wrap board--${grid}`} style={{ '--rows': h / 50, '--axis': `${(360 / h) * 100}%` } as React.CSSProperties}>
           <canvas ref={canvas} className={`board board--${tool}`} width={W} height={h} aria-label="Pizarra para dibujar"

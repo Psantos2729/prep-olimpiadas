@@ -17,5 +17,7 @@ export function boardTarget(id: string): BoardTarget {
 }
 
 /** Abre la pizarra en su propia ventana; si ya estaba abierta, la trae al frente. */
-export const openBoardWindow = (id: string) =>
-  window.open(`${import.meta.env.BASE_URL}pizarra/${encodeURIComponent(id)}`, `pizarra-${id}`, 'popup,width=1000,height=760')?.focus();
+export const openBoardWindow = (id: string) => {
+  const w = Math.round(screen.availWidth * 0.96), h = Math.round(screen.availHeight * 0.94); // casi toda la pantalla
+  window.open(`${import.meta.env.BASE_URL}pizarra/${encodeURIComponent(id)}`, `pizarra-${id}`, `popup,width=${w},height=${h},left=0,top=0`)?.focus();
+};

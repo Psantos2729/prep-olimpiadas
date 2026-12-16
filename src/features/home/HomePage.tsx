@@ -6,6 +6,7 @@ import { bgUrl, isBoss, ZONES } from '@/content/zones';
 import { moduleStatus, type ModuleStatus } from '@/state/mastery';
 import { useProgress } from '@/state/progress';
 import { reviewState } from '@/state/reviews';
+import { weaknesses } from '@/state/weakness';
 import { Ambient } from '@/ui/Ambient';
 import { Hero } from '@/ui/Hero';
 import { Mapache } from '@/ui/Mapache';
@@ -16,7 +17,8 @@ const TAG = { open: 'EN CURSO', mastered: 'DOMINADO ✓', locked: '🔒 CERRADO'
 
 /** Portada: la zona donde estás llena la pantalla; la torre de la derecha deja mirar las demás. */
 export function HomePage() {
-  const { exams, lessonsRead, problems, history } = useProgress();
+  const { exams, lessonsRead, problems, history, calibration } = useProgress();
+  const [weak] = weaknesses(MODULES.filter((m) => moduleStatus(m, exams) !== 'locked'), { problems, exams, calibration });
   const due = MODULES.filter((m) => reviewState(m.id, exams[m.id], history)?.due || exams[m.id]?.reopened).length;
   const mastered = MODULES.filter((m) => moduleStatus(m, exams) === 'mastered').length;
   const solved = Object.values(problems).filter((p) => p.solved).length;
@@ -59,6 +61,7 @@ export function HomePage() {
         <span className="chip">Dominados <b>{mastered}</b>/{MODULES.length}</span>
         <Link to="/repasos" className={`chip ${due > 0 ? 'chip--warn' : ''}`}>Repasos <b>{due}</b></Link>
         <span className="chip">Resueltos <b>{solved}</b></span>
+        {weak && <Link to="/debilidades" className="chip chip--warn">Punto flojo <b>{weak.module.id}</b></Link>}
       </div>
 
       {state === 'here' && <div className="stage__party"><Hero className="stage__hero" /><Mapache className="stage__pal" /></div>}

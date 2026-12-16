@@ -5,10 +5,11 @@ import { Panel } from '@/ui/primitives/Panel';
 import { CasesView } from './CasesView';
 import { GeoView } from './GeoView';
 import { GridView } from './GridView';
+import { PlotView } from './PlotView';
 import { StepsView } from './StepsView';
 import './visual.css';
 
-const TITLE = { geo: 'Figura: arrastra los puntos', cases: 'Casos pequeños', grid: 'Tablero' };
+const TITLE = { geo: 'Figura: arrastra los puntos', cases: 'Casos pequeños', grid: 'Tablero', plot: 'Gráfica: mueve los deslizadores' };
 
 /**
  * «Ver figura» (no da la idea, es libre) y «Ver la idea paso a paso», que cuenta como una pista: llama a `onIdea`
@@ -26,7 +27,8 @@ export function Visual({ problemId, onIdea }: { problemId: string; onIdea?: () =
       <Panel className="enter viz">
         <div className="row between"><strong>{TITLE[v.kind]}</strong>{close}</div>
         <p className="muted small">{v.note}</p>
-        {v.kind === 'geo' ? <GeoView v={v} /> : v.kind === 'cases' ? <CasesView v={v} /> : <GridView v={v} />}
+        {v.kind === 'geo' ? <GeoView v={v} /> : v.kind === 'cases' ? <CasesView v={v} />
+          : v.kind === 'plot' ? <PlotView v={v} /> : <GridView v={v} />}
       </Panel>
     );
   if (open === 'idea' && idea)

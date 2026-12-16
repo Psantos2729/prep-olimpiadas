@@ -1,15 +1,22 @@
 import { describe, expect, it } from 'vitest';
+import { BANK } from '@/content/bank';
 import { getProblem } from '@/content/load';
 import { ideas, visuals } from '.';
 
 describe('figuras', () => {
   it.each(Object.keys(visuals))('%s existe y se calcula', (id) => {
-    expect(getProblem(id), 'no hay problema con ese id').toBeTruthy();
+    expect(getProblem(id) ?? BANK.find((p) => p.id === id), 'no hay problema con ese id').toBeTruthy();
     const v = visuals[id];
     if (v.kind === 'cases') for (let n = v.from; n <= v.to; n++) expect(v.row(n)).toHaveLength(v.columns.length);
     if (v.kind === 'geo') {
       const shown = JSON.stringify([v.draw(v.points), v.measures(v.points)]);
       expect(shown).not.toMatch(/null|NaN/); // JSON pone NaN e Infinity como null
+    }
+    if (v.kind === 'plot') {
+      const p = Object.fromEntries(v.params.map((q) => [q.name, q.value]));
+      const mid = (v.x[0] + v.x[1]) / 2;
+      expect(v.fns.some((fn) => Number.isFinite(fn.f(mid, p)))).toBe(true);
+      expect(JSON.stringify(v.measures?.(p) ?? [])).not.toMatch(/NaN|Infinity/);
     }
     if (v.kind === 'grid') expect(() => v.check?.(Array.from({ length: v.rows }, () => Array(v.cols).fill(1)))).not.toThrow();
   });

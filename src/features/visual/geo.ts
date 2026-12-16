@@ -69,3 +69,22 @@ export function tangentPoint(p: P, o: Circle): P {
 
 export const fmt = (x: number, digits = 1) => x.toFixed(digits).replace('.', ',');
 export const deg = (x: number) => `${fmt(x)}°`;
+
+export const unit = (a: P): P => mul(a, 1 / Math.hypot(...a));
+export const perp = (a: P): P => [-a[1], a[0]];
+export const centroid = (a: P, b: P, c: P): P => mul(add(add(a, b), c), 1 / 3);
+
+/** Corte de las rectas AB y CD (NaN si son paralelas). */
+export function lineCut(a: P, b: P, c: P, d: P): P {
+  const r = sub(b, a), s = sub(d, c), den = r[0] * s[1] - r[1] * s[0];
+  return add(a, mul(r, ((c[0] - a[0]) * s[1] - (c[1] - a[1]) * s[0]) / den));
+}
+
+/** Ángulo entre las rectas PQ y RS, entre 0° y 90°. */
+export function between(p: P, q: P, r: P, s: P) {
+  const t = angle(add(p, sub(q, p)), p, add(p, sub(s, r)));
+  return Math.min(t, 180 - t);
+}
+
+/** Distancia de `p` a la recta AB. */
+export const toLine = (p: P, a: P, b: P) => dist(p, foot(p, a, b));

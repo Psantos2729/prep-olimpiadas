@@ -64,7 +64,7 @@ export function ProblemPage() {
       <Panel>
         <Markdown text={problem.statement} />
       </Panel>
-      <Visual problemId={problem.id} />
+      <Visual problemId={problem.id} onIdea={!finished && hints < 2 ? () => setHints(hints + 1) : undefined} />
 
       {!finished && <Hints hints={problem.hints} shown={hints} onShow={() => setHints(hints + 1)} onSolution={giveUp} />}
 

@@ -9,6 +9,7 @@ import { Mapache } from '@/ui/Mapache';
 import { Scene } from '@/ui/Scene';
 import { Examples } from './Examples';
 import { Quiz, sectionId } from './Quiz';
+import { Board } from '@/features/board/Board';
 
 const Sections = ({ list }: { list: Section[] }) =>
   list.map((s) => (
@@ -51,6 +52,7 @@ export function LessonPage() {
       <Sections list={before} />
       {examples.length > 0 && <Examples examples={examples} />}
       <Sections list={after} />
+      <Board problemId={lesson.id} />
       {lesson.quiz && <Quiz key={lesson.id} questions={lesson.quiz} passed={quizzesPassed.includes(lesson.id)} onPass={() => passQuiz(lesson.id)} />}
       <p className="pal"><Mapache /> {next ? 'Mapache: una lección más y dormimos.' : 'Mapache: ahora el examen… y luego a dormir.'}</p>
       <div className="row between">

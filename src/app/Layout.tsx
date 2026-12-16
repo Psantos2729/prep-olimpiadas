@@ -36,6 +36,7 @@ export function Layout() {
           <NavLink to="/guiadas">guiadas</NavLink>
           <NavLink to="/historial">historial</NavLink>
           <NavLink to="/cuaderno">cuaderno</NavLink>
+          <NavLink to="/pizarras">pizarras</NavLink>
           <NavLink to="/respaldo">respaldo</NavLink>
         </nav>
         {remind && (

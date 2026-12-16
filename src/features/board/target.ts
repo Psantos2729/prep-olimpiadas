@@ -1,0 +1,19 @@
+// A qué pertenece cada pizarra: su id es el de un problema de la ruta, del banco o una lección.
+import { BANK, COMPETITIONS } from '@/content/bank';
+import { getLesson, getProblem } from '@/content/load';
+
+export interface BoardTarget { title: string; path: string; kind: string; statement?: string }
+
+export function boardTarget(id: string): BoardTarget {
+  const lesson = getLesson(id);
+  if (lesson) return { title: lesson.title, path: `/leccion/${id}`, kind: `Lección · ${lesson.moduleId}` };
+  const p = getProblem(id);
+  if (p) return { title: p.title, path: `/problema/${id}`, kind: `Problema · ${id}`, statement: p.statement };
+  const b = BANK.find((x) => x.id === id);
+  if (b) return { title: `${COMPETITIONS[b.competition] ?? b.competition} ${b.year} · P${b.number}`, path: `/banco?abrir=${id}`, kind: 'Banco', statement: b.statement };
+  return { title: id, path: '/', kind: 'Pizarra' };
+}
+
+/** Abre la pizarra en su propia ventana; si ya estaba abierta, la trae al frente. */
+export const openBoardWindow = (id: string) =>
+  window.open(`${import.meta.env.BASE_URL}pizarra/${encodeURIComponent(id)}`, `pizarra-${id}`, 'popup,width=1000,height=760')?.focus();

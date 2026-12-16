@@ -9,7 +9,7 @@ import { BankItem } from './BankItem';
 export function BankPage() {
   const { problems } = useProgress();
   const [f, setF] = useState<BankFilter>({});
-  const [open, setOpen] = useState<string | null>(null);
+  const [open, setOpen] = useState<string | null>(() => new URLSearchParams(window.location.search).get('abrir')); // ?abrir=<id> desde una pizarra
   const solved = (id: string) => !!problems[id]?.solved;
   const list = filterBank(BANK, f, solved);
   const used = [...new Set(BANK.map((p) => p.competition))];

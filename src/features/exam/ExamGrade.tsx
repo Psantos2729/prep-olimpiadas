@@ -48,7 +48,7 @@ export function ExamGrade({ run, problems, onDone }: { run: ExamRun; problems: P
           ) : (
             <p className="muted small">La hiciste en papel: tenla a la mano.</p>
           )}
-          {p.kind === 'proof' && <RubricCheck rubric={p.rubric} onScore={(s) => setScores((x) => ({ ...x, [p.id]: s }))} />}
+          {p.kind === 'proof' && <RubricCheck rubric={p.rubric} problemId={p.id} onScore={(s) => setScores((x) => ({ ...x, [p.id]: s }))} />}
         </Panel>
       ))}
     </>

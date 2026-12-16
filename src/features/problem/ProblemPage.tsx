@@ -20,6 +20,7 @@ export function ProblemPage() {
   const [hints, setHints] = useState(0);
   const [finished, setFinished] = useState(false);
   const [gaveUp, setGaveUp] = useState(false);
+  const [guessed, setGuessed] = useState(false);
   const [failed, setFailed] = useState(false); // fallaste al menos una vez: al terminar sale el cuaderno de errores
   const problem = getProblem(problemId);
   const mod = problem && getModule(problem.id.slice(0, 3));
@@ -44,6 +45,7 @@ export function ProblemPage() {
     saveProblem(problem.id, { solved, hintsUsed: hints, ...(score !== undefined ? { score } : {}) });
     if (solved || score !== undefined) end();
   };
+  // Abrir la solución o acertar adivinando: no cuenta como resuelto y se muestra la solución.
   const giveUp = () => {
     setGaveUp(true);
     finish(false);
@@ -67,9 +69,12 @@ export function ProblemPage() {
       {gaveUp ? null : problem.kind === 'proof' ? (
         <ProofAnswer problem={problem} onScore={(s) => finish(s >= PROOF_PASS, s)} />
       ) : (
-        !finished && <AutoAnswer problem={problem} onResult={(ok) => (ok ? finish(true) : fail())} />
+        !finished && <AutoAnswer problem={problem} onResult={(ok, g) => (g ? (setGuessed(true), giveUp()) : ok ? finish(true) : fail())} />
       )}
 
+      {guessed && (
+        <p role="status" className="verdict verdict--bad enter">Correcto, pero adivinaste: no cuenta como resuelto. Lee la solución y vuelve otro día.</p>
+      )}
       {finished ? (
         <Panel className="enter">
           <strong>Solución modelo</strong>

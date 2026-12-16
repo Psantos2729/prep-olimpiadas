@@ -10,7 +10,7 @@ type Mode = 'cerrada' | 'aqui' | 'lado';
  * Pizarra de un problema o lección: debajo del enunciado, en un panel fijo a la derecha (computadora) o en
  * otra ventana. Las tres muestran el mismo dibujo y se sincronizan. Dónde abrirla se elige en un menú.
  */
-export function Board({ problemId }: { problemId: string }) {
+export function Board({ problemId, floating = false }: { problemId: string; floating?: boolean }) {
   const [mode, setMode] = useState<Mode>('cerrada');
   useEffect(() => {
     document.body.classList.toggle('has-dock', mode === 'lado');
@@ -19,12 +19,13 @@ export function Board({ problemId }: { problemId: string }) {
 
   const places = (
     <>
-      {mode !== 'aqui' && <button type="button" onClick={() => setMode('aqui')}>▤ Aquí abajo</button>}
+      {mode !== 'aqui' && !floating && <button type="button" onClick={() => setMode('aqui')}>▤ Aquí abajo</button>}
       {mode !== 'lado' && <button type="button" className="dock-only" onClick={() => setMode('lado')}>◧ A un lado</button>}
       <button type="button" onClick={() => { openBoardWindow(problemId); setMode('cerrada'); }}>↗ En otra ventana</button>
     </>
   );
-  if (mode === 'cerrada') return <Menu label="✎ Pizarra ▾" className="menu--open-btn">{places}</Menu>;
+  if (mode === 'cerrada')
+    return <Menu label={floating ? '✎' : '✎ Pizarra ▾'} className={floating ? 'menu--fab' : 'menu--open-btn'}>{places}</Menu>;
 
   const body = (
     <>

@@ -5,6 +5,7 @@ import { daysSinceBackup } from '@/state/backup';
 import { MODULES } from '@/content/load';
 import { useProgress } from '@/state/progress';
 import { reviewState } from '@/state/reviews';
+import { FloatingBoard } from '@/features/board/FloatingBoard';
 
 export function Layout() {
   const { pathname } = useLocation();
@@ -50,6 +51,7 @@ export function Layout() {
           <Outlet />
         </Suspense>
       </div>
+      <FloatingBoard />
       <footer className="footer muted small">Tu avance se guarda solo en este navegador.</footer>
     </div>
   );

@@ -65,6 +65,15 @@ export interface ColdItem {
   at: string; // ISO
 }
 
+/** Simulacro terminado: 3 problemas del banco con tu nota de 0 a 7 en cada uno. */
+export interface MockRecord {
+  mode: string; // clave de MOCK_MODES
+  ids: string[];
+  scores: number[];
+  minutes: number; // lo que usaste
+  at: string; // ISO
+}
+
 export interface ProgressData {
   version: 4;
   lessonsRead: string[]; // lecciones completadas (las que tienen cierre, al aprobarlo)
@@ -76,10 +85,11 @@ export interface ProgressData {
   notes: Note[];
   calibration: Calibration[]; // se agregó sin subir version: un respaldo viejo entra con la lista vacía
   cold: ColdItem[]; // igual, sin subir version
+  mocks: MockRecord[]; // igual, sin subir version
   lastBackupAt?: string;
 }
 
-export const EMPTY: ProgressData = { version: 4, lessonsRead: [], quizzesPassed: [], problems: {}, exams: {}, history: [], reviews: {}, notes: [], calibration: [], cold: [] };
+export const EMPTY: ProgressData = { version: 4, lessonsRead: [], quizzesPassed: [], problems: {}, exams: {}, history: [], reviews: {}, notes: [], calibration: [], cold: [], mocks: [] };
 
 /** Versión 1 → 2: historial y repasos vacíos. 2 → 3: cuaderno vacío. 3 → 4: ningún cierre aprobado. */
 export const migrate = (old: Record<string, unknown>): ProgressData => ({
@@ -90,6 +100,7 @@ export const migrate = (old: Record<string, unknown>): ProgressData => ({
   notes: (old.notes as Note[]) ?? [],
   calibration: (old.calibration as Calibration[]) ?? [],
   cold: (old.cold as ColdItem[]) ?? [],
+  mocks: (old.mocks as MockRecord[]) ?? [],
 });
 
 interface Actions {
@@ -104,6 +115,7 @@ interface Actions {
   addCalibration: (c: Omit<Calibration, 'at'>) => void;
   addCold: (c: Omit<ColdItem, 'at'>) => void; // reemplaza la pendiente del mismo problema
   regradeCold: (problemId: string, score: number, pass: number) => void; // la nota final es la más baja
+  addMock: (m: MockRecord) => void;
   markBackup: () => void;
   replaceAll: (data: ProgressData) => void;
 }
@@ -152,6 +164,7 @@ export const useProgress = create<ProgressData & Actions>()(
           const next: ProblemResult = { ...prev, score: final, coldScore: score, solved: final >= pass, at: now() };
           return { cold: s.cold.filter((x) => x.problemId !== id), problems: { ...s.problems, [id]: next } };
         }),
+      addMock: (m) => set((s) => ({ mocks: [...s.mocks, m] })),
       markBackup: () => set({ lastBackupAt: now() }),
       replaceAll: (data) => set(data),
     }),
@@ -161,6 +174,6 @@ export const useProgress = create<ProgressData & Actions>()(
 
 /** Solo los datos (sin las funciones), para el respaldo. */
 export function snapshot(s: ProgressData): ProgressData {
-  const { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, cold, lastBackupAt } = s;
-  return { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, cold, ...(lastBackupAt ? { lastBackupAt } : {}) };
+  const { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, cold, mocks, lastBackupAt } = s;
+  return { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, cold, mocks, ...(lastBackupAt ? { lastBackupAt } : {}) };
 }

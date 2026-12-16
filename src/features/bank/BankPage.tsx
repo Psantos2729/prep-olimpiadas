@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { BANK, COMPETITIONS, filterBank, LEVELS, TOPICS, type BankFilter, type Topic } from '@/content/bank';
 import { useProgress } from '@/state/progress';
 import { Button } from '@/ui/primitives/Button';
@@ -21,6 +22,7 @@ export function BankPage() {
         Problemas de competencias reales, para practicar con la presión de verdad. Las pistas van por niveles; el
         último te lleva a la discusión del problema en AoPS, donde están las soluciones.
       </p>
+      <Link to="/simulacro" className="btn btn--primary" style={{ alignSelf: 'flex-start' }}>Hacer un simulacro con reloj →</Link>
       <div className="row">
         <select className="input" aria-label="Competencia" value={f.competition ?? ''}
           onChange={(e) => setF({ ...f, competition: e.target.value || undefined })}>

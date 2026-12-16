@@ -4,6 +4,7 @@ import { bankNote, markFailed, problemNoteId } from '@/features/notebook/blanks'
 import { MistakeBox } from '@/features/notebook/MistakeBox';
 import { Hints } from '@/features/problem/Hints';
 import { Visual } from '@/features/visual/Visual';
+import { Board } from '@/features/board/Board';
 import { useProgress } from '@/state/progress';
 import { Button } from '@/ui/primitives/Button';
 import { Markdown } from '@/ui/primitives/Markdown';
@@ -36,6 +37,7 @@ export function BankItem({ p }: { p: BankProblem }) {
       </div>
       <Markdown text={p.statement} />
       <Visual problemId={p.id} />
+      <Board problemId={p.id} />
       {!p.verified && (
         <p className="muted small">Redacción propia; falta cotejarla con el enunciado oficial.</p>
       )}

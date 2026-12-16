@@ -2,6 +2,8 @@ import { useState } from 'react';
 import type { ProofProblem } from '@/content/types';
 import { Button } from '@/ui/primitives/Button';
 import { Markdown } from '@/ui/primitives/Markdown';
+import { useProgress } from '@/state/progress';
+import { ClaudeReview } from './ClaudeReview';
 import { RubricCheck } from './RubricCheck';
 
 export const PROOF_PASS = 5; // con 5/7 o más la demostración cuenta como resuelta
@@ -12,11 +14,13 @@ export function ProofAnswer({ problem, onScore }: { problem: ProofProblem; onSco
   const [paper, setPaper] = useState(false);
   const [grading, setGrading] = useState(false);
   const [score, setScore] = useState<number | null>(null);
+  const addCold = useProgress((s) => s.addCold);
 
   if (score !== null)
     return (
       <p role="status" className={`verdict verdict--${score >= PROOF_PASS ? 'ok' : 'bad'} enter`}>
         Tu nota: {score}/7. {score >= PROOF_PASS ? '¡Bien hecho!' : 'Vuelve a intentarlo después de leer la solución.'}
+        <span className="small muted"> En 2 días te toca volver a calificarla en frío (en Repasos).</span>
       </p>
     );
 
@@ -24,7 +28,9 @@ export function ProofAnswer({ problem, onScore }: { problem: ProofProblem; onSco
     return (
       <>
         {text.trim() && <Markdown text={text} user className="prose preview" />}
-        <RubricCheck rubric={problem.rubric} problemId={problem.id} onScore={(s) => { setScore(s); onScore(s); }} />
+        <ClaudeReview problem={problem} proof={text} />
+        <RubricCheck rubric={problem.rubric} problemId={problem.id}
+          onScore={(s) => { setScore(s); addCold({ problemId: problem.id, text: paper ? '' : text, score: s }); onScore(s); }} />
       </>
     );
 

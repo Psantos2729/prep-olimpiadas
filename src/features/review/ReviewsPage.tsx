@@ -1,13 +1,15 @@
 import { Link } from 'react-router-dom';
-import { MODULES } from '@/content/load';
+import { getProblem, MODULES } from '@/content/load';
 import { useProgress } from '@/state/progress';
 import { REVIEW_DAYS, reviewState } from '@/state/reviews';
+import { COLD_DAYS, coldDue } from '@/features/cold/cold';
 
 const fecha = (ms: number) => new Date(ms).toLocaleDateString('es', { day: 'numeric', month: 'short' });
 
 /** Calendario de repasos: lo que toca hoy, lo que viene y lo ya consolidado. */
 export function ReviewsPage() {
-  const { exams, history } = useProgress();
+  const { exams, history, cold } = useProgress();
+  const frio = coldDue(cold);
   const rows = MODULES.map((m) => ({ m, s: reviewState(m.id, exams[m.id], history) }));
   const reopened = MODULES.filter((m) => exams[m.id]?.reopened);
   const due = rows.filter((r) => r.s?.due);
@@ -37,6 +39,16 @@ export function ReviewsPage() {
         </ul>
       ) : (
         <p className="muted">Nada por hoy.</p>
+      )}
+      <h2 className="label">Corrección en frío</h2>
+      {frio.length ? (
+        <ul className="items">
+          {frio.map((c) => (
+            <li key={c.problemId}><Link to={`/frio/${c.problemId}`}><span>{getProblem(c.problemId)?.title} <span className="muted small">· te pusiste {c.score}/7</span></span><span className="accent">recalificar →</span></Link></li>
+          ))}
+        </ul>
+      ) : (
+        <p className="muted small">Cada demostración de práctica vuelve aquí {COLD_DAYS} días después{cold.length ? ` (${cold.length} enfriándose)` : ''}.</p>
       )}
       {later.length > 0 && (
         <>

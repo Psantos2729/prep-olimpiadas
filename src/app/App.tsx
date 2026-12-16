@@ -1,4 +1,4 @@
-import { lazy, type ComponentType } from 'react';
+import { lazy, Suspense, type ComponentType } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { Layout } from './Layout';
 import { HomePage } from '@/features/home/HomePage';
@@ -7,6 +7,8 @@ import { HomePage } from '@/features/home/HomePage';
 const page = <K extends string>(load: () => Promise<Record<K, ComponentType>>, name: K) =>
   lazy(() => load().then((m) => ({ default: m[name] })));
 
+const BoardPage = page(() => import('@/features/board/BoardPage'), 'BoardPage');
+const BoardsPage = page(() => import('@/features/board/BoardsPage'), 'BoardsPage');
 const MockPage = page(() => import('@/features/mock/MockPage'), 'MockPage');
 const ModulePage = page(() => import('@/features/module/ModulePage'), 'ModulePage');
 const LessonPage = page(() => import('@/features/lesson/LessonPage'), 'LessonPage');
@@ -28,6 +30,7 @@ export function App() {
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
+        <Route path="pizarra/:id" element={<Suspense fallback={null}><BoardPage /></Suspense>} />
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
           <Route path="modulo/:moduleId" element={<ModulePage />} />
@@ -43,6 +46,7 @@ export function App() {
           <Route path="practica" element={<PracticePage />} />
           <Route path="banco" element={<BankPage />} />
           <Route path="simulacro" element={<MockPage />} />
+          <Route path="pizarras" element={<BoardsPage />} />
           <Route path="guiadas" element={<GuidedPage />} />
           <Route path="guiadas/:id" element={<GuidedPage />} />
           <Route path="cuaderno" element={<NotebookPage />} />

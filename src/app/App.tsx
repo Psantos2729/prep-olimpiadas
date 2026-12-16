@@ -7,6 +7,7 @@ import { HomePage } from '@/features/home/HomePage';
 const page = <K extends string>(load: () => Promise<Record<K, ComponentType>>, name: K) =>
   lazy(() => load().then((m) => ({ default: m[name] })));
 
+const MockPage = page(() => import('@/features/mock/MockPage'), 'MockPage');
 const ModulePage = page(() => import('@/features/module/ModulePage'), 'ModulePage');
 const LessonPage = page(() => import('@/features/lesson/LessonPage'), 'LessonPage');
 const ProblemPage = page(() => import('@/features/problem/ProblemPage'), 'ProblemPage');
@@ -41,6 +42,7 @@ export function App() {
           <Route path="historial/:at" element={<AttemptPage />} />
           <Route path="practica" element={<PracticePage />} />
           <Route path="banco" element={<BankPage />} />
+          <Route path="simulacro" element={<MockPage />} />
           <Route path="guiadas" element={<GuidedPage />} />
           <Route path="guiadas/:id" element={<GuidedPage />} />
           <Route path="cuaderno" element={<NotebookPage />} />

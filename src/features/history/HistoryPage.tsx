@@ -18,6 +18,7 @@ export function HistoryPage() {
     <main className="col">
       <h1 className="display">Historial</h1>
       <Link to="/debilidades" className="small">Ver tu punto flojo y qué practicar hoy →</Link>
+      <Link to="/simulacro" className="small">Tus simulacros con reloj →</Link>
       {byModule.length > 0 && (
         <section>
           <h2>Calibración en demostraciones</h2>

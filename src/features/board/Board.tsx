@@ -1,15 +1,14 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Button } from '@/ui/primitives/Button';
-import { Panel } from '@/ui/primitives/Panel';
 import { BoardCanvas } from './BoardCanvas';
+import { Menu } from './BoardBar';
 import { openBoardWindow } from './target';
 
 type Mode = 'cerrada' | 'aqui' | 'lado';
 
 /**
  * Pizarra de un problema o lección: debajo del enunciado, en un panel fijo a la derecha (computadora) o en
- * otra ventana. Las tres muestran el mismo dibujo y se sincronizan.
+ * otra ventana. Las tres muestran el mismo dibujo y se sincronizan. Dónde abrirla se elige en un menú.
  */
 export function Board({ problemId }: { problemId: string }) {
   const [mode, setMode] = useState<Mode>('cerrada');
@@ -18,38 +17,33 @@ export function Board({ problemId }: { problemId: string }) {
     return () => document.body.classList.remove('has-dock');
   }, [mode]);
 
-  const head = (
-    <div className="row between">
-      <strong>Pizarra</strong>
-      <span className="row">
-        {mode === 'aqui' && <Button variant="ghost" className="dock-only" onClick={() => setMode('lado')}>Poner a un lado</Button>}
-        {mode === 'lado' && <Button variant="ghost" onClick={() => setMode('aqui')}>Poner abajo</Button>}
-        <Button variant="ghost" onClick={() => { openBoardWindow(problemId); setMode('cerrada'); }}>Otra ventana ↗</Button>
-        <Button variant="ghost" onClick={() => setMode('cerrada')}>Cerrar</Button>
-      </span>
-    </div>
+  const places = (
+    <>
+      {mode !== 'aqui' && <button type="button" onClick={() => setMode('aqui')}>▤ Aquí abajo</button>}
+      {mode !== 'lado' && <button type="button" className="dock-only" onClick={() => setMode('lado')}>◧ A un lado</button>}
+      <button type="button" onClick={() => { openBoardWindow(problemId); setMode('cerrada'); }}>↗ En otra ventana</button>
+    </>
   );
+  if (mode === 'cerrada') return <Menu label="✎ Pizarra ▾" className="menu--open-btn">{places}</Menu>;
 
-  if (mode === 'cerrada')
-    return (
-      <span className="row">
-        <Button variant="ghost" onClick={() => setMode('aqui')}>Pizarra</Button>
-        <Button variant="ghost" className="dock-only" onClick={() => setMode('lado')}>Pizarra a un lado</Button>
-        <Button variant="ghost" onClick={() => openBoardWindow(problemId)}>Pizarra en otra ventana ↗</Button>
-      </span>
-    );
-  if (mode === 'lado')
-    return (
-      <aside className="board-dock panel enter" aria-label="Pizarra a un lado">
-        {head}
-        <BoardCanvas id={problemId} />
-        <Link to="/pizarras" className="small muted">Todas tus pizarras →</Link>
-      </aside>
-    );
-  return (
-    <Panel className="enter">
-      {head}
+  const body = (
+    <>
+      <div className="row between">
+        <strong className="small">✎ Pizarra</strong>
+        <span className="row">
+          <Menu label="Mover ▾" className="menu--right">{places}</Menu>
+          <button type="button" className="bt" aria-label="Cerrar la pizarra" title="Cerrar" onClick={() => setMode('cerrada')}>✕</button>
+        </span>
+      </div>
       <BoardCanvas id={problemId} />
-    </Panel>
+    </>
+  );
+  return mode === 'lado' ? (
+    <aside className="board-dock panel enter" aria-label="Pizarra a un lado">
+      {body}
+      <Link to="/pizarras" className="small muted">Todas tus pizarras →</Link>
+    </aside>
+  ) : (
+    <section className="panel enter board-panel">{body}</section>
   );
 }

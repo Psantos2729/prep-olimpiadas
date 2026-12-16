@@ -1,38 +1,58 @@
-import { useCallback, useEffect, useRef, useState, type PointerEvent } from 'react';
-import { Button } from '@/ui/primitives/Button';
-import { Seg } from '@/ui/primitives/Seg';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type PointerEvent } from 'react';
+import { BoardBar, COLORS, type Grid, type Tool } from './BoardBar';
 import { boardKey } from './store';
 import './board.css';
 
-const COLORS = ['#ece6d4', '#ffd166', '#8be08b', '#ff6b6b'];
-const W = 1200, H = 720; // resolución fija: se escala con CSS y el dibujo no se deforma al cambiar de pantalla
-type Tool = 'lapiz' | 'recta' | 'circulo';
-type Grid = 'nada' | 'cuadricula' | 'ejes';
+const W = 1200, SHEET = 720, MAX_SHEETS = 6; // ancho fijo: se escala con CSS y el dibujo no se deforma
 type Pt = [number, number];
 
+function paintOn(c: HTMLCanvasElement | null, img: HTMLImageElement | null) {
+  const ctx = c?.getContext('2d');
+  if (!c || !ctx) return;
+  ctx.clearRect(0, 0, W, c.height);
+  if (img) ctx.drawImage(img, 0, 0);
+}
+
 /**
- * Superficie de la pizarra: lápiz, regla (recta exacta) y compás (circunferencia desde el centro).
- * El fondo (cuadrícula o ejes) es CSS: no se guarda y la goma no lo borra. Si la misma pizarra está abierta
- * en otra ventana, el evento `storage` trae lo que se dibujó allá.
+ * Superficie de la pizarra: lápiz, regla, compás, texto y goma. Crece hacia abajo por hojas y se desplaza.
+ * El fondo es CSS: no se guarda y la goma no lo borra. Si la misma pizarra está abierta en otra ventana,
+ * el evento `storage` trae lo que se dibujó allá.
  */
 export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) {
   const [color, setColor] = useState(COLORS[0]);
-  const [erase, setErase] = useState(false);
   const [tool, setTool] = useState<Tool>('lapiz');
   const [grid, setGrid] = useState<Grid>('nada');
+  const [h, setH] = useState(SHEET);
+  const [text, setText] = useState<{ p: Pt; value: string } | null>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const last = useRef<Pt | null>(null);
   const from = useRef<{ p: Pt; before: ImageData } | null>(null); // inicio de la recta o el compás
+  const restore = useRef<HTMLImageElement | null>(null); // cambiar el alto borra el canvas: se vuelve a pintar
+  const saveAfter = useRef(false); // al agregar hoja: guardar ya con el alto nuevo
+  const textBox = useRef<HTMLTextAreaElement>(null);
 
+  const ctx2d = () => canvas.current!.getContext('2d')!;
+  const paint = (img: HTMLImageElement | null) => paintOn(canvas.current, img);
+  useLayoutEffect(() => {
+    if (restore.current) paintOn(canvas.current, restore.current);
+    restore.current = null;
+    if (saveAfter.current) {
+      saveAfter.current = false;
+      try {
+        localStorage.setItem(boardKey(id), canvas.current!.toDataURL('image/png'));
+      } catch {
+        /* sin espacio */
+      }
+    }
+  }, [h, id]);
   const load = useCallback((png: string | null) => {
-    const ctx = canvas.current?.getContext('2d');
-    if (!ctx) return;
-    ctx.clearRect(0, 0, W, H);
-    if (!png) return;
+    if (!png) return paintOn(canvas.current, null);
     const img = new Image();
     img.onload = () => {
-      ctx.clearRect(0, 0, W, H);
-      ctx.drawImage(img, 0, 0);
+      if (!canvas.current) return;
+      if (img.height === canvas.current.height) return paintOn(canvas.current, img);
+      restore.current = img;
+      setH(img.height);
     };
     img.src = png;
   }, []);
@@ -43,23 +63,68 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
     return () => window.removeEventListener('storage', sync);
   }, [id, load]);
 
+  const save = () => {
+    last.current = from.current = null;
+    try {
+      localStorage.setItem(boardKey(id), canvas.current!.toDataURL('image/png'));
+    } catch {
+      /* sin espacio: el dibujo sigue en pantalla, solo no se guarda */
+    }
+  };
+  const addSheet = () => {
+    const img = new Image();
+    img.onload = () => {
+      restore.current = img;
+      saveAfter.current = true;
+      setH((x) => Math.min(x + SHEET, SHEET * MAX_SHEETS));
+    };
+    img.src = canvas.current!.toDataURL('image/png');
+  };
+  const clear = () => {
+    setH(SHEET);
+    paint(null);
+    localStorage.removeItem(boardKey(id));
+  };
+
   const at = (e: PointerEvent<HTMLCanvasElement>): Pt => {
     const r = e.currentTarget.getBoundingClientRect();
-    return [((e.clientX - r.left) / r.width) * W, ((e.clientY - r.top) / r.height) * H];
+    return [((e.clientX - r.left) / r.width) * W, ((e.clientY - r.top) / r.height) * h];
   };
   const pen = () => {
-    const ctx = canvas.current!.getContext('2d')!;
-    ctx.globalCompositeOperation = erase ? 'destination-out' : 'source-over';
+    const ctx = ctx2d();
+    ctx.globalCompositeOperation = tool === 'goma' ? 'destination-out' : 'source-over';
     ctx.strokeStyle = color;
-    ctx.lineWidth = erase ? 36 : 5;
+    ctx.lineWidth = tool === 'goma' ? 36 : 5;
     ctx.lineCap = 'round';
     return ctx;
   };
+  const textRef = useRef(text);
+  textRef.current = text;
+  // El blur del cuadro y el clic que lo provoca llaman los dos: el ref evita escribir el texto dos veces.
+  const writeText = () => {
+    const text = textRef.current;
+    textRef.current = null;
+    if (text?.value.trim()) {
+      const ctx = pen();
+      ctx.fillStyle = color;
+      ctx.font = '34px "Crimson Pro", Georgia, serif';
+      ctx.textBaseline = 'middle';
+      text.value.split('\n').forEach((line, i) => ctx.fillText(line, text.p[0], text.p[1] + i * 40));
+      save();
+    }
+    setText(null);
+  };
   const down = (e: PointerEvent<HTMLCanvasElement>) => {
-    e.currentTarget.setPointerCapture(e.pointerId);
     const p = at(e);
-    if (tool === 'lapiz' || erase) last.current = p;
-    else from.current = { p, before: canvas.current!.getContext('2d')!.getImageData(0, 0, W, H) };
+    if (tool === 'texto') {
+      e.preventDefault(); // sin esto el clic quita el foco del cuadro de texto recién abierto
+      if (textRef.current) writeText();
+      else setText({ p, value: '' });
+      return;
+    }
+    e.currentTarget.setPointerCapture(e.pointerId);
+    if (tool === 'lapiz' || tool === 'goma') last.current = p;
+    else from.current = { p, before: ctx2d().getImageData(0, 0, W, h) };
   };
   const move = (e: PointerEvent<HTMLCanvasElement>) => {
     const p = at(e);
@@ -87,40 +152,33 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
     ctx.stroke();
     last.current = p;
   };
-  const save = () => {
-    last.current = from.current = null;
-    try {
-      localStorage.setItem(boardKey(id), canvas.current!.toDataURL('image/png'));
-    } catch {
-      /* sin espacio: el dibujo sigue en pantalla, solo no se guarda */
-    }
-  };
-  const clear = () => {
-    canvas.current?.getContext('2d')?.clearRect(0, 0, W, H);
-    localStorage.removeItem(boardKey(id));
-  };
+  useEffect(() => {
+    if (text) textBox.current?.focus();
+  }, [text]);
+  const up = () => (last.current || from.current) && save();
 
   return (
-    <>
-      <div className="row small">
-        <Seg name={`tool-${id}`} value={erase ? null : tool} onChange={(t) => { setTool(t); setErase(false); }}
-          options={[['lapiz', 'Lápiz'], ['recta', 'Regla'], ['circulo', 'Compás']]} />
-        <Seg name={`grid-${id}`} value={grid} onChange={setGrid}
-          options={[['nada', 'Liso'], ['cuadricula', 'Cuadrícula'], ['ejes', 'Ejes']]} />
+    <div className={`board-box ${fit ? 'board-box--fit' : ''}`}>
+      <BoardBar tool={tool} setTool={(t) => { writeText(); setTool(t); }} color={color} setColor={setColor}
+        grid={grid} setGrid={setGrid} clear={clear} />
+      <div className="board-scroll">
+        <div className={`board-wrap board--${grid}`} style={{ '--rows': h / 50, '--axis': `${(360 / h) * 100}%` } as React.CSSProperties}>
+          <canvas ref={canvas} className={`board board--${tool}`} width={W} height={h} aria-label="Pizarra para dibujar"
+            onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} />
+          {text && (
+            <textarea ref={textBox} className="board-text" rows={1} value={text.value} aria-label="Texto para la pizarra"
+              placeholder="Escribe y presiona Enter" style={{ left: `${(text.p[0] / W) * 100}%`, top: `${(text.p[1] / h) * 100}%`, color }}
+              onChange={(e) => setText({ ...text, value: e.target.value })} onBlur={writeText}
+              onKeyDown={(e) => {
+                if (e.key === 'Escape') setText(null);
+                if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); writeText(); }
+              }} />
+          )}
+        </div>
+        {h < SHEET * MAX_SHEETS && (
+          <button type="button" className="board-more" onClick={addSheet}>＋ Más espacio abajo ({h / SHEET}/{MAX_SHEETS} hojas)</button>
+        )}
       </div>
-      <canvas ref={canvas} className={`board board--${grid} ${fit ? 'board--fit' : ''}`} width={W} height={H} aria-label="Pizarra para dibujar"
-        onPointerDown={down} onPointerMove={move} onPointerUp={save} onPointerCancel={save} />
-      <div className="row">
-        {COLORS.map((c) => (
-          <button key={c} type="button" className={`board-color ${!erase && c === color ? 'board-color--on' : ''}`} style={{ background: c }}
-            aria-label={`Color ${c}`} onClick={() => { setColor(c); setErase(false); }} />
-        ))}
-        <Button variant={erase ? 'primary' : 'ghost'} onClick={() => setErase(!erase)}>Goma</Button>
-        <Button variant="ghost" onClick={clear}>Borrar todo</Button>
-        <span className="muted small">
-          {tool === 'recta' ? 'Arrastra de un punto a otro.' : tool === 'circulo' ? 'Toca el centro y arrastra hasta el radio.' : 'Se guarda sola y entra al respaldo.'}
-        </span>
-      </div>
-    </>
+    </div>
   );
 }

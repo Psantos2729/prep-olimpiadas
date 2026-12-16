@@ -28,12 +28,17 @@ export function usePan() {
     stepRef.current = step;
   });
   useEffect(() => {
-    // Ctrl + rueda: escucha nativa no pasiva, si no el navegador hace su propio zoom de página.
+    // Ctrl + rueda (y pellizcar en el trackpad, que llega igual): escucha nativa no pasiva, si no el navegador
+    // hace su propio zoom de página. Dos dedos en el trackpad sin pellizcar = scroll normal de la caja.
     const el = box.current;
+    let acc = 0; // el trackpad manda muchos pasitos: se juntan para no saltar de 100 % a 300 % de golpe
     const wheel = (e: globalThis.WheelEvent) => {
       if (!e.ctrlKey) return;
       e.preventDefault();
-      stepRef.current(e.deltaY < 0 ? 1 : -1);
+      acc += e.deltaY;
+      if (Math.abs(acc) < 40) return;
+      stepRef.current(acc < 0 ? 1 : -1);
+      acc = 0;
     };
     el?.addEventListener('wheel', wheel, { passive: false });
     return () => el?.removeEventListener('wheel', wheel);

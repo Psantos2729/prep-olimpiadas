@@ -1,16 +1,23 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type PointerEvent } from 'react';
 import { BoardBar, COLORS, type Grid, type Tool } from './BoardBar';
-import { boardKey } from './store';
+import { boardChannel, boardStore, dataUrlToBlob, migrateLocal } from './store';
+import { usePan } from './pan';
 import './board.css';
 
 const W = 1200, SHEET = 720, MAX_SHEETS = 20; // ancho fijo: se escala con CSS y el dibujo no se deforma
 type Pt = [number, number];
 
-/** Guarda el dibujo; false si el navegador ya no tiene espacio (unos 5 MB para toda la app). */
-function persist(id: string, c: HTMLCanvasElement | null): boolean {
+// Una vez por carga de la app: mover las pizarras viejas de localStorage y pedir que el navegador no las borre solo.
+let ready: Promise<void> | null = null;
+const prepare = () => (ready ??= migrateLocal(boardStore(), dataUrlToBlob).catch(() => {}).then(() => void navigator.storage?.persist?.()));
+
+/** Guarda el dibujo y avisa a las otras ventanas; false si no se pudo (sin espacio o sin IndexedDB). */
+async function persist(id: string, c: HTMLCanvasElement | null): Promise<boolean> {
   if (!c) return true;
+  const blob = await new Promise<Blob | null>((ok) => c.toBlob(ok, 'image/png'));
   try {
-    localStorage.setItem(boardKey(id), c.toDataURL('image/png'));
+    await boardStore().set(id, blob!);
+    boardChannel().postMessage(id);
     return true;
   } catch {
     return false;
@@ -35,6 +42,7 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
   const [grid, setGrid] = useState<Grid>('nada');
   const [h, setH] = useState(SHEET);
   const [full, setFull] = useState(false);
+  const pan = usePan();
   const [text, setText] = useState<{ p: Pt; value: string } | null>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const last = useRef<Pt | null>(null);
@@ -50,30 +58,34 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
     restore.current = null;
     if (saveAfter.current) {
       saveAfter.current = false;
-      setFull(!persist(id, canvas.current));
+      void persist(id, canvas.current).then((ok) => setFull(!ok));
     }
   }, [h, id]);
-  const load = useCallback((png: string | null) => {
-    if (!png) return paintOn(canvas.current, null);
+  const load = useCallback(async () => {
+    await prepare();
+    const blob = await boardStore().get(id).catch(() => undefined);
+    if (!blob) return paintOn(canvas.current, null);
     const img = new Image();
     img.onload = () => {
+      URL.revokeObjectURL(img.src);
       if (!canvas.current) return;
       if (img.height === canvas.current.height) return paintOn(canvas.current, img);
       restore.current = img;
       setH(img.height);
     };
-    img.src = png;
-  }, []);
+    img.src = URL.createObjectURL(blob);
+  }, [id]);
   useEffect(() => {
-    load(localStorage.getItem(boardKey(id)));
-    const sync = (e: StorageEvent) => e.key === boardKey(id) && !last.current && !from.current && load(e.newValue);
-    window.addEventListener('storage', sync); // solo llega de OTRAS ventanas: la propia no se recarga
-    return () => window.removeEventListener('storage', sync);
+    void load();
+    const ch = boardChannel(); // solo llega de OTRAS ventanas: la propia no se recarga
+    const sync = (e: MessageEvent) => e.data === id && !last.current && !from.current && void load();
+    ch.addEventListener('message', sync);
+    return () => ch.removeEventListener('message', sync);
   }, [id, load]);
 
   const save = () => {
     last.current = from.current = null;
-    setFull(!persist(id, canvas.current)); // sin espacio: el dibujo sigue en pantalla y se avisa
+    void persist(id, canvas.current).then((ok) => setFull(!ok)); // sin espacio: el dibujo sigue en pantalla y se avisa
   };
   const addSheet = () => {
     const img = new Image();
@@ -87,7 +99,7 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
   const clear = () => {
     setH(SHEET);
     paint(null);
-    localStorage.removeItem(boardKey(id));
+    void boardStore().del(id).then(() => boardChannel().postMessage(id));
   };
 
   const at = (e: PointerEvent<HTMLCanvasElement>): Pt => {
@@ -119,6 +131,7 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
     setText(null);
   };
   const down = (e: PointerEvent<HTMLCanvasElement>) => {
+    if (e.button !== 0) return; // clic derecho o de en medio: navegar (lo toma la caja, ver usePan)
     const p = at(e);
     if (tool === 'texto') {
       e.preventDefault(); // sin esto el clic quita el foco del cuadro de texto recién abierto
@@ -164,14 +177,15 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
   return (
     <div className={`board-box ${fit ? 'board-box--fit' : ''}`}>
       <BoardBar tool={tool} setTool={(t) => { writeText(); setTool(t); }} color={color} setColor={setColor}
-        grid={grid} setGrid={setGrid} clear={clear} />
+        grid={grid} setGrid={setGrid} clear={clear} zoom={pan.zoom} step={pan.step} />
       {full && (
         <p role="alert" className="verdict verdict--bad small">
-          No se pudo guardar: el navegador se quedó sin espacio. Borra en «pizarras» las que ya no uses.
+          No se pudo guardar este dibujo en el navegador. Revisa que haya espacio en el disco o borra en «pizarras» las que ya no uses.
         </p>
       )}
-      <div className="board-scroll">
-        <div className={`board-wrap board--${grid}`} style={{ '--rows': h / 50, '--axis': `${(360 / h) * 100}%` } as React.CSSProperties}>
+      <div className="board-scroll" ref={pan.box} {...pan.handlers}>
+        <div className={`board-wrap board--${grid}`}
+          style={{ '--rows': h / 50, '--axis': `${(360 / h) * 100}%`, width: `${pan.zoom * 100}%` } as React.CSSProperties}>
           <canvas ref={canvas} className={`board board--${tool}`} width={W} height={h} aria-label="Pizarra para dibujar"
             onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} />
           {text && (

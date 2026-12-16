@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { backupFileName, daysSinceBackup, parseBackup } from '@/state/backup';
 import { snapshot, useProgress } from '@/state/progress';
-import { blobToDataUrl, boardStore, dataUrlToBlob, exportBoards, migrateLocal, parseBoards, restoreBoards } from '@/features/board/store';
+import { boardStore, exportBoards, parseBoards, restoreBoards } from '@/features/board/store';
 import { Button } from '@/ui/primitives/Button';
 import { Panel } from '@/ui/primitives/Panel';
 
@@ -13,8 +13,7 @@ export function BackupPage() {
 
   async function exportFile() {
     state.markBackup();
-    await migrateLocal(boardStore(), dataUrlToBlob).catch(() => {}); // pizarras viejas aún en localStorage
-    const boards = await exportBoards(boardStore(), blobToDataUrl).catch(() => ({}));
+    const boards = await exportBoards(boardStore()).catch(() => ({}));
     const data = { ...snapshot({ ...useProgress.getState() }), boards };
     const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
     const a = Object.assign(document.createElement('a'), { href: url, download: backupFileName() });
@@ -30,7 +29,7 @@ export function BackupPage() {
       if (!window.confirm('Esto reemplaza todo tu avance actual con el del respaldo. ¿Seguir?')) return;
       state.replaceAll(data);
       const raw = JSON.parse(text);
-      const boards = 'boards' in raw ? await restoreBoards(parseBoards(raw), boardStore(), dataUrlToBlob) : 0; // respaldo viejo: deja las pizarras de aquí
+      const boards = 'boards' in raw ? await restoreBoards(parseBoards(raw), boardStore()) : 0; // respaldo viejo: deja las pizarras de aquí
       setMsg({ ok: true, text: `Respaldo cargado: ${data.lessonsRead.length} lecciones, ${Object.keys(data.problems).length} problemas, ${data.notes.length} entradas del cuaderno y ${boards} pizarras.` });
     } catch (e) {
       setMsg({ ok: false, text: (e as Error).message });

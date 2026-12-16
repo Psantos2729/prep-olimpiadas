@@ -1,24 +1,24 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Button } from '@/ui/primitives/Button';
-import { blobToDataUrl, boardStore, dataUrlToBlob, exportBoards, migrateLocal } from './store';
+import { boardStore, exportBoards } from './store';
+import { render, type Scene } from './scene';
+import { SHEET, W } from './draw';
 import { boardTarget, openBoardWindow } from './target';
 import './board.css';
 
 /** Todas tus pizarras, ordenadas por lección o problema, con miniatura y enlaces. */
 export function BoardsPage() {
-  const [all, setAll] = useState<Record<string, string> | null>(null);
+  const [all, setAll] = useState<Record<string, Scene> | null>(null);
   const [tick, refresh] = useState(0);
   useEffect(() => {
-    migrateLocal(boardStore(), dataUrlToBlob)
-      .then(() => exportBoards(boardStore(), blobToDataUrl))
-      .then(setAll, () => setAll({}));
+    exportBoards(boardStore()).then(setAll, () => setAll({}));
   }, [tick]);
   const remove = (id: string, title: string) => {
     if (!window.confirm(`¿Borrar la pizarra de «${title}»?`)) return;
     void boardStore().del(id).then(() => refresh((n) => n + 1));
   };
-  const boards = Object.entries(all ?? {}).map(([id, png]) => ({ id, png, t: boardTarget(id) })).sort((a, b) => a.id.localeCompare(b.id));
+  const boards = Object.entries(all ?? {}).map(([id, scene]) => ({ id, scene, t: boardTarget(id) })).sort((a, b) => a.id.localeCompare(b.id));
   return (
     <main className="col">
       <h1 className="display">Pizarras</h1>
@@ -29,9 +29,9 @@ export function BoardsPage() {
       </p>
       {all && boards.length === 0 && <p className="muted">Aún no has dibujado en ninguna pizarra.</p>}
       <ul className="items">
-        {boards.map(({ id, png, t }) => (
+        {boards.map(({ id, scene, t }) => (
           <li key={id} className="row board-row">
-            <img className="board-thumb" src={png} alt={`Pizarra de ${t.title}`} />
+            <Thumb scene={scene} title={t.title} />
             <span style={{ flex: 1 }}>
               <span className="tag">{t.kind}</span> <Link to={t.path}>{t.title}</Link>
             </span>
@@ -42,4 +42,14 @@ export function BoardsPage() {
       </ul>
     </main>
   );
+}
+
+const THUMB = 0.15;
+/** Miniatura: la primera hoja, pintada de los trazos. */
+function Thumb({ scene, title }: { scene: Scene; title: string }) {
+  const c = useRef<HTMLCanvasElement>(null);
+  useEffect(() => {
+    if (c.current) render(c.current, scene, THUMB);
+  }, [scene]);
+  return <canvas ref={c} className="board-thumb" width={W * THUMB} height={SHEET * THUMB} role="img" aria-label={`Pizarra de ${title}`} />;
 }

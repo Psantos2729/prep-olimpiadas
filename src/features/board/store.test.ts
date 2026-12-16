@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { exportBoards, migrateLocal, parseBoards, restoreBoards, type KV } from './store';
+import { dropOldLocal, exportBoards, parseBoards, restoreBoards, type KV } from './store';
+import type { Scene } from './scene';
 
 function memKV<V>(): KV<V> & { m: Map<string, V> } {
   const m = new Map<string, V>();
@@ -16,28 +17,28 @@ function memStorage(): Storage {
     clear: () => m.clear(),
   };
 }
-const same = async (s: string) => s;
+const scene: Scene = { h: 720, shapes: [{ t: 'pen', c: '#fff', w: 5, pts: [1, 2, 3, 4] }, { t: 'point', c: '#fff', p: [5, 5], name: 'A' }] };
 
 describe('pizarras guardadas', () => {
-  it('mueve las de localStorage a la base y deja lo demás', async () => {
-    const s = memStorage(), kv = memKV<string>();
+  it('borra las viejas de localStorage y deja lo demás', () => {
+    const s = memStorage();
     s.setItem('pizarra:M00-E01', 'data:image/png;a');
     s.setItem('prep-olimpiadas', '{}');
-    await migrateLocal(kv, same, s);
-    expect(kv.m.get('M00-E01')).toBe('data:image/png;a');
+    dropOldLocal(s);
     expect(s.getItem('pizarra:M00-E01')).toBeNull();
     expect(s.getItem('prep-olimpiadas')).toBe('{}');
   });
-  it('ignora lo que no es PNG y respaldos sin pizarras', () => {
-    expect(parseBoards({ boards: { a: 'data:image/png;1', b: 3, c: 'javascript:x' } })).toEqual({ a: 'data:image/png;1' });
+  it('del respaldo solo toma escenas válidas, no las PNG viejas', () => {
+    const bad = { h: 720, shapes: [{ t: 'pen', c: '#fff', w: 5, pts: [1] }] };
+    expect(parseBoards({ boards: { a: scene, b: 'data:image/png;1', c: bad, d: { h: 100, shapes: [] } } })).toEqual({ a: scene });
     expect(parseBoards({ version: 4 })).toEqual({});
     expect(parseBoards(null)).toEqual({});
   });
   it('exporta y reemplaza con las del respaldo', async () => {
-    const kv = memKV<string>();
-    await kv.set('vieja', 'data:image/png;v');
-    expect(await exportBoards(kv, same)).toEqual({ vieja: 'data:image/png;v' });
-    expect(await restoreBoards({ nueva: 'data:image/png;n' }, kv, same)).toBe(1);
+    const kv = memKV<Scene>();
+    await kv.set('vieja', scene);
+    expect(await exportBoards(kv)).toEqual({ vieja: scene });
+    expect(await restoreBoards({ nueva: scene }, kv)).toBe(1);
     expect([...kv.m.keys()]).toEqual(['nueva']);
   });
 });

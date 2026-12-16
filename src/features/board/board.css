@@ -70,3 +70,10 @@ body.has-dock .footer { margin-right: 46vw; }
 .bt--label { min-width: 52px; font-size: 13px; cursor: default; border-color: transparent; }
 .bt:disabled { opacity: 0.4; cursor: default; }
 .board-hint { margin: 0; }
+.bt--width i { display: block; width: 18px; border-radius: 4px; }
+.board--punto { cursor: copy; }
+/* Botón flotante: abajo a la derecha en todas las páginas; el menú se abre hacia arriba. */
+.board-fab { position: fixed; right: 18px; bottom: 18px; z-index: 11; }
+.menu--fab > .bt { width: 56px; height: 56px; font-size: 26px; border: 3px solid var(--zone); color: var(--zone); background: #0e0c12; box-shadow: 4px 4px 0 #000; }
+.menu--fab .menu__list { top: auto; bottom: calc(100% + 6px); left: auto; right: 0; }
+.board-fab .board-dock { z-index: 12; }

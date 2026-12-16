@@ -1,5 +1,6 @@
 import { Suspense, useEffect } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
+import { coldDue } from '@/features/cold/cold';
 import { daysSinceBackup } from '@/state/backup';
 import { MODULES } from '@/content/load';
 import { useProgress } from '@/state/progress';
@@ -11,7 +12,8 @@ export function Layout() {
   const hasWork = useProgress((s) => Object.keys(s.problems).length > 0 || s.notes.length > 0);
   const exams = useProgress((s) => s.exams);
   const history = useProgress((s) => s.history);
-  const due = MODULES.filter((m) => reviewState(m.id, exams[m.id], history)?.due || exams[m.id]?.reopened).length;
+  const cold = useProgress((s) => s.cold);
+  const due = MODULES.filter((m) => reviewState(m.id, exams[m.id], history)?.due || exams[m.id]?.reopened).length + coldDue(cold).length;
   const days = daysSinceBackup(lastBackupAt);
   const remind = hasWork && (days === null || days >= 7);
 

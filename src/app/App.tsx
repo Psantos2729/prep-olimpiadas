@@ -14,6 +14,7 @@ const ExamPage = page(() => import('@/features/exam/ExamPage'), 'ExamPage');
 const ReviewsPage = page(() => import('@/features/review/ReviewsPage'), 'ReviewsPage');
 const ReviewPage = page(() => import('@/features/review/ReviewPage'), 'ReviewPage');
 const HistoryPage = page(() => import('@/features/history/HistoryPage'), 'HistoryPage');
+const ColdPage = page(() => import('@/features/cold/ColdPage'), 'ColdPage');
 const WeaknessPage = page(() => import('@/features/weakness/WeaknessPage'), 'WeaknessPage');
 const AttemptPage = page(() => import('@/features/history/AttemptPage'), 'AttemptPage');
 const PracticePage = page(() => import('@/features/practice/PracticePage'), 'PracticePage');
@@ -36,6 +37,7 @@ export function App() {
           <Route path="repaso/:moduleId" element={<ReviewPage />} />
           <Route path="historial" element={<HistoryPage />} />
           <Route path="debilidades" element={<WeaknessPage />} />
+          <Route path="frio/:problemId" element={<ColdPage />} />
           <Route path="historial/:at" element={<AttemptPage />} />
           <Route path="practica" element={<PracticePage />} />
           <Route path="banco" element={<BankPage />} />

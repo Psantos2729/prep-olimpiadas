@@ -7,6 +7,8 @@ export interface ProblemResult {
   score?: number;
   hintsUsed: number;
   attempts: number;
+  seconds?: number; // lo que tardaste la última vez
+  coldScore?: number; // nota de la corrección en frío (ya cuenta en `score`)
   at: string; // ISO
 }
 
@@ -55,6 +57,14 @@ export interface Calibration {
   at: string; // ISO
 }
 
+/** Demostración por volver a calificar en frío, a los 2 días. `text` vacío: la hiciste en papel. */
+export interface ColdItem {
+  problemId: string;
+  text: string;
+  score: number;
+  at: string; // ISO
+}
+
 export interface ProgressData {
   version: 4;
   lessonsRead: string[]; // lecciones completadas (las que tienen cierre, al aprobarlo)
@@ -65,10 +75,11 @@ export interface ProgressData {
   reviews: Record<string, ExamRun>; // repaso en curso por módulo
   notes: Note[];
   calibration: Calibration[]; // se agregó sin subir version: un respaldo viejo entra con la lista vacía
+  cold: ColdItem[]; // igual, sin subir version
   lastBackupAt?: string;
 }
 
-export const EMPTY: ProgressData = { version: 4, lessonsRead: [], quizzesPassed: [], problems: {}, exams: {}, history: [], reviews: {}, notes: [], calibration: [] };
+export const EMPTY: ProgressData = { version: 4, lessonsRead: [], quizzesPassed: [], problems: {}, exams: {}, history: [], reviews: {}, notes: [], calibration: [], cold: [] };
 
 /** Versión 1 → 2: historial y repasos vacíos. 2 → 3: cuaderno vacío. 3 → 4: ningún cierre aprobado. */
 export const migrate = (old: Record<string, unknown>): ProgressData => ({
@@ -78,6 +89,7 @@ export const migrate = (old: Record<string, unknown>): ProgressData => ({
   reviews: (old.reviews as ProgressData['reviews']) ?? {},
   notes: (old.notes as Note[]) ?? [],
   calibration: (old.calibration as Calibration[]) ?? [],
+  cold: (old.cold as ColdItem[]) ?? [],
 });
 
 interface Actions {
@@ -90,6 +102,8 @@ interface Actions {
   saveNote: (n: Note) => void; // crea o reemplaza por id
   deleteNote: (id: string) => void;
   addCalibration: (c: Omit<Calibration, 'at'>) => void;
+  addCold: (c: Omit<ColdItem, 'at'>) => void; // reemplaza la pendiente del mismo problema
+  regradeCold: (problemId: string, score: number, pass: number) => void; // la nota final es la más baja
   markBackup: () => void;
   replaceAll: (data: ProgressData) => void;
 }
@@ -129,6 +143,15 @@ export const useProgress = create<ProgressData & Actions>()(
       saveNote: (n) => set((s) => ({ notes: [n, ...s.notes.filter((x) => x.id !== n.id)] })),
       deleteNote: (id) => set((s) => ({ notes: s.notes.filter((x) => x.id !== id) })),
       addCalibration: (c) => set((s) => ({ calibration: [...s.calibration, { ...c, at: now() }] })),
+      addCold: (c) => set((s) => ({ cold: [...s.cold.filter((x) => x.problemId !== c.problemId), { ...c, at: now() }] })),
+      regradeCold: (id, score, pass) =>
+        set((s) => {
+          const item = s.cold.find((x) => x.problemId === id), prev = s.problems[id];
+          if (!item || !prev) return { cold: s.cold.filter((x) => x.problemId !== id) };
+          const final = Math.min(item.score, score); // en frío sí puede bajar: es la idea
+          const next: ProblemResult = { ...prev, score: final, coldScore: score, solved: final >= pass, at: now() };
+          return { cold: s.cold.filter((x) => x.problemId !== id), problems: { ...s.problems, [id]: next } };
+        }),
       markBackup: () => set({ lastBackupAt: now() }),
       replaceAll: (data) => set(data),
     }),
@@ -138,6 +161,6 @@ export const useProgress = create<ProgressData & Actions>()(
 
 /** Solo los datos (sin las funciones), para el respaldo. */
 export function snapshot(s: ProgressData): ProgressData {
-  const { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, lastBackupAt } = s;
-  return { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, ...(lastBackupAt ? { lastBackupAt } : {}) };
+  const { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, cold, lastBackupAt } = s;
+  return { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, cold, ...(lastBackupAt ? { lastBackupAt } : {}) };
 }

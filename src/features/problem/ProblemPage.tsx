@@ -10,15 +10,19 @@ import { Panel } from '@/ui/primitives/Panel';
 import { Scene } from '@/ui/Scene';
 import { logProblems, markFailed, problemNote, problemNoteId } from '@/features/notebook/blanks';
 import { Visual } from '@/features/visual/Visual';
+import { Board } from '@/features/board/Board';
 import { MistakeBox } from '@/features/notebook/MistakeBox';
 import { AutoAnswer } from './AutoAnswer';
 import { Hints } from './Hints';
+import { Timer } from './Timer';
 import { PROOF_PASS, ProofAnswer } from './ProofAnswer';
 
 export function ProblemPage() {
   const { problemId = '' } = useParams();
   const { exams, saveProblem } = useProgress();
   const [hints, setHints] = useState(0);
+  const [start] = useState(Date.now);
+  const [stopAt, setStopAt] = useState<number>();
   const [finished, setFinished] = useState(false);
   const [gaveUp, setGaveUp] = useState(false);
   const [guessed, setGuessed] = useState(false);
@@ -35,6 +39,7 @@ export function ProblemPage() {
   const next = list[list.findIndex((p) => p.id === problem.id) + 1];
   const end = () => {
     setFinished(true);
+    setStopAt((t) => t ?? Date.now());
     logProblems([problem.id]);
   };
   const fail = () => {
@@ -43,7 +48,7 @@ export function ProblemPage() {
   };
   const finish = (solved: boolean, score?: number) => {
     if (!solved) fail();
-    saveProblem(problem.id, { solved, hintsUsed: hints, ...(score !== undefined ? { score } : {}) });
+    saveProblem(problem.id, { solved, hintsUsed: hints, seconds: Math.round((Date.now() - start) / 1000), ...(score !== undefined ? { score } : {}) });
     if (solved || score !== undefined) end();
   };
   // Abrir la solución o acertar adivinando: no cuenta como resuelto y se muestra la solución.
@@ -59,11 +64,12 @@ export function ProblemPage() {
       <Link to={`/modulo/${mod.id}`} className="crumbs">← {mod.id} · {mod.title}</Link>
       <div className="row between">
         <h1 className="display">{problem.title}</h1>
-        <span className="tag">{problem.source}</span>
+        <span className="row small"><Timer start={start} stopAt={stopAt} /><span className="tag">{problem.source}</span></span>
       </div>
       <Panel>
         <Markdown text={problem.statement} />
       </Panel>
+      <Board problemId={problem.id} />
       <Visual problemId={problem.id} onIdea={!finished && hints < 2 ? () => setHints(hints + 1) : undefined} />
 
       {!finished && <Hints hints={problem.hints} shown={hints} onShow={() => setHints(hints + 1)} onSolution={giveUp} />}

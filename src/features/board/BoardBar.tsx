@@ -6,7 +6,7 @@ export type Grid = 'nada' | 'cuadricula' | 'ejes';
 
 const TOOLS: [Tool, string, string][] = [
   ['lapiz', '✎', 'Lápiz'], ['recta', '／', 'Regla: arrastra de un punto a otro'], ['circulo', '◯', 'Compás: toca el centro y arrastra'],
-  ['punto', '•A', 'Punto con nombre: toca donde va'], ['texto', 'Aa', 'Texto: toca donde quieras escribir'], ['goma', '⌫', 'Goma'],
+  ['punto', '•A', 'Punto con nombre: toca donde va'], ['texto', 'Aa', 'Texto: toca donde quieras escribir'], ['goma', '⌫', 'Goma: quita los trazos que toca'],
 ];
 const WIDTHS: [number, string][] = [[3, 'Fino'], [5, 'Normal'], [10, 'Grueso']];
 

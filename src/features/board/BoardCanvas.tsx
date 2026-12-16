@@ -120,6 +120,7 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
   };
   const down = (e: PointerEvent<HTMLCanvasElement>) => {
     if (e.button !== 0) return; // clic derecho o de en medio: navegar (lo toma la caja, ver usePan)
+    if (e.pointerType === 'touch' && pan.fingers() > 0) return cancel(); // segundo dedo: navegar, no dibujar
     active = me.current;
     const p = at(e);
     if (tool === 'texto') {
@@ -137,7 +138,14 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
     const q = snapTo(p, snapOn);
     drawing.current = tool === 'lapiz' ? { t: 'pen', c: color, w: width, pts: [...p] } : { t: tool === 'recta' ? 'line' : 'circle', c: color, w: width, a: q, b: q };
   };
+  /** Deshace lo que empezó el primer dedo cuando llega el segundo. */
+  const cancel = () => {
+    if (erasing.current) setScene(erasing.current.before);
+    drawing.current = erasing.current = null;
+    if (canvas.current) render(canvas.current, sceneRef.current, scale);
+  };
   const move = (e: PointerEvent<HTMLCanvasElement>) => {
+    if (pan.panning()) return;
     const p = at(e), d = drawing.current, ctx = canvas.current?.getContext('2d');
     if (erasing.current) {
       erase(erasing.current.last, p);

@@ -1,28 +1,33 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Button } from '@/ui/primitives/Button';
-import { allBoards, boardKey } from './store';
+import { blobToDataUrl, boardStore, dataUrlToBlob, exportBoards, migrateLocal } from './store';
 import { boardTarget, openBoardWindow } from './target';
 import './board.css';
 
 /** Todas tus pizarras, ordenadas por lección o problema, con miniatura y enlaces. */
 export function BoardsPage() {
-  const [, refresh] = useState(0);
+  const [all, setAll] = useState<Record<string, string> | null>(null);
+  const [tick, refresh] = useState(0);
+  useEffect(() => {
+    migrateLocal(boardStore(), dataUrlToBlob)
+      .then(() => exportBoards(boardStore(), blobToDataUrl))
+      .then(setAll, () => setAll({}));
+  }, [tick]);
   const remove = (id: string, title: string) => {
     if (!window.confirm(`¿Borrar la pizarra de «${title}»?`)) return;
-    localStorage.removeItem(boardKey(id));
-    refresh((n) => n + 1);
+    void boardStore().del(id).then(() => refresh((n) => n + 1));
   };
-  const boards = Object.entries(allBoards()).map(([id, png]) => ({ id, png, t: boardTarget(id) })).sort((a, b) => a.id.localeCompare(b.id));
+  const boards = Object.entries(all ?? {}).map(([id, png]) => ({ id, png, t: boardTarget(id) })).sort((a, b) => a.id.localeCompare(b.id));
   return (
     <main className="col">
       <h1 className="display">Pizarras</h1>
       <p className="muted">
         Cada lección y cada problema tiene su pizarra. Puedes abrirla debajo del enunciado, a un lado o en otra
-        ventana; las ventanas abiertas se ponen al día solas cuando dibujas. Se guardan en este navegador (unos 5 MB en
-        total) y entran al respaldo.
+        ventana; las ventanas abiertas se ponen al día solas cuando dibujas. Se guardan en la base de datos de este
+        navegador y entran al respaldo.
       </p>
-      {boards.length === 0 && <p className="muted">Aún no has dibujado en ninguna pizarra.</p>}
+      {all && boards.length === 0 && <p className="muted">Aún no has dibujado en ninguna pizarra.</p>}
       <ul className="items">
         {boards.map(({ id, png, t }) => (
           <li key={id} className="row board-row">

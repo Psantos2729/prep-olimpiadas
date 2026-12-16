@@ -70,3 +70,5 @@ body.has-dock .footer { margin-right: 46vw; }
 .bt--label { min-width: 52px; font-size: 13px; cursor: default; border-color: transparent; }
 .bt:disabled { opacity: 0.4; cursor: default; }
 .board-hint { margin: 0; }
+.bt--width i { display: block; width: 18px; border-radius: 4px; }
+.board--punto { cursor: copy; }

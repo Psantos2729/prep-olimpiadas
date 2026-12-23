@@ -7,7 +7,9 @@ import { Panel } from '@/ui/primitives/Panel';
 import { BossFight } from './Rewards';
 
 /** Nota final y, por problema, tus puntos con la solución modelo para repasar. */
-export function ExamResult({ mod, percent, scores }: { mod: ModuleDef; percent: number; scores: Record<string, number> }) {
+export function ExamResult({ mod, percent, scores, hintedAt }: {
+  mod: ModuleDef; percent: number; scores: Record<string, number>; hintedAt?: string; // id del intento si abriste pistas
+}) {
   const passed = percent >= mod.passScore;
   return (
     <>
@@ -16,6 +18,7 @@ export function ExamResult({ mod, percent, scores }: { mod: ModuleDef; percent: 
       <p className={`verdict verdict--${passed ? 'ok' : 'bad'}`}>
         {percent} % (necesitas {mod.passScore} %). {passed ? 'Se abren los módulos que dependen de este.' : 'Repasa las soluciones; podrás reintentarlo en 1 hora.'}
       </p>
+      {hintedAt && <Link to={`/historial/${encodeURIComponent(hintedAt)}`}>¿Abriste una pista sin querer? Recupera esos puntos →</Link>}
       {Object.entries(scores).map(([id, s]) => {
         const p = getProblem(id);
         return p ? (

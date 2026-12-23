@@ -6,6 +6,7 @@ import { Markdown } from '@/ui/primitives/Markdown';
 import { Panel } from '@/ui/primitives/Panel';
 import { ReviewBadge } from '@/features/exam/Rewards';
 import { HINT_LEVELS } from '@/features/problem/Hints';
+import { ForgiveHint } from './ForgiveHint';
 import { KIND, when } from './HistoryPage';
 
 /** Lo que respondiste, como texto legible. */
@@ -28,7 +29,7 @@ export function AttemptPage() {
     <main className="col">
       <Link to="/historial" className="crumbs">← Historial</Link>
       <h1 className="display">{KIND[attempt.kind]} · {attempt.moduleId}</h1>
-      <p className={`verdict verdict--${attempt.passed ? 'ok' : 'bad'}`}>
+      <p role="status" className={`verdict verdict--${attempt.passed ? 'ok' : 'bad'}`}>
         {attempt.percent} % · {attempt.passed ? 'aprobado' : 'no aprobado'} <span className="muted small">· {when(attempt.at)}</span>
       </p>
       {fresh && attempt.kind === 'review' && attempt.passed && <ReviewBadge />}
@@ -49,6 +50,7 @@ export function AttemptPage() {
             </div>
             <Markdown text={p.statement} />
             {level > 0 && <p className="warn small">Con ayuda: abriste hasta «{HINT_LEVELS[level - 1]}».</p>}
+            {level > 0 && mod && <ForgiveHint attempt={attempt} problem={p} mod={mod} />}
             <Answer p={p} value={attempt.answers[id]} />
             <details>
               <summary className="small">Ver solución modelo</summary>

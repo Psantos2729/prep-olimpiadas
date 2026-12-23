@@ -4,13 +4,14 @@ import { getModule, getProblem, problemsOf } from '@/content/load';
 import { logProblems } from '@/features/notebook/blanks';
 import { sceneOf } from '@/content/zones';
 import { examPercent } from '@/state/mastery';
+import { stepHint } from '@/state/forgive';
 import { useProgress } from '@/state/progress';
 import { pickReview, REVIEW_DAYS, REVIEW_MINUTES, reviewState } from '@/state/reviews';
 import { Button } from '@/ui/primitives/Button';
 import { Panel } from '@/ui/primitives/Panel';
 import { Scene } from '@/ui/Scene';
 import { ExamGrade } from '@/features/exam/ExamGrade';
-import { ExamRun, nextHint } from '@/features/exam/ExamRun';
+import { ExamRun } from '@/features/exam/ExamRun';
 
 /** Repaso espaciado de un módulo: 1 demostración y 3 problemas, 20 minutos. Si fallas, el módulo se reabre. */
 export function ReviewPage() {
@@ -51,7 +52,7 @@ export function ReviewPage() {
       {run && !grading && (
         <ExamRun run={run} problems={problems} minutes={REVIEW_MINUTES} onSubmit={submit}
           onAnswer={(id, v) => setReview(mod.id, { ...run, answers: { ...run.answers, [id]: v } })}
-          onHint={(id) => setReview(mod.id, nextHint(run, id))} />
+          onHint={(id, by) => setReview(mod.id, stepHint(run, id, by))} />
       )}
       {!run && (
         <Panel>

@@ -4,6 +4,7 @@ import { getModule, getProblem, problemsOf } from '@/content/load';
 import { logProblems } from '@/features/notebook/blanks';
 import { isExamOnly } from '@/content/types';
 import { examPercent, moduleStatus, retryWaitMs } from '@/state/mastery';
+import { stepHint } from '@/state/forgive';
 import { useProgress } from '@/state/progress';
 import { Button } from '@/ui/primitives/Button';
 import { isBoss, sceneOf, zoneOf } from '@/content/zones';
@@ -11,13 +12,13 @@ import { Panel } from '@/ui/primitives/Panel';
 import { Scene } from '@/ui/Scene';
 import { ExamGrade } from './ExamGrade';
 import { ExamResult } from './ExamResult';
-import { ExamRun, nextHint } from './ExamRun';
+import { ExamRun } from './ExamRun';
 
 export function ExamPage() {
   const { moduleId = '' } = useParams();
   const { exams, setExam, addAttempt } = useProgress();
   const [grading, setGrading] = useState(false);
-  const [result, setResult] = useState<{ percent: number; scores: Record<string, number> } | null>(null);
+  const [result, setResult] = useState<{ percent: number; scores: Record<string, number>; hintedAt?: string } | null>(null);
   const mod = getModule(moduleId);
   const rec = exams[moduleId] ?? { best: 0 };
   const run = rec.run;
@@ -43,7 +44,7 @@ export function ExamPage() {
       addAttempt({ kind: 'exam', moduleId: mod.id, at, percent, passed, answers: run?.answers ?? {}, ...(run?.hints ? { hints: run.hints } : {}),
         scores: Object.fromEntries((run?.problemIds ?? Object.keys(scores)).map((id) => [id, scores[id] ?? 0])) });
       logProblems(run?.problemIds ?? Object.keys(scores), run?.answers, scores);
-      setResult({ percent, scores });
+      setResult({ percent, scores, ...(Object.values(run?.hints ?? {}).some((n) => n > 0) ? { hintedAt: at } : {}) });
     },
     [mod, setExam, addAttempt],
   );
@@ -71,7 +72,7 @@ export function ExamPage() {
       {run && !grading && (
         <ExamRun run={run} problems={examProblems} minutes={mod.examMinutes} onSubmit={submit}
           onAnswer={(id, v) => setExam(mod.id, { ...rec, run: { ...run, answers: { ...run.answers, [id]: v } } })}
-          onHint={(id) => setExam(mod.id, { ...rec, run: nextHint(run, id) })} />
+          onHint={(id, by) => setExam(mod.id, { ...rec, run: stepHint(run, id, by) })} />
       )}
       {!run && (
         <Panel>

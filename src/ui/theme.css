@@ -53,6 +53,10 @@ img, .scene { image-rendering: pixelated; }
 .btn--ghost { background: #120e14; color: var(--zone); }
 .btn:active:not(:disabled) { transform: translate(3px, 3px); box-shadow: 1px 1px 0 #000; }
 .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+/* Mantener presionado: se llena en 5 s (HoldButton) */
+.btn--hold { font-size: 14px; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  background: linear-gradient(var(--zone), var(--zone)) no-repeat 0 100% / 0 6px #120e14; }
+.btn--hold.is-holding { background-size: 100% 6px; transition: background-size 5s linear; }
 a.btn:hover { text-decoration: none; }
 
 /* Barra de avance en bloques, como una barra de vida */

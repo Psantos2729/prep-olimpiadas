@@ -4,6 +4,7 @@ import type { ExamRun as Run } from '@/state/progress';
 import { HINT_CAP } from '@/state/mastery';
 import { Hints } from '@/features/problem/Hints';
 import { Button } from '@/ui/primitives/Button';
+import { HoldButton } from '@/ui/primitives/HoldButton';
 import { Visual } from '@/features/visual/Visual';
 import { Board } from '@/features/board/Board';
 import { Markdown } from '@/ui/primitives/Markdown';
@@ -14,18 +15,12 @@ const mmss = (ms: number) => {
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 };
 
-/** El examen con un nivel más de ayuda abierto en el problema `id` (máximo 3, la solución). */
-export const nextHint = (run: Run, id: string): Run => ({
-  ...run,
-  hints: { ...run.hints, [id]: Math.min((run.hints?.[id] ?? 0) + 1, 3) },
-});
-
 interface Props {
   run: Run;
   problems: ProblemDef[];
   minutes: number;
   onAnswer: (id: string, value: string) => void;
-  onHint: (id: string) => void; // abre el siguiente nivel de ayuda de ese problema
+  onHint: (id: string, by: 1 | -1) => void; // +1 abre el siguiente nivel de ayuda; -1 anula el último
   onSubmit: () => void;
 }
 
@@ -64,9 +59,9 @@ export function ExamRun({ run, problems, minutes, onAnswer, onHint, onSubmit }: 
             </div>
             <Markdown text={p.statement} />
             <Board problemId={p.id} />
-            <Visual problemId={p.id} onIdea={level < 2 ? () => onHint(p.id) : undefined} />
+            <Visual problemId={p.id} onIdea={level < 2 ? () => onHint(p.id, 1) : undefined} />
             {level < 3 && (
-              <Hints hints={p.hints} shown={Math.min(level, 2)} onShow={() => onHint(p.id)} onSolution={() => onHint(p.id)}
+              <Hints hints={p.hints} shown={Math.min(level, 2)} onShow={() => onHint(p.id, 1)} onSolution={() => onHint(p.id, 1)}
                 cost={(n) => `(máx. ${HINT_CAP[n]}/7)`} />
             )}
             {level === 3 && (
@@ -74,6 +69,9 @@ export function ExamRun({ run, problems, minutes, onAnswer, onHint, onSubmit }: 
                 <strong className="warn small">Solución (este problema vale 0)</strong>
                 <Markdown text={p.solution} />
               </div>
+            )}
+            {level > 0 && (
+              <HoldButton onHold={() => onHint(p.id, -1)}>¿Fue sin querer? Mantén 5 s y vuelve a máx. {HINT_CAP[level - 1]}/7</HoldButton>
             )}
             {level < 3 && p.kind === 'numeric' && (
               <input className="input" value={run.answers[p.id] ?? ''} onChange={(e) => onAnswer(p.id, e.target.value)}

@@ -14,8 +14,8 @@ const TOOLS: [Tool, string, string, string][] = [
     'M7 12V6a1.5 1.5 0 013 0v5V4a1.5 1.5 0 013 0v7V5a1.5 1.5 0 013 0v7V8a1.5 1.5 0 013 0v6c0 4-3 7-6 7-4 0-5-2-9-8a1.5 1.5 0 013-1l2 2'],
   ['recta', 'Regla', 'Arrastra de un punto a otro para una recta exacta.', 'M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l3 3M13 7l2 2'],
   ['circulo', 'Compás', 'Pon la punta en el centro y arrastra hasta el radio.', 'M12 7L6 21M12 7l6 14M12 7V3M10 7a2 2 0 104 0 2 2 0 10-4 0M8 16q4 3 8 0'],
-  ['triangulo', 'Triángulo', 'Toca los tres vértices, o arrastra un lado y toca el tercero. Esc cancela.', 'M12 4L3 20h18z'],
-  ['punto', 'Punto', 'Toca donde va el punto.', 'M5 17a2 2 0 104 0 2 2 0 10-4 0M12 13l4-10 4 10M13.5 10h5'],
+  ['triangulo', 'Triángulo', 'Toca los tres vértices, o arrastra un lado y toca el tercero. Luego escribe cada nombre y presiona Enter (vacío = sin nombre).', 'M12 4L3 20h18z'],
+  ['punto', 'Punto', 'Toca donde va el punto y escribe su nombre. Enter lo deja puesto.', 'M5 17a2 2 0 104 0 2 2 0 10-4 0M12 13l4-10 4 10M13.5 10h5'],
   ['texto', 'Texto', 'Toca donde quieras escribir. Enter lo deja puesto.', 'M5 7V4h14v3M12 4v16M9 20h6'],
   ['goma', 'Goma', 'Quita los trazos que toca.', 'M8 20L3 15 14 4l6 6L10 20zM9 9l6 6M8 20h12'],
 ];
@@ -34,7 +34,7 @@ export function Menu({ label, children, className = '' }: { label: ReactNode; ch
 interface Props {
   tool: Tool; setTool: (t: Tool) => void; color: string; setColor: (c: string) => void;
   width: number; setWidth: (w: number) => void; grid: Grid; setGrid: (g: Grid) => void;
-  clear: () => void; zoom: number; step: (d: 1 | -1) => void; nextPoint: string; name: string; setName: (n: string) => void;
+  clear: () => void; zoom: number; step: (d: 1 | -1) => void;
   history: { undo: () => void; redo: () => void; canUndo: boolean; canRedo: boolean };
   download: () => void; copy: () => Promise<boolean>;
 }
@@ -100,9 +100,6 @@ export function BoardBar(p: Props) {
       </Menu>
       <p className="board-hint small muted">
         {hint}
-        {p.tool === 'punto' && (
-          <label>Nombre: <input className="board-name" value={p.name} maxLength={6} placeholder={p.nextPoint} onChange={(e) => p.setName(e.target.value)} /></label>
-        )}
       </p>
       {copied && <span role="status" className="small muted">{copied}</span>}
     </div>

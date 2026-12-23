@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { unite, within } from './hand';
 import { boxOf, onGrid, parseScene, shift, type Shape } from './scene';
-import { dropVertex, NO_TRI, triShape } from './triangle';
+import { written } from './BoardText';
+import { corners, dropVertex, NO_TRI, triShape } from './triangle';
 
 const base = { c: '#fff', w: 4 };
 const pen: Shape = { t: 'pen', ...base, pts: [10, 20, 30, 5] };
@@ -32,6 +33,18 @@ describe('triángulo', () => {
     const s = triShape(taps, '#fff', 5);
     expect(s).toMatchObject({ t: 'pen', pts: [0, 0, 100, 0, 50, 80, 0, 0] });
     expect(parseScene({ h: 720, shapes: [s] })).not.toBeNull();
+  });
+  it('pide el nombre de cada vértice, hacia afuera del triángulo', () => {
+    const v = corners({ t: 'pen', c: '#fff', w: 5, pts: [0, 0, 100, 0, 50, 90, 0, 0] });
+    expect(v.map((k) => k.p)).toEqual([[0, 0], [100, 0], [50, 90]]);
+    expect(v[2].out).toEqual([0, 1]);
+    const A = written({ kind: 'vertice', value: ' A ', ...v[0] }, '#fff');
+    expect(A).toMatchObject({ t: 'point', name: 'A', p: [0, 0] });
+    expect(parseScene({ h: 720, shapes: [A] })).not.toBeNull();
+  });
+  it('sin nombre: el punto suelto se queda, el vértice no', () => {
+    expect(written({ kind: 'punto', value: '', p: [5, 5] }, '#fff')).toMatchObject({ t: 'point', name: '' });
+    expect(written({ kind: 'vertice', value: '', p: [5, 5] }, '#fff')).toBeNull();
   });
   it('un doble toque no repite el vértice', () => {
     expect(tap(tap(NO_TRI, 10, 10), 10, 10).pts).toHaveLength(1);

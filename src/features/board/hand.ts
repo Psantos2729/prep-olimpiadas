@@ -9,11 +9,13 @@ export const unite = (shapes: Shape[]): Box => {
   const all = shapes.map(boxOf);
   return [Math.min(...all.map((b) => b[0])), Math.min(...all.map((b) => b[1])), Math.max(...all.map((b) => b[2])), Math.max(...all.map((b) => b[3]))];
 };
+/** Los trazos y los demás de su grupo: una figura va con sus nombres. */
+const together = (all: Shape[], some: Shape[]) => all.filter((s) => some.some((o) => o === s || (o.g !== undefined && o.g === s.g)));
 /** Trazos con el centro dentro del recuadro: no hace falta encerrarlos perfecto. */
-export const within = (shapes: Shape[], b: Box) => shapes.filter((s) => {
+export const within = (shapes: Shape[], b: Box) => together(shapes, shapes.filter((s) => {
   const [x0, y0, x1, y1] = boxOf(s);
   return inside([(x0 + x1) / 2, (y0 + y1) / 2], b);
-});
+}));
 
 /**
  * La mano: arrastrar un trazo lo mueve; arrastrar desde un lugar vacío dibuja un recuadro y lo que queda dentro
@@ -28,7 +30,7 @@ export function useHand(get: () => Scene, set: (s: Scene) => void, grid: boolean
   const down = (p: Pt, r: number) => {
     const before = get(), top = [...before.shapes].reverse().find((s) => hits(s, p, r));
     const keep = alive.length > 0 && (alive.some((s) => hits(s, p, r)) || (!top && inside(p, unite(alive))));
-    const shapes = keep ? alive : top ? [top] : [];
+    const shapes = keep ? alive : top ? together(before.shapes, [top]) : [];
     drag.current = { from: p, before, shapes, frame: null };
     setPicked(shapes);
   };

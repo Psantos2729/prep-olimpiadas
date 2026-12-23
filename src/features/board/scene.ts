@@ -1,12 +1,12 @@
 // La pizarra como lista de trazos (no como imagen): pesa poco, se ve nítida con zoom y la goma quita trazos enteros.
 import { CELL, SHEET, W, type Pt } from './draw';
 
-export type Shape =
+export type Shape = { g?: number } & ( // g: grupo. Una figura y sus nombres se mueven juntos con la mano
   | { t: 'pen'; c: string; w: number; pts: number[] } // x0, y0, x1, y1, …
   | { t: 'line'; c: string; w: number; a: Pt; b: Pt }
   | { t: 'circle'; c: string; w: number; a: Pt; b: Pt } // centro a, pasa por b
   | { t: 'point'; c: string; p: Pt; name: string; out?: Pt } // out: hacia dónde va el nombre
-  | { t: 'text'; c: string; p: Pt; s: string };
+  | { t: 'text'; c: string; p: Pt; s: string });
 export type Scene = { h: number; shapes: Shape[] };
 
 export const EMPTY: Scene = { h: SHEET, shapes: [] };

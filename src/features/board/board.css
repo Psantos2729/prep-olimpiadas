@@ -76,8 +76,8 @@ input.swatch { appearance: none; background: conic-gradient(#ff6b6b, #ffd166, #8
 input.swatch::-webkit-color-swatch-wrapper { padding: 7px; }
 input.swatch::-webkit-color-swatch { border: 0; }
 @media (max-width: 600px) { .board-bar__group { border-right: 0; padding-right: 0; } }
-.bt--tool { flex-direction: column; gap: 2px; height: 48px; min-width: 54px; padding: 0 5px; font-size: 12px; }
-.bt--tool path { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.bt--tool, .menu--figures > .bt { flex-direction: column; gap: 2px; height: 48px; min-width: 54px; padding: 0 5px; font-size: 12px; }
+.bt--tool path, .menu--figures path { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .board--mano { cursor: grab; }
 .board--mano:active { cursor: grabbing; }
 .board-pick { position: absolute; padding: 6px; margin: -8px; box-sizing: content-box; border: 2px dashed var(--zone); pointer-events: none; }
@@ -88,3 +88,11 @@ input.swatch::-webkit-color-swatch { border: 0; }
 .menu--fab > .bt { width: 56px; height: 56px; font-size: 26px; border: 3px solid var(--zone); color: var(--zone); background: #0e0c12; box-shadow: 4px 4px 0 #000; }
 .menu--fab .menu__list { top: auto; bottom: calc(100% + 6px); left: auto; right: 0; }
 .board-fab .board-dock { z-index: 12; }
+.menu--on > .bt { border-color: var(--zone); background: var(--zone); color: #000; }
+.menu--figures .menu__list { display: grid; grid-template-columns: 1fr 1fr; width: min(380px, 88vw); max-height: 50vh; overflow-y: auto; }
+.menu--figures .menu__list > button { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.menu--figures .menu__list > button[aria-pressed='true'] { color: var(--zone); }
+.menu--figures .menu__list svg { flex: none; }
+/* A un lado el menú no cabe hacia la derecha: se alinea con toda la fila de herramientas. */
+.board-dock .board-bar__group--wrap { position: relative; }
+.board-dock .menu--figures { position: static; }

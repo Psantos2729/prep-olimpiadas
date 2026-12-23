@@ -8,20 +8,21 @@ import { copy, download } from './share';
 import { useHistory } from './history';
 import { usePan } from './pan';
 import { useHand } from './hand';
-import { corners, dropVertex, NO_TRI, triShape } from './triangle';
+import { build, dropVertex, FIGURES, NOTHING, type Named } from './figures';
 import './board.css';
 
 let active: object | null = null; // la última pizarra que tocaste: a ella le llegan Ctrl+Z y Ctrl+Y
 const half = (n: number) => Math.round(n * 2) / 2; // medio punto de precisión basta y achica lo guardado
 
 /**
- * Superficie de la pizarra: lápiz, mano, regla, compás, triángulo, puntos con nombre, texto y goma (quita trazos
+ * Superficie de la pizarra: lápiz, mano, regla, compás, figuras, puntos con nombre, texto y goma (quita trazos
  * enteros), con deshacer y rehacer. Guarda trazos, no una imagen: se repinta nítida con cualquier zoom. Crece hacia abajo por
  * hojas. El fondo es CSS. Si la misma pizarra está abierta en otra ventana, se avisan por BroadcastChannel.
  */
 export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) {
   const [color, setColor] = useState(COLORS[0][0]);
   const [tool, setTool] = useState<Tool>('lapiz');
+  const [figure, setFigure] = useState(FIGURES[0]);
   const [width, setWidth] = useState(5);
   const [grid, setGrid] = useState<Grid>('nada');
   const [scene, setSceneState] = useState<Scene>(EMPTY);
@@ -32,7 +33,7 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
   const canvas = useRef<HTMLCanvasElement>(null);
   const sceneRef = useRef(scene); // los eventos del puntero llegan antes de que React vuelva a pintar
   const drawing = useRef<Shape | null>(null); // trazo, recta, círculo o punto a medio hacer
-  const tri = useRef(NO_TRI);
+  const placing = useRef(NOTHING); // figura a medio poner
   const erasing = useRef<{ before: Scene; last: Pt } | null>(null);
   const snapOn = grid !== 'nada';
   const { h } = scene;
@@ -61,7 +62,7 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
     if (!canvas.current || !ctx) return;
     render(canvas.current, sceneRef.current, scale);
     const dot = text && text.kind !== 'texto' ? written({ ...text, kind: 'punto', value: '' }, color) : null; // el punto que espera su nombre
-    for (const s of [dot, drawing.current, triShape(tri.current, color, width)]) if (s) drawShape(ctx, s);
+    for (const s of [dot, drawing.current, ...build(figure, placing.current, color, width).shapes]) if (s) drawShape(ctx, s);
   };
   const paintRef = useRef(paint);
   useLayoutEffect(() => {
@@ -86,21 +87,22 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
     return () => ch.removeEventListener('message', sync);
   }, [id, load]);
 
-  const dropTri = () => {
-    tri.current = NO_TRI;
+  const dropFigure = () => {
+    placing.current = NOTHING;
     paint();
   };
-  const pickTool = (t: Tool) => {
+  const pickTool = (t: Tool, f = FIGURES[0]) => {
     writeText();
-    dropTri();
+    dropFigure();
     hand.clear();
     setTool(t);
+    setFigure(f);
   };
   const addSheet = () => commit({ ...sceneRef.current, h: Math.min(h + SHEET, SHEET * MAX_SHEETS) });
   const clear = () => commit(EMPTY);
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && active === me.current) return dropTri();
+      if (e.key === 'Escape' && active === me.current) return dropFigure();
       if (active !== me.current || !(e.ctrlKey || e.metaKey) || (e.target as HTMLElement).closest?.('input, textarea')) return;
       const k = e.key.toLowerCase();
       if (k === 'z' && !e.shiftKey) history.undo();
@@ -120,13 +122,13 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
     textRef.current = text;
   }, [text]);
   // El blur del cuadro y el clic que lo provoca llaman los dos: el ref evita escribir el texto dos veces.
+  const askNames = ([first, ...rest]: Named[], g?: number) => setText(first ? { kind: 'vertice', value: '', ...first, g, rest } : null);
   const writeText = (next = false) => {
     const t = textRef.current;
     textRef.current = null;
     const s = t && written(t, color);
     if (s) add(s);
-    const [first, ...rest] = (next && t?.rest) || [];
-    setText(first ? { kind: 'vertice', value: '', ...first, rest } : null);
+    askNames((next && t?.rest) || [], t?.g);
   };
   /** Quita los trazos que toca la goma en el tramo de `a` a `b` (por tramos, para no saltarse líneas finas). */
   const erase = (a: Pt, b: Pt) => {
@@ -148,7 +150,7 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
     if (textRef.current) {
       const { kind } = textRef.current;
       writeText();
-      if (kind === 'vertice') return; // tocar afuera solo termina de nombrar, no empieza otro triángulo
+      if (kind === 'vertice') return; // tocar afuera solo termina de nombrar, no empieza otra figura
     }
     e.currentTarget.setPointerCapture(e.pointerId);
     if (tool === 'goma') {
@@ -157,7 +159,7 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
     }
     if (tool === 'mano') return hand.down(p, e.pointerType === 'touch' ? 24 : 12);
     const q = snapTo(p, snapOn);
-    if (tool === 'triangulo') tri.current = { ...tri.current, from: q, cur: q };
+    if (tool === 'figura') placing.current = { ...placing.current, from: q, cur: q };
     else if (tool === 'lapiz') drawing.current = { t: 'pen', c: color, w: width, pts: [...p] };
     else if (tool === 'punto') drawing.current = { t: 'point', c: color, p: q, name: '' };
     else drawing.current = { t: tool === 'recta' ? 'line' : 'circle', c: color, w: width, a: q, b: q };
@@ -168,7 +170,7 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
     if (erasing.current) setScene(erasing.current.before);
     hand.cancel();
     drawing.current = erasing.current = null;
-    tri.current = { ...tri.current, from: null, cur: null };
+    placing.current = { ...placing.current, from: null, cur: null };
     paint();
   };
   const move = (e: PointerEvent<HTMLCanvasElement>) => {
@@ -188,8 +190,8 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
       if (d.t === 'point') d.p = snapTo(p, snapOn);
       else if (d.t !== 'text') d.b = snapTo(p, snapOn);
       paint();
-    } else if (tri.current.from || tri.current.pts.length) {
-      tri.current = { ...tri.current, cur: snapTo(p, snapOn) }; // con el mouse la vista previa sigue sin presionar
+    } else if (placing.current.from || placing.current.pts.length) {
+      placing.current = { ...placing.current, cur: snapTo(p, snapOn) }; // con el mouse la vista previa sigue sin presionar
       paint();
     }
   };
@@ -200,15 +202,14 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
       history.record(before);
       save(sceneRef.current);
     }
-    if (tri.current.from) {
-      tri.current = dropVertex(tri.current);
-      const done = tri.current.pts.length === 3 && triShape(tri.current, color, width);
-      if (done) tri.current = NO_TRI;
-      if (done) {
-        add(done);
-        const [first, ...rest] = corners(done);
-        setText({ kind: 'vertice', value: '', ...first, rest });
-      } else paint();
+    if (placing.current.from) {
+      placing.current = dropVertex(placing.current);
+      const { shapes, names, done } = build(figure, placing.current, color, width);
+      if (!done) return paint();
+      placing.current = NOTHING;
+      const g = Date.now(), now = sceneRef.current;
+      commit({ ...now, shapes: [...now.shapes, ...shapes.map((s) => ({ ...s, g }))] });
+      return askNames(names, g);
     }
     if (d?.t === 'point') return setText({ kind: 'punto', p: d.p, value: '' });
     const empty = (d?.t === 'line' || d?.t === 'circle') && d.a[0] === d.b[0] && d.a[1] === d.b[1]; // un clic sin arrastrar
@@ -217,7 +218,7 @@ export function BoardCanvas({ id, fit = false }: { id: string; fit?: boolean }) 
 
   return (
     <div className={`board-box ${fit ? 'board-box--fit' : ''}`}>
-      <BoardBar tool={tool} setTool={pickTool} color={color} setColor={setColor}
+      <BoardBar tool={tool} figure={figure} setTool={pickTool} color={color} setColor={setColor}
         width={width} setWidth={setWidth} grid={grid} setGrid={setGrid} clear={clear} zoom={pan.zoom} step={pan.step}
         history={history} download={() => void download(id, scene, snapOn)} copy={() => copy(scene, snapOn)} />
       {full && (

@@ -17,6 +17,7 @@ App personal para prepararse para olimpiadas de matemática. Hermana de Estudio-
 - `content/MXX-slug/module.json`: módulo (isla, requisitos, fuentes del catálogo, examen).
 - `lessons/NN-nombre.md`: primera línea `# Título`; fórmulas con `$...$` y `$$...$$`.
 - Diagramas: cada término de geometría o difícil de imaginar lleva uno sencillo, que solo ejemplifique lo explicado.
+  También los ejemplos resueltos. En los problemas por resolver, ninguno, salvo que solo aclare el enunciado.
   Se ponen con `[[M17-angulo]]` en el `.md` y se dibujan en `src/content/figures/` (piezas en `draw.ts`).
 - `problems/ENN.json`: práctica. `problems/XNN.json`: solo examen de dominio.
   Tipos: `numeric` (con `answerHash`), `choice` (`options`, `answer`), `proof` (`rubric` que suma 7).

@@ -122,8 +122,6 @@ Las áreas sirven para medir, pero sobre todo para **comparar**: dos triángulos
 
 Un rectángulo tiene diagonal $13$ y un lado $5$. Halla su área.
 
-[[M17-try2]]
-
 <details><summary>Pista</summary>
 
 La diagonal parte al rectángulo en dos triángulos rectángulos con hipotenusa $13$.

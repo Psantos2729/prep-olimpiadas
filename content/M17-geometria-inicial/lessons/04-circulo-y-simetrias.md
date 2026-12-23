@@ -116,8 +116,6 @@ Los círculos aparecen en problemas de áreas sombreadas y, sobre todo, como fá
 
 $A$, $B$, $C$ están en una circunferencia de centro $O$ y $\angle AOB = 130^\circ$, con $C$ en el arco grande. ¿Cuánto mide $\angle ACB$?
 
-[[M17-try4]]
-
 <details><summary>Pista</summary>
 
 Regla 2: el inscrito sobre el mismo arco es la mitad del central.

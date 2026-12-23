@@ -69,6 +69,8 @@ Sirve para probar que **existe** algo que "coincide" (dos números con el mismo 
 
 **Problema.** Se tienen $n$ enteros $a_1, a_2, \dots, a_n$ en fila. Prueba que hay un bloque de términos **consecutivos** cuya suma es múltiplo de $n$.
 
+[[M01-ej-bloque]]
+
 **Paso 1, una herramienta.** Las **sumas parciales**: $S_0 = 0$, $S_1 = a_1$, $S_2 = a_1 + a_2$, …, $S_n = a_1 + \cdots + a_n$. Todo bloque consecutivo es una **resta** de dos de ellas: $a_{i+1} + \cdots + a_j = S_j - S_i$.
 
 **Paso 2, qué debe coincidir.** $S_j - S_i$ es múltiplo de $n$ justo cuando $S_i$ y $S_j$ dejan **el mismo residuo** entre $n$.

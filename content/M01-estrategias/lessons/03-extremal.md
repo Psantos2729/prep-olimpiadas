@@ -34,6 +34,8 @@ El objeto extremo te da una desigualdad gratis: "**nadie** es mayor que él". El
 
 **Problema.** En un torneo cada par de jugadores se enfrenta una vez y no hay empates. Prueba que hay un jugador $R$ tal que cada otro jugador perdió contra $R$ o perdió contra alguien que perdió contra $R$.
 
+[[M01-ej-rey]]
+
 **Paso 1, qué medir.** Nos interesa alguien "fuerte": medimos **el número de victorias**. Son finitos jugadores, así que existe $R$ con el máximo de victorias.
 
 **Paso 2, suponer que falla.** Supón que hay un jugador $X$ que no cumple: **no** perdió contra $R$ y **no** perdió contra nadie de los que perdieron contra $R$.

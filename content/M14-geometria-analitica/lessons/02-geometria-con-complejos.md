@@ -43,6 +43,8 @@ Cambiar ingenio por cuentas cuando no ves una solución sintética. El objetivo 
 
 **Problema.** Con la circunscrita como unitaria, prueba que $h = a + b + c$ es el ortocentro y que $O$, $G$, $H$ están alineados.
 
+[[M12-euler]]
+
 **Paso 1, la altura desde $A$.** $h - a = b + c$, y el lado es $b - c$. Hay que ver que $\frac{b + c}{b - c}$ es imaginario puro.
 
 **Paso 2, conjugar.** $\overline{\left(\frac{b + c}{b - c}\right)} = \frac{\frac1b + \frac1c}{\frac1b - \frac1c}$. Multiplica arriba y abajo por $bc$: $\frac{c + b}{c - b} = -\frac{b + c}{b - c}$. Imaginario puro: $AH \perp BC$.

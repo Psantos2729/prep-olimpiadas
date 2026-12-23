@@ -46,10 +46,6 @@ export const m17b: Figures = {
     return [fill([a, x, y]), poly([a, c, e, b, d]), poly([a, x, y], 'amber'), ang(a, x, y, '', 'green', 5), ang(a, y, x, '', 'red', 5),
       dot(a, 'A', 'e'), dot(b, 'B', 'w'), dot(c, 'C', 'w'), dot(d, 'D', 'e'), dot(e, 'E', 'e')];
   })(), 62),
-  'M17-octogono': fig('El octógono: el exterior (verde) es 360° ÷ 8.', (() => {
-    const p = regular([50, 30], 25, 8, 22.5), v = p[6], w = p[7], u: P = [v[0] + 24, v[1]];
-    return [ang(u, v, w, '', 'green', 10), poly(p), dash(v, u), text([84, 50], '?', 'green'), dot(v)];
-  })()),
 
   // Lección 4
   'M17-circulo': fig('Radio: del centro al borde. Diámetro: de lado a lado por el centro. Cuerda: une dos puntos del borde.', [
@@ -88,5 +84,4 @@ export const m17b: Figures = {
     const k = 6.4, a: P = [30, 34 - 3 * k], b: P = [30 + 6 * k, 34 - 5 * k], b2: P = [b[0], 34 + 5 * k], r = lineCut(a, b2, [0, 34], [1, 34]);
     return [seg([8, 34], [92, 34], 'muted'), text([14, 38.5], 'río', 'muted'), dash([30, 34], a), dash(b, b2), seg(a, r, 'amber'), seg(r, b, 'amber'), seg(r, b2, 'green'), dot(a, 'A', 'w'), dot(b, 'B', 'e'), dot(b2, 'B′', 'e'), dot(r, 'R', 'sw', 'amber'), text([26, 25], '3'), text([73, 18], '5'), text([73, 50], '5')];
   })(), 70),
-  'M17-try4': fig('Los dos ángulos miran el mismo arco AB.', [ang(on(205), O, on(335), '130°', 'amber', 6, 13), ang(on(205), on(75), on(335), '?', 'green', 8, 13), circle(O, 24), seg(O, on(205), 'amber'), seg(O, on(335), 'amber'), seg(on(75), on(205), 'green'), seg(on(75), on(335), 'green'), dot(O, 'O', 'nw'), dot(on(205), 'A', 'w'), dot(on(335), 'B', 'e'), dot(on(75), 'C', 'ne')]),
 };

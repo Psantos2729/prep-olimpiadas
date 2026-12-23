@@ -122,8 +122,6 @@ Probar **alineaciones** y **paralelismos**, y trasladar información de una figu
 
 Dos circunferencias de radios $2$ y $6$ tienen sus centros a distancia $12$. ¿A qué distancia del centro de la pequeña está su centro de homotecia exterior?
 
-[[M13-try-homotecia]]
-
 <details><summary>Pista</summary>
 
 Está en la recta de los centros, del lado de la pequeña. Si está a distancia $x$ de su centro, la razón de distancias es la de radios: $\frac{x}{x + 12} = \frac26$.

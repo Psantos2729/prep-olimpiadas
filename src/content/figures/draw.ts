@@ -77,6 +77,10 @@ export const grid = (o: P, size: number, cells: string[]) => cells.map((row, i) 
   return (tone ? fill(q, tone) : '') + poly(q, 'muted');
 }).join('')).join('');
 
+/** Fila de casillas con un texto en cada una; `cells` son sus colores, como en `grid`. */
+export const row = (o: P, size: number, labels: string[], cells = '.'.repeat(labels.length)) =>
+  grid(o, size, [cells]) + labels.map((s, i) => text([o[0] + size * (i + 0.5), o[1] + size / 2], s)).join('');
+
 /** El diagrama completo: el dibujo y una frase corta debajo. */
 export const fig = (caption: string, parts: string[], h = 60, w = 100) =>
   `<span class="fig"><svg viewBox="0 -1.5 ${w} ${h + 1.5}" aria-hidden="true">${parts.join('')}</svg><span class="fig__cap">${caption}</span></span>`;

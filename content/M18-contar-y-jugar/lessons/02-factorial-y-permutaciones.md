@@ -33,6 +33,8 @@ Muchos conteos son "¿cuántos órdenes hay?". El objetivo es contestar llenando
 
 **Problema.** ¿De cuántas formas se ordenan las letras $A, B, C, D, E$ si la $A$ debe ir en uno de los extremos?
 
+[[M18-ej-extremos]]
+
 **Paso 1, el lugar con restricción.** La $A$ va al inicio o al final: $2$ opciones.
 
 **Paso 2, el resto.** Quedan $4$ letras para $4$ lugares: $4! = 24$.
@@ -47,6 +49,8 @@ Muchos conteos son "¿cuántos órdenes hay?". El objetivo es contestar llenando
 
 **Problema.** Cinco amigos se sientan en fila. Ana y Beto quieren estar juntos. ¿De cuántas formas?
 
+[[M18-ej-juntos]]
+
 **Paso 1, el bloque.** Pega a Ana y Beto: ahora hay $4$ "cosas" (el bloque y los otros tres).
 
 **Paso 2, ordenar las cosas.** $4! = 24$.
@@ -60,6 +64,8 @@ Muchos conteos son "¿cuántos órdenes hay?". El objetivo es contestar llenando
 ## Ejemplo 3: separados
 
 **Problema.** Los mismos cinco amigos, pero ahora Ana y Beto **no** quieren estar juntos.
+
+[[M18-ej-separados]]
 
 **Paso 1, el total.** $5! = 120$.
 

@@ -36,6 +36,8 @@ El objetivo es encontrar el $M$ correcto y dar las dos pruebas. Truco: la constr
 
 **Problema.** ¿Cuántos números se pueden elegir como máximo de $\{1, 2, \dots, 100\}$ de modo que ninguno divida a otro?
 
+[[M09-ej-cadenas]]
+
 **Paso 1, escribir cada número.** Todo número es $2^k \cdot m$ con $m$ impar (saca todos los doses). Ejemplo: $40 = 2^3 \cdot 5$.
 
 **Paso 2, grupos.** Agrupa por la parte impar $m$. Hay $50$ impares entre $1$ y $99$: $50$ grupos. Ejemplo: el grupo de $m = 5$ es $\{5, 10, 20, 40, 80\}$.
@@ -117,8 +119,6 @@ En un tablero de $8 \times 8$, ¿cuál es el menor número de casillas que hay q
 <details><summary>Pista</summary>
 
 Cota con $16$ fichas disjuntas. Construcción con las casillas donde $i + j$ es múltiplo de $4$.
-
-[[M09-try-cuatro]]
 
 </details>
 

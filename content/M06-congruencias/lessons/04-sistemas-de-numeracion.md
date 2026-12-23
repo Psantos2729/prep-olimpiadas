@@ -76,6 +76,8 @@ El objetivo es reconocer cuándo una base distinta ordena el problema.
 
 **Problema.** Con pesas de $1, 3, 9, 27$ gramos, que se pueden poner en **cualquiera** de los dos platos de una balanza, ¿qué pesos enteros puedes medir?
 
+[[M06-ej-pesas]]
+
 **Paso 1, qué hace cada pesa.** Cada pesa va en el plato contrario al objeto ($+1$ vez), en el mismo ($-1$ vez) o no se usa ($0$).
 
 **Paso 2, base 3 con cifras $-1, 0, 1$.** Medir $n$ es escribir $n = c_3 \cdot 27 + c_2 \cdot 9 + c_1 \cdot 3 + c_0$ con cada $c_i \in \{-1, 0, 1\}$.

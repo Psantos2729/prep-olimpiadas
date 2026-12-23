@@ -49,6 +49,8 @@ $$E[X + Y] = E[X] + E[Y],$$
 
 **Problema.** Se elige una permutación al azar de $\{1, \dots, n\}$. ¿Cuál es el número esperado de puntos fijos?
 
+[[M10-ej-fijos]]
+
 **Paso 1, indicadores.** $X_i = 1$ si el número $i$ queda en su lugar. Puntos fijos: $X = X_1 + \cdots + X_n$.
 
 **Paso 2, probabilidad.** El lugar $i$ recibe cualquiera de los $n$ números con igual probabilidad: $P(X_i = 1) = \frac1n$.
@@ -62,6 +64,8 @@ $$E[X + Y] = E[X] + E[Y],$$
 ## Ejemplo 2: parejas de caras
 
 **Problema.** Se lanza una moneda $10$ veces. ¿Cuál es el número esperado de veces que salen dos caras seguidas (contando superpuestas: CCC tiene dos)?
+
+[[M10-ej-caras]]
 
 **Paso 1, indicadores.** Para cada posición $i = 1, \dots, 9$: $Y_i = 1$ si los lanzamientos $i$ e $i + 1$ son ambos cara.
 

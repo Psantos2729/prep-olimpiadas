@@ -43,6 +43,8 @@ Son modelos de muchos problemas: rutas, rompecabezas con pasos, juegos. El objet
 
 **Problema.** Explica por qué una red con $4$ vértices de grado impar no se puede dibujar sin levantar el lápiz.
 
+[[M18-red]]
+
 **Paso 1, un vértice de en medio.** Si el lápiz pasa por un vértice sin empezar ni terminar ahí, cada vez que llega también sale: usa aristas de dos en dos. Su grado es par.
 
 **Paso 2, quiénes pueden ser impares.** Solo el vértice donde empiezas y el vértice donde terminas pueden tener grado impar: a lo más $2$.
@@ -84,6 +86,8 @@ Son modelos de muchos problemas: rutas, rompecabezas con pasos, juegos. El objet
 ## Ejemplo 4: quitar fichas
 
 **Problema.** Hay $20$ fichas. Dos jugadores, por turnos, quitan $1$, $2$ o $3$ fichas. Gana quien quita la última. ¿Quién gana si los dos juegan bien?
+
+[[M18-ej-fichas]]
 
 **Paso 1, desde el final.** Con $1$, $2$ o $3$ fichas, quien juega se las lleva todas y gana: ganadoras. Con $4$, quite lo que quite deja $3$, $2$ o $1$: perdedora.
 

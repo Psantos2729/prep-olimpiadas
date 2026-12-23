@@ -95,6 +95,8 @@ Traducir el problema a un grafo y usar estos hechos. El objetivo suele ser conta
 
 **Problema.** Prueba que en todo grafo con $n \ge 2$ vértices hay dos vértices con el mismo grado.
 
+[[M10-ej-grados]]
+
 **Paso 1, valores posibles.** Cada grado está entre $0$ y $n - 1$: $n$ valores.
 
 **Paso 2, descartar uno.** No pueden estar el $0$ y el $n - 1$ a la vez: el de grado $n - 1$ es vecino de todos, incluido el de grado $0$. Así hay a lo más $n - 1$ valores en uso.

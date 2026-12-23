@@ -91,6 +91,8 @@ Dentro de cada caso tienes **más información** (por ejemplo, $n = 2k$), y eso 
 
 **Problema.** En una fiesta, cada persona cuenta a cuántas saludó de mano. Prueba que la cantidad de personas que saludaron a un número **impar** de personas es par.
 
+[[M00-ej-saludos]]
+
 **Paso 1, contar de dos maneras.** Suma las cuentas de todas las personas. Cada saludo involucra a **dos** personas, así que se cuenta **dos veces**. La suma total es $2 \times (\text{número de saludos})$: par.
 
 **Paso 2, separar.** Divide a las personas en dos grupos: las de cuenta par y las de cuenta impar. La suma de cuentas pares es par.

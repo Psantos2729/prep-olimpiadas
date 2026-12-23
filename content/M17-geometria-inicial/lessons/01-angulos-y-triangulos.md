@@ -129,8 +129,6 @@ Casi todo problema de geometría pide un ángulo o usa uno. El objetivo es **"pe
 
 En el triángulo $ABC$, la bisectriz del ángulo $B$ (la recta que lo parte en dos iguales) y la del ángulo $C$ se cortan en $I$. Si $\angle A = 70^\circ$, ¿cuánto mide $\angle BIC$?
 
-[[M17-try1]]
-
 <details><summary>Pista</summary>
 
 $\angle B + \angle C = 110^\circ$. En el triángulo $BIC$, los ángulos en $B$ y $C$ son las mitades.

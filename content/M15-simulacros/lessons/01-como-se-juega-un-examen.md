@@ -30,6 +30,8 @@ Los ejemplos de abajo vienen de los simulacros de Jóvenes Talento El Salvador. 
 
 **Problema** (simulacro, día 1). En cada casilla de un tablero de $8 \times 8$ se escribe cuántos rectángulos (formados por casillas del tablero) la contienen. ¿Cuánto suman todos los números?
 
+[[M15-ej-areas]]
+
 **Paso 1, la decisión.** Contar casilla por casilla es largo. Mejor al revés: en vez de preguntar "¿cuántos rectángulos tiene cada casilla?", pregunta "¿cuántas casillas tiene cada rectángulo?".
 
 **Paso 2, doble conteo.** Cada rectángulo suma $1$ en cada casilla que contiene, o sea, aporta su **área**. La suma pedida es la suma de las áreas de todos los rectángulos.
@@ -75,6 +77,8 @@ Los ejemplos de abajo vienen de los simulacros de Jóvenes Talento El Salvador. 
 ## Ejemplo 4: suponer lo contrario y sumar todo
 
 **Problema** (simulacro, examen 1). Los números $1, 2, \dots, 9$ se colocan alrededor de un círculo. Prueba que hay tres vecinos seguidos que suman al menos $16$.
+
+[[M15-ej-ternas]]
 
 **Paso 1, suponer lo contrario.** Todas las sumas de tres vecinos son $\le 15$.
 

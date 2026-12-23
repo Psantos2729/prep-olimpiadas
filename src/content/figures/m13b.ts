@@ -65,9 +65,9 @@ export const m13b: Figures = {
     const p = lineCut(b, c, b2, c2), q = lineCut(c, a, c2, a2), r = lineCut(a, b, a2, b2);
     return [...[a2, b2, c2].map((x) => dash(o, x)), ...[[b, c, p], [b2, c2, p], [c, a, q], [c2, a2, q], [a, b, r], [a2, b2, r]].map(([x, , z]) => seg(x, z, 'muted')), line(r, q, 'amber', 5), fill([a, b, c]), poly([a, b, c]), fill([a2, b2, c2], 'green'), poly([a2, b2, c2], 'green'), dot(o, 'O', 'e'), ...[p, q, r].map((x, i) => dot(x, 'PQR'[i], 's', 'amber'))];
   })(), 92),
-  'M13-pappus': fig('Pappus: al unir en cruz, los tres cortes quedan en línea.', (() => {
+  'M13-pappus': fig('Pappus: al unir en cruz, los tres cortes, X, Y y Z, quedan en línea.', (() => {
     const a: P[] = [[10, 20], [42, 16], [86, 10.5]], b: P[] = [[14, 56], [50, 59], [90, 62.3]], x = (i: number, j: number) => lineCut(a[i], b[j], a[j], b[i]), z = [x(0, 1), x(1, 2), x(2, 0)];
-    return [line(a[0], a[2], 'base', 5), line(b[0], b[2], 'base', 5), ...[[0, 1], [1, 2], [2, 0]].flatMap(([i, j]) => [seg(a[i], b[j], 'muted'), seg(a[j], b[i], 'muted')]), line(z[0], z[1], 'amber', 8), ...a.map((p, i) => dot(p, 'ABC'[i])), ...b.map((p, i) => dot(p, 'ABC'[i] + '′', 's')), ...z.map((p) => dot(p, '', 'n', 'amber'))];
+    return [line(a[0], a[2], 'base', 5), line(b[0], b[2], 'base', 5), ...[[0, 1], [1, 2], [2, 0]].flatMap(([i, j]) => [seg(a[i], b[j], 'muted'), seg(a[j], b[i], 'muted')]), line(z[0], z[1], 'amber', 8), ...a.map((p, i) => dot(p, 'ABC'[i])), ...b.map((p, i) => dot(p, 'ABC'[i] + '′', 's')), ...z.map((p, i) => dot(p, 'XYZ'[i], 's', 'amber'))];
   })(), 72),
   'M13-pascal': fig('Pascal: lados opuestos del mismo color. Sus tres cortes quedan en línea.', (() => {
     const o: P = [50, 45], p = [330, 32, 84, 262, 213, 152].map((d) => polar(o, 22, d)), t = ['green', 'red', 'base'] as const, z = [0, 1, 2].map((i) => lineCut(p[i], p[i + 1], p[i + 3], p[(i + 4) % 6]));

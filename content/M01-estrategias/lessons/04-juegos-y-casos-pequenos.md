@@ -38,6 +38,8 @@ Los casos pequeños te dan la respuesta "gratis"; tu objetivo después es **demo
 
 **Problema.** Hay $2026$ piedras. Dos jugadores, por turnos, quitan $1$, $2$ o $3$. Gana quien quita la última. ¿Quién gana?
 
+[[M18-ej-fichas]]
+
 **Paso 1, tabla.** Con $0$ piedras, quien mueve ya perdió (el rival quitó la última): **P**. Con $1, 2, 3$ te llevas todo: **N**. Con $4$: quites lo que quites dejas $3, 2$ o $1$, que son N para el rival: **P**. Con $5, 6, 7$ puedes dejar $4$: **N**. Con $8$: **P**.
 
 **Paso 2, conjetura.** Las P son los múltiplos de $4$.
@@ -71,6 +73,8 @@ Los casos pequeños te dan la respuesta "gratis"; tu objetivo después es **demo
 ## Ejemplo 3: llegar a 100
 
 **Problema.** Se empieza en $0$. Por turnos, cada jugador suma un entero del $1$ al $10$ al total. Gana quien llega exactamente a $100$. ¿Quién gana y cómo?
+
+[[M01-ej-cien]]
 
 **Paso 1, desde el final.** Si tú dejas el total en $89$, el rival lo lleva a algo entre $90$ y $99$, y tú completas $100$. Así que dejar $89$ es bueno.
 

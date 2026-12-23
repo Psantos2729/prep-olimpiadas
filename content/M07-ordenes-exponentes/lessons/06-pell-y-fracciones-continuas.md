@@ -72,6 +72,8 @@ Muchos problemas "¿qué números triangulares son cuadrados?", "¿para qué $n$
 
 **Problema.** Halla los números triangulares $\frac{n(n+1)}{2}$ que son cuadrados perfectos.
 
+[[M07-ej-triangular]]
+
 **Paso 1, la ecuación.** $\frac{n(n+1)}{2} = m^2$, es decir $n^2 + n = 2m^2$.
 
 **Paso 2, completar cuadrado.** Multiplica por $4$ y suma $1$: $(2n + 1)^2 = 8m^2 + 1$. Con $X = 2n + 1$, $Y = 2m$: $X^2 - 2Y^2 = 1$.

@@ -44,6 +44,8 @@ Probar que existe una asignación **sin construirla**: basta revisar la condici�
 
 **Problema.** Un grafo bipartito tiene lados $A$ y $B$ y cada vértice tiene grado exactamente $d \ge 1$. Prueba que tiene un emparejamiento perfecto.
 
+[[M10-ej-regular]]
+
 **Paso 1, tamaños.** Contando aristas desde $A$: $d|A|$. Desde $B$: $d|B|$. Así $|A| = |B|$, y cubrir $A$ es perfecto.
 
 **Paso 2, $S$ cualquiera.** De $S$ salen $d|S|$ aristas, y todas llegan a $N(S)$.
@@ -57,6 +59,8 @@ Probar que existe una asignación **sin construirla**: basta revisar la condici�
 ## Ejemplo 2: las cartas en montones
 
 **Problema.** Una baraja de $52$ cartas ($13$ valores, $4$ palos) se reparte en $13$ montones de $4$. Prueba que se puede elegir una carta de cada montón de modo que salgan los $13$ valores.
+
+[[M10-ej-cartas]]
 
 **Paso 1, grafo.** $A$ = montones, $B$ = valores. Arista si el montón tiene alguna carta de ese valor.
 

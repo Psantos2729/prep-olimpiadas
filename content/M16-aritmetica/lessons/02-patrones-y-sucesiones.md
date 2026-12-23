@@ -62,6 +62,8 @@ El objetivo es **no calcular** lo que está lejos: encontrar una regla (un ciclo
 
 **Problema.** Calcula $1 + 2 + 3 + \cdots + 100$ y después $7 + 11 + 15 + \cdots + 403$.
 
+[[M16-ej-gauss]]
+
 **Paso 1, emparejar.** Escribe la suma dos veces, una al derecho y otra al revés:
 $$\begin{aligned} &1 + 2 + \cdots + 99 + 100 \\ &100 + 99 + \cdots + 2 + 1 \end{aligned}$$
 Cada columna suma $101$, y hay $100$ columnas: el total de las dos filas es $100 \cdot 101 = 10100$.
@@ -75,6 +77,8 @@ Cada columna suma $101$, y hay $100$ columnas: el total de las dos filas es $100
 ## Ejemplo 4: una geométrica y su suma
 
 **Problema.** Calcula $1 + 2 + 4 + 8 + \cdots + 512$.
+
+[[M16-ej-dobles]]
 
 **Paso 1, reconocer.** Cada término es el doble del anterior: razón $2$. Son $1, 2, 4, \dots, 512 = 2^9$.
 

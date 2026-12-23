@@ -62,6 +62,8 @@ Problemas de "¿de cuántas formas se paga $n$ con monedas de…?", "¿cuántas 
 
 **Problema.** Prueba que el número de particiones de $n$ en partes impares es igual al número de particiones en partes distintas.
 
+[[M08-ej-particiones]]
+
 **Paso 1, partes distintas.** Cada entero $k$ se usa $0$ o $1$ vez: $\prod_{k \ge 1}(1 + x^k)$.
 
 **Paso 2, partes impares.** Cada impar se usa cualquier número de veces: $\prod_{k \text{ impar}} \frac{1}{1 - x^k}$.

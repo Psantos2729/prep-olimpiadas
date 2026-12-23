@@ -53,6 +53,8 @@ Para probar concurrencias y colinealidades sin coordenadas, y para calcular razo
 
 **Problema.** Prueba con Ceva que las tres bisectrices de un triángulo concurren.
 
+[[M13-ej-bisectrices]]
+
 **Paso 1, teorema de la bisectriz.** La bisectriz desde $A$ corta a $BC$ en $D$ con $\frac{BD}{DC} = \frac{AB}{AC} = \frac cb$. Igual, $\frac{CE}{EA} = \frac ac$ y $\frac{AF}{FB} = \frac ba$.
 
 **Paso 2, multiplicar.** $\frac cb \cdot \frac ac \cdot \frac ba = 1$.

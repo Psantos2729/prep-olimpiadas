@@ -48,6 +48,8 @@ En palabras: **el promedio de las $f$ es al menos la $f$ del promedio**. Si $f$ 
 
 **Problema.** Sean $a, b, c > 0$ con $a + b + c = 3$. Prueba que $\frac1a + \frac1b + \frac1c \ge 3$.
 
+[[M05-ej-inverso]]
+
 **Paso 1, quién es $f$.** $f(x) = \frac1x = x^{-1}$.
 
 **Paso 2, derivadas.** $f'(x) = -x^{-2}$, $\;f''(x) = 2x^{-3} = \frac{2}{x^3}$. Para $x > 0$, $f'' > 0$: convexa.
@@ -73,6 +75,8 @@ En palabras: **el promedio de las $f$ es al menos la $f$ del promedio**. Si $f$ 
 ## Ejemplo 3: una función cóncava
 
 **Problema.** Sean $a, b, c \ge 0$ con $a + b + c = 3$. Prueba que $\sqrt a + \sqrt b + \sqrt c \le 3$.
+
+[[M05-concava]]
 
 **Paso 1, derivadas.** $f(x) = x^{1/2}$, $f'(x) = \frac12 x^{-1/2}$, $f''(x) = -\frac14 x^{-3/2} < 0$: cóncava.
 
@@ -103,6 +107,8 @@ Para $x \ge 0$ todo es $\ge 0$. Así $f(x) \ge \frac{2 - x}{2}$.
 ## Ejemplo 5: cuándo falla la recta tangente
 
 **Problema.** ¿Sirve el truco para probar $a^3 + b^3 + c^3 \ge 3$ con $a + b + c = 3$ y $a, b, c$ reales cualesquiera?
+
+[[M05-ej-falla]]
 
 **Paso 1, tangente en $1$.** $f(x) = x^3$, $f(1) = 1$, $f'(1) = 3$: $y = 1 + 3(x - 1) = 3x - 2$.
 

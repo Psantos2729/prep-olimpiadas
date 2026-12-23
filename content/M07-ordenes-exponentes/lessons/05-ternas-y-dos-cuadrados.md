@@ -7,6 +7,7 @@ $3^2 + 4^2 = 5^2$ es la terna pitagórica más famosa. ¿Hay una fórmula para t
 - **Terna pitagórica:** enteros positivos $a, b, c$ con $a^2 + b^2 = c^2$.
 - **Primitiva:** con $\gcd(a, b, c) = 1$. Toda terna es una primitiva multiplicada por un número: $(6, 8, 10) = 2 \cdot (3, 4, 5)$.
 - **Suma de dos cuadrados:** $n = x^2 + y^2$ con $x, y$ enteros (pueden ser $0$).
+  [[M07-dos-cuadrados]]
 - **Exponente de $p$ en $n$**, $v_p(n)$: cuántas veces aparece el primo $p$ en la factorización de $n$ (lección de valuaciones).
 
 ## Los dos teoremas

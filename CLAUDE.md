@@ -16,10 +16,12 @@ App personal para prepararse para olimpiadas de matemática. Hermana de Estudio-
 
 - `content/MXX-slug/module.json`: módulo (isla, requisitos, fuentes del catálogo, examen).
 - `lessons/NN-nombre.md`: primera línea `# Título`; fórmulas con `$...$` y `$$...$$`.
+- Diagramas: cada término de geometría o difícil de imaginar lleva uno sencillo, que solo ejemplifique lo explicado.
+  Se ponen con `[[M17-angulo]]` en el `.md` y se dibujan en `src/content/figures/` (piezas en `draw.ts`).
 - `problems/ENN.json`: práctica. `problems/XNN.json`: solo examen de dominio.
   Tipos: `numeric` (con `answerHash`), `choice` (`options`, `answer`), `proof` (`rubric` que suma 7).
 - Hash de una respuesta numérica: `npm run hash -- M00-E01 "2^10"`.
-- `src/content/content.test.ts` valida todo: fórmulas que compilan, rúbricas de 7, ids.
+- `src/content/content.test.ts` valida todo: fórmulas que compilan, rúbricas de 7, ids; `figures.test.ts`, los diagramas.
 
 ## Comandos
 

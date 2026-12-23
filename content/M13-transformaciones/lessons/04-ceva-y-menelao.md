@@ -5,8 +5,11 @@ Dos preguntas aparecen todo el tiempo: ¿estas tres rectas pasan por un mismo pu
 ## Las palabras que vamos a usar
 
 - **Concurrentes:** tres o más rectas que pasan por un mismo punto.
+  [[M13-concurrentes]]
 - **Colineales:** tres o más puntos sobre una misma recta.
+  [[M13-colineales]]
 - **Ceviana:** segmento de un vértice del triángulo a un punto de la recta del lado opuesto.
+  [[M14-ceviana]]
 - **Razón $\frac{BD}{DC}$:** el cociente de longitudes. En Menelao conviene usar razones **con signo**: positiva si $D$ está entre $B$ y $C$, negativa si está afuera.
 
 ## Los dos teoremas
@@ -15,8 +18,14 @@ En el triángulo $ABC$, con $D$ en la recta $BC$, $E$ en la recta $CA$ y $F$ en 
 
 1. **Ceva.** Con $D, E, F$ sobre los lados, $AD$, $BE$, $CF$ son concurrentes si y solo si
 $$\frac{BD}{DC} \cdot \frac{CE}{EA} \cdot \frac{AF}{FB} = 1.$$
+
+[[M13-ceva]]
+
 2. **Menelao.** $D, E, F$ son colineales si y solo si, con razones con signo,
 $$\frac{BD}{DC} \cdot \frac{CE}{EA} \cdot \frac{AF}{FB} = -1.$$
+
+[[M13-menelao]]
+
 (Sin signos: el producto de longitudes es $1$, y una recta corta a los tres lados prolongados con un número impar de puntos afuera.)
 
 **Cómo recordar el orden.** Recorre el triángulo $B \to C \to A \to B$: cada razón va de un vértice al punto y del punto al siguiente vértice.
@@ -56,6 +65,8 @@ Para probar concurrencias y colinealidades sin coordenadas, y para calcular razo
 
 **Problema.** El incírculo toca $BC$, $CA$, $AB$ en $D$, $E$, $F$. Prueba que $AD$, $BE$, $CF$ concurren.
 
+[[M13-ej-gergonne]]
+
 **Paso 1, tangentes iguales.** Desde un punto exterior, las dos tangentes a un círculo miden lo mismo: $BD = BF = x$, $CD = CE = y$, $AE = AF = z$.
 
 **Paso 2, Ceva.** $\frac{BD}{DC} \cdot \frac{CE}{EA} \cdot \frac{AF}{FB} = \frac xy \cdot \frac yz \cdot \frac zx = 1$.
@@ -67,6 +78,8 @@ Para probar concurrencias y colinealidades sin coordenadas, y para calcular razo
 ## Ejemplo 3: calcular una razón con Menelao
 
 **Problema.** En el triángulo $ABC$, $D$ es el punto medio de $BC$ y $E$ está en $CA$ con $CE : EA = 2 : 1$. La recta $DE$ corta a la prolongación de $AB$ en $F$. Halla $\frac{AF}{FB}$.
+
+[[M13-ej-menelao]]
 
 **Paso 1, Menelao sin signos.** $\frac{BD}{DC} \cdot \frac{CE}{EA} \cdot \frac{AF}{FB} = 1$: $1 \cdot 2 \cdot \frac{AF}{FB} = 1$.
 
@@ -80,6 +93,8 @@ Para probar concurrencias y colinealidades sin coordenadas, y para calcular razo
 
 **Problema.** Prueba que el baricentro $G$ parte cada mediana en razón $2 : 1$.
 
+[[M12-baricentro]]
+
 **Paso 1, el triángulo y la recta.** Toma el triángulo $ABD$ ($D$ punto medio de $BC$) y la recta $CGF$ ($F$ punto medio de $AB$), que corta $AD$ en $G$, $AB$ en $F$ y la prolongación de $BD$ en $C$.
 
 **Paso 2, Menelao en $ABD$.** $\frac{AF}{FB} \cdot \frac{BC}{CD} \cdot \frac{DG}{GA} = 1$: $1 \cdot 2 \cdot \frac{DG}{GA} = 1$.
@@ -91,6 +106,8 @@ Para probar concurrencias y colinealidades sin coordenadas, y para calcular razo
 ## Ejemplo 5: Ceva con áreas
 
 **Problema.** Explica por qué $\frac{BD}{DC} = \frac{[ABP]}{[ACP]}$ cuando $P$ está en la ceviana $AD$.
+
+[[M13-ej-areas]]
 
 **Paso 1, altura común.** $[ABD]$ y $[ADC]$ comparten la altura desde $A$: están en razón $\frac{BD}{DC}$. Lo mismo $[PBD]$ y $[PDC]$ con la altura desde $P$.
 

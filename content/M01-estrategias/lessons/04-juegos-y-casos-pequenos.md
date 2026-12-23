@@ -60,6 +60,8 @@ Los casos pequeños te dan la respuesta "gratis"; tu objetivo después es **demo
 
 **Paso 3, responder.** Cada vez que el segundo pone una moneda en un lugar, el primero pone otra en el lugar simétrico respecto del centro.
 
+[[M18-ej-mesa]]
+
 **Paso 4, siempre cabe.** Después de cada respuesta del primero, la mesa es simétrica. Si la moneda del segundo cabía, su simétrica también cabe, y no choca con la del segundo (si chocaran, la del segundo tocaría el centro, que ya está ocupado).
 
 **Paso 5, conclusión.** El primero siempre puede jugar; el que se queda sin lugar es el segundo. Gana el **primero**. $\blacksquare$
@@ -84,6 +86,8 @@ Los casos pequeños te dan la respuesta "gratis"; tu objetivo después es **demo
 
 **Problema.** $100$ personas están en ronda, numeradas del $1$ al $100$. Empezando por el $1$, se salta a uno y se elimina al siguiente: sale el $2$, luego el $4$, el $6$… y se sigue dando vueltas. ¿Quién queda al final?
 
+[[M01-ej-josefo]]
+
 **Paso 1, tabla.** Sea $J(n)$ quien queda con $n$ personas. A mano: $J(1) = 1$, $J(2) = 1$, $J(3) = 3$, $J(4) = 1$, $J(5) = 3$, $J(6) = 5$, $J(7) = 7$, $J(8) = 1$.
 
 **Paso 2, patrón.** En las potencias de $2$ ($1, 2, 4, 8$) queda el $1$; después sube de $2$ en $2$ hasta la siguiente potencia.
@@ -99,6 +103,8 @@ Los casos pequeños te dan la respuesta "gratis"; tu objetivo después es **demo
 ## Ejemplo 5: robar la estrategia
 
 **Problema.** Una barra de chocolate de $m \times n$ (con $mn > 1$) tiene envenenada la pieza de la esquina inferior izquierda. Por turnos, cada jugador elige una pieza que quede y se come esa pieza y todas las que están arriba y a la derecha de ella. Quien se come la pieza envenenada pierde. Prueba que el primero tiene estrategia ganadora.
+
+[[M01-ej-chocolate]]
 
 **Paso 1, alguien gana.** El juego termina y no hay empates, así que uno de los dos tiene estrategia ganadora.
 

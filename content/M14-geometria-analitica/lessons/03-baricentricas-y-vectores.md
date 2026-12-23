@@ -6,6 +6,7 @@ Las **coordenadas baricéntricas** describen un punto por **cuánto pesa** cada 
 
 - **Área con corchetes:** $[XYZ]$ es el área del triángulo $XYZ$. **Con signo:** positiva si $X, Y, Z$ van en sentido antihorario y negativa si van en sentido horario.
 - **Ceviana:** un segmento de un vértice a un punto del lado opuesto (alturas, medianas y bisectrices son cevianas).
+  [[M14-ceviana]]
 - **Coordenadas baricéntricas** de $P$ respecto a $ABC$: números $u$, $v$, $w$ con $P = uA + vB + wC$ y $u + v + w = 1$ (**normalizadas**). Muchas veces se escriben $(u : v : w)$ **sin normalizar**: solo importan las proporciones, y para normalizar se divide entre $u + v + w$.
 - **Determinante** $3 \times 3$: un número que se calcula de una tabla así:
 $$\det\begin{pmatrix}p & q & r\\ s & t & u\\ x & y & z\end{pmatrix} = p(tz - uy) - q(sz - ux) + r(sy - tx).$$
@@ -15,6 +16,7 @@ $$\det\begin{pmatrix}p & q & r\\ s & t & u\\ x & y & z\end{pmatrix} = p(tz - uy)
 ## Lo que hay que saber
 
 - **Significado como áreas:** $u = \frac{[PBC]}{[ABC]}$, $v = \frac{[APC]}{[ABC]}$, $w = \frac{[ABP]}{[ABC]}$. Por eso $A = (1 : 0 : 0)$: el triángulo $ABC$ entero "pertenece" a $A$.
+  [[M14-pesos]]
 - **Centros:** baricentro $(1 : 1 : 1)$, incentro $(a : b : c)$, punto de Nagel $(s - a : s - b : s - c)$.
 - **Área y alineación:** si $P_1$, $P_2$, $P_3$ tienen coordenadas **normalizadas** $(u_i, v_i, w_i)$, entonces $\frac{[P_1P_2P_3]}{[ABC]}$ es el determinante de la tabla con esas filas. Están **alineados** si y solo si ese determinante es $0$.
 - **Rectas por un vértice:** los puntos de la ceviana $AD$ con $D = (0 : d_2 : d_3)$ son los que cumplen $y : z = d_2 : d_3$ (la coordenada de $A$ queda libre).
@@ -28,6 +30,7 @@ Calcular razones y áreas en un triángulo sin dibujar paralelas. El objetivo es
 ## La receta
 
 1. Escribe los puntos de los lados: un punto de $BC$ con $BD : DC = m : n$ es $(0 : n : m)$ (más cerca de $B$ significa más peso en $B$).
+   [[M14-lado]]
 2. Corta cevianas igualando razones.
 3. Normaliza y usa el determinante para áreas o alineaciones.
 
@@ -39,6 +42,8 @@ Calcular razones y áreas en un triángulo sin dibujar paralelas. El objetivo es
 ## Ejemplo 1: el triángulo de un séptimo
 
 **Problema.** En $ABC$, $D$, $E$, $F$ están en $BC$, $CA$, $AB$ con $BD = \frac13 BC$, $CE = \frac13 CA$, $AF = \frac13 AB$. Las cevianas $AD$, $BE$, $CF$ forman un triángulo en el centro. ¿Qué fracción del área de $ABC$ ocupa?
+
+[[M14-ej-septimo]]
 
 **Paso 1, los puntos.** $D$ está a $\frac13$ de $B$: $D = \frac23 B + \frac13 C = (0 : 2 : 1)$. Igual $E = (1 : 0 : 2)$, $F = (2 : 1 : 0)$.
 
@@ -70,6 +75,8 @@ Fracción: $\frac{49}{343} = \frac17$. $\blacksquare$
 
 **Problema.** Prueba que el incentro $I$, el baricentro $G$ y el punto de Nagel $N$ están alineados con $NG = 2\,GI$.
 
+[[M14-ej-nagel]]
+
 **Paso 1, normalizar.** $a + b + c = 2s$, así que $I = \frac{(a,\ b,\ c)}{2s}$. Y $(s - a) + (s - b) + (s - c) = 3s - 2s = s$, así que $N = \frac{(s - a,\ s - b,\ s - c)}{s}$.
 
 **Paso 2, sumar.** $N + 2I = \frac{(s - a + a,\ s - b + b,\ s - c + c)}{s} = (1, 1, 1) = 3G$.
@@ -81,6 +88,8 @@ Fracción: $\frac{49}{343} = \frac17$. $\blacksquare$
 ## Ejemplo 4: tangentes a la circunferencia de diámetro BC
 
 **Problema** (guía de complejos de Jóvenes Talento). Desde $A$ se trazan las tangentes a la circunferencia de diámetro $BC$, que la tocan en $P$ y $Q$. Prueba que la recta $PQ$ pasa por el ortocentro $H$ de $ABC$.
+
+[[M14-ej-tangentes]]
 
 **Paso 1, origen.** Pon el origen en el punto medio de $BC$ (el centro de la circunferencia). Entonces $C = -B$ y el radio es $\rho = |B|$.
 

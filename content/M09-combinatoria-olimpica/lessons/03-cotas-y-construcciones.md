@@ -9,8 +9,11 @@
 - **Máximo:** un $M$ con cota superior **y** construcción. Si solo tienes la cota, $M$ podría ser demasiado grande; si solo tienes el ejemplo, podría haber algo mejor.
 - **Disjuntos:** grupos sin elementos en común.
 - **Grafo:** puntos (personas) y líneas (parejas que se conocen). **Grado** de un punto: cuántas líneas salen de él. **Triángulo:** tres puntos unidos todos entre sí.
+  [[M09-grafo]]
 
 **Un ejemplo muy simple.** ¿Cuántas torres se pueden poner en un tablero de $8 \times 8$ sin que se ataquen? *Cota:* dos torres en la misma fila se atacan, y hay $8$ filas: a lo más $8$. *Construcción:* las $8$ casillas de la diagonal. Respuesta: $8$.
+
+[[M09-torres]]
 
 ## Para qué sirve y cuál es el objetivo
 
@@ -51,6 +54,8 @@ El objetivo es encontrar el $M$ correcto y dar las dos pruebas. Truco: la constr
 
 **Paso 1, cota.** Parte el tablero en $16$ bloques de $2 \times 2$. Dos reyes en un mismo bloque se tocan y se atacan: a lo más uno por bloque, **$16$**.
 
+[[M09-ej-reyes]]
+
 **Paso 2, construcción.** Pon reyes en las casillas con fila **y** columna impares: $4 \times 4 = 16$. Dos de ellos están separados por al menos una fila o columna vacía.
 
 **Paso 3, respuesta.** $16$. $\blacksquare$
@@ -64,6 +69,8 @@ El objetivo es encontrar el $M$ correcto y dar las dos pruebas. Truco: la constr
 **Paso 1, cota inferior.** El tablero se cubre con $32$ dominós **disjuntos**. Cada uno necesita una marca, y ninguna marca sirve a dos de ellos: al menos $32$.
 
 **Paso 2, construcción.** Marca las casillas negras del ajedrez ($32$). Todo dominó cubre una negra y una blanca.
+
+[[M09-ej-marcas]]
 
 **Paso 3, respuesta.** $32$. $\blacksquare$
 
@@ -83,6 +90,8 @@ El objetivo es encontrar el $M$ correcto y dar las dos pruebas. Truco: la constr
 
 **Paso 5, construcción.** Dos grupos de $\frac n2$ ($n$ par), donde cada persona conoce a todos los del **otro** grupo y a nadie del suyo: $\frac n2 \cdot \frac n2 = \frac{n^2}{4}$ parejas y ningún triángulo. $\blacksquare$
 
+[[M09-ej-mantel]]
+
 > **Qué aprender:** en grafos, el punto de **grado máximo** suele dar la cota.
 
 ## Ejemplo 5: alfiles
@@ -95,6 +104,8 @@ El objetivo es encontrar el $M$ correcto y dar las dos pruebas. Truco: la constr
 
 **Paso 3, construcción.** $8$ alfiles en la primera fila y $6$ en la última, sin sus esquinas. Ninguno comparte diagonal.
 
+[[M09-ej-alfiles]]
+
 **Paso 4, respuesta.** $14$. $\blacksquare$
 
 > **Qué aprender:** si la cota ingenua no se alcanza, busca **qué grupos chocan entre sí**.
@@ -106,6 +117,8 @@ En un tablero de $8 \times 8$, ¿cuál es el menor número de casillas que hay q
 <details><summary>Pista</summary>
 
 Cota con $16$ fichas disjuntas. Construcción con las casillas donde $i + j$ es múltiplo de $4$.
+
+[[M09-try-cuatro]]
 
 </details>
 

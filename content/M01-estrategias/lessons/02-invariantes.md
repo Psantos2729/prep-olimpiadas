@@ -103,6 +103,8 @@ El **objetivo** es encontrar la cantidad correcta. Casi todo el trabajo es proba
 
 **Paso 2, cuánto cambia.** Un salto suma $\pm 2$ a una coordenada y $\pm 1$ a la otra: $x + y$ cambia en un número impar ($\pm 1$ o $\pm 3$). Así que **cada salto cambia de color**.
 
+[[M09-ej-caballo]]
+
 **Paso 3, comparar.** $1 + 1 = 2$ y $8 + 8 = 16$: ambos pares, mismo color. Para volver al mismo color hace falta un número **par** de saltos.
 
 **Paso 4, conclusión.** $2025$ es impar: no se puede. $\blacksquare$

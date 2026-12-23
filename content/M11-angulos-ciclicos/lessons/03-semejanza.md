@@ -13,6 +13,8 @@ $$\frac{A'B'}{AB} = \frac{B'C'}{BC} = \frac{C'A'}{CA} = k,$$
 
 **Un ejemplo muy simple.** Un triángulo con lados $3$, $4$, $5$ y otro con lados $6$, $8$, $10$ son semejantes con razón $k = 2$: cada lado se duplicó y los ángulos son los mismos.
 
+[[M11-semejantes]]
+
 ## Los criterios: cuándo dos triángulos son semejantes
 
 No hace falta revisar todo; basta **una** de estas:
@@ -27,9 +29,13 @@ No hace falta revisar todo; basta **una** de estas:
 
 Si una recta paralela a $BC$ corta a $AB$ en $D$ y a $AC$ en $E$, entonces $\triangle ADE \sim \triangle ABC$ (los ángulos en $D$ y $B$ son correspondientes, igual en $E$ y $C$, y $A$ es común), y por eso $\frac{AD}{AB} = \frac{AE}{AC} = \frac{DE}{BC}$.
 
+[[M11-tales]]
+
 **Un ejemplo muy simple.** $AB = 9$, $AC = 12$, $BC = 15$ y $AD = 3$. La razón es $\frac39 = \frac13$, así que $AE = 4$ y $DE = 5$.
 
 **Caso famoso, la base media:** si $D$ y $E$ son los puntos medios de $AB$ y $AC$, la razón es $\frac12$: $DE \parallel BC$ y $DE = \frac12 BC$.
+
+[[M11-base-media]]
 
 ## Para qué sirve y cuál es el objetivo
 
@@ -50,6 +56,8 @@ Pasar de ángulos iguales a **cocientes de lados iguales**. El objetivo suele se
 
 **Problema.** La bisectriz desde $A$ corta a $BC$ en $D$. Prueba que $\dfrac{BD}{DC} = \dfrac{AB}{AC}$.
 
+[[M11-ej-bisectriz]]
+
 **Paso 1, la idea.** No hay triángulos semejantes a la vista. Creamos unos con una **paralela**.
 
 **Paso 2, la paralela.** Por $C$ traza la paralela a $AD$; corta a la recta $AB$ (prolongada más allá de $A$) en $E$.
@@ -65,6 +73,8 @@ Pasar de ángulos iguales a **cocientes de lados iguales**. El objetivo suele se
 ## Ejemplo 2: la altura en el triángulo rectángulo
 
 **Problema.** En el triángulo $ABC$ con ángulo recto en $C$, la altura $CD$ parte la hipotenusa en $AD = p$ y $DB = q$. Prueba que $CD^2 = pq$.
+
+[[M11-ej-altura-recta]]
 
 **Paso 1, la meta como proporción.** $CD^2 = pq$ es $\frac{AD}{CD} = \frac{CD}{DB}$. Buscamos $\triangle ADC \sim \triangle CDB$.
 
@@ -82,6 +92,8 @@ Pasar de ángulos iguales a **cocientes de lados iguales**. El objetivo suele se
 
 **Problema.** Desde un punto $P$ fuera de una circunferencia se traza la tangente $PT$ y una secante que la corta en $A$ y $B$ ($A$ más cerca de $P$). Prueba que $PT^2 = PA \cdot PB$.
 
+[[M11-ej-tangente-cuadrado]]
+
 **Paso 1, la proporción.** Queremos $\frac{PT}{PA} = \frac{PB}{PT}$: triángulos $PTA$ y $PBT$.
 
 **Paso 2, dos ángulos.** El ángulo en $P$ es común. Y por tangente y cuerda (lección 1), $\angle PTA = \angle PBT$: los dos valen la mitad del arco $TA$.
@@ -93,6 +105,8 @@ Pasar de ángulos iguales a **cocientes de lados iguales**. El objetivo suele se
 ## Ejemplo 4: el teorema de Ptolomeo
 
 **Problema.** Si $ABCD$ es cíclico, prueba que $AC \cdot BD = AB \cdot CD + AD \cdot BC$.
+
+[[M11-ej-ptolomeo]]
 
 **Paso 1, la estrategia.** Para una **suma** de productos, parte la diagonal $AC$ en dos trozos $AK + KC$ y consigue cada producto con una semejanza.
 
@@ -112,6 +126,8 @@ Pasar de ángulos iguales a **cocientes de lados iguales**. El objetivo suele se
 
 **Problema.** Prueba que dos medianas de un triángulo se cortan en un punto que divide a cada una en razón $2 : 1$, y que la tercera pasa por el mismo punto.
 
+[[M11-medianas]]
+
 **Paso 1, nombres.** $M$ y $N$ puntos medios de $BC$ y $CA$; $G = AM \cap BN$.
 
 **Paso 2, base media.** $MN \parallel AB$ y $MN = \frac12 AB$.
@@ -125,6 +141,8 @@ Pasar de ángulos iguales a **cocientes de lados iguales**. El objetivo suele se
 ## Inténtalo tú
 
 En el triángulo con $AB = 8$, $AC = 6$ y $BC = 10$, la bisectriz desde $A$ corta a $BC$ en $D$. Calcula $BD$ y $DC$.
+
+[[M11-try-bisectriz]]
 
 <details><summary>Pista</summary>
 

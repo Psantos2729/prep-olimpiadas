@@ -11,6 +11,7 @@ Algunas preguntas de conteo se vuelven fáciles si las piensas como **promedios*
 - **Independientes:** que uno pase no cambia la probabilidad del otro.
 - **Permutación:** un reordenamiento. **Punto fijo:** un elemento que queda en su lugar.
 - **$K_n$:** el grafo con $n$ vértices y todas las aristas posibles.
+  [[M10-completo]]
 
 **Un ejemplo muy simple.** Lanzas un dado. $E[\text{resultado}] = 1 \cdot \frac16 + 2 \cdot \frac16 + \cdots + 6 \cdot \frac16 = \frac{21}{6} = 3{,}5$.
 
@@ -77,6 +78,8 @@ $$E[X + Y] = E[X] + E[Y],$$
 **Paso 1, experimento.** Pinta cada vértice de rojo o azul lanzando una moneda.
 
 **Paso 2, indicadores.** Por cada arista: $1$ si sus extremos tienen colores distintos.
+
+[[M10-ej-mitad]]
 
 **Paso 3, probabilidad.** Los dos colores coinciden con probabilidad $\frac12$ y difieren con probabilidad $\frac12$.
 

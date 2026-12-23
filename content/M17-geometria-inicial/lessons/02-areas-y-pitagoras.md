@@ -5,8 +5,11 @@ El área mide cuánto espacio ocupa una figura. En olimpiada casi nunca se mide 
 ## Las palabras que vamos a usar
 
 - **Área:** cuántos cuadrados de $1 \times 1$ caben en la figura. Un rectángulo de $3 \times 4$ tiene área $12$.
+  [[M17-area]]
 - **Base y altura** de un triángulo: la base es cualquier lado; la altura es la distancia del vértice opuesto a la recta de esa base, medida en **perpendicular** (formando $90^\circ$).
+  [[M17-altura]] [[M17-altura-fuera]]
 - **Triángulo rectángulo:** tiene un ángulo de $90^\circ$. Los dos lados que forman ese ángulo son los **catetos**; el lado opuesto, el más largo, es la **hipotenusa**.
+  [[M17-rectangulo]]
 - **Raíz cuadrada:** $\sqrt{25} = 5$ porque $5 \cdot 5 = 25$.
 - **Semiperímetro:** la mitad del perímetro, $s = \frac{a + b + c}{2}$.
 
@@ -20,7 +23,11 @@ El área mide cuánto espacio ocupa una figura. En olimpiada casi nunca se mide 
 | Trapecio | $\dfrac{(\text{base mayor} + \text{base menor}) \times \text{altura}}{2}$ |
 | Triángulo con lados $a, b, c$ (Herón) | $\sqrt{s(s-a)(s-b)(s-c)}$ |
 
+[[M17-paralelogramo-area]] [[M17-trapecio-area]]
+
 **Teorema de Pitágoras.** En un triángulo rectángulo con catetos $a, b$ e hipotenusa $c$: $a^2 + b^2 = c^2$.
+
+[[M17-pitagoras]]
 
 **Un ejemplo muy simple.** Catetos $3$ y $4$: $9 + 16 = 25 = c^2$, así que la hipotenusa mide $5$. El área es $\frac{3 \cdot 4}{2} = 6$. Con Herón: $s = 6$ y $\sqrt{6 \cdot 3 \cdot 2 \cdot 1} = \sqrt{36} = 6$. ✓
 
@@ -47,6 +54,8 @@ Las áreas sirven para medir, pero sobre todo para **comparar**: dos triángulos
 
 **Paso 1, armar un cuadrado.** Toma un cuadrado de lado $a + b$. En cada esquina pon una copia del triángulo rectángulo de catetos $a$ y $b$, de modo que las hipotenusas formen un cuadrado inclinado en el centro, de lado $c$.
 
+[[M17-pitagoras-prueba]]
+
 **Paso 2, contar el área de dos formas.** El cuadrado grande tiene área $(a + b)^2 = a^2 + 2ab + b^2$. También es: cuatro triángulos más el cuadrado del centro, $4 \cdot \frac{ab}{2} + c^2 = 2ab + c^2$.
 
 **Paso 3, igualar.** $a^2 + 2ab + b^2 = 2ab + c^2$. Quitando $2ab$ de los dos lados: $a^2 + b^2 = c^2$.
@@ -56,6 +65,8 @@ Las áreas sirven para medir, pero sobre todo para **comparar**: dos triángulos
 ## Ejemplo 2: misma altura, áreas proporcionales
 
 **Problema.** En el triángulo $ABC$ de área $30$, el punto $D$ está sobre $BC$ con $BD = 2$ y $DC = 3$. ¿Cuál es el área del triángulo $ABD$?
+
+[[M17-misma-altura]]
 
 **Paso 1, la altura común.** $ABD$ y $ADC$ tienen el mismo vértice $A$ y sus bases están sobre la misma recta $BC$: tienen la misma altura $h$.
 
@@ -71,6 +82,8 @@ Las áreas sirven para medir, pero sobre todo para **comparar**: dos triángulos
 
 **Paso 1, trazar la altura.** Desde el vértice entre los dos lados de $10$ baja la altura a la base $12$. En un isósceles cae en el **punto medio**: parte la base en $6$ y $6$.
 
+[[M17-ej-altura]]
+
 **Paso 2, Pitágoras.** Queda un triángulo rectángulo con hipotenusa $10$ y cateto $6$. El otro cateto $h$ cumple $h^2 + 36 = 100$, $h^2 = 64$, $h = 8$.
 
 **Paso 3, área.** $\frac{12 \cdot 8}{2} = 48$. Con Herón: $s = 16$, $\sqrt{16 \cdot 6 \cdot 6 \cdot 4} = \sqrt{2304} = 48$. ✓
@@ -80,6 +93,8 @@ Las áreas sirven para medir, pero sobre todo para **comparar**: dos triángulos
 ## Ejemplo 4: restar a una figura grande
 
 **Problema.** El cuadrado $ABCD$ tiene lado $6$. $M$ es el punto medio de $BC$ y $N$ el de $CD$. Halla el área del triángulo $AMN$.
+
+[[M17-ej-restar]]
 
 **Paso 1, el plan.** $AMN$ está inclinado. Mejor: área del cuadrado menos los tres triángulos rectángulos que sobran.
 
@@ -93,6 +108,8 @@ Las áreas sirven para medir, pero sobre todo para **comparar**: dos triángulos
 
 **Problema.** Halla el área del triángulo de lados $13$, $14$ y $15$ y la altura sobre el lado $14$.
 
+[[M17-ej-heron]]
+
 **Paso 1, semiperímetro.** $s = \frac{13 + 14 + 15}{2} = 21$.
 
 **Paso 2, Herón.** $\sqrt{21 \cdot 8 \cdot 7 \cdot 6}$. Factoriza: $21 \cdot 8 \cdot 7 \cdot 6 = (3 \cdot 7)(2^3)(7)(2 \cdot 3) = 2^4 \cdot 3^2 \cdot 7^2$. Su raíz es $2^2 \cdot 3 \cdot 7 = 84$.
@@ -104,6 +121,8 @@ Las áreas sirven para medir, pero sobre todo para **comparar**: dos triángulos
 ## Inténtalo tú
 
 Un rectángulo tiene diagonal $13$ y un lado $5$. Halla su área.
+
+[[M17-try2]]
 
 <details><summary>Pista</summary>
 

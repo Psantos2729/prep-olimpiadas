@@ -54,6 +54,8 @@ El objeto extremo te da una desigualdad gratis: "**nadie** es mayor que él". El
 
 **Paso 2, mirar los vecinos.** El valor de $P$ es $m = \frac{a + b + c + d}{4}$, donde $a, b, c, d$ son los vecinos. Cada uno es $\ge m$ (porque $m$ es el mínimo).
 
+[[M01-ej-vecinos]]
+
 **Paso 3, todos valen $m$.** Si alguno fuera mayor que $m$, la suma $a + b + c + d$ sería mayor que $4m$ y el promedio mayor que $m$. Así que $a = b = c = d = m$.
 
 **Paso 4, propagar.** Cada vecino de $P$ también vale $m$, así que el paso 3 se aplica a él, y a sus vecinos, y así. Moviéndote arriba, abajo, izquierda y derecha llegas a **cualquier** punto: todos valen $m$. $\blacksquare$
@@ -88,6 +90,8 @@ El objeto extremo te da una desigualdad gratis: "**nadie** es mayor que él". El
 
 **Paso 4, la ronda.** Sienta a $P_1, P_2, \dots, P_j$ en ronda en ese orden. Vecinos consecutivos son amigos (es una cadena) y $P_j$, que queda junto a $P_1$, también. Son $j \ge d + 1$ personas. $\blacksquare$
 
+[[M01-ej-ronda]]
+
 > **Qué aprender:** el objeto extremo da información sobre **sus vecinos**: los amigos de la punta de la cadena más larga no pueden estar afuera.
 
 ## Ejemplo 5: rojos y azules sin cruces
@@ -97,6 +101,8 @@ El objeto extremo te da una desigualdad gratis: "**nadie** es mayor que él". El
 **Paso 1, qué medir.** Hay finitas formas de emparejar. Para cada una, suma las longitudes de sus $n$ segmentos. Toma el emparejamiento de **suma mínima**.
 
 **Paso 2, suponer un cruce.** Supón que $R_1A_1$ y $R_2A_2$ se cruzan en un punto $O$.
+
+[[M01-ej-cruce]]
 
 **Paso 3, intercambiar.** Cambia a $R_1A_2$ y $R_2A_1$. Por la desigualdad triangular en los triángulos $R_1OA_2$ y $R_2OA_1$:
 $$R_1A_2 < R_1O + OA_2, \qquad R_2A_1 < R_2O + OA_1.$$

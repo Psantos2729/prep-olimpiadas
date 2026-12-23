@@ -24,6 +24,8 @@ Por $n + 1$ puntos con abscisas distintas pasa **exactamente un** polinomio de g
 
 **Un ejemplo muy simple.** Por $2$ puntos pasa una sola recta (grado $1$). Por $(0, 1)$ y $(1, 3)$: $P(x) = 2x + 1$, y no hay otra.
 
+[[M03-interpolar]]
+
 ## Para qué sirve y cuál es el objetivo
 
 - El **lema** sirve para descartar polinomios imposibles y para encontrar enteros desconocidos: convierte datos en divisibilidades.

@@ -6,17 +6,24 @@ El círculo es la figura más simétrica que hay: todos sus puntos están a la m
 
 - **Circunferencia:** los puntos a distancia $r$ (el **radio**) de un punto $O$ (el **centro**). El **círculo** es la región de adentro.
 - **Diámetro:** cuerda que pasa por el centro; mide $2r$. **Cuerda:** segmento entre dos puntos de la circunferencia.
+  [[M17-circulo]]
 - **Arco:** pedazo de circunferencia entre dos puntos.
+  [[M17-arco]]
 - **Ángulo central:** con vértice en el centro. **Ángulo inscrito:** con vértice sobre la circunferencia y lados que son cuerdas.
+  [[M17-central]] [[M17-inscrito]]
 - **Tangente:** recta que toca la circunferencia en un solo punto.
+  [[M17-tangente]]
 - **$\pi$:** el número $3{,}14159\ldots$, lo que mide la circunferencia dividida entre su diámetro.
 - **Reflexión** en una recta: mover cada punto al otro lado, a la misma distancia, como un espejo. **Rotación:** girar alrededor de un punto. **Traslación:** deslizar todo en la misma dirección.
+  [[M17-reflexion]] [[M17-rotacion]] [[M17-traslacion]]
 
 ## Las reglas
 
 1. Longitud de la circunferencia: $2\pi r$. Área del círculo: $\pi r^2$.
 2. Un ángulo inscrito mide **la mitad** del ángulo central que abarca el mismo arco.
+   [[M17-mitad]]
 3. Un ángulo inscrito que abarca un diámetro mide $90^\circ$.
+   [[M17-semicirculo]]
 4. La tangente es perpendicular al radio en el punto de contacto.
 5. Reflexiones, rotaciones y traslaciones **no cambian** longitudes, ángulos ni áreas.
 
@@ -43,6 +50,8 @@ Los círculos aparecen en problemas de áreas sombreadas y, sobre todo, como fá
 
 **Problema.** $A$, $B$, $C$ están en una circunferencia de centro $O$, y $O$ está sobre la cuerda $AC$ (es decir, $AC$ es diámetro). Prueba que $\angle BOC = 2\angle BAC$.
 
+[[M17-inscrito-prueba]]
+
 **Paso 1, radios.** $OA = OB$ porque los dos son radios. El triángulo $OAB$ es isósceles: $\angle OBA = \angle OAB = x$.
 
 **Paso 2, exterior.** $\angle BOC$ es el ángulo exterior del triángulo $OAB$ en $O$ (porque $A$, $O$, $C$ están en línea). Vale $x + x = 2x$.
@@ -54,6 +63,8 @@ Los círculos aparecen en problemas de áreas sombreadas y, sobre todo, como fá
 ## Ejemplo 2: el ángulo recto sobre el diámetro
 
 **Problema.** $AB$ es diámetro de una circunferencia de radio $5$ y $C$ un punto de ella con $AC = 6$. Halla $BC$ y el área de $ABC$.
+
+[[M17-ej-diametro]]
 
 **Paso 1, ángulo recto.** $\angle ACB$ abarca el diámetro: mide $90^\circ$ (regla 3; es la mitad del ángulo llano central).
 
@@ -67,6 +78,8 @@ Los círculos aparecen en problemas de áreas sombreadas y, sobre todo, como fá
 
 **Problema.** Un cuadrado de lado $4$. Con centro en cada vértice se dibuja un cuarto de círculo de radio $2$ dentro del cuadrado. ¿Qué área del cuadrado queda sin cubrir?
 
+[[M17-ej-sombreada]]
+
 **Paso 1, las piezas.** Cada cuarto de círculo tiene área $\frac{\pi \cdot 2^2}{4} = \pi$. No se enciman: cada uno llega solo hasta la mitad de los lados.
 
 **Paso 2, restar.** $16 - 4\pi \approx 3{,}43$.
@@ -76,6 +89,8 @@ Los círculos aparecen en problemas de áreas sombreadas y, sobre todo, como fá
 ## Ejemplo 4: la tangente
 
 **Problema.** Desde un punto $P$ a distancia $13$ del centro $O$ de una circunferencia de radio $5$ se traza una tangente que toca en $T$. Halla $PT$.
+
+[[M17-ej-tangente]]
 
 **Paso 1, el ángulo recto.** El radio $OT$ es perpendicular a la tangente: $\angle OTP = 90^\circ$.
 
@@ -89,6 +104,8 @@ Los círculos aparecen en problemas de áreas sombreadas y, sobre todo, como fá
 
 **Paso 1, reflejar.** Refleja $B$ en el río: $B'$ queda al otro lado, a $5$ km. Para cualquier punto $R$ del río, $RB = RB'$ (la reflexión no cambia distancias).
 
+[[M17-ej-rio]]
+
 **Paso 2, convertir.** El camino $AR + RB$ mide lo mismo que $AR + RB'$. Entre $A$ y $B'$ el camino más corto es la recta, y la recta $AB'$ cruza el río: ese cruce es el mejor $R$.
 
 **Paso 3, medir.** De $A$ a $B'$ hay $6$ km a lo largo del río y $3 + 5 = 8$ km de lado a lado. Pitágoras: $\sqrt{36 + 64} = 10$ km.
@@ -98,6 +115,8 @@ Los círculos aparecen en problemas de áreas sombreadas y, sobre todo, como fá
 ## Inténtalo tú
 
 $A$, $B$, $C$ están en una circunferencia de centro $O$ y $\angle AOB = 130^\circ$, con $C$ en el arco grande. ¿Cuánto mide $\angle ACB$?
+
+[[M17-try4]]
 
 <details><summary>Pista</summary>
 

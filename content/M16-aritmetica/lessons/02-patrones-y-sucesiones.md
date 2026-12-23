@@ -11,6 +11,7 @@ Muchos problemas preguntan por un número que está "muy lejos": la última cifr
 - **Periódica:** se repite en un ciclo. Las últimas cifras de $2, 4, 8, 16, 32, 64, \dots$ son $2, 4, 8, 6, 2, 4, 8, 6, \dots$: ciclo de largo $4$.
 - **Última cifra:** la de las unidades. Solo depende de las últimas cifras de lo que multiplicas: la última cifra de $37 \cdot 48$ es la de $7 \cdot 8 = 56$, o sea $6$.
 - **Números triangulares:** $1, 3, 6, 10, 15, \dots$ Son $1$, $1 + 2$, $1 + 2 + 3$, … Se llaman así porque se pueden acomodar puntos en forma de triángulo.
+  [[M16-triangulares]]
 
 ## Para qué sirve y cuál es el objetivo
 

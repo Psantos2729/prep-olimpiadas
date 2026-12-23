@@ -5,19 +5,29 @@ La geometría de olimpiada empieza con muy pocas reglas sobre ángulos. Con ella
 ## Las palabras que vamos a usar
 
 - **Ángulo:** la abertura entre dos semirrectas que salen del mismo punto (el **vértice**). Se mide en grados; una vuelta completa son $360^\circ$.
+  [[M17-vertice]]
 - **Ángulo llano:** el de una línea recta, $180^\circ$. **Recto:** $90^\circ$.
+  [[M17-llano]] [[M17-recto]]
 - **$\angle ABC$:** el ángulo con vértice en $B$, entre $BA$ y $BC$. La letra del medio es el vértice.
+  [[M17-angulo]]
 - **Paralelas:** rectas que nunca se cortan. Una **transversal** es una recta que las corta a las dos.
+  [[M17-paralelas]]
 - **Triángulo isósceles:** tiene dos lados iguales; los ángulos opuestos a esos lados también son iguales. **Equilátero:** tres lados iguales, tres ángulos de $60^\circ$.
+  [[M17-isosceles]] [[M17-equilatero]]
 - **Ángulo exterior** de un triángulo: el que se forma al prolongar un lado hacia afuera.
+  [[M17-exterior]]
 
 ## Las reglas
 
 1. Ángulos que forman una recta suman $180^\circ$. Alrededor de un punto suman $360^\circ$.
+   [[M17-recta-suma]] [[M17-vuelta-suma]]
 2. **Opuestos por el vértice** (los que forman dos rectas que se cruzan, uno enfrente del otro) son iguales.
+   [[M17-opuestos]]
 3. Con dos paralelas y una transversal, los **ángulos alternos** (en lados opuestos de la transversal, entre las paralelas, en forma de Z) son iguales, y los **correspondientes** (en la misma posición en cada cruce, en forma de F) también.
+   [[M17-alternos]] [[M17-correspondientes]]
 4. Los ángulos de un triángulo suman $180^\circ$.
 5. Un ángulo exterior de un triángulo es igual a la suma de los dos interiores que no están a su lado.
+   [[M17-exterior-suma]]
 
 **Un ejemplo muy simple.** Un triángulo tiene ángulos de $50^\circ$ y $70^\circ$. El tercero es $180^\circ - 50^\circ - 70^\circ = 60^\circ$. El exterior junto al de $60^\circ$ mide $180^\circ - 60^\circ = 120^\circ = 50^\circ + 70^\circ$, como dice la regla 5.
 
@@ -45,6 +55,8 @@ Casi todo problema de geometría pide un ángulo o usa uno. El objetivo es **"pe
 
 **Paso 1, una línea auxiliar.** Por $A$ traza la recta paralela a $BC$.
 
+[[M17-suma-paralela]]
+
 **Paso 2, alternos.** La recta $AB$ es transversal a las dos paralelas. El ángulo entre $AB$ y la nueva recta (del lado de $B$) es igual a $\angle B$: son alternos (forma de Z). Igual, del otro lado, aparece un ángulo igual a $\angle C$.
 
 **Paso 3, la recta.** En $A$, sobre la nueva recta, quedan tres ángulos seguidos: el igual a $\angle B$, el propio $\angle A$ y el igual a $\angle C$. Forman una recta: suman $180^\circ$.
@@ -54,6 +66,8 @@ Casi todo problema de geometría pide un ángulo o usa uno. El objetivo es **"pe
 ## Ejemplo 2: isósceles encadenados
 
 **Problema.** En el triángulo $ABC$, $AB = AC$ y $\angle A = 40^\circ$. ¿Cuánto mide $\angle B$?
+
+[[M17-ej2]]
 
 **Paso 1, isósceles.** $AB = AC$, así que los ángulos opuestos a esos lados son iguales: $\angle C = \angle B$.
 
@@ -66,6 +80,8 @@ Casi todo problema de geometría pide un ángulo o usa uno. El objetivo es **"pe
 ## Ejemplo 3: el ángulo exterior
 
 **Problema.** En el triángulo $ABC$ se prolonga $BC$ más allá de $C$ hasta un punto $D$. Si $\angle A = 35^\circ$ y $\angle ACD = 110^\circ$, ¿cuánto mide $\angle B$?
+
+[[M17-ej3]]
 
 **Paso 1, qué es $\angle ACD$.** Es el ángulo exterior en $C$.
 
@@ -81,6 +97,8 @@ Casi todo problema de geometría pide un ángulo o usa uno. El objetivo es **"pe
 
 **Paso 1, la idea.** Por $P$ traza una tercera recta paralela a $r$ y $s$. Parte el ángulo $\angle APB$ en dos.
 
+[[M17-ej4]]
+
 **Paso 2, la parte de arriba.** La parte entre $PA$ y la recta nueva es alterna al ángulo de $30^\circ$: mide $30^\circ$.
 
 **Paso 3, la de abajo.** Igual, la parte entre la recta nueva y $PB$ mide $45^\circ$.
@@ -92,6 +110,8 @@ Casi todo problema de geometría pide un ángulo o usa uno. El objetivo es **"pe
 ## Ejemplo 5: perseguir con una incógnita
 
 **Problema.** En el triángulo $ABC$ con $AB = AC$, el punto $D$ está en $AC$ y cumple $BD = BC = AD$. ¿Cuánto mide $\angle A$?
+
+[[M17-ej5]]
 
 **Paso 1, llamar $x$.** Sea $\angle A = x$.
 
@@ -108,6 +128,8 @@ Casi todo problema de geometría pide un ángulo o usa uno. El objetivo es **"pe
 ## Inténtalo tú
 
 En el triángulo $ABC$, la bisectriz del ángulo $B$ (la recta que lo parte en dos iguales) y la del ángulo $C$ se cortan en $I$. Si $\angle A = 70^\circ$, ¿cuánto mide $\angle BIC$?
+
+[[M17-try1]]
 
 <details><summary>Pista</summary>
 

@@ -18,6 +18,7 @@ $$x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}.$$
 - Si $\Delta > 0$: dos raíces reales distintas.
 - Si $\Delta = 0$: una raíz doble, $x = -\frac{b}{2a}$.
 - Si $\Delta < 0$: ninguna raíz real (hay dos complejas).
+  [[M03-discriminante]]
 
 **De dónde sale.** Divide entre $a$: $x^2 + \frac{b}{a}x = -\frac{c}{a}$. Completa el cuadrado: $\left(x + \frac{b}{2a}\right)^2 = \frac{b^2}{4a^2} - \frac{c}{a} = \frac{b^2 - 4ac}{4a^2}$. Saca raíz de los dos lados y despeja $x$.
 

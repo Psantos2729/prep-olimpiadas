@@ -16,6 +16,8 @@ Contar bien es la base de toda la combinatoria. El objetivo es tener un **criter
 
 **Un ejemplo muy simple.** ¿Cuántos rectángulos (de cualquier tamaño) hay en una tira de $1 \times 4$ cuadritos? Clasifica por largo: de largo $1$ hay $4$, de largo $2$ hay $3$, de largo $3$ hay $2$, de largo $4$ hay $1$. Total $4 + 3 + 2 + 1 = 10$.
 
+[[M18-tira]]
+
 ## La receta
 
 1. Elige un criterio: tamaño, posición de una esquina, cuántas piezas usa.
@@ -33,6 +35,8 @@ Contar bien es la base de toda la combinatoria. El objetivo es tener un **criter
 
 **Problema.** ¿Cuántos cuadrados de cualquier tamaño hay en una cuadrícula de $4 \times 4$?
 
+[[M18-ej-cuadrados]]
+
 **Paso 1, clasificar por tamaño.** Los lados pueden medir $1$, $2$, $3$ o $4$.
 
 **Paso 2, contar cada tamaño.** Un cuadrado de lado $k$ se decide por su esquina de arriba a la izquierda. Esa esquina puede estar en $5 - k$ columnas y $5 - k$ filas: hay $(5 - k)^2$. Lado $1$: $16$. Lado $2$: $9$. Lado $3$: $4$. Lado $4$: $1$.
@@ -44,6 +48,8 @@ Contar bien es la base de toda la combinatoria. El objetivo es tener un **criter
 ## Ejemplo 2: rectángulos en una cuadrícula
 
 **Problema.** ¿Cuántos rectángulos hay en una cuadrícula de $3 \times 3$?
+
+[[M18-ej-rectangulos]]
 
 **Paso 1, otra forma de ver un rectángulo.** Todo rectángulo queda definido por sus **dos** líneas verticales (izquierda y derecha) y sus **dos** líneas horizontales (arriba y abajo).
 
@@ -58,6 +64,8 @@ Contar bien es la base de toda la combinatoria. El objetivo es tener un **criter
 ## Ejemplo 3: triángulos en un abanico
 
 **Problema.** Desde el vértice $A$ de un triángulo salen $3$ segmentos hasta el lado opuesto $BC$, partiéndolo en $4$ pedazos. ¿Cuántos triángulos hay en el dibujo?
+
+[[M18-ej-abanico]]
 
 **Paso 1, qué forma tiene un triángulo aquí.** Todos los triángulos tienen vértice en $A$ y su base sobre $BC$. Un triángulo es una elección de **dos** de los $5$ puntos que hay en $BC$ (los extremos $B$, $C$ y los $3$ de en medio).
 

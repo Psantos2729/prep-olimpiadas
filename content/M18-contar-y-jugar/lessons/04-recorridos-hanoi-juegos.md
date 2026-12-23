@@ -6,9 +6,13 @@ Tres clásicos que aparecen una y otra vez: dibujar una figura sin levantar el l
 
 - **Red** (o grafo): puntos (**vértices**) unidos por líneas (**aristas**).
 - **Grado** de un vértice: cuántas aristas salen de él.
+  [[M18-red]]
 - **Recorrido de Euler:** camino que pasa por **todas las aristas** una sola vez (dibujar sin levantar el lápiz ni repetir trazo).
+  [[M18-euler]]
 - **Recorrido de Hamilton:** camino que pasa por **todos los vértices** una sola vez.
+  [[M18-hamilton]]
 - **Torre de Hanoi:** $n$ discos de tamaños distintos en una de tres varillas, del más grande abajo al más chico arriba. Se mueven de uno en uno, nunca uno grande sobre uno chico, y hay que pasar la torre a otra varilla.
+  [[M18-hanoi]]
 - **Posición ganadora:** desde ella, quien juega puede ganar haga lo que haga el rival. **Perdedora:** cualquier jugada deja al rival en una ganadora.
 
 ## Para qué sirve y cuál es el objetivo
@@ -51,6 +55,8 @@ Son modelos de muchos problemas: rutas, rompecabezas con pasos, juegos. El objet
 
 **Problema.** La "casita" es un cuadrado con sus dos diagonales y un techo triangular encima (el lado de arriba del cuadrado es la base del techo). ¿Se puede dibujar sin levantar el lápiz?
 
+[[M18-ej-casita]]
+
 **Paso 1, grados.** Esquinas de abajo: lado de abajo, lado vertical y una diagonal: $3$ cada una. Esquinas de arriba: lado de arriba, lado vertical, una diagonal y un lado del techo: $4$ cada una. Punta del techo: $2$. Centro (donde se cruzan las diagonales): $4$.
 
 **Paso 2, contar impares.** Solo las dos esquinas de abajo: $2$. Sí se puede.
@@ -66,6 +72,8 @@ Son modelos de muchos problemas: rutas, rompecabezas con pasos, juegos. El objet
 **Paso 1, casos chicos.** $1$ disco: $1$ movimiento. $2$ discos: el chico a un lado, el grande al destino, el chico encima: $3$.
 
 **Paso 2, cómo se arma el caso $n$.** Para mover el disco más grande, todos los demás ($n - 1$ discos) deben estar en la otra varilla. Entonces: mover $n - 1$ discos fuera, mover el grande, volver a poner los $n - 1$ encima. Si $h_n$ es el número de movimientos, $h_n = 2h_{n-1} + 1$.
+
+[[M18-ej-hanoi]]
 
 **Paso 3, calcular.** $h_1 = 1$, $h_2 = 3$, $h_3 = 7$, $h_4 = 15$, $h_5 = 31$.
 
@@ -94,6 +102,8 @@ Son modelos de muchos problemas: rutas, rompecabezas con pasos, juegos. El objet
 **Paso 1, la jugada del centro.** El primero pone su moneda justo en el centro de la mesa.
 
 **Paso 2, copiar.** Después, cada vez que el rival pone una moneda, el primero pone otra en el punto **simétrico** respecto al centro.
+
+[[M18-ej-mesa]]
 
 **Paso 3, siempre se puede copiar.** Si el lugar del rival estaba libre, su simétrico también lo estaba antes (la mesa ocupada es simétrica después de cada jugada del primero), y no choca con la moneda del rival porque el centro ya está ocupado.
 

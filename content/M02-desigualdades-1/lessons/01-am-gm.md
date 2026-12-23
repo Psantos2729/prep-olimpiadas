@@ -20,6 +20,8 @@ con igualdad **si y solo si todos son iguales**. En palabras: el promedio siempr
 
 **Por qué es cierta con dos números.** $(\sqrt a - \sqrt b)^2 \ge 0$ porque un cuadrado nunca es negativo. Desarrollando: $a - 2\sqrt{ab} + b \ge 0$, o sea $\frac{a + b}{2} \ge \sqrt{ab}$. Hay igualdad cuando $\sqrt a - \sqrt b = 0$, es decir $a = b$.
 
+[[M02-am-gm]]
+
 ## Para qué sirve y cuál es el objetivo
 
 AM-GM convierte una **suma** en un **producto** (o al revés):

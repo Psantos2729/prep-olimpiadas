@@ -168,6 +168,8 @@ $$S_{n+1} \le 2 - \frac1n + \frac1n - \frac{1}{n+1} = 2 - \frac{1}{n+1}.$$
 
 **Paso 4, el puente.** Toma uno de $2^{n+1} \times 2^{n+1}$ y pártelo por la mitad en ambas direcciones: quedan **4 cuadrantes** de $2^n \times 2^n$. El hueco cae en uno; los otros tres están completos, así que la hipótesis aún no les aplica (necesita un hueco). Truco: en el centro del tablero se tocan las 4 esquinas de los cuadrantes; coloca **una L** que tape la casilla de esquina de cada uno de los **tres** cuadrantes completos.
 
+[[M00-ej-ele]]
+
 **Paso 5, aplicar la hipótesis.** Ahora cada cuadrante tiene exactamente una casilla "no disponible" (el hueco original o la tapada por la L). Por hipótesis, cada uno se cubre con L. Juntando todo, el tablero grande queda cubierto. $\blacksquare$
 
 > **Qué aprender:** la inducción también **construye**. La clave fue partir el problema grande en copias del pequeño **con la misma forma** que pide la hipótesis.

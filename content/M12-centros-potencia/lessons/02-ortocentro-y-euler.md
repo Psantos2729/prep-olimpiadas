@@ -5,18 +5,26 @@ Un triángulo tiene varios "centros" y, sorprendentemente, están relacionados e
 ## Las palabras que vamos a usar
 
 - **Circuncentro** $O$: centro de la circunferencia por $A$, $B$, $C$ (radio $R$). **Baricentro** $G$: corte de las medianas; divide cada una en razón $2 : 1$ desde el vértice. **Ortocentro** $H$: corte de las alturas.
+  [[M12-circuncentro]] [[M12-baricentro]] [[M11-ortocentro]]
 - **Antípoda** de $A$: el punto $A'$ de la circunferencia con $AA'$ diámetro.
+  [[M12-antipoda]]
 - **Paralelogramo:** cuadrilátero con lados opuestos paralelos. Sus **diagonales se cortan en su punto medio**.
+  [[M17-paralelogramo-reglas]]
 - **Base media:** el segmento que une los puntos medios de dos lados es paralelo al tercero y mide la mitad.
+  [[M11-base-media]]
 - **Mediana a la hipotenusa:** en un triángulo rectángulo, el punto medio de la hipotenusa está a la misma distancia de los tres vértices (es el centro de la circunferencia de Tales), así que esa mediana mide la mitad de la hipotenusa.
+  [[M12-mediana-hipotenusa]]
 - **Trapecio isósceles:** dos lados paralelos y los otros dos iguales. Siempre es **cíclico**.
+  [[M12-trapecio-isosceles]]
 
 **Un ejemplo muy simple.** En el triángulo rectángulo con catetos $6$ y $8$, la hipotenusa mide $10$ y la mediana a ella mide $5$.
 
 ## Los dos teoremas
 
 - **Recta de Euler:** $O$, $G$, $H$ están alineados y $HG = 2\,GO$.
+  [[M12-euler]]
 - **Circunferencia de los nueve puntos:** pasa por los puntos medios de los lados, los pies de las alturas y los puntos medios de $AH$, $BH$, $CH$. Su centro es el punto medio de $OH$ y su radio es $\frac R2$.
+  [[M12-nueve]]
 
 **Un ejemplo muy simple.** En el equilátero, $O$, $G$ y $H$ son el mismo punto, así que la recta de Euler "colapsa"; los pies de las alturas coinciden con los puntos medios.
 
@@ -28,6 +36,8 @@ Un **vector** $\vec A$ es la flecha del origen al punto $A$; en coordenadas, $\v
 - $\vec u \cdot \vec u = |\vec u|^2$, el largo al cuadrado. Así, la distancia al cuadrado entre $A$ y $B$ es $|\vec A - \vec B|^2$.
 
 **Un ejemplo muy simple.** $(3, 4) \cdot (-4, 3) = -12 + 12 = 0$: perpendiculares. Y $(3, 4) \cdot (3, 4) = 25 = 5^2$.
+
+[[M12-vector]]
 
 ## Para qué sirve y cuál es el objetivo
 
@@ -48,6 +58,8 @@ Relacionar $H$ con $O$ y con los puntos medios. El objetivo suele ser una iguald
 
 **Problema.** Sea $M$ el punto medio de $BC$. Prueba que $AH = 2\,OM$.
 
+[[M12-ej-ah2om]]
+
 **Paso 1, el antípoda.** Sea $A'$ el antípoda de $A$. Por Tales, $\angle ABA' = 90^\circ$ y $\angle ACA' = 90^\circ$: $A'B \perp AB$ y $A'C \perp AC$.
 
 **Paso 2, paralelas.** $CH$ es altura: $CH \perp AB$. Dos rectas perpendiculares a $AB$ son paralelas: $A'B \parallel CH$. Igual $A'C \parallel BH$.
@@ -61,6 +73,8 @@ Relacionar $H$ con $O$ y con los puntos medios. El objetivo suele ser una iguald
 ## Ejemplo 2: la recta de Euler
 
 **Problema.** Prueba que $O$, $G$, $H$ están alineados y que $HG = 2\,GO$.
+
+[[M12-ej-euler]]
 
 **Paso 1, paralelas.** $AH \perp BC$ (altura) y $OM \perp BC$ ($O$ está en la mediatriz de $BC$). Así $AH \parallel OM$, y por el ejemplo 1 $AH = 2\,OM$.
 
@@ -89,6 +103,8 @@ Así $AP \perp BC$: $P$ está en la altura desde $A$.
 ## Ejemplo 4: los nueve puntos
 
 **Problema.** Prueba que los puntos medios $M_a$, $M_b$, $M_c$ de $BC$, $CA$, $AB$ y el pie $D$ de la altura desde $A$ están en una circunferencia.
+
+[[M12-ej-nueve]]
 
 **Paso 1, un trapecio.** Base media: $M_bM_c \parallel BC$, y $D$, $M_a$ están en $BC$. Así $M_cM_bM_aD$ tiene dos lados paralelos (si $D = M_a$ no hay nada que probar).
 

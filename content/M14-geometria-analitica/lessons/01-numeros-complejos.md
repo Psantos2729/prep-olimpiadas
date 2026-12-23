@@ -8,7 +8,9 @@ Los números complejos son puntos del plano con los que se puede **multiplicar**
 - **Complejo:** $z = x + yi$ con $x$, $y$ reales. Lo dibujamos como el punto $(x, y)$. $x$ es la **parte real**, $y$ la **parte imaginaria**. Si $x = 0$, es **imaginario puro**.
 - Se suman coordenada a coordenada y se multiplican con la distributiva usando $i^2 = -1$.
 - **Módulo** $|z| = \sqrt{x^2 + y^2}$: la distancia al origen. **Argumento** $\theta$: el ángulo que forma con el eje $x$ positivo.
+  [[M14-complejo]]
 - **Conjugado** $\bar z = x - yi$: el reflejo sobre el eje $x$. Cumple $z\bar z = x^2 + y^2 = |z|^2$, y $z$ es real si y solo si $z = \bar z$.
+  [[M14-conjugado]]
 - **Radianes:** otra unidad de ángulos, con $\pi$ radianes $= 180^\circ$. Así $2\pi = 360^\circ$ y $\frac{\pi}{3} = 60^\circ$.
 - **Producto** $\prod_{k=1}^{n} a_k = a_1 a_2 \cdots a_n$ (como $\sum$, pero multiplicando).
 
@@ -22,6 +24,8 @@ $$re^{i\alpha} \cdot se^{i\beta} = rs\,e^{i(\alpha + \beta)}:$$
 
 **Un ejemplo muy simple.** $i \cdot (3 + 4i) = 3i + 4i^2 = -4 + 3i$: el punto $(3, 4)$ girado $90^\circ$ queda en $(-4, 3)$. Y $(e^{i\pi/4})^2 = e^{i\pi/2} = i$.
 
+[[M14-girar]]
+
 ## Raíces de la unidad
 
 Las **raíces $n$-ésimas de la unidad** son los $z$ con $z^n = 1$. Por la regla de los ángulos, son $1, \omega, \omega^2, \dots, \omega^{n-1}$ con $\omega = e^{2\pi i/n}$: los vértices de un $n$-ágono regular en la circunferencia de radio $1$. Cumplen:
@@ -29,6 +33,7 @@ Las **raíces $n$-ésimas de la unidad** son los $z$ con $z^n = 1$. Por la regla
 - $x^n - 1 = (x - 1)(x - \omega)\cdots(x - \omega^{n-1})$ (son las $n$ raíces del polinomio).
 - $1 + \omega^k + \omega^{2k} + \dots + \omega^{(n-1)k}$ vale $n$ si $n \mid k$ y $0$ si no.
 - Si $\gcd(k, n) = 1$, las potencias de $\omega^k$ recorren **todas** las raíces (solo las reordenan).
+  [[M14-raices]]
 
 **Un ejemplo muy simple.** Para $n = 4$: $\omega = i$ y las raíces son $1, i, -1, -i$ (un cuadrado). Su suma es $0$. ✓ Y $(x-1)(x-i)(x+1)(x+i) = (x^2 - 1)(x^2 + 1) = x^4 - 1$. ✓
 
@@ -108,6 +113,8 @@ Convertir giros en multiplicaciones, y sumas o productos sobre un polígono regu
 ## Ejemplo 5: una rotación
 
 **Problema.** Sobre los lados $AB$ y $AC$ de un triángulo se construyen hacia afuera los cuadrados $ABDE$ y $ACFG$ (con $E$ y $G$ junto a $A$). Prueba que $BG = CE$ y que $BG \perp CE$.
+
+[[M14-ej-cuadrados]]
 
 **Paso 1, coordenadas.** Pon $A = 0$ y llama $b$, $c$, $e$, $g$ a los puntos. $AE$ es $AB$ girado $90^\circ$ y $AG$ es $AC$ girado $90^\circ$ en el sentido contrario. Con la orientación adecuada: $e = ib$ y $g = -ic$.
 

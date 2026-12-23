@@ -19,7 +19,7 @@ const CHAPTER = { lesson: 'I · Lecciones', problem: 'II · Pruebas', exam: 'III
 /** Detalle del módulo: un camino que baja por la escena, de las lecciones a los problemas y al examen. */
 export function ModulePage() {
   const { moduleId = '' } = useParams();
-  const { exams, lessonsRead, problems } = useProgress();
+  const { exams, lessonsRead, problems, quizRight } = useProgress();
   const mod = getModule(moduleId);
   if (!mod) return <p className="center muted">No existe el módulo {moduleId}.</p>;
 
@@ -37,7 +37,8 @@ export function ModulePage() {
   const card = (s: Step, i: number) => {
     if (s.kind === 'lesson') {
       const l = lessons.find((x) => x.id === s.id)!;
-      return { to: `/leccion/${l.id}`, kicker: `Lección ${lessons.indexOf(l) + 1}`, title: l.title, mark: String(lessons.indexOf(l) + 1) };
+      const quiz = l.quiz && s.state !== 'done' ? ` · cierre ${quizRight[l.id]?.length ?? 0}/${l.quiz.length}` : '';
+      return { to: `/leccion/${l.id}`, kicker: `Lección ${lessons.indexOf(l) + 1}${quiz}`, title: l.title, mark: String(lessons.indexOf(l) + 1) };
     }
     if (s.kind === 'problem') {
       const p = practice.find((x) => x.id === s.id)!;

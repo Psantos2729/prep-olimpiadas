@@ -11,11 +11,13 @@ export function parseBackup(text: string): ProgressData {
     throw new Error('El archivo no es un JSON válido.');
   }
   if (!isObj(data) || ![1, 2, 3, 4].includes(data.version as number)) throw new Error('No es un respaldo de esta app.');
-  const { lessonsRead, quizzesPassed = [], problems, exams, history = [], reviews = {}, notes = [], calibration = [], cold = [], mocks = [], lastBackupAt } = data;
+  const { lessonsRead, quizzesPassed = [], quizRight = {}, problems, exams, history = [], reviews = {}, notes = [], calibration = [], cold = [], mocks = [], lastBackupAt } = data;
   if (!Array.isArray(lessonsRead) || !lessonsRead.every((x) => typeof x === 'string'))
     throw new Error('El respaldo tiene las lecciones dañadas.');
   if (!Array.isArray(quizzesPassed) || !quizzesPassed.every((x) => typeof x === 'string'))
     throw new Error('El respaldo tiene los cierres dañados.');
+  if (!isObj(quizRight) || !Object.values(quizRight).every((r) => Array.isArray(r) && r.every((x) => typeof x === 'number')))
+    throw new Error('El respaldo tiene los cierres a medias dañados.');
   if (!isObj(problems) || !Object.values(problems).every((p) => isObj(p) && typeof p.solved === 'boolean'))
     throw new Error('El respaldo tiene los problemas dañados.');
   if (!isObj(exams) || !Object.values(exams).every((e) => isObj(e) && typeof e.best === 'number'))
@@ -35,7 +37,7 @@ export function parseBackup(text: string): ProgressData {
   if (!Array.isArray(mocks) || !mocks.every((m) => isObj(m) && Array.isArray(m.ids) && Array.isArray(m.scores)
     && typeof m.at === 'string'))
     throw new Error('El respaldo tiene los simulacros dañados.');
-  return migrate({ lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, cold, mocks, ...(typeof lastBackupAt === 'string' ? { lastBackupAt } : {}) });
+  return migrate({ lessonsRead, quizzesPassed, quizRight, problems, exams, history, reviews, notes, calibration, cold, mocks, ...(typeof lastBackupAt === 'string' ? { lastBackupAt } : {}) });
 }
 
 export const backupFileName = (d = new Date()) => `prep-olimpiadas-${d.toISOString().slice(0, 10)}.json`;

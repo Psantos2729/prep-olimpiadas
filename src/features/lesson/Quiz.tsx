@@ -24,10 +24,10 @@ export const shuffled = (n: number) => {
 
 type Verdict = { ok: boolean; msg?: string };
 
-function Question({ q, n, onOk }: { q: QuizQuestion; n: number; onOk: () => void }) {
+function Question({ q, n, solved, onOk }: { q: QuizQuestion; n: number; solved: boolean; onOk: () => void }) {
   const [order, setOrder] = useState(() => shuffled(q.options?.length ?? 0));
-  const [value, setValue] = useState('');
-  const [verdict, setVerdict] = useState<Verdict>();
+  const [value, setValue] = useState(solved ? String(q.answer) : '');
+  const [verdict, setVerdict] = useState<Verdict | undefined>(solved ? { ok: true } : undefined);
 
   function check() {
     try {
@@ -86,13 +86,7 @@ function Question({ q, n, onOk }: { q: QuizQuestion; n: number; onOk: () => void
 }
 
 /** "Comprueba lo que aprendiste": la lección se completa al acertar todas las preguntas. */
-export function Quiz({ questions, passed, onPass }: { questions: QuizQuestion[]; passed: boolean; onPass: () => void }) {
-  const [right, setRight] = useState<number[]>([]);
-  function ok(i: number) {
-    const next = right.includes(i) ? right : [...right, i];
-    setRight(next);
-    if (next.length === questions.length) onPass();
-  }
+export function Quiz({ questions, passed, right, onRight }: { questions: QuizQuestion[]; passed: boolean; right: number[]; onRight: (i: number) => void }) {
   return (
     <section className="panel quiz" aria-label="Preguntas de cierre">
       <div className="row between">
@@ -101,7 +95,7 @@ export function Quiz({ questions, passed, onPass }: { questions: QuizQuestion[];
           {passed ? 'Cierre aprobado' : `Cierre pendiente · ${right.length} de ${questions.length}`}
         </span>
       </div>
-      {questions.map((q, i) => <Question key={i} q={q} n={i + 1} onOk={() => ok(i)} />)}
+      {questions.map((q, i) => <Question key={i} q={q} n={i + 1} solved={right.includes(i)} onOk={() => onRight(i)} />)}
     </section>
   );
 }

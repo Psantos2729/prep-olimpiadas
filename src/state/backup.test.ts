@@ -24,6 +24,7 @@ describe('parseBackup', () => {
     ['no JSON', 'hola'],
     ['otra versión', '{"version":5}'],
     ['cierres dañados', '{"version":4,"lessonsRead":[],"quizzesPassed":[1],"problems":{},"exams":{}}'],
+    ['cierres a medias dañados', '{"version":4,"lessonsRead":[],"quizRight":{"a":1},"problems":{},"exams":{}}'],
     ['cuaderno dañado', '{"version":3,"lessonsRead":[],"problems":{},"exams":{},"notes":[{"id":"a","fields":{"x":1}}]}'],
     ['historial dañado', '{"version":2,"lessonsRead":[],"problems":{},"exams":{},"history":[{}]}'],
     ['lecciones dañadas', '{"version":1,"lessonsRead":[1],"problems":{},"exams":{}}'],

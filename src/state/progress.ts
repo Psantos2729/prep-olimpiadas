@@ -78,6 +78,7 @@ export interface ProgressData {
   version: 4;
   lessonsRead: string[]; // lecciones completadas (las que tienen cierre, al aprobarlo)
   quizzesPassed: string[]; // lecciones cuyo cierre se aprobó
+  quizRight: Record<string, number[]>; // cierres a medias: preguntas ya acertadas por lección (sin subir version)
   problems: Record<string, ProblemResult>;
   exams: Record<string, ExamRecord>;
   history: Attempt[];
@@ -89,12 +90,13 @@ export interface ProgressData {
   lastBackupAt?: string;
 }
 
-export const EMPTY: ProgressData = { version: 4, lessonsRead: [], quizzesPassed: [], problems: {}, exams: {}, history: [], reviews: {}, notes: [], calibration: [], cold: [], mocks: [] };
+export const EMPTY: ProgressData = { version: 4, lessonsRead: [], quizzesPassed: [], quizRight: {}, problems: {}, exams: {}, history: [], reviews: {}, notes: [], calibration: [], cold: [], mocks: [] };
 
 /** Versión 1 → 2: historial y repasos vacíos. 2 → 3: cuaderno vacío. 3 → 4: ningún cierre aprobado. */
 export const migrate = (old: Record<string, unknown>): ProgressData => ({
   ...EMPTY, ...old, version: 4,
   quizzesPassed: (old.quizzesPassed as string[]) ?? [],
+  quizRight: (old.quizRight as ProgressData['quizRight']) ?? {},
   history: (old.history as Attempt[]) ?? [],
   reviews: (old.reviews as ProgressData['reviews']) ?? {},
   notes: (old.notes as Note[]) ?? [],
@@ -105,7 +107,7 @@ export const migrate = (old: Record<string, unknown>): ProgressData => ({
 
 interface Actions {
   markLesson: (id: string) => void;
-  passQuiz: (id: string) => void; // aprueba el cierre y completa la lección
+  answerQuiz: (id: string, question: number, total: number) => void; // guarda el acierto; con todos, completa la lección
   saveProblem: (id: string, r: Omit<ProblemResult, 'at' | 'attempts'>) => void;
   setExam: (moduleId: string, e: ExamRecord) => void;
   setReview: (moduleId: string, run: ExamRun | undefined) => void;
@@ -128,11 +130,19 @@ export const useProgress = create<ProgressData & Actions>()(
     (set) => ({
       ...EMPTY,
       markLesson: (id) => set((s) => (s.lessonsRead.includes(id) ? s : { lessonsRead: [...s.lessonsRead, id] })),
-      passQuiz: (id) =>
-        set((s) => ({
-          quizzesPassed: s.quizzesPassed.includes(id) ? s.quizzesPassed : [...s.quizzesPassed, id],
-          lessonsRead: s.lessonsRead.includes(id) ? s.lessonsRead : [...s.lessonsRead, id],
-        })),
+      answerQuiz: (id, question, total) =>
+        set((s) => {
+          if (s.quizzesPassed.includes(id)) return s;
+          const right = [...new Set([...(s.quizRight[id] ?? []), question])];
+          if (right.length < total) return { quizRight: { ...s.quizRight, [id]: right } };
+          const quizRight = { ...s.quizRight };
+          delete quizRight[id];
+          return {
+            quizRight,
+            quizzesPassed: [...s.quizzesPassed, id],
+            lessonsRead: s.lessonsRead.includes(id) ? s.lessonsRead : [...s.lessonsRead, id],
+          };
+        }),
       saveProblem: (id, r) =>
         set((s) => {
           const prev = s.problems[id];
@@ -172,8 +182,15 @@ export const useProgress = create<ProgressData & Actions>()(
   ),
 );
 
+// Otra pestaña guardó: cargar lo suyo, o el próximo guardado de esta lo borraría.
+export function syncTabs() {
+  window.addEventListener('storage', (e) => {
+    if (e.key === useProgress.persist.getOptions().name && e.newValue) void useProgress.persist.rehydrate();
+  });
+}
+
 /** Solo los datos (sin las funciones), para el respaldo. */
 export function snapshot(s: ProgressData): ProgressData {
-  const { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, cold, mocks, lastBackupAt } = s;
-  return { version, lessonsRead, quizzesPassed, problems, exams, history, reviews, notes, calibration, cold, mocks, ...(lastBackupAt ? { lastBackupAt } : {}) };
+  const { version, lessonsRead, quizzesPassed, quizRight, problems, exams, history, reviews, notes, calibration, cold, mocks, lastBackupAt } = s;
+  return { version, lessonsRead, quizzesPassed, quizRight, problems, exams, history, reviews, notes, calibration, cold, mocks, ...(lastBackupAt ? { lastBackupAt } : {}) };
 }

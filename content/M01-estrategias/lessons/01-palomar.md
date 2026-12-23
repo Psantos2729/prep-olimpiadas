@@ -7,6 +7,7 @@ Si tienes $5$ palomas y solo $4$ nidos, por lo menos un nido queda con **dos o m
 - **Palomas:** los objetos que repartes (números, puntos, personas…).
 - **Casillas** (o nidos, o cajas): los grupos donde los repartes. Cada paloma cae en **exactamente una** casilla.
 - **Principio del palomar:** si repartes $n + 1$ palomas en $n$ casillas, alguna casilla tiene **al menos dos**.
+  [[M01-palomar]]
 - **Versión general:** si repartes $N$ palomas en $k$ casillas, alguna tiene al menos $\lceil N/k \rceil$.
 - **$\lceil x \rceil$** ("techo de $x$"): el menor entero mayor o igual que $x$. $\lceil 2{,}3 \rceil = 3$, $\lceil 4 \rceil = 4$. Por ejemplo, $11$ palomas en $5$ casillas: alguna tiene $\lceil 11/5 \rceil = 3$.
 - **Primos entre sí** (o **coprimos**): dos enteros sin divisores comunes salvo $1$. $8$ y $15$ lo son; $6$ y $9$ no (comparten el $3$).
@@ -43,6 +44,8 @@ Sirve para probar que **existe** algo que "coincide" (dos números con el mismo 
 **Paso 2, casillas.** ¿Qué región tiene "tamaño" $\sqrt2$? Un cuadrado de lado $1$: su diagonal mide $\sqrt{1^2 + 1^2} = \sqrt2$, y es la distancia más grande posible dentro de él. Partimos el cuadrado de lado $2$ en $4$ cuadraditos de lado $1$ trazando las dos líneas por el centro.
 
 **Paso 3, contar.** $5$ puntos (palomas) en $4$ cuadraditos (casillas). Por el palomar, dos puntos caen en el mismo cuadradito. (Un punto en una línea divisoria lo asignamos a cualquiera de los dos.)
+
+[[M01-ej-cinco]]
 
 **Paso 4, concluir.** Dos puntos de un cuadrado de lado $1$ están a distancia a lo más $\sqrt2$. $\blacksquare$
 
@@ -86,6 +89,8 @@ Sirve para probar que **existe** algo que "coincide" (dos números con el mismo 
 
 **Paso 3, tamaño de una casilla.** Un cuadradito de lado $\frac15$ tiene diagonal $\frac{\sqrt2}{5}$. El círculo con centro en el centro del cuadradito y radio "media diagonal", $\frac{\sqrt2}{10}$, lo contiene entero.
 
+[[M01-ej-circulo]]
+
 **Paso 4, comparar con $\frac17$.** $\frac{\sqrt2}{10} \approx 0{,}1414$ y $\frac17 \approx 0{,}1429$. Como $0{,}1414 < 0{,}1429$, un círculo de radio $\frac17$ con el mismo centro también contiene el cuadradito. $\blacksquare$
 
 > **Qué aprender:** revisa las cuentas finales con cuidado: la diferencia entre $0{,}1414$ y $0{,}1429$ es todo el problema.
@@ -97,6 +102,8 @@ Sirve para probar que **existe** algo que "coincide" (dos números con el mismo 
 **Paso 1, fijar a alguien.** Elige una persona cualquiera, $A$. Las otras $5$ son palomas; las casillas son "conoce a $A$" y "no conoce a $A$".
 
 **Paso 2, palomar.** $5$ palomas en $2$ casillas: alguna tiene $\lceil 5/2 \rceil = 3$. Supón que $B, C, D$ conocen a $A$. (Si fueran $3$ que **no** la conocen, el argumento es igual cambiando "conocer" por "no conocer".)
+
+[[M01-ej-seis]]
 
 **Paso 3, caso a: dos de $B, C, D$ se conocen.** Digamos $B$ y $C$. Entonces $A, B, C$ se conocen todos. ✓
 
@@ -113,6 +120,8 @@ Sirve para probar que **existe** algo que "coincide" (dos números con el mismo 
 **Paso 1, qué buscamos.** Dos puntos a distancia $1$ con el mismo color. Necesitamos varios puntos que estén **todos** a distancia $1$ entre sí.
 
 **Paso 2, la figura.** Un triángulo equilátero de lado $1$: sus $3$ vértices están, de dos en dos, a distancia $1$.
+
+[[M09-ej-triangulo]]
 
 **Paso 3, palomar.** $3$ vértices (palomas), $2$ colores (casillas): dos vértices tienen el mismo color, y están a distancia $1$. $\blacksquare$
 

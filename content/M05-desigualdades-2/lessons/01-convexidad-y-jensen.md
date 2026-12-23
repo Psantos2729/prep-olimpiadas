@@ -7,11 +7,15 @@ En M02 acotaste sumas con AM-GM y Cauchy. Aquí aparece una herramienta para sum
 - **Gráfica** de $f$: el dibujo de los puntos $(x, f(x))$.
 - **Cuerda:** el segmento recto que une dos puntos de la gráfica.
 - **Convexa** en un intervalo: la gráfica tiene forma de "U" (abre hacia arriba): **toda cuerda queda por encima** de la gráfica. Ejemplos: $x^2$, $\frac1x$ para $x > 0$.
+  [[M05-convexa]]
 - **Cóncava:** forma de "∩" (abre hacia abajo): toda cuerda queda **por debajo**. Ejemplo: $\sqrt x$.
+  [[M05-concava]]
 - **Pendiente:** cuánto sube una recta por cada unidad que avanzas a la derecha. La recta $y = 3x - 2$ tiene pendiente $3$.
+  [[M05-pendiente]]
 - **Derivada** $f'(x)$: la pendiente de la gráfica justo en el punto $x$. Regla para potencias: la derivada de $x^n$ es $n x^{n-1}$ (la de $x^2$ es $2x$; la de $x^3$ es $3x^2$; la de una constante es $0$).
 - **Segunda derivada** $f''(x)$: la derivada de la derivada. Dice si la pendiente **crece** ($f'' \ge 0$, forma de U, convexa) o **decrece** ($f'' \le 0$, cóncava).
 - **Recta tangente** en $x_0$: la recta que toca la gráfica en $(x_0, f(x_0))$ con su misma pendiente: $y = f(x_0) + f'(x_0)(x - x_0)$.
+  [[M05-tangente]]
 
 **Un ejemplo muy simple de convexidad.** $f(x) = x^2$: $f(1) = 1$ y $f(3) = 9$. El punto medio de la cuerda está en $\left(2, \frac{1 + 9}{2}\right) = (2, 5)$, y la gráfica en $x = 2$ vale $4$. Como $5 \ge 4$, la cuerda está por encima. Con derivadas: $f'(x) = 2x$, $f''(x) = 2 \ge 0$. Convexa.
 
@@ -89,6 +93,8 @@ En palabras: **el promedio de las $f$ es al menos la $f$ del promedio**. Si $f$ 
 **Paso 3, la gráfica queda arriba de la tangente.** Restando con común denominador:
 $$\frac{1}{1 + x^2} - \frac{2 - x}{2} = \frac{2 - (2 - x)(1 + x^2)}{2(1 + x^2)} = \frac{x^3 - 2x^2 + x}{2(1 + x^2)} = \frac{x(x - 1)^2}{2(1 + x^2)}.$$
 Para $x \ge 0$ todo es $\ge 0$. Así $f(x) \ge \frac{2 - x}{2}$.
+
+[[M05-ej-tangente]]
 
 **Paso 4, sumar las tres.** $f(a) + f(b) + f(c) \ge \frac{(2 - a) + (2 - b) + (2 - c)}{2} = \frac{6 - 3}{2} = \frac32$. $\blacksquare$
 

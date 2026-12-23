@@ -9,15 +9,19 @@ $$OP \cdot OP' = r^2.$$
   La circunferencia de centro $O$ y radio $r$ se llama **circunferencia de inversión** $\omega$.
 - **Inverso** de $P$: su imagen $P'$. El centro $O$ no tiene imagen.
 - **Ortogonales:** dos circunferencias que se cortan en ángulo recto (sus tangentes en el punto de corte son perpendiculares).
+  [[M13-ortogonales]]
 - **LAL** (semejanza): dos lados proporcionales y el ángulo entre ellos igual.
 
 **Un ejemplo muy simple.** Con $O$ en el origen y $r = 2$: un punto a distancia $1$ va a distancia $4$ (porque $1 \cdot 4 = 4 = r^2$); uno a distancia $4$ va a distancia $1$; uno a distancia $2$ se queda donde está.
+
+[[M13-inversion]]
 
 ## Lo que hace
 
 - Los puntos de $\omega$ quedan **fijos**; los de adentro van afuera y al revés. Aplicarla **dos veces** devuelve todo a su lugar.
 - Una recta **por** $O$ va a sí misma.
 - Una recta que **no** pasa por $O$ va a una circunferencia que **sí** pasa por $O$, y al revés (ejemplo 2).
+  [[M13-recta-circulo]]
 - Una circunferencia que no pasa por $O$ va a otra circunferencia que no pasa por $O$.
 - Conserva **ángulos** entre curvas, y por eso conserva **tangencias**.
 - **Distancias:** $P'Q' = \dfrac{r^2 \cdot PQ}{OP \cdot OQ}$ (ejemplo 1).
@@ -43,6 +47,8 @@ Simplificar una figura con muchas circunferencias que pasan por un mismo punto: 
 ## Ejemplo 1: la fórmula de distancias
 
 **Problema.** Prueba que $P'Q' = \frac{r^2\, PQ}{OP \cdot OQ}$ si $O$, $P$, $Q$ no están alineados.
+
+[[M13-ej-distancias]]
 
 **Paso 1, una proporción.** $OP \cdot OP' = r^2 = OQ \cdot OQ'$. Dividiendo: $\frac{OP}{OQ} = \frac{OQ'}{OP'}$.
 
@@ -73,6 +79,8 @@ Simplificar una figura con muchas circunferencias que pasan por un mismo punto: 
 **Paso 1, invertir.** Centro $D$, radio $1$. Por el ejemplo 1:
 $$A'B' = \frac{AB}{DA \cdot DB}, \quad B'C' = \frac{BC}{DB \cdot DC}, \quad A'C' = \frac{AC}{DA \cdot DC}.$$
 
+[[M13-ej-ptolomeo]]
+
 **Paso 2, desigualdad triangular.** Para tres puntos cualesquiera, $A'B' + B'C' \ge A'C'$.
 
 **Paso 3, sustituir y multiplicar.** Multiplica por $DA \cdot DB \cdot DC$: $AB \cdot DC + BC \cdot DA \ge AC \cdot DB$.
@@ -98,6 +106,8 @@ $$A'B' = \frac{AB}{DA \cdot DB}, \quad B'C' = \frac{BC}{DB \cdot DC}, \quad A'C'
 ## Ejemplo 5: la inversión de raíz bc
 
 **Problema.** En el triángulo $ABC$, con $b = CA$ y $c = AB$, haz la inversión de centro $A$ y radio $\sqrt{bc}$ y después refleja sobre la bisectriz de $\angle A$. Prueba que esto intercambia $B$ y $C$ y manda la recta $BC$ a la circunferencia circunscrita.
+
+[[M13-ej-raiz-bc]]
 
 **Paso 1, la imagen de $B$.** La inversión la deja en la semirrecta $AB$ a distancia $\frac{bc}{AB} = \frac{bc}{c} = b$.
 

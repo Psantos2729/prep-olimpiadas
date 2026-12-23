@@ -13,8 +13,11 @@ Tres teoremas de geometría proyectiva que solo hablan de rectas y puntos de cor
 ## Los tres teoremas
 
 1. **Desargues.** Dos triángulos están en perspectiva desde un punto si y solo si están en perspectiva desde una recta.
+   [[M13-desargues]]
 2. **Pappus.** Si $A, B, C$ están en una recta y $A', B', C'$ en otra, entonces $AB' \cap A'B$, $BC' \cap B'C$ y $CA' \cap C'A$ son colineales.
+   [[M13-pappus]]
 3. **Pascal (hexagrama místico).** En un hexágono inscrito en una circunferencia, los tres puntos de corte de lados opuestos, $AB \cap DE$, $BC \cap EF$ y $CD \cap FA$, son colineales.
+   [[M13-pascal]]
 
 **Un ejemplo muy simple.** Toma un triángulo $ABC$ y el triángulo $A'B'C'$ de sus puntos medios (con $A'$ en $BC$, etc.). Los lados correspondientes son paralelos: $AB \parallel A'B'$. Las rectas $AA'$, $BB'$, $CC'$ son las medianas y concurren. Desargues dice entonces que los tres cortes de lados correspondientes están alineados: aquí son tres "puntos en el infinito" (las rectas paralelas no se cortan) y se dice que están en la "recta del infinito".
 
@@ -61,6 +64,8 @@ Para colinealidades y concurrencias en figuras con muchas rectas. El objetivo es
 
 **Problema.** $A, B, C, D$ están en una circunferencia. Las tangentes en $A$ y en $C$ se cortan en $T$. Prueba que $T$, $AB \cap CD$ y $AD \cap BC$ son colineales.
 
+[[M13-ej-tangentes-pascal]]
+
 **Paso 1, tangentes como lados.** Una tangente en $A$ se puede ver como el "lado" $AA$ de un hexágono con dos vértices repetidos en $A$.
 
 **Paso 2, el hexágono.** Toma $A, A, B, C, C, D$. Lados: $AA$ (tangente en $A$), $AB$, $BC$, $CC$ (tangente en $C$), $CD$, $DA$.
@@ -74,6 +79,8 @@ Para colinealidades y concurrencias en figuras con muchas rectas. El objetivo es
 ## Ejemplo 4: Desargues al revés
 
 **Problema.** Los triángulos $ABC$ y $A'B'C'$ tienen lados paralelos: $AB \parallel A'B'$, $BC \parallel B'C'$, $CA \parallel C'A'$, y no son del mismo tamaño. Prueba que $AA'$, $BB'$ y $CC'$ concurren.
+
+[[M13-ej-paralelos]]
 
 **Paso 1, los cortes.** Cada par de lados correspondientes es paralelo, así que los tres "cortes" $AB \cap A'B'$, $BC \cap B'C'$, $CA \cap C'A'$ son puntos en el infinito. Los tres están en la recta del infinito: los triángulos están en perspectiva desde una recta.
 

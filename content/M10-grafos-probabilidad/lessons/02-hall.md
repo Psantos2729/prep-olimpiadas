@@ -5,6 +5,7 @@ Tienes estudiantes y proyectos, y cada estudiante acepta algunos proyectos. ¿Se
 ## Las palabras que vamos a usar
 
 - **Grafo bipartito con lados $A$ y $B$:** los vértices están en dos grupos y las aristas siempre van de $A$ a $B$ (estudiantes y proyectos).
+  [[M10-lados]]
 - **Emparejamiento:** un conjunto de aristas **sin vértices en común**: cada estudiante con a lo más un proyecto y cada proyecto con a lo más un estudiante.
 - **Emparejamiento que cubre $A$:** todos los de $A$ quedan emparejados. **Perfecto:** cubre $A$ y $B$.
 - **$S \subseteq A$:** $S$ es un subconjunto de $A$ (un grupo de estudiantes).
@@ -20,6 +21,8 @@ En palabras: cualquier grupo de estudiantes acepta, entre todos, al menos tantos
 Que la condición es **necesaria** es obvio: los de $S$ necesitan $|S|$ proyectos distintos. Lo poderoso es que también **basta**.
 
 **Un ejemplo muy simple.** Ana acepta $\{1, 2\}$, Beto $\{1\}$, Caro $\{2, 3\}$. Grupos: cada uno solo tiene al menos $1$ proyecto; $\{A, B\} \to \{1, 2\}$, $\{A, C\} \to \{1, 2, 3\}$, $\{B, C\} \to \{1, 2, 3\}$, todos $\to \{1, 2, 3\}$. Hall se cumple. Emparejamiento: Beto–$1$, Ana–$2$, Caro–$3$.
+
+[[M10-emparejamiento]]
 
 ## Para qué sirve y cuál es el objetivo
 
@@ -69,6 +72,8 @@ Probar que existe una asignación **sin construirla**: basta revisar la condici�
 
 **Problema.** Cinco estudiantes eligen entre cinco proyectos; tres de ellos solo aceptan los proyectos $1$ o $2$. ¿Se puede asignar un proyecto distinto a cada estudiante?
 
+[[M10-ej-falla]]
+
 **Paso 1, el grupo problemático.** $S$ = esos tres. $N(S) = \{1, 2\}$.
 
 **Paso 2, comparar.** $|N(S)| = 2 < 3 = |S|$.
@@ -82,6 +87,8 @@ Probar que existe una asignación **sin construirla**: basta revisar la condici�
 **Problema.** En un tablero hay casillas marcadas. Prueba que el máximo número de marcas sin dos en la misma fila o columna es **a lo más** el mínimo número de filas y columnas que cubren todas las marcas. (De hecho son iguales: teorema de Kőnig.)
 
 **Paso 1, grafo.** $A$ = filas, $B$ = columnas, una arista por cada marca (une su fila con su columna).
+
+[[M10-ej-torres]]
 
 **Paso 2, traducir.** Marcas sin dos en la misma fila o columna = emparejamiento. Filas y columnas que cubren todas las marcas = vértices que tocan todas las aristas.
 

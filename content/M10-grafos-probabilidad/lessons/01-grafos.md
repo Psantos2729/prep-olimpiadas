@@ -5,15 +5,23 @@ Amistades, partidos de un torneo, carreteras entre ciudades: todo eso son **graf
 ## Las palabras que vamos a usar
 
 - **Grafo:** puntos llamados **vértices** y líneas llamadas **aristas**, cada una entre dos vértices distintos.
+  [[M10-grafo]]
 - **Vecinos:** dos vértices unidos por una arista. **Grado** $\deg(v)$: cuántos vecinos tiene $v$.
 - **Camino:** una sucesión de vértices distintos donde cada uno es vecino del siguiente. Su **longitud** es su número de aristas.
+  [[M10-camino]]
 - **Ciclo:** un camino que vuelve a su inicio (al menos $3$ vértices). Es **impar** si tiene un número impar de aristas.
+  [[M10-ciclo]]
 - **Conexo:** de cualquier vértice se llega a cualquier otro por un camino.
+  [[M10-no-conexo]]
 - **Árbol:** un grafo conexo **sin ciclos**. **Hoja:** vértice de grado $1$.
+  [[M10-arbol]]
 - **Bipartito:** los vértices se pueden pintar de dos colores de modo que cada arista una colores distintos.
+  [[M10-bipartito]]
 - **Distancia** entre $x$ e $y$: la longitud del camino más corto entre ellos.
 
 **Un ejemplo muy simple.** Ana conoce a Beto y a Caro; Beto conoce a Caro; Dani conoce solo a Caro. Vértices $A, B, C, D$; aristas $AB, AC, BC, CD$. Grados: $A = 2$, $B = 2$, $C = 3$, $D = 1$. Suma $8 = 2 \cdot 4$ aristas. Hay un ciclo $A, B, C$. $D$ es una hoja.
+
+[[M10-ejemplo]]
 
 ## Hechos básicos
 
@@ -45,6 +53,8 @@ Traducir el problema a un grafo y usar estos hechos. El objetivo suele ser conta
 
 **Paso 2, encontrar una hoja.** Toma un camino de longitud **máxima**, y sea $v$ su extremo. Si $v$ tuviera otro vecino además del anterior en el camino: si está fuera del camino, el camino se alarga (contradicción); si está dentro, hay un ciclo (contradicción). Así $\deg(v) = 1$: es hoja.
 
+[[M10-ej-hoja]]
+
 **Paso 3, quitarla.** Quita $v$ y su arista. Queda un grafo conexo y sin ciclos con $n - 1$ vértices: un árbol, con $n - 2$ aristas por hipótesis.
 
 **Paso 4, devolverla.** $n - 2 + 1 = n - 1$. $\blacksquare$
@@ -54,6 +64,8 @@ Traducir el problema a un grafo y usar estos hechos. El objetivo suele ser conta
 ## Ejemplo 2: dibujar sin levantar el lápiz
 
 **Problema.** ¿Se puede recorrer cada arista de un cubo exactamente una vez y volver al inicio?
+
+[[M10-ej-cubo]]
 
 **Paso 1, el grafo.** $8$ vértices (esquinas) y $12$ aristas; cada esquina tiene grado $3$.
 
@@ -72,6 +84,8 @@ Traducir el problema a un grafo y usar estos hechos. El objetivo suele ser conta
 **Paso 2, suponer una arista mala.** Supón que $x$ e $y$, del mismo color, son vecinos.
 
 **Paso 3, armar un recorrido cerrado.** Camino más corto de $v$ a $x$, la arista $xy$, y camino más corto de $y$ a $v$. Longitud: $d(x) + 1 + d(y)$. Como $d(x)$ y $d(y)$ tienen la misma paridad, esto es **impar**.
+
+[[M10-ej-impar]]
 
 **Paso 4, contradicción.** Un recorrido cerrado de longitud impar contiene un ciclo impar. $\blacksquare$
 
@@ -98,6 +112,8 @@ Traducir el problema a un grafo y usar estos hechos. El objetivo suele ser conta
 **Paso 2, si no lo son.** Sus vecinos están entre los otros $n - 2$ vértices. Cada uno tiene al menos $\frac{n - 1}{2}$.
 
 **Paso 3, se cruzan.** $\frac{n-1}{2} + \frac{n-1}{2} = n - 1 > n - 2$: no caben sin compartir. Tienen un vecino común $z$, y $x, z, y$ es un camino. $\blacksquare$
+
+[[M10-ej-vecino]]
 
 > **Qué aprender:** dos conjuntos grandes dentro de uno chico **se cruzan**.
 

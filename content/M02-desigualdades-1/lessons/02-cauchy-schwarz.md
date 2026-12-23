@@ -63,6 +63,8 @@ El objetivo es elegir las listas (o los numeradores) para que el lado derecho se
 
 **Problema.** Si $3x + 4y = 25$, halla el mínimo de $x^2 + y^2$.
 
+[[M02-ej-cercano]]
+
 **Paso 1, elegir listas.** Queremos que aparezca $3x + 4y$ como suma de productos: listas $(3, 4)$ y $(x, y)$.
 
 **Paso 2, aplicar.** $(3^2 + 4^2)(x^2 + y^2) \ge (3x + 4y)^2$, es decir $25(x^2 + y^2) \ge 625$.

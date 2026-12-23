@@ -6,15 +6,18 @@ A veces perseguir ángulos no alcanza y hace falta calcular. Tres fórmulas, la 
 
 - En el triángulo $ABC$: $a = BC$, $b = CA$, $c = AB$ (cada lado se nombra con la letra del vértice opuesto), y $A, B, C$ también nombran a los ángulos.
 - **Seno y coseno** de un ángulo agudo $\theta$ en un triángulo rectángulo: $\sin\theta = \frac{\text{opuesto}}{\text{hipotenusa}}$, $\cos\theta = \frac{\text{adyacente}}{\text{hipotenusa}}$. Para ángulos obtusos: $\sin(180^\circ - \theta) = \sin\theta$ y $\cos(180^\circ - \theta) = -\cos\theta$.
+  [[M12-seno]]
 - **$R$:** el radio de la circunferencia circunscrita. **$r$:** el radio inscrito. **$s$:** el semiperímetro.
 - **Ceviana:** segmento de un vértice a un punto del lado opuesto.
 
 ## Las fórmulas
 
 1. **Ley de senos:** $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C} = 2R$.
+   [[M11-senos]]
 2. **Ley de cosenos:** $a^2 = b^2 + c^2 - 2bc\cos A$. (Con $A = 90^\circ$ es Pitágoras.)
 3. **Área:** $[ABC] = \frac12 bc\sin A = rs = \frac{abc}{4R} = \sqrt{s(s-a)(s-b)(s-c)}$ (Herón).
 4. **Stewart:** si $D$ está en $BC$ con $BD = m$, $DC = n$ y $AD = d$, entonces $b^2 m + c^2 n = a(d^2 + mn)$.
+   [[M12-stewart]]
 
 **Un ejemplo muy simple.** Triángulo $3, 4, 5$: $\cos C = \frac{9 + 16 - 25}{24} = 0$, así que $C = 90^\circ$ ✓. Área $6$; $R = \frac{3 \cdot 4 \cdot 5}{24} = \frac52$ (la mitad de la hipotenusa) ✓; $r = \frac{6}{6} = 1$.
 
@@ -38,6 +41,8 @@ Para calcular longitudes y ángulos cuando la figura no tiene ángulos "bonitos"
 ## Ejemplo 1: ley de cosenos
 
 **Problema.** En el triángulo $ABC$, $b = 5$, $c = 8$ y $A = 60^\circ$. Halla $a$.
+
+[[M12-ej-cosenos]]
 
 **Paso 1, la fórmula.** $a^2 = 25 + 64 - 2 \cdot 5 \cdot 8 \cos 60^\circ = 89 - 40 = 49$.
 
@@ -71,6 +76,8 @@ Para calcular longitudes y ángulos cuando la figura no tiene ángulos "bonitos"
 
 **Problema.** Prueba que la mediana desde $A$ mide $m_a = \frac12\sqrt{2b^2 + 2c^2 - a^2}$.
 
+[[M12-ej-mediana]]
+
 **Paso 1, Stewart.** $D$ es el punto medio: $m = n = \frac a2$, $d = m_a$.
 
 **Paso 2, sustituir.** $b^2 \cdot \frac a2 + c^2 \cdot \frac a2 = a\left(m_a^2 + \frac{a^2}{4}\right)$.
@@ -84,6 +91,8 @@ Para calcular longitudes y ángulos cuando la figura no tiene ángulos "bonitos"
 ## Ejemplo 5: el teorema de Viviani
 
 **Problema.** Prueba que en un triángulo equilátero, la suma de las distancias de un punto interior $P$ a los tres lados no depende de $P$.
+
+[[M12-ej-viviani]]
 
 **Paso 1, partir.** Une $P$ con los tres vértices: el triángulo queda partido en tres triángulos con alturas $d_1, d_2, d_3$ (las distancias a los lados) y bases iguales a $\ell$.
 

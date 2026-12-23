@@ -6,6 +6,7 @@ El plan B para un problema de geometría: poner los puntos como números complej
 
 - **Punto = complejo.** Escribimos cada punto con minúscula: el punto $A$ es el complejo $a$. El vector de $B$ a $A$ es $a - b$.
 - **El truco de la circunferencia unitaria:** si $|a| = 1$, entonces $a\bar a = |a|^2 = 1$, así que $\bar a = \frac1a$. Conjugar un punto de la circunferencia es **invertirlo**.
+  [[M14-unitaria]]
 - **Conjugar respeta las operaciones:** $\overline{z + w} = \bar z + \bar w$, $\overline{zw} = \bar z\,\bar w$, $\overline{z / w} = \bar z / \bar w$.
 - **Real:** $z$ es real si $\bar z = z$. **Imaginario puro:** $\bar z = -z$.
 
@@ -15,9 +16,11 @@ El plan B para un problema de geometría: poner los puntos como números complej
 
 - **Centros:** circuncentro $0$, baricentro $\frac{a+b+c}{3}$, ortocentro $h = a + b + c$ (ejemplo 1).
 - **Alineados:** $z$, $w$, $u$ están alineados si y solo si $\frac{z - u}{w - u}$ es **real**. Por qué: el cociente de dos vectores tiene como argumento el ángulo entre ellos, y es real cuando ese ángulo es $0^\circ$ o $180^\circ$.
+  [[M14-alineados]]
 - **Perpendiculares:** $zw \perp uv$ si y solo si $\frac{z - w}{u - v}$ es **imaginario puro** (ángulo de $\pm 90^\circ$).
 - **Restar en la circunferencia:** $\overline{a - b} = \frac1a - \frac1b = \frac{b - a}{ab}$.
 - **Pie de la perpendicular** desde $p$ a la cuerda $ab$: $\frac12\left(a + b + p - ab\,\bar p\right)$. (Se obtiene resolviendo las dos condiciones "está en la recta $ab$" y "$p$ menos el pie es perpendicular a $ab$".)
+  [[M14-pie]]
 
 **Un ejemplo muy simple.** ¿Están alineados $0$, $1 + i$ y $3 + 3i$? $\frac{3 + 3i}{1 + i} = 3$, real: sí. ¿Es $1 + i$ perpendicular a $1 - i$ (como vectores desde $0$)? $\frac{1 + i}{1 - i} = \frac{(1+i)^2}{2} = i$, imaginario puro: sí.
 
@@ -54,6 +57,8 @@ Cambiar ingenio por cuentas cuando no ves una solución sintética. El objetivo 
 
 **Problema.** Prueba que el reflejo de $H$ respecto a la recta $BC$ está en la circunferencia circunscrita.
 
+[[M11-ej-reflejo-h]]
+
 **Paso 1, reflejar.** El reflejo de $p$ es "ir al pie y avanzar lo mismo": $2 \cdot \text{pie} - p = b + c - bc\,\bar p$.
 
 **Paso 2, $\bar h$.** $\bar h = \bar a + \bar b + \bar c = \frac1a + \frac1b + \frac1c$.
@@ -68,6 +73,8 @@ Cambiar ingenio por cuentas cuando no ves una solución sintética. El objetivo 
 
 **Problema.** Si $a$, $b$, $c$, $d$ están en la circunferencia unitaria, prueba que $AB \perp CD$ si y solo si $ab + cd = 0$.
 
+[[M14-ej-perpendiculares]]
+
 **Paso 1, el cociente.** $AB \perp CD$ si y solo si $q = \frac{a - b}{c - d}$ es imaginario puro.
 
 **Paso 2, conjugar.** Con la regla de restar: $\bar q = \frac{(b - a)/(ab)}{(d - c)/(cd)} = \frac{cd}{ab} \cdot \frac{a - b}{c - d} = \frac{cd}{ab}\,q$.
@@ -79,6 +86,8 @@ Cambiar ingenio por cuentas cuando no ves una solución sintética. El objetivo 
 ## Ejemplo 4: la recta de Simson
 
 **Problema.** Sea $P$ un punto de la circunscrita de $ABC$. Prueba que los pies de las perpendiculares desde $P$ a $BC$, $CA$ y $AB$ están alineados.
+
+[[M14-ej-simson]]
 
 **Paso 1, los pies.** Con $\bar p = \frac1p$: el pie sobre $BC$ es $x = \frac12\left(b + c + p - \frac{bc}{p}\right)$; sobre $CA$, $y = \frac12\left(c + a + p - \frac{ca}{p}\right)$; sobre $AB$, $z = \frac12\left(a + b + p - \frac{ab}{p}\right)$.
 
@@ -101,6 +110,8 @@ Es el mismo número: es real, y los tres pies están alineados. $\blacksquare$
 **Paso 2, distancias.** Con $p = -\frac ba$ y $q = -\frac dc$: $|a|\,|z - p| = |c|\,|z - q|$, o sea $|z - p| = k\,|z - q|$ con $k = \frac{|c|}{|a|} \ne 1$.
 
 **Paso 3, Apolonio.** Los puntos cuya distancia a $p$ es $k$ veces la distancia a $q$ forman una circunferencia. Su diámetro está en la recta $pq$, entre los dos puntos de esa recta que cumplen la razón: $z_1 = \frac{p + kq}{1 + k}$ y $z_2 = \frac{p - kq}{1 - k}$. *Ejemplo:* $p = 0$, $q = 3$, $k = 2$ da $z_1 = 2$, $z_2 = 6$: centro $4$, radio $2$.
+
+[[M14-ej-apolonio]]
 
 **Paso 4, el radio.** $z_1 - z_2 = \frac{(p + kq)(1 - k) - (p - kq)(1 + k)}{1 - k^2} = \frac{2k(q - p)}{1 - k^2}$. La mitad: $\frac{k\,|p - q|}{|1 - k^2|}$.
 

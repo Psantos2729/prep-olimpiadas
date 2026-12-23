@@ -20,6 +20,7 @@ Contar parece fácil hasta que los objetos son muchos. La idea central de esta l
 
 - **Estrellas y barras:** las soluciones de $x_1 + \cdots + x_k = n$ en enteros $\ge 0$ son $\binom{n + k - 1}{k - 1}$.
 - **Caminos en cuadrícula:** de $(0, 0)$ a $(a, b)$ con pasos a la derecha (D) y arriba (A) hay $\binom{a + b}{a}$ caminos: cada camino es una palabra con $a$ letras D y $b$ letras A, y basta elegir dónde van las D.
+  [[M08-camino]]
 
 ## Para qué sirve y cuál es el objetivo
 
@@ -42,6 +43,8 @@ El objetivo es encontrar una biyección entre lo que te piden y algo con fórmul
 **Problema.** ¿Cuántas soluciones tiene $x_1 + x_2 + x_3 + x_4 = 10$ en enteros no negativos?
 
 **Paso 1, codificar.** Dibuja $10$ estrellas y $3$ barras en fila. Las estrellas antes de la primera barra son $x_1$; entre la primera y la segunda, $x_2$; etc. Ejemplo: $\star\star|\star\star\star\star\star||\star\star\star$ es $(2, 5, 0, 3)$.
+
+[[M08-ej-estrellas]]
 
 **Paso 2, uno a uno.** Cada fila da una solución y cada solución da una fila.
 
@@ -102,6 +105,8 @@ El objetivo es encontrar una biyección entre lo que te piden y algo con fórmul
 **Paso 2, complemento.** Contamos los que **sí** pasan por $(2, 2)$ y restamos.
 
 **Paso 3, antes y después.** De $(0, 0)$ a $(2, 2)$: $\binom42 = 6$. De $(2, 2)$ a $(5, 5)$: $3$ D y $3$ A, $\binom63 = 20$. Por el principio del producto: $120$.
+
+[[M08-ej-evitar]]
 
 **Paso 4, restar.** $252 - 120 = 132$. $\blacksquare$
 

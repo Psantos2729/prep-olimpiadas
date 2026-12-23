@@ -13,6 +13,8 @@ Algunas cuentas no tienen una fórmula directa a la vista. Entonces se cuenta el
 
 **Un ejemplo muy simple.** Sube una escalera de $4$ escalones con pasos de $1$ o $2$. Si $e_n$ es el número de formas, el **último** paso fue de $1$ (antes estabas en el escalón $n - 1$) o de $2$ (estabas en $n - 2$): $e_n = e_{n-1} + e_{n-2}$. Con $e_1 = 1$, $e_2 = 2$: $e_3 = 3$, $e_4 = 5$. Lista para comprobar: $1111, 112, 121, 211, 22$. ✓
 
+[[M08-escalera]]
+
 ## Para qué sirve y cuál es el objetivo
 
 El objetivo es **clasificar** los objetos de tamaño $n$ según cómo empiezan (o terminan), de modo que cada clase sea "un objeto del mismo tipo, más chico". Eso da la recurrencia; luego se calcula término a término.
@@ -39,6 +41,8 @@ El objetivo es **clasificar** los objetos de tamaño $n$ según cómo empiezan (
 **Paso 2, la columna de la izquierda.** O tiene **un dominó vertical**, o está cubierta por **dos dominós horizontales** apilados (que ocupan también la segunda columna).
 
 **Paso 3, qué queda.** Vertical: queda $2 \times (n - 1)$, $a_{n-1}$ formas. Horizontales: queda $2 \times (n - 2)$, $a_{n-2}$ formas. Así $a_n = a_{n-1} + a_{n-2}$.
+
+[[M08-ej-dominos]]
 
 **Paso 4, iniciales.** $a_1 = 1$ (un vertical), $a_2 = 2$ (dos verticales o dos horizontales).
 
@@ -85,6 +89,8 @@ El objetivo es **clasificar** los objetos de tamaño $n$ según cómo empiezan (
 **Paso 2, qué es malo.** Un camino malo sube por encima de la diagonal, así que **toca** la recta $y = x + 1$ alguna vez.
 
 **Paso 3, reflejar.** Toma el primer punto donde toca $y = x + 1$, y desde ahí cambia cada paso D por A y viceversa (es reflejar la segunda parte respecto de esa recta). El final $(n, n)$ se convierte en $(n - 1, n + 1)$.
+
+[[M08-ej-reflexion]]
 
 **Paso 4, biyección.** Todo camino a $(n - 1, n + 1)$ cruza $y = x + 1$; reflejando desde el primer toque se recupera un camino malo. Así malos $=$ caminos a $(n - 1, n + 1) = \binom{2n}{n-1}$.
 

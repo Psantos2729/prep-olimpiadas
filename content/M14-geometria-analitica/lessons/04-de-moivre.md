@@ -17,6 +17,8 @@ En forma corta: $(re^{i\theta})^n = r^n e^{in\theta}$. Se ve multiplicando $n$ v
 
 **Un ejemplo muy simple.** $\left(\cos 20^\circ + i\sin 20^\circ\right)^9 = \cos 180^\circ + i\sin 180^\circ = -1$.
 
+[[M14-potencias]]
+
 ## Para qué sirve y cuál es el objetivo
 
 1. **Potencias:** pasar a forma polar, elevar y volver.
@@ -78,6 +80,8 @@ El objetivo es elegir la forma (cartesiana $x + yi$ o polar) que hace fácil cad
 ## Ejemplo 4: resolver $z^3 = 8i$
 
 **Problema.** Halla todas las soluciones de $z^3 = 8i$.
+
+[[M14-ej-cubicas]]
 
 **Paso 1, polar de $8i$.** Módulo $8$, ángulo $90^\circ$.
 

@@ -7,6 +7,7 @@ En los juegos de dos jugadores sin azar, donde los dos ven todo y pierde quien n
 - **Juego imparcial:** los dos jugadores tienen las mismas jugadas disponibles; el juego termina siempre; pierde quien no puede mover.
 - **Posición P** (gana el **p**revio, el que acaba de mover) y **posición N** (gana el que mueve ahora, el **n**uevo). Son las "perdedoras" y "ganadoras" de la lección de juegos de El Inicio.
 - **Nim:** varios montones de fichas; en cada turno se quitan cuantas fichas se quiera (al menos una) de **un** montón.
+  [[M09-nim]]
 - **XOR** ($\oplus$): sumar en binario **sin llevar**. $5 \oplus 3$: $101 \oplus 011 = 110 = 6$.
 - **mex** de un conjunto: el menor entero $\ge 0$ que **no** está en él. $\operatorname{mex}\{0, 1, 3\} = 2$.
 
@@ -87,6 +88,8 @@ Muchos juegos de olimpiada son Nim disfrazado, o una suma de juegos pequeños. E
 ## Ejemplo 5: Nim disfrazado
 
 **Problema.** En una fila de casillas hay fichas en las casillas $3$, $7$ y $12$ (numeradas desde $1$). En cada turno se mueve una ficha hacia la izquierda las casillas que se quiera (al menos una), sin salir de la fila. Las fichas pueden pasar unas sobre otras y compartir casilla. Pierde quien no puede mover. ¿Quién gana?
+
+[[M09-ej-fila]]
 
 **Paso 1, traducir.** Una ficha en la casilla $c$ puede moverse $1, 2, \dots, c - 1$ casillas: es un montón de $c - 1$ fichas, y mover $k$ casillas es quitar $k$. Montones $2$, $6$, $11$.
 

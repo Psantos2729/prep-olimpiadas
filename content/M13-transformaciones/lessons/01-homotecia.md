@@ -6,8 +6,10 @@ Una homotecia es un **zoom** desde un punto fijo: todo se acerca o se aleja de e
 
 - **Transformación:** una regla que a cada punto $X$ le asigna otro punto $X'$, su **imagen**. Decimos que "manda $X$ a $X'$" y escribimos $X \mapsto X'$.
 - **Homotecia** de centro $O$ y razón $k \ne 0$: manda $X$ al punto $X'$ de la recta $OX$ con $OX' = |k| \cdot OX$, **del mismo lado** de $O$ que $X$ si $k > 0$ y **del otro lado** si $k < 0$. En vectores: $\vec{OX'} = k\,\vec{OX}$. Se escribe $(O, k)$.
+  [[M13-homotecia]] [[M13-homotecia-negativa]]
 - **Alineados** (o **colineales**): tres o más puntos sobre una misma recta.
 - **Triángulo medial:** el que tiene por vértices los puntos medios $M_a$, $M_b$, $M_c$ de los lados.
+  [[M13-medial]]
 
 **Un ejemplo muy simple.** Pon $O$ en el origen y usa $k = 2$: el punto $(1, 3)$ va a $(2, 6)$. Con $k = -\frac12$, va a $(-\frac12, -\frac32)$, del otro lado del origen y a la mitad de distancia.
 
@@ -17,7 +19,9 @@ Una homotecia es un **zoom** desde un punto fijo: todo se acerca o se aleja de e
 - Conserva ángulos y multiplica todas las longitudes por $|k|$: es una semejanza.
 - **Un punto, su imagen y el centro están alineados.** Es lo que más se usa: para probar que $P$, $Q$, $R$ están alineados, busca una homotecia con centro en uno que mande otro al tercero.
 - Dos circunferencias de radios distintos $r_1$, $r_2$ tienen dos centros de homotecia que mandan una a la otra: uno **exterior** ($k = \frac{r_2}{r_1}$) y uno **interior** ($k = -\frac{r_2}{r_1}$). Los dos están en la recta de los centros.
+  [[M13-centros]]
 - Si una circunferencia es **tangente** a otra en $T$, el punto $T$ es un centro de homotecia entre ellas.
+  [[M13-tangentes-t]]
 
 **Un ejemplo muy simple.** El segmento de $(1, 0)$ a $(0, 1)$ con $(O, 3)$ va al segmento de $(3, 0)$ a $(0, 3)$: paralelo y $3$ veces más largo.
 
@@ -40,6 +44,8 @@ Probar **alineaciones** y **paralelismos**, y trasladar información de una figu
 
 **Problema.** Sean $O$, $G$, $H$ el circuncentro, el baricentro y el ortocentro de $ABC$. Prueba que están alineados y que $HG = 2\,GO$.
 
+[[M13-ej-euler]]
+
 **Paso 1, la homotecia.** Usa $(G, -\frac12)$. Como $G$ divide cada mediana en razón $2 : 1$ ($AG = 2\,GM_a$), manda $A \mapsto M_a$, $B \mapsto M_b$, $C \mapsto M_c$.
 
 **Paso 2, la altura desde $A$.** Va a una recta paralela que pasa por $M_a$. Como la altura es perpendicular a $BC$, la imagen también: es la perpendicular a $BC$ por su punto medio, la **mediatriz** de $BC$.
@@ -53,6 +59,8 @@ Probar **alineaciones** y **paralelismos**, y trasladar información de una figu
 ## Ejemplo 2: tangentes interiores
 
 **Problema.** Una circunferencia $\omega$ es tangente por dentro a $\Omega$ en $T$. Una cuerda $AB$ de $\Omega$ es tangente a $\omega$ en $P$. Prueba que $TP$ es bisectriz de $\angle ATB$.
+
+[[M13-ej-tangente-interior]]
 
 **Paso 1, la homotecia.** $T$ es centro de una homotecia con $k > 0$ que manda $\omega \mapsto \Omega$. Manda $P$ a un punto $M$ de $\Omega$ en la recta $TP$.
 
@@ -68,6 +76,8 @@ Probar **alineaciones** y **paralelismos**, y trasladar información de una figu
 
 **Problema.** Prueba que los puntos medios de $AH$, $BH$, $CH$ están en una circunferencia de radio $\frac R2$ con centro en el punto medio de $OH$.
 
+[[M13-ej-nueve]]
+
 **Paso 1, la homotecia.** $(H, \frac12)$ manda cada punto al punto medio entre él y $H$: $A \mapsto$ punto medio de $HA$, igual con $B$ y $C$.
 
 **Paso 2, la circunferencia.** $A$, $B$, $C$ están en la circunscrita (centro $O$, radio $R$). Su imagen es una circunferencia con centro la imagen de $O$ (el punto medio $N$ de $OH$) y radio $\frac R2$.
@@ -79,6 +89,8 @@ Probar **alineaciones** y **paralelismos**, y trasladar información de una figu
 ## Ejemplo 4: el diámetro del incírculo
 
 **Problema.** El incírculo de $ABC$ toca $BC$ en $D$, y $DD'$ es un diámetro del incírculo. La recta $AD'$ corta $BC$ en $E$. Prueba que $E$ es donde el excírculo opuesto a $A$ toca $BC$, y que $BE = CD$.
+
+[[M13-ej-diametro]]
 
 **Paso 1, la homotecia.** El incírculo y el excírculo de $A$ son tangentes a las rectas $AB$ y $AC$; su centro de homotecia exterior es $A$. Sea $h$ la homotecia de centro $A$ que manda incírculo $\mapsto$ excírculo.
 
@@ -94,6 +106,8 @@ Probar **alineaciones** y **paralelismos**, y trasladar información de una figu
 
 **Problema.** Tres circunferencias $\omega_1$, $\omega_2$, $\omega_3$ de radios distintos, ninguna dentro de otra. Prueba que los tres centros de homotecia exteriores $X_{12}$, $X_{23}$, $X_{13}$ están alineados.
 
+[[M13-ej-monge]]
+
 **Paso 1, componer.** Aplicar $h_{12}$ (manda $\omega_1 \mapsto \omega_2$) y después $h_{23}$ ($\omega_2 \mapsto \omega_3$) manda $\omega_1 \mapsto \omega_3$ con razón $\frac{r_2}{r_1} \cdot \frac{r_3}{r_2} = \frac{r_3}{r_1}$, positiva y distinta de $1$.
 
 **Paso 2, es una homotecia.** Componer dos homotecias da otra homotecia (lo puedes comprobar con vectores). Con razón positiva y que manda $\omega_1 \mapsto \omega_3$, es $h_{13}$, de centro $X_{13}$.
@@ -107,6 +121,8 @@ Probar **alineaciones** y **paralelismos**, y trasladar información de una figu
 ## Inténtalo tú
 
 Dos circunferencias de radios $2$ y $6$ tienen sus centros a distancia $12$. ¿A qué distancia del centro de la pequeña está su centro de homotecia exterior?
+
+[[M13-try-homotecia]]
 
 <details><summary>Pista</summary>
 

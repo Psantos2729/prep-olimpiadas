@@ -5,9 +5,13 @@ Todo triángulo tiene una circunferencia **dentro** que toca sus tres lados, y t
 ## Las palabras que vamos a usar
 
 - **Notación de lados:** $a = BC$ (opuesto a $A$), $b = CA$, $c = AB$. **Semiperímetro:** $s = \frac{a + b + c}{2}$, la mitad del perímetro.
+  [[M12-lados]]
 - **Bisectriz interior** de $A$: parte el ángulo $A$ en dos mitades. **Bisectriz exterior:** parte en dos el ángulo de afuera (el que se forma al prolongar un lado). Interior y exterior son **perpendiculares**, porque las dos mitades suman $\frac{180^\circ}{2} = 90^\circ$.
+  [[M12-bisectrices]]
 - **Incentro** $I$: donde se cortan las tres bisectrices interiores. Está a la misma distancia $r$ de los tres lados, así que es el centro de la **circunferencia inscrita** (radio $r$), que toca los tres lados.
+  [[M12-incentro]]
 - **Excentro** $I_A$: donde se cortan la bisectriz interior de $A$ y las exteriores de $B$ y $C$. Es el centro de la **circunferencia exinscrita** opuesta a $A$ (radio $r_a$): toca el lado $BC$ y las prolongaciones de $AB$ y $AC$.
+  [[M12-excentro]]
 - **Área** de un triángulo: $\frac{\text{base} \times \text{altura}}{2}$.
 
 **Un ejemplo muy simple.** El triángulo $3, 4, 5$ tiene $s = 6$ y área $\frac{3 \cdot 4}{2} = 6$ (los catetos sirven de base y altura).
@@ -16,9 +20,13 @@ Todo triángulo tiene una circunferencia **dentro** que toca sus tres lados, y t
 
 **Tangentes iguales.** Desde un punto $P$ fuera de una circunferencia salen dos tangentes, y los segmentos desde $P$ hasta los puntos de tangencia **miden lo mismo**. Por qué: si las tocan en $X$ e $Y$ con centro $O$, los triángulos $OXP$ y $OYP$ son rectángulos (la tangente es perpendicular al radio), con $OX = OY$ y la hipotenusa $OP$ común; por Pitágoras $PX = PY$.
 
+[[M12-tangentes]]
+
 **Un ejemplo muy simple.** Si $OP = 5$ y el radio es $3$, cada tangente mide $\sqrt{25 - 9} = 4$.
 
 **Área con el radio inscrito.** Uniendo $I$ con $A$, $B$, $C$, el triángulo se parte en tres triángulos con bases $a$, $b$, $c$ y la misma altura $r$. Sumando: $\text{área} = \frac{ra + rb + rc}{2} = rs$.
+
+[[M12-area-r]]
 
 **Un ejemplo muy simple.** En el $3, 4, 5$: $6 = r \cdot 6$, así que $r = 1$.
 
@@ -48,6 +56,8 @@ Calcular longitudes y radios sin coordenadas, y reconocer circunferencias escond
 
 **Problema.** En el triángulo con $a = 14$, $b = 15$, $c = 13$, la circunferencia inscrita toca $CA$ en $E$. Calcula $AE$.
 
+[[M12-ej-tangentes]]
+
 **Paso 1, nombres.** Tangentes iguales: $AE = AF = x$, $BF = BD = y$, $CD = CE = z$.
 
 **Paso 2, los lados.** $AB = x + y = 13$, $BC = y + z = 14$, $CA = z + x = 15$.
@@ -76,6 +86,8 @@ Calcular longitudes y radios sin coordenadas, y reconocer circunferencias escond
 
 **Problema.** La bisectriz desde $A$ corta otra vez a la circunferencia circunscrita en $M$. Prueba que $MB = MI$.
 
+[[M12-ej-lema]]
+
 **Paso 1, la meta.** $MB = MI$ es un isósceles en el triángulo $MBI$: basta $\angle MBI = \angle MIB$.
 
 **Paso 2, $\angle MBI$.** Se parte en $\angle MBC + \angle CBI$. Por un lado $\angle MBC = \angle MAC = \frac A2$ (abarcan el arco $MC$). Por otro, $\angle CBI = \frac B2$ (bisectriz). Total: $\frac A2 + \frac B2$.
@@ -90,6 +102,8 @@ Calcular longitudes y radios sin coordenadas, y reconocer circunferencias escond
 
 **Problema.** La circunferencia inscrita toca $BC$ en $D$ y la exinscrita de $A$ toca $BC$ en $D'$. Prueba que $BD = CD'$.
 
+[[M12-ej-incirculo-excirculo]]
+
 **Paso 1, nombres.** La exinscrita toca las prolongaciones de $AB$ y $AC$ en $T$ y $T'$.
 
 **Paso 2, tangentes iguales tres veces.** Desde $A$: $AT = AT'$. Desde $B$: $BT = BD'$. Desde $C$: $CT' = CD'$.
@@ -103,6 +117,8 @@ Calcular longitudes y radios sin coordenadas, y reconocer circunferencias escond
 ## Ejemplo 5: el ángulo del excentro
 
 **Problema.** Prueba que $\angle BI_AC = 90^\circ - \frac A2$.
+
+[[M12-ej-angulo-excentro]]
 
 **Paso 1, ángulos rectos.** $BI$ y $BI_A$ son bisectrices interior y exterior en $B$: perpendiculares, $\angle IBI_A = 90^\circ$. Igual $\angle ICI_A = 90^\circ$.
 

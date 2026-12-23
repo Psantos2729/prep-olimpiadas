@@ -135,6 +135,8 @@ Dentro de cada caso tienes **más información** (por ejemplo, $n = 2k$), y eso 
 
 **Paso 2, qué cubre una pieza.** Una pieza horizontal cubre $(i, j), \dots, (i, j+3)$: sumas consecutivas $i+j, \dots, i+j+3$, que dejan los $4$ residuos distintos. Igual en vertical. **Cada pieza cubre un cuadro de cada color.**
 
+[[M00-ej-cuatro]]
+
 **Paso 3, lo que haría falta.** $100$ casillas son $25$ piezas, que cubrirían exactamente $25$ casillas de cada color.
 
 **Paso 4, contar el color $1$.** Entre $0$ y $9$: residuo $0$ tres veces ($0,4,8$), residuo $1$ tres veces, residuo $2$ dos veces, residuo $3$ dos veces. $i + j$ deja residuo $1$ con los pares de residuos $(0,1), (1,0), (2,3), (3,2)$:

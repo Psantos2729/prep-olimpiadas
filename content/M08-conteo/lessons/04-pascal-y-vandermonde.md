@@ -13,8 +13,10 @@ Los binomiales $\binom{n}{k}$ forman un triángulo donde cada número es la suma
 
 1. **Simetría:** $\binom{n}{k} = \binom{n}{n-k}$ (elegir los que entran es elegir los que quedan fuera).
 2. **Pascal:** $\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$.
+   [[M08-pascal]]
 3. **Suma de una fila:** $\sum_{k} \binom{n}{k} = 2^n$.
 4. **Palo de hockey:** $\binom{r}{r} + \binom{r+1}{r} + \cdots + \binom{n}{r} = \binom{n+1}{r+1}$.
+   [[M08-hockey]]
 5. **Vandermonde:** $\sum_{k} \binom{m}{k}\binom{n}{r-k} = \binom{m+n}{r}$.
 
 **Un ejemplo muy simple.** Pascal con $n = 5$, $k = 2$: $\binom{5}{2} = 10 = \binom41 + \binom42 = 4 + 6$. ✓ Suma de la fila $4$: $1 + 4 + 6 + 4 + 1 = 16 = 2^4$. ✓

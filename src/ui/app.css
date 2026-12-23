@@ -96,3 +96,16 @@
 .reward-fx { align-self: center; width: min(100%, 640px); height: auto; }
 .pal { display: flex; align-items: center; gap: 12px; margin: 8px 0 0; font: 15px var(--pixel); color: var(--muted); }
 .pal svg { filter: drop-shadow(3px 3px 0 #000); }
+
+/* Diagramas de las lecciones (src/content/figures) */
+.figs { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0; }
+.fig { width: 300px; max-width: 100%; background: #0e0c12; border: 2px solid var(--line); padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+.fig svg { width: 100%; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.fig path, .fig circle { stroke: currentColor; stroke-width: 2px; vector-effect: non-scaling-stroke; }
+.fig text { fill: currentColor; font: 600 6px var(--serif); text-anchor: middle; paint-order: stroke; stroke: #0e0c12; stroke-width: 1.2px; }
+.fig .fg-area { fill: currentColor; fill-opacity: 0.22; stroke: none; }
+.fig .fg-solid { fill: currentColor; stroke: none; }
+.fig .fg-dash { stroke-dasharray: 5 5; }
+.fig__cap { font-size: 15px; line-height: 1.35; color: var(--muted); }
+.fg-base { color: var(--text); } .fg-amber { color: var(--amber); } .fg-green { color: var(--green); } .fg-red { color: var(--red); } .fg-muted { color: var(--line-strong); }
+.fig text.fg-muted { color: var(--muted); }

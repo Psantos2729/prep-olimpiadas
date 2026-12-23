@@ -5,9 +5,11 @@ Cuando una recta por un punto $P$ corta a una circunferencia, el producto de las
 ## Las palabras que vamos a usar
 
 - **Secante:** una recta que corta a la circunferencia en dos puntos. **Tangente:** la toca en uno solo.
+  [[M12-secante]]
 - **Potencia** de un punto $P$ respecto a la circunferencia de centro $O$ y radio $r$:
 $$\operatorname{pot}(P) = OP^2 - r^2.$$
   Es **positiva** si $P$ está fuera, **cero** si está sobre la circunferencia y **negativa** si está dentro.
+  [[M12-signo]]
 - **Eje radical** de dos circunferencias con centros distintos: todos los puntos que tienen **la misma potencia** respecto a las dos.
 - **Concurrentes:** tres o más rectas que pasan por un mismo punto.
 - **Distancia en coordenadas:** entre $(x_1, y_1)$ y $(x_2, y_2)$, al cuadrado, es $(x_1 - x_2)^2 + (y_1 - y_2)^2$ (Pitágoras).
@@ -18,6 +20,8 @@ $$\operatorname{pot}(P) = OP^2 - r^2.$$
 
 > Para **cualquier** recta por $P$ que corte a la circunferencia en $X$ e $Y$: $PX \cdot PY = |\operatorname{pot}(P)|$. Si la recta es tangente en $T$: $PT^2 = \operatorname{pot}(P)$.
 
+[[M12-potencia]]
+
 **Por qué el producto es fijo.** Toma dos rectas por $P$ que cortan en $A$, $B$ y en $C$, $D$. Los triángulos $PAC$ y $PDB$ tienen el ángulo en $P$ común (o opuesto por el vértice, si $P$ está dentro) y $\angle PAC = \angle PDB$ por ángulos inscritos. Son semejantes: $\frac{PA}{PD} = \frac{PC}{PB}$, o sea $PA \cdot PB = PC \cdot PD$. Para obtener el valor $|OP^2 - r^2|$, usa la recta que pasa por $O$: corta en puntos a distancias $OP - r$ y $OP + r$ de $P$ (con valor absoluto si $P$ está dentro), y su producto es $|OP^2 - r^2|$.
 
 **Un ejemplo muy simple.** Con $OP = 5$ y $r = 3$: la tangente mide $\sqrt{16} = 4$, y una secante que entra a distancia $2$ sale a distancia $\frac{16}{2} = 8$.
@@ -25,6 +29,8 @@ $$\operatorname{pot}(P) = OP^2 - r^2.$$
 ## El eje radical es una recta
 
 Si las circunferencias se cortan en dos puntos, esos puntos tienen potencia $0$ respecto a ambas: el eje radical es la recta por ellos. En general es una **recta perpendicular** a la recta de los centros (ejemplo 2).
+
+[[M12-eje]]
 
 **Un ejemplo muy simple.** Dos circunferencias de radio $5$ con centros $(0, 0)$ y $(6, 0)$ se cortan en $(3, 4)$ y $(3, -4)$. El eje radical es la recta vertical $x = 3$.
 
@@ -46,6 +52,8 @@ Igualar productos de segmentos sin buscar triángulos semejantes cada vez, y pro
 ## Ejemplo 1: cuerdas que se cortan
 
 **Problema.** Las cuerdas $AB$ y $CD$ se cortan en $P$, con $AP = 4$, $PB = 6$ y $CP = 3$. Calcula $PD$.
+
+[[M12-ej-cuerdas]]
 
 **Paso 1, el teorema.** Las dos cuerdas pasan por $P$: $PA \cdot PB = PC \cdot PD$.
 
@@ -71,6 +79,8 @@ Igualar productos de segmentos sin buscar triángulos semejantes cada vez, y pro
 
 **Problema.** Tres circunferencias se cortan dos a dos. Prueba que las tres cuerdas comunes son concurrentes (o paralelas).
 
+[[M12-ej-centro-radical]]
+
 **Paso 1, nombres.** Llama $\omega_1$, $\omega_2$, $\omega_3$ a las circunferencias. La cuerda común de $\omega_1$ y $\omega_2$ es su eje radical; igual las otras.
 
 **Paso 2, cortar dos.** Si los ejes de $(\omega_1, \omega_2)$ y $(\omega_2, \omega_3)$ se cortan en $P$: $\operatorname{pot}_1(P) = \operatorname{pot}_2(P)$ y $\operatorname{pot}_2(P) = \operatorname{pot}_3(P)$.
@@ -83,6 +93,8 @@ Igualar productos de segmentos sin buscar triángulos semejantes cada vez, y pro
 
 **Problema.** Dos circunferencias se cortan en $P$ y $Q$. Una tangente común las toca en $X$ e $Y$. Prueba que la recta $PQ$ pasa por el punto medio de $XY$.
 
+[[M12-ej-tangente-comun]]
+
 **Paso 1, el punto.** Sea $M = PQ \cap XY$.
 
 **Paso 2, eje radical.** $M$ está en la recta $PQ$, que es el eje radical: tiene la misma potencia respecto a las dos.
@@ -94,6 +106,8 @@ Igualar productos de segmentos sin buscar triángulos semejantes cada vez, y pro
 ## Ejemplo 5: potencia del ortocentro
 
 **Problema.** Sea $H$ el ortocentro de $ABC$ acutángulo, con alturas $AD$, $BE$, $CF$. Prueba que $AH \cdot HD = BH \cdot HE$.
+
+[[M12-ej-ortocentro]]
 
 **Paso 1, la circunferencia.** $\angle ADB = \angle AEB = 90^\circ$: $D$ y $E$ están en la circunferencia de diámetro $AB$ (Tales).
 

@@ -6,8 +6,10 @@ Dos herramientas más avanzadas. La **semejanza espiral** explica por qué tanta
 
 - **Rotación** de centro $X$ y ángulo $\theta$: gira cada punto alrededor de $X$ un ángulo $\theta$, sin cambiar su distancia a $X$.
 - **Semejanza espiral** de centro $X$: una rotación alrededor de $X$ seguida de una homotecia con el mismo centro. Gira **y** hace zoom.
+  [[M13-espiral]]
 - **Misma orientación:** dos triángulos semejantes recorridos en el mismo sentido (los dos horario o los dos antihorario), sin reflejar.
 - **Polar** de un punto $P \ne O$ respecto a la circunferencia $\omega$ (centro $O$, radio $r$): la recta **perpendicular** a $OP$ que pasa por el inverso $P'$ de $P$ (lección anterior). $P$ es el **polo** de esa recta.
+  [[M13-polar]]
 
 **Un ejemplo muy simple.** Con centro en el origen, rotar $90^\circ$ manda $(1, 0)$ a $(0, 1)$; si además haces homotecia de razón $2$, llega a $(0, 2)$. Esa es una semejanza espiral de ángulo $90^\circ$ y razón $2$.
 
@@ -22,7 +24,9 @@ Dos herramientas más avanzadas. La **semejanza espiral** explica por qué tanta
 ## Polo y polar: los dos hechos
 
 - **Desde afuera.** Si $P$ está fuera de $\omega$, su polar es la recta que une los dos puntos de tangencia de las tangentes desde $P$ (ejemplo 3).
+  [[M13-polar-tangentes]]
 - **La Hire.** $P$ está en la polar de $Q$ si y solo si $Q$ está en la polar de $P$ (ejemplo 4).
+  [[M13-la-hire]]
 
 **Un ejemplo muy simple.** Circunferencia de centro el origen y radio $2$, y $P = (4, 0)$. Su inverso está a distancia $\frac44 = 1$: es $(1, 0)$. La polar es la recta vertical $x = 1$.
 
@@ -43,6 +47,8 @@ La espiral prueba que **circunferencias concurren** y que triángulos son semeja
 ## Ejemplo 1: el centro de la espiral
 
 **Problema.** Las rectas $AB$ y $CD$ se cortan en $P$, y las circunferencias $PAC$ y $PBD$ se cortan otra vez en $X$. Prueba que los triángulos $XAB$ y $XCD$ son semejantes.
+
+[[M13-ej-espiral]]
 
 **Paso 1, primera circunferencia.** En $PAC$, $\angle XAP$ y $\angle XCP$ abarcan el arco $XP$: son iguales. Como $P$ está en las rectas $AB$ y $CD$, eso es $\angle XAB = \angle XCD$.
 
@@ -93,6 +99,8 @@ La espiral prueba que **circunferencias concurren** y que triángulos son semeja
 ## Ejemplo 5: el punto de Miquel
 
 **Problema.** En el cuadrilátero $ABCD$, las rectas $AB$ y $CD$ se cortan en $P$, y las rectas $AD$ y $BC$ en $Q$. Prueba que las circunferencias $PAD$, $PBC$, $QAB$ y $QDC$ pasan por un mismo punto.
+
+[[M13-ej-miquel]]
 
 **Paso 1, primera espiral.** Las rectas $AB$ y $DC$ se cortan en $P$. Por el ejemplo 1 (con $C$ y $D$ intercambiados), el centro $M$ de la espiral $A \mapsto D$, $B \mapsto C$ es el segundo corte de $PAD$ y $PBC$.
 

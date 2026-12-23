@@ -6,8 +6,10 @@
 
 - **Teselar** (o cubrir): poner piezas sobre el tablero sin encimarlas, sin salirse y sin dejar huecos.
 - **Dominó:** pieza de $1 \times 2$. **Tetrominó:** pieza de $4$ casillas (formas I, O, T, S, L).
+  [[M09-tetrominos]]
 - **Coloración:** asignar un color a cada casilla (o a cada punto).
 - **Coloreo de ajedrez:** dos colores alternados; casillas vecinas tienen colores distintos.
+  [[M18-coloreo]]
 - **$i + j \bmod k$:** el resto de dividir $i + j$ entre $k$; sirve como "color" número $0, 1, \dots, k - 1$.
 - **Balanceada:** una pieza que cubre la misma cantidad de cada color.
 
@@ -21,6 +23,7 @@ Si **cada pieza** cubre siempre la misma cantidad de cada color, el tablero comp
 
 - **Ajedrez:** para dominós, caballos, paridad.
 - **Diagonal módulo $k$:** color de $(i, j)$ = $i + j \bmod k$. Una pieza recta de $1 \times k$ cubre un color de cada uno.
+  [[M09-diagonal]]
 - **Por bloques o por filas:** para piezas con formas especiales.
 
 ## La receta
@@ -40,6 +43,8 @@ Si **cada pieza** cubre siempre la misma cantidad de cada color, el tablero comp
 
 **Paso 1, coloración.** Parte el tablero en $25$ bloques de $2 \times 2$ y pinta los **bloques** como ajedrez: $13$ bloques negros y $12$ blancos, o sea $52$ casillas negras y $48$ blancas.
 
+[[M09-ej-bloques]]
+
 **Paso 2, ficha horizontal que empieza en columna impar.** Cubre $2$ casillas de un bloque y $2$ del bloque vecino, que tiene el otro color: $2$ y $2$.
 
 **Paso 3, ficha horizontal que empieza en columna par.** Cubre $1 + 2 + 1$ casillas de tres bloques seguidos de colores alternados: también $2$ y $2$. Las verticales, igual.
@@ -56,6 +61,8 @@ Si **cada pieza** cubre siempre la misma cantidad de cada color, el tablero comp
 
 **Paso 2, una recta.** Deja de un lado $6k$ casillas: número par. Los dominós que no la cortan cubren de ese lado un número par de casillas (cada uno $2$ o $0$); cada dominó que la corta cubre exactamente $1$. Para que el total sea par, la cortan un número **par** de dominós: $0$ o al menos $2$.
 
+[[M09-ej-rectas]]
+
 **Paso 3, suponer lo contrario.** Si todas las rectas fueran cortadas, cada una por al menos $2$ dominós, y cada dominó corta una sola recta: harían falta al menos $20$ dominós.
 
 **Paso 4, contradicción.** Hay $18$. $\blacksquare$
@@ -68,6 +75,8 @@ Si **cada pieza** cubre siempre la misma cantidad de cada color, el tablero comp
 
 **Paso 1, figura.** Un triángulo equilátero de lado $1$.
 
+[[M09-ej-triangulo]]
+
 **Paso 2, palomar.** $3$ vértices, $2$ colores: dos vértices tienen el mismo color, y están a distancia $1$. $\blacksquare$
 
 > **Qué aprender:** para coloraciones del plano, busca una **figura pequeña** donde los colores no alcanzan.
@@ -77,6 +86,8 @@ Si **cada pieza** cubre siempre la misma cantidad de cada color, el tablero comp
 **Problema.** Prueba que en un tablero de $5 \times 5$ un caballo no puede visitar todas las casillas exactamente una vez y volver a la de inicio.
 
 **Paso 1, coloración.** Ajedrez. Cada salto de caballo **cambia de color**: suma $\pm 2$ a una coordenada y $\pm 1$ a la otra, así que $x + y$ cambia en un impar y cambia su paridad (M01, lección «Invariantes», ejemplo 5).
+
+[[M09-ej-caballo]]
 
 **Paso 2, recorrido cerrado.** Alterna negro, blanco, negro, blanco… y vuelve al inicio. Para cerrar, el número de casillas tiene que ser **par**.
 
@@ -92,6 +103,8 @@ Si **cada pieza** cubre siempre la misma cantidad de cada color, el tablero comp
 
 **Paso 2, pieza por pieza.** I (recta), O (cuadrado), S y L cubren siempre $2$ y $2$ (dibújalas para comprobarlo). La T cubre $3$ de un color y $1$ del otro.
 
+[[M09-ej-te]]
+
 **Paso 3, total.** $2 + 2 + 2 + 2 + 3 = 11$ de un color y $9$ del otro.
 
 **Paso 4, contradicción.** El rectángulo pide $10$ y $10$. No se puede. $\blacksquare$
@@ -101,6 +114,8 @@ Si **cada pieza** cubre siempre la misma cantidad de cada color, el tablero comp
 ## Inténtalo tú
 
 Las casillas de un tablero de $3 \times 7$ se pintan de blanco o negro. Prueba que hay un rectángulo (con lados paralelos al tablero) cuyas cuatro esquinas son del mismo color.
+
+[[M09-try-esquinas]]
 
 <details><summary>Pista</summary>
 

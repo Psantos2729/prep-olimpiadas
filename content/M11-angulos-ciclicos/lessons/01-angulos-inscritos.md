@@ -6,6 +6,7 @@ En geometría de olimpiada, la mayoría de los problemas empiezan **persiguiendo
 
 - **Circunferencia:** todos los puntos a la misma distancia de un punto fijo, el **centro** (casi siempre $O$). Esa distancia es el **radio** $R$.
 - **Cuerda:** un segmento entre dos puntos de la circunferencia. **Diámetro:** una cuerda que pasa por el centro (mide $2R$).
+  [[M17-circulo]]
 - **Arco:** un pedazo de circunferencia entre dos puntos. Dos puntos $B$, $C$ la parten en dos arcos; se mide en grados, y la vuelta completa es $360^\circ$.
 - **Ángulo central:** su vértice es el centro, como $\angle BOC$. Por definición, **mide lo mismo que el arco** $BC$ que encierra.
 - **Ángulo inscrito:** su vértice está **en** la circunferencia y sus lados son cuerdas, como $\angle BAC$ con $A$, $B$, $C$ en la circunferencia. **Abarca** el arco $BC$ que no contiene a $A$.
@@ -13,6 +14,7 @@ En geometría de olimpiada, la mayoría de los problemas empiezan **persiguiendo
 - **Triángulo isósceles:** tiene dos lados iguales; entonces los dos ángulos de la base son iguales.
 - **Ángulo exterior** de un triángulo: el que se forma al prolongar un lado. Mide la **suma de los dos ángulos interiores no vecinos** (porque los tres interiores suman $180^\circ$).
 - **Circunferencia circunscrita** de un triángulo: la que pasa por sus tres vértices. Su centro es el **circuncentro** $O$.
+  [[M11-circunscrita]]
 
 **Un ejemplo muy simple.** En un triángulo con ángulos $50^\circ$ y $60^\circ$, el tercero es $180^\circ - 110^\circ = 70^\circ$, y el ángulo exterior junto a él mide $110^\circ = 50^\circ + 60^\circ$. ✓
 
@@ -27,9 +29,12 @@ En geometría de olimpiada, la mayoría de los problemas empiezan **persiguiendo
 ## Consecuencias que se usan siempre
 
 - **Mismo arco, mismo ángulo:** dos ángulos inscritos que abarcan el mismo arco son iguales (ambos son la mitad de él). *Ejemplo:* si $A$ y $D$ están del mismo lado de $BC$ en la circunferencia, $\angle BAC = \angle BDC$.
+  [[M11-mismo-arco]]
 - **Semicircunferencia (Tales):** si $BC$ es diámetro, el arco mide $180^\circ$ y el inscrito mide $90^\circ$. Al revés: si $\angle BPC = 90^\circ$, $P$ está en la circunferencia de diámetro $BC$. *Ejemplo:* en un rectángulo, las cuatro esquinas están en la circunferencia cuyo diámetro es una diagonal.
 - **Tangente y cuerda:** el ángulo entre la tangente en $A$ y la cuerda $AB$ mide la mitad del arco $AB$ que encierra, igual que un inscrito que abarca ese arco. *Ejemplo:* si el arco $AB$ mide $80^\circ$, ese ángulo mide $40^\circ$.
+  [[M11-tangente-cuerda]]
 - **Cuerdas que se cortan dentro:** el ángulo es la **semisuma** de los dos arcos que encierran él y su opuesto. **Secantes desde fuera:** la **semidiferencia**. (Las dos salen de un ángulo exterior; lo verás en el ejemplo 3.)
+  [[M11-cuerdas-dentro]] [[M11-secantes-fuera]]
 
 ## Para qué sirve y cuál es el objetivo
 
@@ -51,6 +56,8 @@ Convertir datos de ángulos en otros ángulos. El objetivo es llegar al ángulo 
 
 **Problema.** En el triángulo $ABC$ con circuncentro $O$, $\angle BAC = 50^\circ$. Calcula $\angle BOC$ y $\angle OBC$.
 
+[[M11-ej-central]]
+
 **Paso 1, el arco.** $\angle BAC$ es inscrito y abarca el arco $BC$; $\angle BOC$ es el central del mismo arco.
 
 **Paso 2, el doble.** $\angle BOC = 2 \cdot 50^\circ = 100^\circ$.
@@ -63,6 +70,8 @@ Convertir datos de ángulos en otros ángulos. El objetivo es llegar al ángulo 
 
 **Problema.** En el triángulo $ABC$, $\angle ACB = 35^\circ$. La tangente en $A$ a la circunferencia circunscrita corta a la recta $BC$ en $T$ (del lado de $B$). Calcula $\angle TAB$.
 
+[[M11-ej-tangente]]
+
 **Paso 1, qué arco.** El ángulo entre la tangente $TA$ y la cuerda $AB$ encierra el arco $AB$ que no contiene a $C$.
 
 **Paso 2, quién más abarca ese arco.** El ángulo inscrito $\angle ACB$, con vértice $C$, abarca justo ese arco.
@@ -74,6 +83,8 @@ Convertir datos de ángulos en otros ángulos. El objetivo es llegar al ángulo 
 ## Ejemplo 3: cuerdas que se cortan
 
 **Problema.** Las cuerdas $AB$ y $CD$ se cortan en $P$ dentro de la circunferencia. El arco $AC$ (sin $B$ ni $D$) mide $80^\circ$ y el arco $BD$ mide $40^\circ$. Calcula $\angle APC$.
+
+[[M11-ej-cuerdas]]
 
 **Paso 1, un triángulo.** Mira el triángulo $PBC$. El ángulo $\angle APC$ es **exterior** a él (está en $P$, al prolongar $BP$ hasta $A$).
 
@@ -89,6 +100,8 @@ Convertir datos de ángulos en otros ángulos. El objetivo es llegar al ángulo 
 
 **Problema.** Una **altura** es el segmento desde un vértice perpendicular al lado opuesto; donde llega se llama **pie**. Sean $E$ y $F$ los pies de las alturas desde $B$ y $C$ en el triángulo $ABC$. Prueba que $B$, $C$, $E$, $F$ están en una circunferencia.
 
+[[M11-altura]] [[M11-ej-pies]]
+
 **Paso 1, ángulos rectos.** $BE \perp AC$, así que $\angle BEC = 90^\circ$. Igual $\angle BFC = 90^\circ$.
 
 **Paso 2, Tales al revés.** Un punto que ve $BC$ con $90^\circ$ está en la circunferencia de diámetro $BC$. Lo cumplen $E$ y $F$.
@@ -100,6 +113,8 @@ Convertir datos de ángulos en otros ángulos. El objetivo es llegar al ángulo 
 ## Ejemplo 5: el ángulo del incentro
 
 **Problema.** La **bisectriz** de un ángulo lo parte en dos mitades iguales. Las tres bisectrices de un triángulo se cortan en el **incentro** $I$. Prueba que $\angle BIC = 90^\circ + \frac{\angle A}{2}$.
+
+[[M11-incentro]]
 
 **Paso 1, nombres.** Llama $A$, $B$, $C$ a los ángulos del triángulo. Como $BI$ y $CI$ son bisectrices, $\angle IBC = \frac B2$ e $\angle ICB = \frac C2$.
 
@@ -116,11 +131,15 @@ Convertir datos de ángulos en otros ángulos. El objetivo es llegar al ángulo 
 En un triángulo rectángulo, el **seno** de un ángulo agudo es $\frac{\text{cateto opuesto}}{\text{hipotenusa}}$. Para cualquier triángulo, con lados $a = BC$, $b = CA$, $c = AB$:
 $$\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = 2R.$$
 
+[[M11-senos]]
+
 **Un ejemplo muy simple.** En el rectángulo con catetos $3$, $4$ e hipotenusa $5$ (ángulo recto en $C$): por Tales la hipotenusa es diámetro, $2R = 5$. Y $\sin A = \frac35$, así que $\frac{a}{\sin A} = \frac{3}{3/5} = 5$. ✓
 
 ## Inténtalo tú
 
 El **ortocentro** $H$ es donde se cortan las tres alturas. En un triángulo acutángulo $ABC$, prueba que $\angle BHC = 180^\circ - \angle A$.
+
+[[M11-ortocentro]]
 
 <details><summary>Pista</summary>
 

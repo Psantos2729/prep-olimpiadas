@@ -69,15 +69,15 @@ body.has-dock .footer { margin-right: 46vw; }
 .board-scroll { overflow: auto; }
 .bt--label { min-width: 52px; font-size: 13px; cursor: default; border-color: transparent; }
 .bt:disabled { opacity: 0.4; cursor: default; }
-.board-hint { margin: 0; flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; min-height: 28px; }
-.board-name { width: 64px; padding: 2px 6px; background: #0e0c12; color: var(--text); border: 2px solid var(--line-strong); font: italic 18px var(--serif); }
+.board-hint { margin: 0; flex: 1 1 100%; min-height: 28px; }
+.board-text--name { transform: translate(-50%, -50%); min-width: 0; width: 104px; text-align: center; font-style: italic; }
 .board-bar__group--wrap { flex-wrap: wrap; }
 input.swatch { appearance: none; background: conic-gradient(#ff6b6b, #ffd166, #8be08b, #4fd8d8, #5aa9ff, #b794f6, #ff6b6b); }
 input.swatch::-webkit-color-swatch-wrapper { padding: 7px; }
 input.swatch::-webkit-color-swatch { border: 0; }
 @media (max-width: 600px) { .board-bar__group { border-right: 0; padding-right: 0; } }
-.bt--tool { flex-direction: column; gap: 2px; height: 48px; min-width: 54px; padding: 0 5px; font-size: 12px; }
-.bt--tool path { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.bt--tool, .menu--figures > .bt { flex-direction: column; gap: 2px; height: 48px; min-width: 54px; padding: 0 5px; font-size: 12px; }
+.bt--tool path, .menu--figures path { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .board--mano { cursor: grab; }
 .board--mano:active { cursor: grabbing; }
 .board-pick { position: absolute; padding: 6px; margin: -8px; box-sizing: content-box; border: 2px dashed var(--zone); pointer-events: none; }
@@ -88,3 +88,11 @@ input.swatch::-webkit-color-swatch { border: 0; }
 .menu--fab > .bt { width: 56px; height: 56px; font-size: 26px; border: 3px solid var(--zone); color: var(--zone); background: #0e0c12; box-shadow: 4px 4px 0 #000; }
 .menu--fab .menu__list { top: auto; bottom: calc(100% + 6px); left: auto; right: 0; }
 .board-fab .board-dock { z-index: 12; }
+.menu--on > .bt { border-color: var(--zone); background: var(--zone); color: #000; }
+.menu--figures .menu__list { display: grid; grid-template-columns: 1fr 1fr; width: min(380px, 88vw); max-height: 50vh; overflow-y: auto; }
+.menu--figures .menu__list > button { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.menu--figures .menu__list > button[aria-pressed='true'] { color: var(--zone); }
+.menu--figures .menu__list svg { flex: none; }
+/* A un lado el menú no cabe hacia la derecha: se alinea con toda la fila de herramientas. */
+.board-dock .board-bar__group--wrap { position: relative; }
+.board-dock .menu--figures { position: static; }

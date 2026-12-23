@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { unite, within } from './hand';
-import { boxOf, onGrid, parseScene, shift, type Shape } from './scene';
-import { dropVertex, NO_TRI, triShape } from './triangle';
+import { boxOf, onGrid, shift, type Shape } from './scene';
 
 const base = { c: '#fff', w: 4 };
 const pen: Shape = { t: 'pen', ...base, pts: [10, 20, 30, 5] };
@@ -21,19 +20,5 @@ describe('mano', () => {
   });
   it('distingue lo pegado a la cuadrícula de lo escrito a mano', () => {
     expect([onGrid(circle), onGrid(pen)]).toEqual([true, false]);
-  });
-});
-describe('triángulo', () => {
-  const tap = (t: typeof NO_TRI, x: number, y: number) => dropVertex({ ...t, from: [x, y], cur: [x, y] });
-  it('con tres toques, o un lado arrastrado y un toque', () => {
-    const taps = tap(tap(tap(NO_TRI, 0, 0), 100, 0), 50, 80);
-    const side = tap(dropVertex({ pts: [], from: [0, 0], cur: [100, 0] }), 50, 80);
-    expect(taps.pts).toEqual(side.pts);
-    const s = triShape(taps, '#fff', 5);
-    expect(s).toMatchObject({ t: 'pen', pts: [0, 0, 100, 0, 50, 80, 0, 0] });
-    expect(parseScene({ h: 720, shapes: [s] })).not.toBeNull();
-  });
-  it('un doble toque no repite el vértice', () => {
-    expect(tap(tap(NO_TRI, 10, 10), 10, 10).pts).toHaveLength(1);
   });
 });

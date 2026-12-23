@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { hits, nextLetter, scaleFor, type Shape } from './scene';
+import { hits, scaleFor, type Shape } from './scene';
 
 const pen: Shape = { t: 'pen', c: '#fff', w: 4, pts: [0, 0, 100, 0] };
 describe('goma por trazos', () => {
@@ -19,12 +19,7 @@ describe('goma por trazos', () => {
     expect(hits(t, [400, 100], 5)).toBe(false);
   });
 });
-describe('nombres y nitidez', () => {
-  it('el siguiente punto usa la primera letra libre', () => {
-    const pt = (name: string): Shape => ({ t: 'point', c: '#fff', p: [0, 0], name });
-    expect(nextLetter([])).toBe('A');
-    expect(nextLetter([pt('A'), pt('C')])).toBe('B');
-  });
+describe('nitidez', () => {
   it('más zoom pinta más fino, con tope en pizarras largas', () => {
     expect(scaleFor(2, 720, 1)).toBe(2);
     expect(scaleFor(3, 14400, 2)).toBeLessThan(1.2);

@@ -72,3 +72,23 @@ export async function restoreBoards(boards: Record<string, Scene>, kv: KV<Scene>
   for (const [id, s] of Object.entries(boards)) await kv.set(id, s);
   return Object.keys(boards).length;
 }
+
+// Una vez por carga de la app: borrar restos viejos y pedir que el navegador no borre las pizarras solo.
+let ready = false;
+export function prepare() {
+  if (ready) return;
+  ready = true;
+  dropOldLocal();
+  void navigator.storage?.persist?.();
+}
+
+/** Guarda la escena y avisa a las otras ventanas; false si no se pudo (sin espacio o sin IndexedDB). */
+export async function persist(id: string, scene: Scene): Promise<boolean> {
+  try {
+    await boardStore().set(id, scene);
+    boardChannel().postMessage(id);
+    return true;
+  } catch {
+    return false;
+  }
+}

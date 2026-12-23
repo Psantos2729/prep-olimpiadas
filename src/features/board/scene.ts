@@ -1,12 +1,12 @@
 // La pizarra como lista de trazos (no como imagen): pesa poco, se ve nítida con zoom y la goma quita trazos enteros.
-import { CELL, letter, SHEET, W, type Pt } from './draw';
+import { CELL, SHEET, W, type Pt } from './draw';
 
-export type Shape =
+export type Shape = { g?: number } & ( // g: grupo. Una figura y sus nombres se mueven juntos con la mano
   | { t: 'pen'; c: string; w: number; pts: number[] } // x0, y0, x1, y1, …
   | { t: 'line'; c: string; w: number; a: Pt; b: Pt }
   | { t: 'circle'; c: string; w: number; a: Pt; b: Pt } // centro a, pasa por b
-  | { t: 'point'; c: string; p: Pt; name: string }
-  | { t: 'text'; c: string; p: Pt; s: string };
+  | { t: 'point'; c: string; p: Pt; name: string; out?: Pt } // out: hacia dónde va el nombre
+  | { t: 'text'; c: string; p: Pt; s: string });
 export type Scene = { h: number; shapes: Shape[] };
 
 export const EMPTY: Scene = { h: SHEET, shapes: [] };
@@ -36,14 +36,19 @@ export function drawShape(ctx: CanvasRenderingContext2D, s: Shape) {
     ctx.arc(s.p[0], s.p[1], 7, 0, 2 * Math.PI);
     ctx.fill();
     ctx.font = `italic 34px ${FONT}`;
-    ctx.textBaseline = 'bottom';
-    ctx.fillText(s.name, s.p[0] + 10, s.p[1] - 6);
+    ctx.textBaseline = 'middle';
+    ctx.textAlign = 'center';
+    ctx.fillText(s.name, ...labelAt(s));
+    ctx.textAlign = 'left';
   } else {
     ctx.font = `34px ${FONT}`;
     ctx.textBaseline = 'middle';
     s.s.split('\n').forEach((line, i) => ctx.fillText(line, s.p[0], s.p[1] + i * LINE));
   }
 }
+
+/** Centro del nombre de un punto: arriba a la derecha, o hacia afuera del triángulo. */
+export const labelAt = ({ p, out = [0.65, -0.75] }: { p: Pt; out?: Pt }): Pt => [p[0] + out[0] * 32, p[1] + out[1] * 32];
 
 /** Pinta toda la escena; `scale` = píxeles reales por unidad (zoom × pantalla), así el zoom no pixela. */
 export function render(c: HTMLCanvasElement, scene: Scene, scale: number) {
@@ -90,7 +95,10 @@ export function boxOf(s: Shape): Box {
     const lines = s.s.split('\n');
     return [s.p[0], s.p[1] - LINE / 2, s.p[0] + Math.max(...lines.map((l) => l.length)) * 17, s.p[1] + (lines.length - 0.5) * LINE];
   }
-  if (s.t === 'point') return [s.p[0] - 7, s.p[1] - 40, s.p[0] + 10 + s.name.length * 20, s.p[1] + 7];
+  if (s.t === 'point') {
+    const [x, y] = labelAt(s), half = s.name.length * 10;
+    return [Math.min(s.p[0] - 7, x - half), Math.min(s.p[1] - 7, y - 18), Math.max(s.p[0] + 7, x + half), Math.max(s.p[1] + 7, y + 18)];
+  }
   if (s.t === 'circle') return [s.a[0] - radius(s), s.a[1] - radius(s), s.a[0] + radius(s), s.a[1] + radius(s)];
   const v = coords(s);
   let [x0, y0, x1, y1]: Box = [v[0], v[1], v[0], v[1]];
@@ -109,14 +117,6 @@ export function shift(s: Shape, dx: number, dy: number): Shape {
 /** ¿Está puesto sobre las intersecciones de la cuadrícula? */
 export const onGrid = (s: Shape) => coords(s).every((n) => n % CELL === 0);
 
-/** Siguiente nombre libre: si borras B, el próximo punto vuelve a ser B. */
-export function nextLetter(shapes: Shape[]) {
-  const used = new Set(shapes.flatMap((s) => (s.t === 'point' ? [s.name] : [])));
-  let n = 0;
-  while (used.has(letter(n))) n++;
-  return letter(n);
-}
-
 const isPt = (p: unknown) => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite);
 const isShape = (s: unknown): s is Shape => {
   if (typeof s !== 'object' || s === null) return false;
@@ -124,7 +124,7 @@ const isShape = (s: unknown): s is Shape => {
   if (typeof v.c !== 'string') return false;
   if (v.t === 'pen') return Number.isFinite(v.w) && Array.isArray(v.pts) && v.pts.length >= 2 && v.pts.length % 2 === 0 && v.pts.every(Number.isFinite);
   if (v.t === 'line' || v.t === 'circle') return Number.isFinite(v.w) && isPt(v.a) && isPt(v.b);
-  if (v.t === 'point') return isPt(v.p) && typeof v.name === 'string';
+  if (v.t === 'point') return isPt(v.p) && typeof v.name === 'string' && (v.out === undefined || isPt(v.out));
   return v.t === 'text' && isPt(v.p) && typeof v.s === 'string';
 };
 

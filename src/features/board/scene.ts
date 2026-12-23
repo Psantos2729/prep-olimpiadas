@@ -76,11 +76,38 @@ export function hits(s: Shape, p: Pt, r: number): boolean {
   if (s.t === 'line') return segDist(p, ...s.a, ...s.b) <= r + s.w / 2;
   if (s.t === 'circle') return Math.abs(Math.hypot(p[0] - s.a[0], p[1] - s.a[1]) - radius(s)) <= r + s.w / 2;
   if (s.t === 'point') return Math.hypot(p[0] - s.p[0], p[1] - s.p[1]) <= r + 10;
-  // shortcut: caja del texto estimada (17 px por letra), medirla con measureText si borrar texto falla
-  const lines = s.s.split('\n');
-  const wide = Math.max(...lines.map((l) => l.length)) * 17;
-  return p[0] >= s.p[0] - r && p[0] <= s.p[0] + wide + r && p[1] >= s.p[1] - LINE / 2 - r && p[1] <= s.p[1] + (lines.length - 0.5) * LINE + r;
+  const [x0, y0, x1, y1] = boxOf(s);
+  return p[0] >= x0 - r && p[0] <= x1 + r && p[1] >= y0 - r && p[1] <= y1 + r;
 }
+
+export type Box = [number, number, number, number]; // x0, y0, x1, y1
+const coords = (s: Shape) => (s.t === 'pen' ? s.pts : s.t === 'line' || s.t === 'circle' ? [...s.a, ...s.b] : s.p);
+
+/** Caja que ocupa un trazo. */
+export function boxOf(s: Shape): Box {
+  if (s.t === 'text') {
+    // shortcut: ancho del texto estimado (17 px por letra), medirlo con measureText si borrar o mover texto falla
+    const lines = s.s.split('\n');
+    return [s.p[0], s.p[1] - LINE / 2, s.p[0] + Math.max(...lines.map((l) => l.length)) * 17, s.p[1] + (lines.length - 0.5) * LINE];
+  }
+  if (s.t === 'point') return [s.p[0] - 7, s.p[1] - 40, s.p[0] + 10 + s.name.length * 20, s.p[1] + 7];
+  if (s.t === 'circle') return [s.a[0] - radius(s), s.a[1] - radius(s), s.a[0] + radius(s), s.a[1] + radius(s)];
+  const v = coords(s);
+  let [x0, y0, x1, y1]: Box = [v[0], v[1], v[0], v[1]];
+  for (let i = 2; i < v.length; i += 2) {
+    x0 = Math.min(x0, v[i]); x1 = Math.max(x1, v[i]);
+    y0 = Math.min(y0, v[i + 1]); y1 = Math.max(y1, v[i + 1]);
+  }
+  return [x0, y0, x1, y1];
+}
+/** El mismo trazo, corrido. */
+export function shift(s: Shape, dx: number, dy: number): Shape {
+  const m = ([x, y]: Pt): Pt => [x + dx, y + dy];
+  if (s.t === 'pen') return { ...s, pts: s.pts.map((n, i) => n + (i % 2 ? dy : dx)) };
+  return s.t === 'line' || s.t === 'circle' ? { ...s, a: m(s.a), b: m(s.b) } : { ...s, p: m(s.p) };
+}
+/** ¿Está puesto sobre las intersecciones de la cuadrícula? */
+export const onGrid = (s: Shape) => coords(s).every((n) => n % CELL === 0);
 
 /** Siguiente nombre libre: si borras B, el próximo punto vuelve a ser B. */
 export function nextLetter(shapes: Shape[]) {

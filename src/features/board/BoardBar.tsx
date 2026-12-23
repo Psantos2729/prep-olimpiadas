@@ -1,12 +1,23 @@
 import { useState, type ReactNode } from 'react';
 
-export const COLORS = ['#ece6d4', '#ffd166', '#8be08b', '#ff6b6b'];
-export type Tool = 'lapiz' | 'recta' | 'circulo' | 'punto' | 'texto' | 'goma';
+export const COLORS: [string, string][] = [
+  ['#ece6d4', 'Hueso'], ['#ffd166', 'Amarillo'], ['#ff9f43', 'Naranja'], ['#ff6b6b', 'Rojo'], ['#ff8fc7', 'Rosado'],
+  ['#b794f6', 'Morado'], ['#5aa9ff', 'Azul'], ['#4fd8d8', 'Celeste'], ['#8be08b', 'Verde'], ['#8d8896', 'Gris'],
+];
+export type Tool = 'lapiz' | 'mano' | 'recta' | 'circulo' | 'triangulo' | 'punto' | 'texto' | 'goma';
 export type Grid = 'nada' | 'cuadricula' | 'ejes';
 
-const TOOLS: [Tool, string, string][] = [
-  ['lapiz', '✎', 'Lápiz'], ['recta', '／', 'Regla: arrastra de un punto a otro'], ['circulo', '◯', 'Compás: toca el centro y arrastra'],
-  ['punto', '•A', 'Punto con nombre: toca donde va'], ['texto', 'Aa', 'Texto: toca donde quieras escribir'], ['goma', '⌫', 'Goma: quita los trazos que toca'],
+// Herramienta, nombre, cómo se usa y su dibujo (viewBox 24).
+const TOOLS: [Tool, string, string, string][] = [
+  ['lapiz', 'Lápiz', 'Dibuja a mano.', 'M4 20l1-5L16 4l4 4L9 19zM13 7l4 4'],
+  ['mano', 'Mano', 'Arrastra un trazo para moverlo. Para mover varios juntos, primero enciérralos: arrastra desde un lugar vacío.',
+    'M7 12V6a1.5 1.5 0 013 0v5V4a1.5 1.5 0 013 0v7V5a1.5 1.5 0 013 0v7V8a1.5 1.5 0 013 0v6c0 4-3 7-6 7-4 0-5-2-9-8a1.5 1.5 0 013-1l2 2'],
+  ['recta', 'Regla', 'Arrastra de un punto a otro para una recta exacta.', 'M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l3 3M13 7l2 2'],
+  ['circulo', 'Compás', 'Pon la punta en el centro y arrastra hasta el radio.', 'M12 7L6 21M12 7l6 14M12 7V3M10 7a2 2 0 104 0 2 2 0 10-4 0M8 16q4 3 8 0'],
+  ['triangulo', 'Triángulo', 'Toca los tres vértices, o arrastra un lado y toca el tercero. Esc cancela.', 'M12 4L3 20h18z'],
+  ['punto', 'Punto', 'Toca donde va el punto.', 'M5 17a2 2 0 104 0 2 2 0 10-4 0M12 13l4-10 4 10M13.5 10h5'],
+  ['texto', 'Texto', 'Toca donde quieras escribir. Enter lo deja puesto.', 'M5 7V4h14v3M12 4v16M9 20h6'],
+  ['goma', 'Goma', 'Quita los trazos que toca.', 'M8 20L3 15 14 4l6 6L10 20zM9 9l6 6M8 20h12'],
 ];
 const WIDTHS: [number, string][] = [[3, 'Fino'], [5, 'Normal'], [10, 'Grueso']];
 
@@ -23,7 +34,7 @@ export function Menu({ label, children, className = '' }: { label: ReactNode; ch
 interface Props {
   tool: Tool; setTool: (t: Tool) => void; color: string; setColor: (c: string) => void;
   width: number; setWidth: (w: number) => void; grid: Grid; setGrid: (g: Grid) => void;
-  clear: () => void; zoom: number; step: (d: 1 | -1) => void; nextPoint: string;
+  clear: () => void; zoom: number; step: (d: 1 | -1) => void; nextPoint: string; name: string; setName: (n: string) => void;
   history: { undo: () => void; redo: () => void; canUndo: boolean; canRedo: boolean };
   download: () => void; copy: () => Promise<boolean>;
 }
@@ -35,16 +46,24 @@ export function BoardBar(p: Props) {
     setCopied((await p.copy()) ? '¡Copiada! Pégala con Ctrl+V' : 'Este navegador no deja copiar: usa Descargar');
     setTimeout(() => setCopied(null), 2500);
   };
+  const draws = p.tool !== 'goma' && p.tool !== 'mano';
+  const paintWith = (c: string) => {
+    p.setColor(c);
+    if (!draws) p.setTool('lapiz');
+  };
+  const hint = TOOLS.find(([t]) => t === p.tool)![2];
   return (
     <div className="board-bar" role="toolbar" aria-label="Herramientas de la pizarra">
       <span className="board-bar__group">
         <button type="button" className="bt" title="Deshacer (Ctrl+Z)" aria-label="Deshacer" disabled={!p.history.canUndo} onClick={p.history.undo}>↶</button>
         <button type="button" className="bt" title="Rehacer (Ctrl+Y)" aria-label="Rehacer" disabled={!p.history.canRedo} onClick={p.history.redo}>↷</button>
       </span>
-      <span className="board-bar__group">
-        {TOOLS.map(([t, icon, name]) => (
-          <button key={t} type="button" className={`bt ${p.tool === t ? 'bt--on' : ''}`} aria-pressed={p.tool === t}
-            title={t === 'punto' ? `${name} (sigue: ${p.nextPoint})` : name} aria-label={name.split(':')[0]} onClick={() => p.setTool(t)}>{icon}</button>
+      <span className="board-bar__group board-bar__group--wrap">
+        {TOOLS.map(([t, label, how, icon]) => (
+          <button key={t} type="button" className={`bt bt--tool ${p.tool === t ? 'bt--on' : ''}`} aria-pressed={p.tool === t} title={how} onClick={() => p.setTool(t)}>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d={icon} /></svg>
+            {label}
+          </button>
         ))}
       </span>
       <span className="board-bar__group">
@@ -55,11 +74,13 @@ export function BoardBar(p: Props) {
           </button>
         ))}
       </span>
-      <span className="board-bar__group">
-        {COLORS.map((c) => (
-          <button key={c} type="button" className={`swatch ${p.tool !== 'goma' && c === p.color ? 'swatch--on' : ''}`} style={{ background: c }}
-            aria-label={`Color ${c}`} onClick={() => { p.setColor(c); if (p.tool === 'goma') p.setTool('lapiz'); }} />
+      <span className="board-bar__group board-bar__group--wrap">
+        {COLORS.map(([c, label]) => (
+          <button key={c} type="button" className={`swatch ${draws && c === p.color ? 'swatch--on' : ''}`} style={{ background: c }}
+            title={label} aria-label={`Color ${label.toLowerCase()}`} aria-pressed={draws && c === p.color} onClick={() => paintWith(c)} />
         ))}
+        <input type="color" className={`swatch ${draws && !COLORS.some(([c]) => c === p.color) ? 'swatch--on' : ''}`} value={p.color}
+          title="Otro color" aria-label="Otro color" onChange={(e) => paintWith(e.target.value)} />
       </span>
       <select className="bt bt--select" aria-label="Fondo" value={p.grid} onChange={(e) => p.setGrid(e.target.value as Grid)}
         title="Con cuadrícula o ejes, los puntos, la regla y el compás se pegan a las intersecciones">
@@ -77,6 +98,12 @@ export function BoardBar(p: Props) {
         <button type="button" onClick={() => void copy()}>⧉ Copiar imagen</button>
         <button type="button" onClick={() => window.confirm('¿Borrar todo lo de esta pizarra? Puedes deshacerlo.') && p.clear()}>🗑 Borrar todo</button>
       </Menu>
+      <p className="board-hint small muted">
+        {hint}
+        {p.tool === 'punto' && (
+          <label>Nombre: <input className="board-name" value={p.name} maxLength={6} placeholder={p.nextPoint} onChange={(e) => p.setName(e.target.value)} /></label>
+        )}
+      </p>
       {copied && <span role="status" className="small muted">{copied}</span>}
     </div>
   );

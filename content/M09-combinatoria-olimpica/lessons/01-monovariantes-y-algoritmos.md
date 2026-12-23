@@ -37,6 +37,8 @@ El objetivo es encontrar la cantidad que **mide qué tan lejos** estás del fina
 
 **Problema.** Hay $n$ números distintos en fila. En cada paso, si dos vecinos están en el orden equivocado (el de la izquierda es mayor), se intercambian. Prueba que el proceso termina.
 
+[[M09-ej-ordenar]]
+
 **Paso 1, cantidad.** $I$ = número de inversiones. Ejemplo: $3, 1, 2$ tiene $I = 2$.
 
 **Paso 2, qué hace una movida.** Intercambiar dos vecinos desordenados arregla **ese** par.
@@ -50,6 +52,8 @@ El objetivo es encontrar la cantidad que **mide qué tan lejos** estás del fina
 ## Ejemplo 2: separar a los enemigos
 
 **Problema.** En un parlamento, cada miembro tiene a lo más $3$ enemigos (la enemistad es mutua). Prueba que se puede dividir el parlamento en dos cámaras de modo que cada miembro tenga a lo más un enemigo en su propia cámara.
+
+[[M01-ej-camaras]]
 
 **Paso 1, cantidad.** $E$ = número de parejas de enemigos en la **misma** cámara.
 
@@ -78,6 +82,8 @@ El objetivo es encontrar la cantidad que **mide qué tan lejos** estás del fina
 ## Ejemplo 4: voltear panqueques
 
 **Problema.** Hay $n$ panqueques de tamaños distintos apilados. Una movida es meter la espátula debajo de alguno y voltear todo lo que está encima. Prueba que se pueden ordenar (el mayor abajo) en a lo más $2n - 3$ movidas.
+
+[[M09-ej-panqueques]]
 
 **Paso 1, llevar el mayor al fondo.** Voltea desde debajo del mayor: queda arriba. Voltea toda la pila: queda abajo. Dos movidas.
 

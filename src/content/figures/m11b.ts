@@ -40,8 +40,4 @@ export const m11b: Figures = {
     const m = mid(B, C), n = mid(C, A), g = to(A, m, 2 / 3);
     return [tri(A, B, C), seg(A, g, 'amber'), seg(g, m, 'green'), seg(B, n, 'muted'), dash(m, n), dot(m, 'M', 's'), dot(n, 'N', 'e'), dot(g, 'G', 'nw'), along(A, g, '2', -4, 'amber'), along(g, m, '1', -4, 'green')];
   })()),
-  'M11-try-bisectriz': fig('La bisectriz reparte BC en la razón 8 a 6.', (() => {
-    const b: P = [10, 50], c: P = [80, 50], a: P = [54.8, 16.4], d: P = [50, 50];
-    return [ang(b, a, d, '', 'amber', 7), ang(d, a, c, '', 'amber', 9), tri(a, b, c), seg(a, d, 'amber'), dot(d, 'D', 's'), along(b, a, '8', -5), along(a, c, '6', -5), text([30, 56], '?'), text([65, 56], '?')];
-  })(), 62),
 };

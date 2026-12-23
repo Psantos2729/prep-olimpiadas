@@ -121,8 +121,6 @@ $$\angle DME = 360^\circ - (180^\circ - \angle A) - (180^\circ - \angle B) = \an
 
 Sea $M$ el punto medio de $BC$ y $H$ el ortocentro de $ABC$ acutángulo. Sea $A'$ el punto diametralmente opuesto a $A$ en la circunferencia circunscrita. Prueba que el reflejo de $H$ sobre $M$ es $A'$.
 
-[[M11-try-antipoda]]
-
 <details><summary>Pista</summary>
 
 Por Tales, $\angle ABA' = 90^\circ$, así que $A'B \perp AB$; también $CH \perp AB$. Entonces $A'B \parallel CH$. Igual $A'C \parallel BH$. Así $BHCA'$ es un paralelogramo, y sus diagonales se cortan en su punto medio $M$.

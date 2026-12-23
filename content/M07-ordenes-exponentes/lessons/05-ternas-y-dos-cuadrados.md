@@ -55,6 +55,8 @@ Para contar o construir ternas con condiciones ("triángulos rectángulos de lad
 
 **Problema.** ¿Cuántos triángulos rectángulos de lados enteros tienen un cateto igual a $12$?
 
+[[M07-ej-cateto]]
+
 **Paso 1, factorizar.** $144 = c^2 - a^2 = (c - a)(c + a)$. Los dos factores tienen la misma paridad (su suma es $2c$) y su producto es par: los dos son pares.
 
 **Paso 2, parejas.** $144 = 2 \cdot 72 = 4 \cdot 36 = 6 \cdot 24 = 8 \cdot 18$ (con el primer factor menor; $12 \cdot 12$ daría $a = 0$).

@@ -65,6 +65,8 @@ Igualar productos de segmentos sin buscar triángulos semejantes cada vez, y pro
 
 **Problema.** Dos circunferencias tienen centros $O_1 = (0, 0)$ y $O_2 = (d, 0)$ con $d \ne 0$, y radios $r_1$, $r_2$. Prueba que los puntos de igual potencia forman la recta $x = \frac{d^2 + r_1^2 - r_2^2}{2d}$.
 
+[[M12-ej-eje-recta]]
+
 **Paso 1, las potencias.** Para $P = (x, y)$: $\operatorname{pot}_1 = x^2 + y^2 - r_1^2$ y $\operatorname{pot}_2 = (x - d)^2 + y^2 - r_2^2$.
 
 **Paso 2, igualar.** $x^2 + y^2 - r_1^2 = x^2 - 2dx + d^2 + y^2 - r_2^2$.

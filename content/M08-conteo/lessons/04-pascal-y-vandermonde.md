@@ -42,6 +42,8 @@ Las sumas con binomiales aparecen en conteos y en álgebra. Calcularlas término
 
 **Problema.** Prueba $\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$ contando.
 
+[[M08-pascal]]
+
 **Paso 1, el conjunto.** Comités de $k$ personas de un grupo de $n$ en el que está Ana. Son $\binom{n}{k}$.
 
 **Paso 2, dos casos.** Comités con Ana: falta elegir $k - 1$ de los otros $n - 1$, $\binom{n-1}{k-1}$. Comités sin Ana: elegir $k$ de los otros $n - 1$, $\binom{n-1}{k}$.
@@ -54,6 +56,8 @@ Las sumas con binomiales aparecen en conteos y en álgebra. Calcularlas término
 
 **Problema.** Prueba $\binom{2}{2} + \binom32 + \binom42 + \binom52 = \binom63$.
 
+[[M08-hockey]]
+
 **Paso 1, el conjunto.** Subconjuntos de $3$ elementos de $\{1, 2, 3, 4, 5, 6\}$: son $\binom63 = 20$.
 
 **Paso 2, casos por el mayor.** Si el mayor elegido es $m$, los otros dos son de $\{1, \dots, m - 1\}$: $\binom{m-1}{2}$ formas. $m$ va de $3$ a $6$: $\binom22 + \binom32 + \binom42 + \binom52$.
@@ -65,6 +69,8 @@ Las sumas con binomiales aparecen en conteos y en álgebra. Calcularlas término
 ## Ejemplo 3: Vandermonde
 
 **Problema.** Prueba $\sum_{k=0}^{n} \binom{n}{k}^2 = \binom{2n}{n}$.
+
+[[M08-ej-chicas-chicos]]
 
 **Paso 1, el conjunto.** Un grupo de $n$ chicas y $n$ chicos; comités de $n$ personas: $\binom{2n}{n}$.
 

@@ -54,6 +54,8 @@ Para calcular longitudes y ángulos cuando la figura no tiene ángulos "bonitos"
 
 **Problema.** En un triángulo con $A = 30^\circ$ y $a = 6$, ¿cuánto mide $R$?
 
+[[M12-ej-seno-r]]
+
 **Paso 1, ley de senos.** $\frac{a}{\sin A} = 2R$: $\frac{6}{1/2} = 12 = 2R$.
 
 **Paso 2, respuesta.** $R = 6$.
@@ -63,6 +65,8 @@ Para calcular longitudes y ángulos cuando la figura no tiene ángulos "bonitos"
 ## Ejemplo 3: los radios del $13$-$14$-$15$
 
 **Problema.** Halla $r$ y $R$ del triángulo de lados $13$, $14$, $15$.
+
+[[M12-ej-dos-radios]]
 
 **Paso 1, área.** Herón: $s = 21$ y $\sqrt{21 \cdot 8 \cdot 7 \cdot 6} = 84$.
 

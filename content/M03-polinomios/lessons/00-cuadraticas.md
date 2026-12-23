@@ -71,6 +71,8 @@ Muchos problemas se reducen a una cuadrática después de un cambio de variable.
 
 **Problema.** Halla el menor valor de $x^2 - 6x + 13$ para $x$ real.
 
+[[M03-ej-minimo]]
+
 **Paso 1, completar.** $x^2 - 6x = (x - 3)^2 - 9$. Así $x^2 - 6x + 13 = (x - 3)^2 + 4$.
 
 **Paso 2, el cuadrado.** $(x - 3)^2 \ge 0$, y vale $0$ solo con $x = 3$.
@@ -94,6 +96,8 @@ Muchos problemas se reducen a una cuadrática después de un cambio de variable.
 ## Ejemplo 5: el discriminante como desigualdad
 
 **Problema.** Los reales $x$, $y$ cumplen $x + y = 4$. Prueba que $xy \le 4$.
+
+[[M03-ej-producto]]
 
 **Paso 1, una cuadrática con esas raíces.** $x$ e $y$ son las raíces de $t^2 - 4t + xy = 0$, porque $(t - x)(t - y) = t^2 - (x + y)t + xy$.
 

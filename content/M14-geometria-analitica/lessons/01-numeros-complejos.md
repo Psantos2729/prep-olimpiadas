@@ -56,6 +56,8 @@ Convertir giros en multiplicaciones, y sumas o productos sobre un polígono regu
 
 **Problema.** Prueba que $\prod_{k=1}^{n-1}(1 - \omega^k) = n$, con $\omega = e^{2\pi i/n}$.
 
+[[M14-ej-distancias]]
+
 **Paso 1, factorizar.** $x^n - 1 = (x - 1)\prod_{k=1}^{n-1}(x - \omega^k)$.
 
 **Paso 2, dividir.** También $x^n - 1 = (x - 1)(1 + x + \dots + x^{n-1})$. Para $x \ne 1$, cancelando $x - 1$: $\prod_{k=1}^{n-1}(x - \omega^k) = 1 + x + \dots + x^{n-1}$, y como son polinomios iguales, vale también en $x = 1$.
@@ -70,6 +72,8 @@ Convertir giros en multiplicaciones, y sumas o productos sobre un polígono regu
 
 **Problema.** Calcula $\cos 72^\circ$.
 
+[[M14-ej-cosenos]]
+
 **Paso 1, la suma.** Con $\omega = e^{2\pi i/5}$ (ángulo $72^\circ$): $1 + \omega + \omega^2 + \omega^3 + \omega^4 = 0$.
 
 **Paso 2, parte real.** La parte real de $\omega^k$ es $\cos(72^\circ k)$. Como $\cos 216^\circ = \cos 144^\circ$ y $\cos 288^\circ = \cos 72^\circ$ (son reflejos sobre el eje $x$): $1 + 2\cos 72^\circ + 2\cos 144^\circ = 0$.
@@ -83,6 +87,8 @@ Convertir giros en multiplicaciones, y sumas o productos sobre un polígono regu
 ## Ejemplo 3: filtrar coeficientes
 
 **Problema.** Calcula $\binom{n}{0} + \binom{n}{3} + \binom{n}{6} + \cdots$ en términos de $n$.
+
+[[M14-ej-filtro]]
 
 **Paso 1, el filtro.** Con $\omega = e^{2\pi i/3}$, la suma $1 + \omega^k + \omega^{2k}$ es $3$ si $3 \mid k$ y $0$ si no. Queremos multiplicar cada $\binom nk$ por eso.
 

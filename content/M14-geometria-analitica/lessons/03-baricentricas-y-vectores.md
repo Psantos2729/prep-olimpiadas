@@ -63,6 +63,8 @@ Fracción: $\frac{49}{343} = \frac17$. $\blacksquare$
 
 **Problema.** Sean $D = (0 : d_2 : d_3)$, $E = (e_1 : 0 : e_3)$, $F = (f_1 : f_2 : 0)$ en los lados. Prueba que $AD$, $BE$, $CF$ concurren si y solo si $\frac{d_3}{d_2}\cdot\frac{e_1}{e_3}\cdot\frac{f_2}{f_1} = 1$.
 
+[[M13-ceva]]
+
 **Paso 1, las tres rectas.** $(x : y : z)$ está en $AD$ si $\frac yz = \frac{d_2}{d_3}$; en $BE$ si $\frac xz = \frac{e_1}{e_3}$; en $CF$ si $\frac xy = \frac{f_1}{f_2}$.
 
 **Paso 2, cortar dos.** El corte de $AD$ y $BE$ cumple las dos primeras. Dividiéndolas: $\frac xy = \frac{e_1}{e_3} \cdot \frac{d_3}{d_2}$.

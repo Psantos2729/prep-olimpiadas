@@ -56,6 +56,8 @@ El objetivo es encontrar una biyección entre lo que te piden y algo con fórmul
 
 **Problema.** ¿Cuántos subconjuntos de $3$ elementos de $\{1, 2, \dots, 10\}$ no tienen dos números consecutivos?
 
+[[M08-ej-aplastar]]
+
 **Paso 1, entender.** Ejemplo válido: $\{2, 5, 9\}$. Inválido: $\{2, 3, 7\}$.
 
 **Paso 2, aplastar.** Si $a < b < c$ no tienen consecutivos, entre $a$ y $b$ hay al menos un hueco, y entre $b$ y $c$ otro. Resta esos huecos: $a < b - 1 < c - 2$. Ejemplo: $\{2, 5, 9\} \to \{2, 4, 7\}$.

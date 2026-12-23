@@ -49,6 +49,8 @@ El objetivo es **acomodar** los términos para que el producto (o la suma) **no 
 
 **Problema.** Prueba que $x + \frac1x \ge 2$ para todo $x > 0$. ¿Cuándo hay igualdad?
 
+[[M02-ej-suma-inverso]]
+
 **Paso 1, no negativos.** $x > 0$, así que $x$ y $\frac1x$ son positivos. ✓
 
 **Paso 2, el producto.** $x \cdot \frac1x = 1$: **constante**. Es la señal de que AM-GM funciona directo.

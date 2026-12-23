@@ -142,8 +142,6 @@ Pasar de ángulos iguales a **cocientes de lados iguales**. El objetivo suele se
 
 En el triángulo con $AB = 8$, $AC = 6$ y $BC = 10$, la bisectriz desde $A$ corta a $BC$ en $D$. Calcula $BD$ y $DC$.
 
-[[M11-try-bisectriz]]
-
 <details><summary>Pista</summary>
 
 Por el ejemplo 1, $\frac{BD}{DC} = \frac86 = \frac43$. Escribe $BD = 4t$, $DC = 3t$ y usa $BD + DC = 10$. Debe salir $BD = \frac{40}{7}$.

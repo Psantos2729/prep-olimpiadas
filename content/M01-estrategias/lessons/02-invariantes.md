@@ -41,6 +41,8 @@ El **objetivo** es encontrar la cantidad correcta. Casi todo el trabajo es proba
 
 **Problema.** Hay $15$ monedas con la cara hacia arriba. En cada paso se voltean **exactamente $4$** monedas. ¿Se puede llegar a que todas muestren cruz?
 
+[[M01-ej-monedas]]
+
 **Paso 1, candidata.** Número de caras. Al inicio: $15$. Meta: $0$.
 
 **Paso 2, cuánto cambia.** De las $4$ monedas que volteas, digamos que $c$ mostraban cara (y $4 - c$ cruz). Las $c$ caras se vuelven cruz (restan $c$) y las $4 - c$ cruces se vuelven cara (suman $4 - c$). Cambio total: $(4 - c) - c = 4 - 2c$.
@@ -84,6 +86,8 @@ El **objetivo** es encontrar la cantidad correcta. Casi todo el trabajo es proba
 ## Ejemplo 4: dividir un parlamento
 
 **Problema.** En un parlamento cada diputado tiene a lo más $3$ enemigos (la enemistad es mutua). Prueba que se pueden repartir en dos cámaras de modo que cada uno tenga a lo más $1$ enemigo en su propia cámara.
+
+[[M01-ej-camaras]]
 
 **Paso 1, un proceso.** Reparte como sea. Mientras alguien tenga $2$ o más enemigos en su cámara, **cámbialo** de cámara.
 

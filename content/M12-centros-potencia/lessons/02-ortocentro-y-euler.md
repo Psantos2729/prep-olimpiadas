@@ -90,6 +90,8 @@ Relacionar $H$ con $O$ y con los puntos medios. El objetivo suele ser una iguald
 
 **Problema.** Pon el origen en $O$. Prueba que $\vec H = \vec A + \vec B + \vec C$.
 
+[[M12-ej-suma-vectores]]
+
 **Paso 1, el candidato.** Sea $P = \vec A + \vec B + \vec C$. Queremos ver que $P$ está en las tres alturas.
 
 **Paso 2, la altura desde $A$.** La flecha de $A$ a $P$ es $P - \vec A = \vec B + \vec C$; el lado $BC$ va en dirección $\vec B - \vec C$. Su producto escalar:
@@ -119,6 +121,8 @@ Así $AP \perp BC$: $P$ está en la altura desde $A$.
 ## Ejemplo 5: la distancia $OH$
 
 **Problema.** Prueba que $OH^2 = 9R^2 - (a^2 + b^2 + c^2)$.
+
+[[M12-ej-distancia-oh]]
 
 **Paso 1, expandir.** Con el origen en $O$:
 $$OH^2 = |\vec A + \vec B + \vec C|^2 = |\vec A|^2 + |\vec B|^2 + |\vec C|^2 + 2(\vec A\cdot\vec B + \vec B\cdot\vec C + \vec C\cdot\vec A) = 3R^2 + 2(\ldots).$$

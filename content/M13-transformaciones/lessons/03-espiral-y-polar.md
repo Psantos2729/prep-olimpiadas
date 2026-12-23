@@ -62,6 +62,8 @@ La espiral prueba que **circunferencias concurren** y que triángulos son semeja
 
 **Problema.** Si $XAB \sim XCD$ con la misma orientación, prueba que $XAC \sim XBD$.
 
+[[M13-ej-pares]]
+
 **Paso 1, proporción.** De la semejanza, $\frac{XA}{XC} = \frac{XB}{XD}$. Reordenando: $\frac{XA}{XB} = \frac{XC}{XD}$.
 
 **Paso 2, ángulos.** También $\angle AXB = \angle CXD$. Suma $\angle BXC$ a los dos (la misma orientación garantiza que se suma en los dos lados): $\angle AXC = \angle BXD$.
@@ -73,6 +75,8 @@ La espiral prueba que **circunferencias concurren** y que triángulos son semeja
 ## Ejemplo 3: la polar desde afuera
 
 **Problema.** Desde $P$ fuera de $\omega$ se trazan las tangentes $PT_1$ y $PT_2$. Prueba que la recta $T_1T_2$ es la polar de $P$.
+
+[[M13-polar-tangentes]]
 
 **Paso 1, perpendicular.** La figura es simétrica respecto a la recta $OP$, así que $T_1T_2 \perp OP$. Sea $M$ el corte.
 
@@ -87,6 +91,8 @@ La espiral prueba que **circunferencias concurren** y que triángulos son semeja
 ## Ejemplo 4: La Hire
 
 **Problema.** Prueba que $P$ está en la polar de $Q$ si y solo si $Q$ está en la polar de $P$.
+
+[[M13-la-hire]]
 
 **Paso 1, vectores.** Pon $O$ en el origen y usa el producto escalar (módulo anterior).
 

@@ -60,6 +60,8 @@ Por $n + 1$ puntos con abscisas distintas pasa **exactamente un** polinomio de g
 
 **Problema.** Halla el polinomio de grado $\le 2$ con $P(0) = 1$, $P(1) = 3$ y $P(2) = 7$.
 
+[[M03-ej-tres-puntos]]
+
 **Paso 1, forma.** $P(x) = ax^2 + bx + c$: tres incógnitas, tres datos.
 
 **Paso 2, $x = 0$.** $P(0) = c = 1$.

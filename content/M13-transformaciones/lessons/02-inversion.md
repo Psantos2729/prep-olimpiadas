@@ -62,6 +62,8 @@ Simplificar una figura con muchas circunferencias que pasan por un mismo punto: 
 
 **Problema.** Sea $\ell$ una recta que no pasa por $O$. Prueba que su imagen es una circunferencia que pasa por $O$.
 
+[[M13-ej-imagen-recta]]
+
 **Paso 1, un punto especial.** Sea $F$ el pie de la perpendicular desde $O$ a $\ell$, y $F'$ su inverso.
 
 **Paso 2, un punto cualquiera.** Para $P$ en $\ell$, por el ejemplo 1 (con $F$ en el papel de $P$ y $P$ en el de $Q$): $\angle OP'F' = \angle OFP = 90^\circ$.
@@ -92,6 +94,8 @@ $$A'B' = \frac{AB}{DA \cdot DB}, \quad B'C' = \frac{BC}{DB \cdot DC}, \quad A'C'
 ## Ejemplo 4: circunferencias ortogonales
 
 **Problema.** Sea $\gamma$ una circunferencia ortogonal a la de inversión $\omega$. Prueba que la inversión deja fija a $\gamma$.
+
+[[M13-ej-ortogonal]]
 
 **Paso 1, una tangente.** Sea $T$ un punto de corte. Ser ortogonales dice que el radio $OT$ de $\omega$ es **tangente** a $\gamma$ en $T$.
 

@@ -34,7 +34,6 @@ export const m09: Figures = {
     return [...l.flatMap((a) => r.map((b) => seg(a, b, 'muted'))), ...l.map((p) => dot(p, '', 'n', 'red')), ...r.map((p) => dot(p, '', 'n', 'green'))];
   })(), 60),
   'M09-ej-alfiles': fig('8 alfiles arriba y 6 abajo: 14.', [grid(O, 7, chess(8)), chips(O, 7, [...range(8).map((j) => [0, j]), ...range(6).map((j) => [7, j + 1])])], 64),
-  'M09-try-cuatro': fig('Las casillas donde i + j es múltiplo de 4: toda ficha de 1 × 4 tapa una.', [grid(O, 7, board(8, (i, j) => ((i + j + 2) % 4 ? '.' : 'a'))), poly([[37, 26], [63, 26], [63, 31], [37, 31]])], 64),
   'M09-nim': fig('Nim con montones de 3, 4 y 5. En tu turno quitas de un solo montón.', [heap(28, 3), heap(50, 4), heap(72, 5)], 60),
   'M09-ej-fila': fig('Las tres fichas en su fila. Mover a la izquierda es quitar de un montón.', [grid([2, 18], 8, ['............']), chips([2, 18], 8, [[0, 2], [0, 6], [0, 11]]), ...[3, 7, 12].map((k) => text([8 * k - 2, 32], String(k))), arrow([92, 13], [38, 13], 'green')], 40),
 };

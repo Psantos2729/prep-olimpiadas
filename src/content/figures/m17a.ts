@@ -1,7 +1,7 @@
 import { lineCut, mid, type P } from '@/features/visual/geo';
 import { along, ang, arrow, dash, dot, fig, fill, grid, line, polar, poly, right, seg, text, tick, tri, type Figures } from './draw';
 
-const A: P = [48, 10], B: P = [18, 50], C: P = [84, 50];
+const B: P = [18, 50], C: P = [84, 50];
 /** Triángulo con base BC y los ángulos de B y C en grados. */
 const byAngles = (b: P, c: P, beta: number, gamma: number): [P, P, P] => [lineCut(b, polar(b, 1, beta), c, polar(c, 1, 180 - gamma)), b, c];
 const iso: [P, P, P] = [[50, 8], [30, 50], [70, 50]];
@@ -68,11 +68,6 @@ export const m17a: Figures = {
   'M17-ej5': fig('Las tres rayitas marcan BD = BC = AD.', [
     ang(G[1], G[0], G[2], 'x', 'amber', 9, 14), ang(G[0], G[1], D5, 'x', 'amber', 11, 16), ang(G[1], G[2], G[0], '2x', 'green', 6, 11), ang(G[1], D5, G[2], '2x', 'green', 6, 11),
     poly(G), seg(G[1], D5), tick(G[0], D5), tick(G[1], D5), tick(G[1], G[2]), dot(G[0], 'A', 'w'), dot(G[1], 'B', 'w'), dot(G[2], 'C', 'e'), dot(D5, 'D', 'e')], 82),
-  'M17-try1': fig('BI y CI parten en dos los ángulos de B y de C.', (() => {
-    const I: P = [48.5, 33.8];
-    return [ang(A, B, I, '', 'amber', 9), ang(I, B, C, '', 'amber', 11), ang(A, C, I, '', 'green', 9), ang(I, C, B, '', 'green', 11), ang(B, I, C, '?', 'red', 5, 10),
-      tri(A, B, C), seg(B, I), seg(C, I), dot(I, 'I')];
-  })()),
 
   // Lección 2
   'M17-area': fig('Un rectángulo de 3 × 4: caben 12 cuadritos.', [grid([22, 6], 14, ['aaaa', 'aaaa', 'aaaa'])], 54),
@@ -103,5 +98,4 @@ export const m17a: Figures = {
     const t: P = [42, 5], b: P = [22, 53], c: P = [78, 53];
     return [seg(t, [42, 53], 'amber'), right(t, [42, 53], c), poly([t, b, c]), text([26, 27], '13'), text([66, 27], '15'), text([50, 58], '14'), text([46, 36], 'h', 'amber')];
   })(), 63),
-  'M17-try2': fig('La diagonal es la hipotenusa de los dos triángulos.', [fill([[20, 10], [20, 40], [92, 40]]), poly([[20, 10], [92, 10], [92, 40], [20, 40]]), seg([20, 10], [92, 40], 'amber'), right([20, 10], [20, 40], [92, 40]), text([14, 25], '5'), text([60, 20], '13', 'amber'), text([56, 46], '?')], 50),
 };

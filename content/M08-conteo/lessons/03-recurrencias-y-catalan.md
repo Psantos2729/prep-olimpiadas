@@ -54,6 +54,8 @@ El objetivo es **clasificar** los objetos de tamaño $n$ según cómo empiezan (
 
 **Problema.** ¿Cuántas cadenas de $10$ dígitos, cada uno $0$ o $1$, no tienen dos $1$ seguidos?
 
+[[M08-ej-unos]]
+
 **Paso 1, nombrar.** $b_n$ = cadenas válidas de largo $n$.
 
 **Paso 2, primer dígito.** Si es $0$, el resto es cualquier cadena válida de largo $n - 1$. Si es $1$, el segundo **debe** ser $0$, y el resto es válida de largo $n - 2$.
@@ -69,6 +71,8 @@ El objetivo es **clasificar** los objetos de tamaño $n$ según cómo empiezan (
 ## Ejemplo 3: paréntesis balanceados
 
 **Problema.** ¿Cuántas formas hay de escribir $5$ pares de paréntesis bien balanceados? (Como $(())()$: cada "(" se cierra después con un ")".)
+
+[[M08-ej-parentesis]]
 
 **Paso 1, nombrar.** $C_n$ = formas con $n$ pares. $C_0 = 1$ (la expresión vacía).
 
@@ -101,6 +105,8 @@ El objetivo es **clasificar** los objetos de tamaño $n$ según cómo empiezan (
 ## Ejemplo 5: desarreglos
 
 **Problema.** Cinco personas dejan sus sombreros y luego cada una toma uno. ¿De cuántas formas ninguna toma el suyo?
+
+[[M08-ej-sombreros]]
 
 **Paso 1, nombrar.** $D_n$ con $n$ personas. $D_1 = 0$, $D_2 = 1$.
 

@@ -39,6 +39,8 @@ Muchos juegos de olimpiada son Nim disfrazado, o una suma de juegos pequeños. E
 
 **Problema.** Montones de $3$, $4$ y $5$. ¿Quién gana y cuál es la buena jugada?
 
+[[M09-ej-nim]]
+
 **Paso 1, XOR.** $3 = 011$, $4 = 100$, $5 = 101$. $011 \oplus 100 = 111$, y $111 \oplus 101 = 010 = 2$. No es $0$: gana quien mueve.
 
 **Paso 2, buscar la jugada.** Hay que cambiar un montón $a$ por $a \oplus 2$ y que eso sea menor que $a$. $3 \oplus 2 = 1 < 3$ ✓.
@@ -63,6 +65,8 @@ Muchos juegos de olimpiada son Nim disfrazado, o una suma de juegos pequeños. E
 
 **Problema.** Un montón de $n$ fichas; se quitan $1$, $3$ o $4$. Pierde quien no puede mover. Calcula $g(n)$ para $n = 0, \dots, 10$.
 
+[[M09-ej-grundy]]
+
 **Paso 1, el final.** $g(0) = 0$.
 
 **Paso 2, tabla.** $g(1) = \operatorname{mex}\{g(0)\} = 1$. $g(2) = \operatorname{mex}\{g(1)\} = 0$. $g(3) = \operatorname{mex}\{g(2), g(0)\} = 1$. $g(4) = \operatorname{mex}\{g(3), g(1), g(0)\} = 2$. $g(5) = \operatorname{mex}\{g(4), g(2), g(1)\} = 3$. $g(6) = \operatorname{mex}\{g(5), g(3), g(2)\} = 2$. $g(7) = \operatorname{mex}\{g(6), g(4), g(3)\} = 0$.
@@ -76,6 +80,8 @@ Muchos juegos de olimpiada son Nim disfrazado, o una suma de juegos pequeños. E
 ## Ejemplo 4: una suma de juegos
 
 **Problema.** Tres montones de $5$, $7$ y $9$ fichas. En cada turno se elige un montón y se le quitan $1$, $3$ o $4$ fichas. ¿Quién gana?
+
+[[M09-ej-suma-juegos]]
 
 **Paso 1, cada montón.** Del ejemplo anterior (periodo $7$): $g(5) = 3$, $g(7) = 0$, $g(9) = g(2) = 0$.
 

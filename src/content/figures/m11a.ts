@@ -1,5 +1,5 @@
 import { circum, foot, incenter, lineCut, mid, ortho, reflect, secondCut, sub, type P } from '@/features/visual/geo';
-import { along, ang, arc, arrow, circle, dash, dot, fig, fill, line, out, polar, poly, right, seg, text, tick, tri, type Figures } from './draw';
+import { along, ang, arc, arrow, circle, dash, dot, fig, line, out, polar, poly, right, seg, text, tick, tri, type Figures } from './draw';
 
 const O: P = [50, 32], on = (d: number, r = 25) => polar(O, r, d);
 const A = on(110), B = on(205), C = on(335);
@@ -87,9 +87,5 @@ export const m11a: Figures = {
     const cutAt = (u: P): P[] => { const b = u[0] * (p[0] - O[0]) + u[1] * (p[1] - O[1]), k = Math.sqrt(b * b - ((p[0] - O[0]) ** 2 + (p[1] - O[1]) ** 2 - 625)); return [-b - k, -b + k].map((t) => [p[0] + u[0] * t, p[1] + u[1] * t]); };
     const s = Math.SQRT1_2, [a, c] = cutAt([s, s]), [d, b] = cutAt([-s, s]).reverse(), x = foot(p, a, b), m = mid(c, d);
     return [base, poly([a, b, c, d]), seg(a, c, 'muted'), seg(b, d, 'muted'), seg(x, m, 'amber'), right(p, x, a, 'amber', 3), right(a, p, d, 'base', 3), tick(c, m), tick(m, d), ...[a, b, c, d].map((q, i) => out(q, names[i], O)), out(m, 'M', p, 'amber'), dot(p, 'P', 's')];
-  })(), 66),
-  'M11-try-antipoda': fig('BHCA′ es un paralelogramo: sus diagonales se cortan en M.', (() => {
-    const h = ortho(A, B, C), a2 = reflect(A, O), m = mid(B, C);
-    return [fill([B, h, C, a2]), base, tri(A, B, C), poly([B, h, C, a2], 'amber'), dash(A, a2), dash(h, a2), dot(h, 'H', 'n'), out(a2, 'A′', O), dot(m, 'M', 'sw'), dot(O, 'O', 'e')];
   })(), 66),
 };

@@ -43,6 +43,8 @@ El objetivo es elegir la forma (cartesiana $x + yi$ o polar) que hace fácil cad
 
 **Problema.** Calcula $(1 + i)^{10}$.
 
+[[M14-ej-espiral]]
+
 **Paso 1, polar.** $|1 + i| = \sqrt2$ y el ángulo es $45^\circ$: $1 + i = \sqrt2\, e^{i \cdot 45^\circ}$.
 
 **Paso 2, De Moivre.** $(\sqrt2)^{10} e^{i \cdot 450^\circ} = 32\, e^{i \cdot 90^\circ}$ (porque $450^\circ = 360^\circ + 90^\circ$).
@@ -98,6 +100,8 @@ El objetivo es elegir la forma (cartesiana $x + yi$ o polar) que hace fácil cad
 ## Ejemplo 5: una suma de cosenos
 
 **Problema.** Calcula $\cos 0^\circ + \cos 72^\circ + \cos 144^\circ + \cos 216^\circ + \cos 288^\circ$.
+
+[[M14-ej-cosenos]]
 
 **Paso 1, los complejos.** Son las partes reales de $1, \omega, \omega^2, \omega^3, \omega^4$ con $\omega = e^{i \cdot 72^\circ}$ (por De Moivre, $\omega^k = \cos 72k^\circ + i\sin 72k^\circ$).
 

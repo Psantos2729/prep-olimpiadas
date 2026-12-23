@@ -94,6 +94,8 @@ Las reglas permiten decidir divisibilidad de cabeza y, sobre todo, **encontrar c
 
 **Problema.** Un faro se enciende cada $12$ segundos y otro cada $18$. Si se encienden juntos ahora, ¿en cuántos segundos vuelven a coincidir?
 
+[[M16-ej-faros]]
+
 **Paso 1, traducir.** El primero se enciende en $12, 24, 36, \dots$ (múltiplos de $12$); el segundo en $18, 36, \dots$ Buscamos el primer múltiplo común: el mcm.
 
 **Paso 2, calcular.** $\gcd(12, 18) = 6$, así que $\operatorname{mcm} = \frac{12 \cdot 18}{6} = 36$.
@@ -105,6 +107,8 @@ Las reglas permiten decidir divisibilidad de cabeza y, sobre todo, **encontrar c
 ## Ejemplo 5: la criba de Eratóstenes
 
 **Problema.** Lista los primos menores que $50$ sin probar uno por uno.
+
+[[M16-ej-criba]]
 
 **Paso 1, escribir.** Escribe los números del $2$ al $49$.
 

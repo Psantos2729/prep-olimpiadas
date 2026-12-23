@@ -36,6 +36,8 @@ El objetivo es elegir **qué parejas contar**.
 
 **Problema.** En una fiesta, algunas parejas se dan la mano. Prueba que el número de personas que dieron la mano una cantidad **impar** de veces es par.
 
+[[M00-ej-saludos]]
+
 **Paso 1, qué parejas.** (persona, apretón en el que participó).
 
 **Paso 2, contar por apretón.** Cada apretón tiene $2$ personas. Si hay $A$ apretones: $2A$ parejas.
@@ -52,6 +54,8 @@ El objetivo es elegir **qué parejas contar**.
 
 **Problema.** Calcula $d(1) + d(2) + \cdots + d(10)$.
 
+[[M08-ej-divisores]]
+
 **Paso 1, qué parejas.** $(d, k)$ con $d \mid k$ y $1 \le k \le 10$.
 
 **Paso 2, contar por $k$.** Para cada $k$ hay $d(k)$ divisores: es la suma pedida.
@@ -65,6 +69,8 @@ El objetivo es elegir **qué parejas contar**.
 ## Ejemplo 3: comités que se cruzan bien
 
 **Problema.** Hay $7$ personas y varios comités de $3$ personas, de modo que cada pareja de personas está junta en **exactamente un** comité. Prueba que cada persona está en exactamente $3$ comités y que hay $7$ comités.
+
+[[M08-ej-comites]]
 
 **Paso 1, fijar a alguien.** Sea $x$ una persona. Cuenta las parejas ($y$, comité que contiene a $x$ y a $y$), con $y \ne x$.
 

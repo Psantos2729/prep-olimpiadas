@@ -42,6 +42,8 @@ Para colinealidades y concurrencias en figuras con muchas rectas. El objetivo es
 
 **Problema.** Las rectas $AA'$, $BB'$, $CC'$ concurren en $O$. Sean $P = BC \cap B'C'$, $Q = CA \cap C'A'$, $R = AB \cap A'B'$. ¿Qué sabes de $P$, $Q$, $R$?
 
+[[M13-desargues]]
+
 **Paso 1, identificar.** $ABC$ y $A'B'C'$ están en perspectiva desde $O$.
 
 **Paso 2, Desargues.** Entonces están en perspectiva desde una recta: $P$, $Q$, $R$ son colineales.
@@ -51,6 +53,8 @@ Para colinealidades y concurrencias en figuras con muchas rectas. El objetivo es
 ## Ejemplo 2: Pappus
 
 **Problema.** En la recta $\ell$ están $A, B, C$ y en la recta $m$ están $A', B', C'$. Explica qué tres puntos son colineales según Pappus y dibuja un caso.
+
+[[M13-pappus]]
 
 **Paso 1, los cruces.** Une "en cruz": $AB'$ con $A'B$, $BC'$ con $B'C$, $CA'$ con $C'A$.
 
@@ -95,6 +99,8 @@ Para colinealidades y concurrencias en figuras con muchas rectas. El objetivo es
 ## Ejemplo 5: la recta de Pascal del hexágono regular
 
 **Problema.** ¿Qué pasa con Pascal en un hexágono regular $ABCDEF$?
+
+[[M13-ej-hexagono]]
 
 **Paso 1, lados opuestos.** En el hexágono regular, $AB \parallel DE$, $BC \parallel EF$ y $CD \parallel FA$.
 

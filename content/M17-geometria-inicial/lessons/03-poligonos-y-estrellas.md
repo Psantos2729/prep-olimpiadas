@@ -124,8 +124,6 @@ Estas fórmulas responden "¿cuánto mide el ángulo de un polígono regular?" o
 
 ¿Cuánto mide cada ángulo interior de un octógono regular? ¿Cuántas diagonales tiene?
 
-[[M17-octogono]]
-
 <details><summary>Pista</summary>
 
 Exterior $360^\circ / 8$. Diagonales: $\frac{n(n-3)}{2}$ con $n = 8$.

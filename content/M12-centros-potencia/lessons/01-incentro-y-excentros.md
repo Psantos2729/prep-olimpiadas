@@ -74,6 +74,8 @@ Calcular longitudes y radios sin coordenadas, y reconocer circunferencias escond
 
 **Problema.** Calcula $r$ para el triángulo de lados $13$, $14$, $15$.
 
+[[M12-ej-radio-inscrito]]
+
 **Paso 1, el área.** Traza la altura desde el vértice opuesto al lado $14$; parte ese lado en $5$ y $9$. Comprobación con Pitágoras: $5^2 + 12^2 = 13^2$ y $9^2 + 12^2 = 15^2$, así que la altura es $12$. Área $= \frac{14 \cdot 12}{2} = 84$.
 
 **Paso 2, la fórmula.** $s = 21$ y $\text{área} = rs$: $84 = 21r$.

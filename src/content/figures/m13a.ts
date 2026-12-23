@@ -50,10 +50,6 @@ export const m13a: Figures = {
     const m = (p: P): P => [p[0] * 0.62 + 32, p[1] * 0.62];
     return [...k.map((q) => circle(m(q.c), q.r * 0.62)), ...[[0, 1, 0], [1, 2, 1], [0, 2, 2]].map(([i, , n]) => dash(m(k[i].c), m(e[n]))), line(m(e[0]), m(e[1]), 'amber', 4), ...e.map((p) => dot(m(p), '', 'n', 'amber'))];
   })(), 82),
-  'M13-try-homotecia': fig('El centro exterior X está del lado de la circunferencia chica.', (() => {
-    const c1: P = [32, 28], c2: P = [74, 28];
-    return [circle(c1, 7), circle(c2, 21), dash([11, 28], c2), dash([11, 28], [68, 48.2]), dash([11, 28], [68, 7.8]), dot([11, 28], 'X', 'n', 'amber'), dot(c1), dot(c2), seg(c1, [32, 35]), seg(c2, [74, 49]), text([36, 40], '2'), text([79, 39], '6'), text([22, 23], 'x', 'amber'), text([53, 23], '12')];
-  })(), 54),
 
   // Lección 2
   'M13-inversion': fig('P está cerca del centro y su inverso P′ lejos, en la misma semirrecta. Con radio 2: 1 · 4 = 2².', (() => {

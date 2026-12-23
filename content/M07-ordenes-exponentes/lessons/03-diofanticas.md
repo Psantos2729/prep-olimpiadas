@@ -84,6 +84,8 @@ El objetivo es reducir **infinitas** posibilidades a **pocas**, revisarlas, y **
 
 **Problema.** Halla todos los enteros $x$ tales que $x^2 + x + 1$ es un cuadrado perfecto.
 
+[[M07-ej-entre]]
+
 **Paso 1, caso $x \ge 1$.** $x^2 < x^2 + x + 1$ (porque $x + 1 > 0$) y $x^2 + x + 1 < x^2 + 2x + 1 = (x + 1)^2$ (porque $x > 0$). Está estrictamente entre dos cuadrados consecutivos: no es cuadrado.
 
 **Paso 2, caso $x \le -2$.** $(x + 1)^2 = x^2 + 2x + 1 < x^2 + x + 1$ (porque $x < 0$) y $x^2 + x + 1 < x^2$ (porque $x + 1 < 0$). De nuevo, entre dos cuadrados consecutivos.

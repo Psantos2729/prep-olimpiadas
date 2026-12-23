@@ -61,6 +61,8 @@ Con esas dos cosas, cae la ficha $n_0$, que tumba a la $n_0 + 1$, que tumba a la
 
 **Problema.** Prueba que $1 + 3 + 5 + \cdots + (2n-1) = n^2$ para todo $n \ge 1$.
 
+[[M00-ej-impares]]
+
 **Paso 1, entender $P(n)$.** El impar número $n$ es $2n - 1$ (el 1.º es $1$, el 2.º es $3$, el 3.º es $5$). $P(n)$ dice: "sumar los primeros $n$ impares da $n^2$". Por ejemplo $P(3)$: $1 + 3 + 5 = 9 = 3^2$. Aquí $n_0 = 1$.
 
 **Paso 2, caso base.** Con $n = 1$ la suma tiene un solo término, $2 \cdot 1 - 1 = 1$, y el lado derecho es $1^2 = 1$. Coinciden. ✓
@@ -102,6 +104,8 @@ Así que $a_{n+1} = 4a_n - 45n + 18 = 4 \cdot 9k - 9(5n - 2) = 9\,(4k - 5n + 2)$
 ## Ejemplo 3: estampillas de 4 y 5
 
 **Problema.** Prueba que todo entero $n \ge 12$ se puede escribir como $4a + 5b$ con $a, b$ enteros no negativos (es decir, $a, b \in \{0, 1, 2, \dots\}$).
+
+[[M00-ej-estampillas]]
 
 **Paso 1, entender.** En palabras: con estampillas de $4$ y de $5$ centavos se puede pagar exactamente cualquier monto desde $12$. $n_0 = 12$. (Con $11$ no se puede: pruébalo.)
 

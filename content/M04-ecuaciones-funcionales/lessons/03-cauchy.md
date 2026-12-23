@@ -68,6 +68,8 @@ Muchas ecuaciones, después de restar algo (como $x^2$ o $f(0)$), se convierten 
 
 **Problema.** Halla todas las $f: \mathbb R \to \mathbb R$ **continuas** con $f\!\left(\frac{x + y}{2}\right) = \frac{f(x) + f(y)}{2}$.
 
+[[M04-ej-media]]
+
 **Paso 1, quitar la constante.** Sea $g(x) = f(x) - f(0)$. Restando $f(0)$ en ambos lados, $g$ cumple la misma ecuación, y $g(0) = 0$.
 
 **Paso 2, $y = 0$.** $g\!\left(\frac x2\right) = \frac{g(x) + 0}{2}$, es decir $g\!\left(\frac x2\right) = \frac{g(x)}{2}$.

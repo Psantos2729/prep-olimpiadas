@@ -22,6 +22,8 @@ App personal para prepararse para olimpiadas de matemática. Hermana de Estudio-
 - `problems/ENN.json`: práctica. `problems/XNN.json`: solo examen de dominio.
   Tipos: `numeric` (con `answerHash`), `choice` (`options`, `answer`), `proof` (`rubric` que suma 7).
 - Hash de una respuesta numérica: `npm run hash -- M00-E01 "2^10"`.
+- `content/teoremas.json`: teoremas (nombre, lección donde se ven, enunciado corto) del buscador y del cuaderno. Al agregar
+  una lección, suma ahí sus teoremas; `content/cuaderno.json` lleva los conceptos.
 - `src/content/content.test.ts` valida todo: fórmulas que compilan, rúbricas de 7, ids; `figures.test.ts`, los diagramas.
 
 ## Comandos

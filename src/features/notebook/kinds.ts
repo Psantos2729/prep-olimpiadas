@@ -57,8 +57,9 @@ export function withFormula(text: string, start: number, end: number): { text: s
 /** Solo enlaces http(s): lo escrito se usa como href o src. */
 export const safeUrl = (u = '') => (/^https?:\/\//i.test(u.trim()) ? u.trim() : '');
 
-/** Busca en todos los campos, sin distinguir mayúsculas ni tildes. */
-const fold = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+/** Texto para comparar: sin mayúsculas ni tildes. */
+export const fold = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+/** Busca en todos los campos. */
 export const matches = (n: Note, q: string) => !q.trim() || fold(Object.values(n.fields).join(' ')).includes(fold(q.trim()));
 
 /** Un problema entra al cuaderno de errores si lo fallaste (`failed`) o si ya anotaste un error. */

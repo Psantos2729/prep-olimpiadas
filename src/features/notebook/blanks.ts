@@ -1,17 +1,21 @@
 import type { ProblemDef } from '@/content/types';
 import { COMPETITIONS, type BankProblem } from '@/content/bank';
 import { getProblem } from '@/content/load';
+import { THEOREMS } from '@/content/theorems';
 import { useProgress, type Note } from '@/state/progress';
 import LIST from '../../../content/cuaderno.json';
 
-/** Un título por llenar: los teoremas y conceptos que enseñan los módulos (content/cuaderno.json). */
+/** Un título por llenar: los teoremas (content/teoremas.json) y conceptos (content/cuaderno.json) que enseñan los módulos. */
 export interface Blank { id: string; kind: Note['kind']; name: string; module: string }
 
-// El id sale del nombre: si cambias un nombre en cuaderno.json, la entrada ya llenada queda como propia.
-const build = (kind: 'theorem' | 'concept'): Blank[] =>
-  Object.entries(LIST[kind]).flatMap(([module, names]) => names.map((name) => ({ id: `${kind}:${name}`, kind, name, module })));
+// El id sale del nombre: si cambias un nombre en esos archivos, la entrada ya llenada queda como propia.
+const blank = (kind: 'theorem' | 'concept', name: string, module: string): Blank => ({ id: `${kind}:${name}`, kind, name, module });
 
-export const BLANKS: Record<Note['kind'], Blank[]> = { theorem: build('theorem'), concept: build('concept'), problem: [] };
+export const BLANKS: Record<Note['kind'], Blank[]> = {
+  theorem: THEOREMS.map((t) => blank('theorem', t.name, t.lesson.slice(0, 3))),
+  concept: Object.entries(LIST.concept).flatMap(([module, names]) => names.map((name) => blank('concept', name, module))),
+  problem: [],
+};
 
 export const blankNote = (b: Blank): Note => ({ id: b.id, kind: b.kind, fields: { name: b.name }, at: '' });
 

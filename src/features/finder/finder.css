@@ -4,7 +4,7 @@
 .finder-fab[aria-expanded='true'] { background: var(--zone); color: #000; }
 .finder-fab path { fill: none; stroke: currentColor; stroke-width: 3; }
 .finder-fab__text { display: none; }
-.finder { position: fixed; left: 8px; right: 8px; bottom: 84px; height: min(68vh, 100vh - 160px); z-index: 13; overflow: hidden;
+.finder.panel { position: fixed; left: 8px; right: 8px; bottom: 84px; height: min(68vh, 100vh - 160px); z-index: 13; overflow: hidden;
   display: flex; flex-direction: column; gap: 10px; border-color: var(--zone); background: #120e14; }
 .finder__list { flex: 1; min-height: 0; overflow-y: auto; padding: 0 6px 6px 0; }
 .finder .note > summary { padding: 8px 12px; gap: 8px; }
@@ -13,7 +13,7 @@
 .finder .katex-display { overflow-x: auto; overflow-y: hidden; font-size: 0.92em; }
 @media (min-width: 1100px) {
   .finder-fab__text { display: inline; }
-  .finder { right: auto; left: 12px; top: 64px; bottom: 84px; height: auto; width: 380px; box-sizing: border-box; }
+  .finder.panel { right: auto; left: 12px; top: 64px; bottom: 84px; height: auto; width: 380px; box-sizing: border-box; }
   body.has-finder:not(.has-dock) .col { width: min(780px, 100vw - 440px); margin-left: max(408px, calc((100vw - 780px) / 2)); }
 }
 /* Con la pizarra al otro lado solo caben los tres en pantallas anchas; en las demás el buscador queda encima. */
